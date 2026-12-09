@@ -1,0 +1,2163 @@
+[
+  {
+    "id": "img-03-metodologjia-radiologji-001",
+    "question": "Flebografia preferohet të kryhet me kontrast me:",
+    "answers": [
+      "Osmolaritet të ulët dhe jojonik",
+      "Osmolaritet të ulët dhe jonik",
+      "Osmolaritet të lartë dhe jojonik",
+      "Osmolaritet të lartë dhe jonik"
+    ],
+    "correct": 0,
+    "explanation": "Flebografia preferohet me kontrast jojonik me osmolaritet të ulët (më e tolerueshme)."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-002",
+    "question": "Në projeksionin MLO të gjirit, këndi i C - armit varion në vlerat:",
+    "answers": [
+      "100 - 200",
+      "300 - 600",
+      "600 - 900",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Këndi i C-arm në MLO është 30°-60°."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-003",
+    "question": "Për të vlerësuar refluksin vezikoureteral ka vlerë:",
+    "answers": [
+      "Urografia intravenoze",
+      "Cistouretrografia",
+      "Ro- grafia e vezikes post miksionale",
+      "Ro- grafia e thjeshtë"
+    ],
+    "correct": 1,
+    "explanation": "Refluksi vezikoureteral vlerësohet me cistouretrografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-004",
+    "question": "Nëse vihet re ajër i lirë peritoneal, atëherë kundraindikohet:",
+    "answers": [
+      "Ekzaminimi me kontrast i ezofagut",
+      "Ekzaminimi me kontrast i kolonit",
+      "Ekzaminimi me kontrast i vezikes urinare",
+      "Ekzaminimi me kontrast i uterusit"
+    ],
+    "correct": 1,
+    "explanation": "Me ajër të lirë peritoneal kundërindikohet ekzaminimi me kontrast i kolonit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-005",
+    "question": "Në flebografinë e këmbës vendi ku bëhet injektimi, është:",
+    "answers": [
+      "Në venën e kurrizit të këmbës",
+      "Në venën e rrëzës së kofshës",
+      "Në venën e pulpës së këmbës",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Injektimi në flebografi bëhet në venën e dorsumit të këmbës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-006",
+    "question": "Në urografinë intravenë, në minutën e 5-të ne presim të shohim kontrastimin e:",
+    "answers": [
+      "Vezikes urinare",
+      "Uretereve",
+      "Kaliceve",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Në minutën e 5-të shihet kontrastimi i kaliceve."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-007",
+    "question": "Në pozicionin Trendelenburg, pacienti:",
+    "answers": [
+      "Ka trupin të kthyer anash",
+      "Koka më lart se këmbët",
+      "Koka më poshtë se këmbët",
+      "Qëndron përmbys"
+    ],
+    "correct": 2,
+    "explanation": "Në Trendelenburg koka është më poshtë se këmbët."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-008",
+    "question": "Projeksioni triklinar në U.I.V, zbatohet:",
+    "answers": [
+      "Për të bërë diagnozën e trupave të lëvizshem në vezike",
+      "Për të anashkaluar kockat pelvike",
+      "Për të vlerësuar refluksin urinar",
+      "Për të vlerësuar strikturen e uretres"
+    ],
+    "correct": 0,
+    "explanation": "Projeksioni triklinar zbatohet për trupa të lëvizshëm në vezikë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-009",
+    "question": "Histerosalpingografia ka vlerë në evidentimin e:",
+    "answers": [
+      "Mukozes së uterusit",
+      "Kalueshmerisë së tubave të Fallopit",
+      "Ecurisë postoperatore në uterus",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Histerosalpingografia vlerëson mukozën, kalueshmërinë tubare dhe pasojat postoperatore."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-010",
+    "question": "Për një patologji në zonën mediale të gjirit, projeksioni që jep informacion më të saktë, është",
+    "answers": [
+      "LM",
+      "MLO",
+      "CC",
+      "ML"
+    ],
+    "correct": 1,
+    "explanation": "Lezionet mediale të gjirit tregohen më mirë në ML, sepse shtrihen më afër kasetës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-011",
+    "question": "Për kryerjen e ekzaminimit të TGI të sipërm me kontrast, kilovoltazhi varion në vlerat:",
+    "answers": [
+      "70 -100 kv",
+      "90 -120 kv",
+      "120 - 150 kv",
+      "70 -150 kv"
+    ],
+    "correct": 1,
+    "explanation": "TGI i sipërm me kontrast: 90-120 kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-012",
+    "question": "Kur thuhet së do të përdoret ekzaminimi me dopio kontrast i stomakut, atëherë është përdorur:",
+    "answers": [
+      "Barium i hollë + barium i trashë",
+      "Barium + ujë",
+      "Barium + ajër",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Dopio kontrasti kombinon barium dhe ajër."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-013",
+    "question": "Ekzaminimi i parë për kalkulozën e koledokut, është:",
+    "answers": [
+      "Ro - grafia direkte e abdomenit",
+      "Echo abdominale",
+      "CT",
+      "Rezonanca magnetike"
+    ],
+    "correct": 1,
+    "explanation": "Kalkuloza e koledokut diagnostikohet fillimisht me ekografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-014",
+    "question": "Mosha kockore e fëmijës përcaktohet nëpërmjet:",
+    "answers": [
+      "Ro-grafisë së dorës",
+      "CT e kollonës",
+      "MRI e dorës",
+      "MRI e kollonës"
+    ],
+    "correct": 0,
+    "explanation": "Mosha kockore përcaktohet me radiografi të dorës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-015",
+    "question": "Mosha kockore e fëmijës përcaktohet nga grafia e:",
+    "answers": [
+      "Këmbës së djathtë",
+      "Këmbës së majtë",
+      "Dorës së djathtë",
+      "Dorës së majtë"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia e dorës së majtë përdoret për moshën kockore."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-016",
+    "question": "Për vendosjen e diagnozës së kifozë /skoliozës, bëhet:",
+    "answers": [
+      "Ro-grafi e kollonës shtrirë",
+      "Ro-grafi AP e kollonës në këmbë",
+      "Ro-grafi LL e kollonës në këmbë",
+      "Ro-grafi AP dhe Ro - grafi LL e kollonës në këmbë"
+    ],
+    "correct": 3,
+    "explanation": "Kifoza/skolioza kërkon radiografi AP dhe LL në këmbë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-017",
+    "question": "Funksioni renal diagnostikohet, me:",
+    "answers": [
+      "Shintigrafi renale",
+      "Cistografi",
+      "CT renale",
+      "Ro-grafi të aparatit urinar"
+    ],
+    "correct": 0,
+    "explanation": "Funksioni renal vlerësohet me shintigrafi renale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-018",
+    "question": "Ro-grafia e toraksit në pozicion supin, kryhet në:",
+    "answers": [
+      "kontrollin e kateterit venoz qëndror",
+      "versamentet pleurale",
+      "Pneumotoraks",
+      "pacientët e vjetër"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia supin përdoret për kontrollin e kateterit venoz qendror."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-019",
+    "question": "Ekografia selektive e hapësirës retroperitoneale, jep informacion për:",
+    "answers": [
+      "veshkat",
+      "heparin",
+      "stomakun",
+      "kolecistën"
+    ],
+    "correct": 0,
+    "explanation": "Ekografia retroperitoneale jep informacion për veshkat."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-020",
+    "question": "Në angiografinë pulmonare, kontrasti lëshohet në:",
+    "answers": [
+      "Arterien femorale dex",
+      "Vena cava superior",
+      "Arterien pulmonare",
+      "V. Pulmonare"
+    ],
+    "correct": 2,
+    "explanation": "Në angiografinë pulmonare kontrasti injektohet në arterien pulmonare."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-021",
+    "question": "Ekografia mund të ndihmojë, në:",
+    "answers": [
+      "Diagnostikimin e Pneumotoraksit",
+      "Diagnostikimin e Atelektazës pulmonare",
+      "Drenimin e versamenteve pleurale",
+      "Diagnostikimin e patologjive hilare"
+    ],
+    "correct": 2,
+    "explanation": "Ekografia ndihmon në drenimin e versamenteve pleurale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-022",
+    "question": "Hiperplazia e timusit në radiografi, duket si:",
+    "answers": [
+      "Ndryshim i konturit mediastinal",
+      "Spostim i hapsirës ndërbrinjore",
+      "Pamje nodulare në qafë",
+      "Zonë e kalcifikuar"
+    ],
+    "correct": 0,
+    "explanation": "Hiperplazia e timusit ndryshon konturin mediastinal."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-023",
+    "question": "Nivelet hidroaerike në një grafi abdomeni, janë shenjë e:",
+    "answers": [
+      "Okluzionit intestinal",
+      "Trupit të huaj në rektum",
+      "Tumorit intestinal",
+      "Artefakt"
+    ],
+    "correct": 0,
+    "explanation": "Nivelet hidroaerike janë shenjë e okluzionit intestinal."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-024",
+    "question": "Veshka në formë patkoi, diagnostikohet me:",
+    "answers": [
+      "Cistografi",
+      "Urografi IV",
+      "Cistografi dhe Urografi IV",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Veshka në formë patkoi diagnostikohet me urografi IV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-025",
+    "question": "Radiografia e dorës vizualizon:",
+    "answers": [
+      "Kyçin e dorës dhe metakarpet",
+      "Kyçin i dorës dhe gishtat",
+      "Metakarpet dhe gishtat",
+      "Metakarpet dhe karpet"
+    ],
+    "correct": 2,
+    "explanation": "Radiografia e dorës përfshin metakarpet dhe gishtat."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-026",
+    "question": "Cili prej gishtave të dorës ka më pak artikulacione:",
+    "answers": [
+      "I vogli",
+      "I mesmi",
+      "I madhi",
+      "Treguesi"
+    ],
+    "correct": 2,
+    "explanation": "Gishti i madh ka më pak artikulacione (dy falanga)."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-027",
+    "question": "Radiografitë standarte të kollonës cervikale, janë:",
+    "answers": [
+      "LL i majtë dhe LL i majtë",
+      "AP dhe PA",
+      "AP dhe LL",
+      "AP dhe LL i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Standardet e qafës: AP dhe LL."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-028",
+    "question": "Parapërgatitja për urografinë, përfshin:",
+    "answers": [
+      "Kryerjen e EKG",
+      "Vlerësimi i vlerave të azotomisë dhe kreatinemisë",
+      "Kryejen e grafisë së pulmonit",
+      "Ekografinë abdominale"
+    ],
+    "correct": 1,
+    "explanation": "Para urografisë vlerësohet azotemia dhe kreatinemia."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-029",
+    "question": "Në dhomen e errët duhen evituar mbajtja e:",
+    "answers": [
+      "Syzeve të diellit",
+      "Vathëve dhe varëseve",
+      "Celularëve",
+      "Kutive të filmave"
+    ],
+    "correct": 2,
+    "explanation": "Në dhomën e errët evitohen burimet e dritës (celularët)."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-030",
+    "question": "Për të studiuar një formacion në aksile, marrim me shumë informacion nga:",
+    "answers": [
+      "Grafia e shpatullës",
+      "Ekografia e sqetullës",
+      "Arterografia e krahut",
+      "Mamografia"
+    ],
+    "correct": 1,
+    "explanation": "Formacionet e aksilës studiohen me ekografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-031",
+    "question": "Drita e kuqe në derën e jashtme të kabinetit të radiografisë, shërben për të:",
+    "answers": [
+      "Treguar se kabineti është i zënë",
+      "Përcaktuar radhën e ekzaminimit",
+      "Treguar se ndodhesh në kabinet radiologjie",
+      "Treguar se po kryhet një rrezatim, vetëm nëse është ndezur"
+    ],
+    "correct": 3,
+    "explanation": "Drita e kuqe tregon se po kryhet rrezatim."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-032",
+    "question": "Një kuti e filmave radiologjikë, zakonisht ka:",
+    "answers": [
+      "50 filma",
+      "100 filma",
+      "150 filma",
+      "200 filma"
+    ],
+    "correct": 1,
+    "explanation": "Një kuti filmash zakonisht ka 100 filma."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-033",
+    "question": "Thithja e rrezeve X, varet nga:",
+    "answers": [
+      "Numri atomik i materialit",
+      "Trashësia e materialit",
+      "Gjatësia e valës së rrezatimit",
+      "Madhësia e filmit"
+    ],
+    "correct": 0,
+    "explanation": "Thithja e rrezeve X varet nga numri atomik."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-034",
+    "question": "Dhoma e errët me zhvillues automatik, kërkon:",
+    "answers": [
+      "Varëse për filmat e lagur",
+      "Ambjent tharjeje",
+      "Kaseta më të përparuara",
+      "Më shumë kohë për tharjen e filmit"
+    ],
+    "correct": 2,
+    "explanation": "Zhvilluesi automatik kërkon kaseta më të përparuara."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-035",
+    "question": "Është kusht që dhoma e errët të ketë:",
+    "answers": [
+      "Dritare",
+      "Pult komandimi",
+      "Dollap për kasetat",
+      "Dollap për rroba"
+    ],
+    "correct": 2,
+    "explanation": "Dhoma e errët duhet të ketë dollap për kasetat."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-036",
+    "question": "Shenjuesi (R djathtas, L majtas) tregon:",
+    "answers": [
+      "Anën e mbylljes së kasetës",
+      "Anën e vendosjes së përforcuesit të imazhit",
+      "Anën anatomike të pacientit",
+      "Anën e futjes së tufës së rrezeve"
+    ],
+    "correct": 2,
+    "explanation": "Shenuesi R/L tregon anën anatomike të pacientit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-037",
+    "question": "Nga substancat e mëposhtme nuk konsiderohet lëndë kontrasti:",
+    "answers": [
+      "Suspensioni ujor i sulgatit të bariumit",
+      "Kripërat e argjendit",
+      "Lëndët organike me përmbajtje të jodit",
+      "Dioksidi i karbonit"
+    ],
+    "correct": 1,
+    "explanation": "Kripërat e argjendit nuk janë lëndë kontrasti."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-038",
+    "question": "Radiografia LL e qafës:",
+    "answers": [
+      "Kryhet pavarësisht gjendjes së pacientit",
+      "Është projeksioni komplementar i AP",
+      "Kryhet vetëm LL e majtë",
+      "Kryhet vetëm LL e djathtë"
+    ],
+    "correct": 1,
+    "explanation": "LL e qafës është projeksioni komplementar i AP."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-039",
+    "question": "Meteorizem, do të thotë:",
+    "answers": [
+      "Uje në hapesirën abdominale",
+      "Uje në perikard",
+      "Ajër në pleure",
+      "Ajër në traktin gastrointestinal"
+    ],
+    "correct": 3,
+    "explanation": "Meteorizëm është ajër në traktin gastrointestinal."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-040",
+    "question": "Stativi është:",
+    "answers": [
+      "Pjesë e dhomës së errët",
+      "Pjesë e aparatit ku mbështetet pacienti",
+      "Pjesë e pultit të komandës",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Stativi është pjesë e aparatit ku mbështetet pacienti."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-041",
+    "question": "Kutia e filmave, duhet:",
+    "answers": [
+      "Të mbahet gjithmonë hapur",
+      "Të hapet vetëm në fillim të punës",
+      "Të mbahet horizontalisht",
+      "Të mbahet vertikalisht"
+    ],
+    "correct": 3,
+    "explanation": "Kutia e filmave mbahet vertikalisht."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-042",
+    "question": "Skerma përforcuese:",
+    "answers": [
+      "Mund të kapet dhe me duar",
+      "Nuk dëmtohet nga drita",
+      "Nuk skadon kurrë",
+      "Duhet pastruar me ujë të vakët"
+    ],
+    "correct": 1,
+    "explanation": "Skerma përforcuese mbrohet nga dëmtimi dhe pastrohet me solucion të posaçëm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-043",
+    "question": "Dimensionet e kasetës që do të përdoren, përcaktohen nga:",
+    "answers": [
+      "Gjatësia e teknikut",
+      "Lloji i ekzaminimit",
+      "Lloji i kontrastit",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Dimensionet e kasetës varen nga lloji i ekzaminimit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-044",
+    "question": "Me projeksion, kuptojmë:",
+    "answers": [
+      "Mënyrën e vendosjes së pacientit",
+      "Drejtimin e rrezeve",
+      "Mënyrën e vendosjes së kasetës",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Projeksioni lidhet me vendosjen e pacientit, drejtimin e rrezeve dhe kasetën."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-045",
+    "question": "Kaseta vendoset në menyrë të tillë, që:",
+    "answers": [
+      "Mesi i saj të jetë në mes të trupit",
+      "Mesi i saj të jetë në mes të organit që ekzaminohet",
+      "Mesi i saj të jetë në mes të stativit",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Kaseta qendrohet në mes të organit që ekzaminohet."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-046",
+    "question": "Drita e bardhë e dhomës së errët, mund të hapet:",
+    "answers": [
+      "Në çdo kohë",
+      "Vetëm nëse trokasin në derë",
+      "Vetëm pasi sigurohemi që pakoja e filmave është mbyllur me kapak",
+      "Asnjëherë"
+    ],
+    "correct": 2,
+    "explanation": "Drita e bardhë ndizet vetëm pasi pakoja e filmave është mbyllur."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-047",
+    "question": "Cili nga të mëposhtmit, nuk është projeksion:",
+    "answers": [
+      "Sagital",
+      "Aksial",
+      "Oblik",
+      "Horizontal"
+    ],
+    "correct": 3,
+    "explanation": "Horizontal është plan, jo projeksion."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-048",
+    "question": "Cili nga të mëposhtmit, nuk është plan:",
+    "answers": [
+      "Sagital",
+      "Frontal",
+      "Horizontal",
+      "Tangencial"
+    ],
+    "correct": 3,
+    "explanation": "Tangencial është projeksion, jo plan."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-049",
+    "question": "Për grafinë e dhëmbit në nofullën e sipërme, filmi:",
+    "answers": [
+      "Mbahet me gishtin e madh të dorës së njëjtë",
+      "Mbahet me gishtin e madh të dorës së kundërt",
+      "Mbahet me gishtin tregues të dorës së njëjtë",
+      "Mbahet me gishtin tregues të dorës së kundërt"
+    ],
+    "correct": 1,
+    "explanation": "Filmi dentar për nofullën e sipërme mbahet me gishtin e madh të dorës së kundërt, që të mos mbivendoset në zonë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-050",
+    "question": "Grafia e këmbës së shëndoshë, bëhet:",
+    "answers": [
+      "Për qëllime studimi",
+      "Për të krahasuar me anën e sëmurë",
+      "Në rast frakture të anës së sëmurë",
+      "Për të eliminuar artefaktet"
+    ],
+    "correct": 1,
+    "explanation": "Grafia e anës së shëndoshë bëhet për krahasim."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-051",
+    "question": "Ipsilateral do të thotë:",
+    "answers": [
+      "Nga ana e kundërt",
+      "Nga ana e njëjtë",
+      "Nga i njëti pozicion",
+      "Nga pozicioni i kundërt"
+    ],
+    "correct": 1,
+    "explanation": "Ipsilateral = nga ana e njëjtë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-052",
+    "question": "Për radiografinë e dhëmbëve të nofullës së poshtme, filmi:",
+    "answers": [
+      "Mbahet me gishtin e madh të dorës së njëjtë",
+      "Mbahet me gishtin e madh të dorës së kundërt",
+      "Mbahet me gishtin tregues të dorës së njëjtë",
+      "Mbahet me gishtin tregues të dorës së kundërt"
+    ],
+    "correct": 3,
+    "explanation": "Filmi për nofullën e poshtme mbahet me gishtin tregues të dorës së kundërt."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-053",
+    "question": "Radiografia e abdomenit është ekzaminimi i parë i zgjedhur, në rast të:",
+    "answers": [
+      "Traumës së mbyllur të abdomenit",
+      "Kalkulozës së kolecistës",
+      "Ulcerës gastrike",
+      "Klakulozës renale"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia e thjeshtë e abdomenit është ekzaminimi i parë për kalkulozën renale, sepse shumica e gurëve janë radiopakë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-054",
+    "question": "Likidi i lirë abdominal, diagnostikohet me:",
+    "answers": [
+      "Ro-grafi abdomeni A-P",
+      "Ro-grafi abdomeni L-L",
+      "Ro-grafi abdomeni shtrirë supin",
+      "Ro-grafi abdomeni shtrirë pronë"
+    ],
+    "correct": 0,
+    "explanation": "Lëngu i lirë abdominal ndahet nga ajri dhe vizualizohet në radiografi AP të abdomenit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-055",
+    "question": "Cili është kundraindikacioni për kryerjen e Histerosalpingografisë:",
+    "answers": [
+      "Pacientja në periudhe të ovulacionit",
+      "Pacientja nuk qëndron dot shtrirë",
+      "Pacientja ka kryer një intervent në tubat e fallopit",
+      "Pacientja ka kryer një intervent në uterus"
+    ],
+    "correct": 0,
+    "explanation": "Histerosalpingografia kryhet para ovulacionit; pas tij kërkimi mund të ekspozojë një shtatzëni të hershme ndaj rrezatimit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-056",
+    "question": "Në radiografinë e traumës së abdomenit, cilën pjesë të trupit të femrës duhet të mbulojmë me përparëse plumbi:",
+    "answers": [
+      "Gjendrat tiroide",
+      "Gjendrat e gjirit",
+      "Toraksin",
+      "Organet genitale"
+    ],
+    "correct": 3,
+    "explanation": "Organet gjenitale mbulohen me përparëse plumbi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-057",
+    "question": "Radiacioni me energji të lartë, do të ketë më shumë:",
+    "answers": [
+      "Shpejtësi",
+      "Intensitet",
+      "Fuqi penetruese",
+      "Intensitet dhe fuqi penetruese"
+    ],
+    "correct": 2,
+    "explanation": "Rrezatimi me energji të lartë ka fuqi penetruese më të madhe."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-058",
+    "question": "Në projeksionin MLO:",
+    "answers": [
+      "Kaseta vendoset pingul me m.pectoral",
+      "Kaseta vendoset paralel me m.pectoral",
+      "Kaseta vendoset pingul dhe paralel me m.pectoral",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Në MLO kaseta vendoset paralel me m. pectoral."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-059",
+    "question": "Shenjuesi në mamografi lokalizohet, në:",
+    "answers": [
+      "Superointern",
+      "Superoekstern",
+      "Inferointer",
+      "Inferoekstern"
+    ],
+    "correct": 1,
+    "explanation": "Shenuesi në mamografi vendoset superoekstern."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-060",
+    "question": "Rrezja në projeksionin MLO, orientohet:",
+    "answers": [
+      "Ekstern - intern",
+      "Superointern - inferoekstern",
+      "Postëroekstern - superointern",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja MLO orientohet superointern → inferoekstern."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-061",
+    "question": "Këndi i C- armit në MLO, është:",
+    "answers": [
+      "30 gradë",
+      "45 gradë",
+      "60 gradë",
+      "90 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Këndi i C-arm në MLO është rreth 45°."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-062",
+    "question": "Kompresioni në kryerjen e mamografisë është i rëndësishem, sepse:",
+    "answers": [
+      "Redukton rrezatimin përhapës",
+      "Redukton ekspozimin me rreze X",
+      "Redukton rrezatimin përhapës dhe ekspozimin me rreze X",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Kompresioni redukton rrezatimin përhapës dhe ekspozimin."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-063",
+    "question": "Gjiri dens, ka nevoje për:",
+    "answers": [
+      "Kv me të lartë",
+      "Kv me të ulet",
+      "Komprimim më të fortë",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Gjiri dens kërkon kV më të lartë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-064",
+    "question": "Kur një atom shkon drejt dekompozimit spontan, ai mund të çlirojë:",
+    "answers": [
+      "Elektrone",
+      "Protone",
+      "Neutrone",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Dekompozimi spontan mund të çlirojë elektrone, protone, neutrone."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-065",
+    "question": "Mutacioni si pasojë e rrezatimit, ndodh nga prekja e:",
+    "answers": [
+      "Membranës qelizore",
+      "Murit të qelizës",
+      "ADN",
+      "ARN"
+    ],
+    "correct": 2,
+    "explanation": "Mutacioni lidhet me dëmtimin e ADN-së."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-066",
+    "question": "Doza kumulative e rrezatimit tek njeriu:",
+    "answers": [
+      "Merret që gjatë lindjes",
+      "Zhduket me kohën",
+      "Nuk zhduket asnjëherë",
+      "Është rrezatim i padëmshëm"
+    ],
+    "correct": 2,
+    "explanation": "Doza kumulative nuk zhduket kurrë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-067",
+    "question": "Tipet e qelizave me të ndjeshme nga rrezatimi janë:",
+    "answers": [
+      "Ato që ndahen më shpejt",
+      "Ato që ndahen më ngadalë",
+      "Ato që ndodhen në lëkurë",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Qelizat që ndahen më shpejt janë më radiondjeshme."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-068",
+    "question": "Efekt somatik i vonshëm nga rrezatimi, është:",
+    "answers": [
+      "Skuqja e lëkurës",
+      "Kanceri",
+      "Të vjellat",
+      "Nuk ka të tilla"
+    ],
+    "correct": 1,
+    "explanation": "Kanceri është efekt somatik i vonshëm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-069",
+    "question": "Kur distanca nga burimi i rrezatimit dyfishohet, sasia e rrezatimit të marrë do të jetë:",
+    "answers": [
+      "Dyfish",
+      "Katërfish",
+      "Zvogëlohet me Ľ",
+      "Zvogëlohet me ˝"
+    ],
+    "correct": 2,
+    "explanation": "Me dyfishim distance, doza zvogëlohet me 1/4."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-070",
+    "question": "Një simptom i mbiekspozimit nga rrezatimi i cili ndodh vonë në kohë, quhet:",
+    "answers": [
+      "Efekt sonatik",
+      "Efekt biologjik",
+      "Efekt latent",
+      "Efekt gjenealogjik"
+    ],
+    "correct": 0,
+    "explanation": "Efektet e vonshme të rrezatimit te vetë i ekspozuari janë efekte somatike (kanceri, katarakti)."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-071",
+    "question": "Sa rrezatim duhet të marrë në vit një teknik rentgeni:",
+    "answers": [
+      "15 rem",
+      "10 rem",
+      "50 rem",
+      "5 rem"
+    ],
+    "correct": 3,
+    "explanation": "Limiti vjetor për teknikun: 5 rem."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-072",
+    "question": "Fletët e kolimatorit përbëhen nga:",
+    "answers": [
+      "Plumbi",
+      "Alumini",
+      "Bakri",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Fletët e kolimatorit janë prej plumbi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-073",
+    "question": "Pjesët dense të trupit, në radiografi duken:",
+    "answers": [
+      "Gri",
+      "Të zeza",
+      "Të bardha",
+      "Kafe"
+    ],
+    "correct": 2,
+    "explanation": "Indet dense duken të bardha."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-074",
+    "question": "Cilësia e tufës së rrezeve -X, varet direkt nga:",
+    "answers": [
+      "Piku i tensionit që aplikohet në tub",
+      "Lloji i kurbës së tensionit që aplikohet në tub",
+      "Filtrimi total i rrezeve",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Cilësia e tufës varet nga kV, forma e tensionit dhe filtrimi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-075",
+    "question": "Një piksel, është:",
+    "answers": [
+      "Element volumi",
+      "Element figure",
+      "Imazh në miniaturë",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Pikseli është element i figurës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-076",
+    "question": "Cila nga metodat është më e mira në reduktimin e lëvizjeve respiratore në ct:",
+    "answers": [
+      "Reduktimi i kohës së skanimit",
+      "Komunikimi i mirë me pacientin",
+      "Përdorimi i pajisjeve imobilizuese",
+      "Administrimi i glukagonit"
+    ],
+    "correct": 1,
+    "explanation": "Gjatë CT, bashkëpunimi dhe udhëzimi i mirë i pacientit (mbajtja e frymës) është mënyra më efektive për të ulur lëvizjet respiratore."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-077",
+    "question": "Aftësinë e skanerit për të diferencuar objekte me koeficient të mbajtjes afërsisht të njëjtë, e përshkruan:",
+    "answers": [
+      "Rezolucioni spacial",
+      "Rezolucioni i kontrastit",
+      "Lineariteti",
+      "Modulimi"
+    ],
+    "correct": 1,
+    "explanation": "Aftësia për të dalluar koeficientë të ngjashëm është rezolucioni i kontrastit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-078",
+    "question": "Malleoli lateral, ndodhet në:",
+    "answers": [
+      "Gju",
+      "Shpatull",
+      "Kyçin e këmbës",
+      "Kyçin e dorës"
+    ],
+    "correct": 2,
+    "explanation": "Malleoli lateral ndodhet në kyçin e këmbës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-079",
+    "question": "Për të rritur thellësinë e penetrimit të sondës ekografike, duhet të:",
+    "answers": [
+      "Rrisim frekuencën",
+      "Ulim frekuencën",
+      "Rrisim shpejtësinë",
+      "Ulim amplitudën"
+    ],
+    "correct": 1,
+    "explanation": "Frekuencë më e ulët = penetrim më i thellë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-080",
+    "question": "Për projeksionin PA oblik te foramen optike, rrezja qendrore duhet të drejtohet:",
+    "answers": [
+      "Paralel me linjën interpupilare",
+      "Pingul me linjën interpupilare",
+      "Paralel me linjën akantomeatale",
+      "Paralel me linjën glabellomeatale"
+    ],
+    "correct": 1,
+    "explanation": "Për foramen optik rrezja pingule me linjën interpupilare."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-081",
+    "question": "Cila prej substancave thith me shumë rreze X:",
+    "answers": [
+      "Muskuli",
+      "Dhjami",
+      "Ajri",
+      "Kocka"
+    ],
+    "correct": 3,
+    "explanation": "Kocka thith më shumë rreze X."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-082",
+    "question": "Krahasuar me indin normal të gjendrës së gjirit, densiteti radiografik i një gjiri të rrezatuar është:",
+    "answers": [
+      "Radiolucent",
+      "Me shumë dens",
+      "Me pak dens",
+      "Me densitet të njëjtë"
+    ],
+    "correct": 1,
+    "explanation": "Gjiri i rrezatuar është më dens."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-083",
+    "question": "Për grilën, nuk është e vërtetë që:",
+    "answers": [
+      "Përmirëson kontrastin radiografik",
+      "Redukton rrezatimin përhapës",
+      "Përdoret në rutinë për procedurat me kvp të ulët",
+      "Nuk përdoret në asnjë procedurë"
+    ],
+    "correct": 3,
+    "explanation": "Pohimi 'grila nuk përdoret në asnjë procedurë' është i gabuar."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-084",
+    "question": "Është në proporcion të zhdrejtë me kvp:",
+    "answers": [
+      "Densiteti radiografik",
+      "Kontrasti radiografik",
+      "Rezolucioni",
+      "Shtrembërimi"
+    ],
+    "correct": 1,
+    "explanation": "Kontrasti radiografik është në proporcion të zhdrejtë me kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-085",
+    "question": "Mund të kontrollohet nga radiografi:",
+    "answers": [
+      "Densiteti radiografik",
+      "Kontrasti radiografik",
+      "Densiteti radiografik dhe kontrasti radiografik",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Densiteti dhe kontrasti kontrollohen nga radiografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-086",
+    "question": "Si varojnë vlerat e kvp në mamografi:",
+    "answers": [
+      "20 - 25 kvp",
+      "30 - 35 kvp",
+      "25 - 40 kvp",
+      "35 - 50 kvp"
+    ],
+    "correct": 2,
+    "explanation": "Mamografia përdor 25-40 kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-087",
+    "question": "Nuk konsiderohet artefakt që ndodh në imazhin ekografik:",
+    "answers": [
+      "Trashësia e skanimit",
+      "Demostrimi i përforcimit posterior",
+      "Prodhimi i hijes akustike",
+      "Skanimi i zonës së gabuar"
+    ],
+    "correct": 3,
+    "explanation": "Skanimi i zonës së gabuar është gabim i operatorit, jo artefakt akustik; përforcimi posterior, hija akustike dhe trashësia e skanimit janë artefakte të njohura."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-088",
+    "question": "Cila kockë është përballë radiusit:",
+    "answers": [
+      "Humerusi",
+      "Ulna",
+      "Skafoid",
+      "Tibia"
+    ],
+    "correct": 2,
+    "explanation": "Skafoidi është përballë radiusit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-089",
+    "question": "Dimensionet e filmit për radiografinë pulmonare të një adulti, janë:",
+    "answers": [
+      "18 x 24 cm",
+      "24 x 24 cm",
+      "30 x 40 cm",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Filmi pulmonar për të rritur: 30×40 cm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-090",
+    "question": "Mjekësia nukleare, vlerëson:",
+    "answers": [
+      "Anatominë e një strukture",
+      "Morfologjinë e një strukture",
+      "Funksionin e një strukture",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Mjekësia nukleare vlerëson funksionin."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-091",
+    "question": "Para kryerjes së aortografisë, është i nevojshëm:",
+    "answers": [
+      "Lavazhi intestinal",
+      "Sedacioni i zonës së punksionit",
+      "Pacienti të jetë në gjumë",
+      "S`ka nevojë për përgatitje"
+    ],
+    "correct": 1,
+    "explanation": "Para aortografisë nevojitet anestezi lokale/sedacion i zonës së punksionit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-092",
+    "question": "Kundraindikacion absolut për kryerjen e radiografisë së kollonës cervikale, është:",
+    "answers": [
+      "Pacienti nuk qëndron dot në këmbë",
+      "Ka bërë më parë një ekzaminim me kontrast",
+      "Është shtatzënë",
+      "Ka qafë shumë të shkurtër"
+    ],
+    "correct": 2,
+    "explanation": "Shtatzania është kundërindikacion absolut i radiografisë."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-093",
+    "question": "Pamja radiografike e gjirit mund të ndikohet nga:",
+    "answers": [
+      "numri i lindjeve",
+      "gjendja hormonale",
+      "marrja e acidit askorbik",
+      "numri i mamografive të mëparshme"
+    ],
+    "correct": 1,
+    "explanation": "Pamja radiografike e gjirit ndikohet nga gjendja hormonale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-094",
+    "question": "Spina scapula, është në anën:",
+    "answers": [
+      "laterale të scapules",
+      "mediale të scapules",
+      "inferiore të scapules",
+      "posterire të scapules"
+    ],
+    "correct": 3,
+    "explanation": "Spina scapulae ndodhet në faqen posteriore të skapulës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-095",
+    "question": "Cila nga këto struktura nuk gjendet në ulne:",
+    "answers": [
+      "procesi stiloid",
+      "koka",
+      "procesi olecranon",
+      "capitulum"
+    ],
+    "correct": 3,
+    "explanation": "Capitulum gjendet te humerusi, jo te ulna."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-096",
+    "question": "Fossa olecranon, ndodhet në:",
+    "answers": [
+      "radius",
+      "ulna",
+      "scaphoid",
+      "asnjëra"
+    ],
+    "correct": 3,
+    "explanation": "Fossa olecrani është në humerusin distal (sipërfaqja e pasme); asnjë nga kockat e dhëna (radius, ulna, skafoid) nuk e ka."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-097",
+    "question": "Cila strukturë nuk gjendet në radius:",
+    "answers": [
+      "koka",
+      "procesi styloid",
+      "tuberoziteti",
+      "epikondili lateral"
+    ],
+    "correct": 3,
+    "explanation": "Epikondili lateral gjendet te humerusi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-098",
+    "question": "Cilat kocka kraniale janë dyshe:",
+    "answers": [
+      "etmoidale",
+      "parietale",
+      "temporale",
+      "parietale dhe temporale"
+    ],
+    "correct": 3,
+    "explanation": "Kockat parietale dhe temporale janë çiftore."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-099",
+    "question": "Rrezja qëndrore hyn 5 cm mbi meatusin akustik estern, në:",
+    "answers": [
+      "Projeksionin lateral të kokës",
+      "Metodën Caldwell",
+      "Metodën Townes",
+      "Projeksionin AP"
+    ],
+    "correct": 0,
+    "explanation": "Rrezja hyn 5 cm mbi meatusin në projeksionin lateral të kokës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-100",
+    "question": "Cila strukturë nuk është pjesë e kockës sfenoide:",
+    "answers": [
+      "Fletët e mëdha",
+      "Sella turcika",
+      "Clivuc",
+      "Crista galli"
+    ],
+    "correct": 3,
+    "explanation": "Crista galli i përket etmoidit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-101",
+    "question": "Cila prej strukturave nuk është pjesë e kockave kraniale:",
+    "answers": [
+      "sfenoidale",
+      "etmoidale",
+      "frontale",
+      "vomer"
+    ],
+    "correct": 3,
+    "explanation": "Vomeri është kockë faciale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-102",
+    "question": "Dora duhet mbledhur grusht në:",
+    "answers": [
+      "Projeksionin PA të dorës",
+      "Projeksionin lateral të dorës",
+      "Projeksionin PA të kyçit",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Grushti bëhet në PA të kyçit të dorës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-103",
+    "question": "Peritoneumi është një membramë e lokalizuar në kavitetin:",
+    "answers": [
+      "kranial",
+      "torakal",
+      "mediastinal",
+      "abdominal"
+    ],
+    "correct": 3,
+    "explanation": "Peritoneumi është në kavitetin abdominal."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-104",
+    "question": "Kontrasti për urografinë intravenoze, llogaritet:",
+    "answers": [
+      "Në bazë të patologjisë së vezikës",
+      "Për kg/peshe",
+      "Në bazë të seksit",
+      "Në bazë të kohës së ekzaminimit"
+    ],
+    "correct": 1,
+    "explanation": "Doza e kontrastit llogaritet sipas peshës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-105",
+    "question": "Kockat e kyçit, njihen si:",
+    "answers": [
+      "falange",
+      "tarse",
+      "metatarse",
+      "karpe"
+    ],
+    "correct": 3,
+    "explanation": "Kockat e kyçit të dorës quhen karpe."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-106",
+    "question": "Kocka e kyçit më proksimale, është:",
+    "answers": [
+      "lunate",
+      "capitate",
+      "trapazoid",
+      "trapezium"
+    ],
+    "correct": 0,
+    "explanation": "Lunate është ndër kockat proksimale të kyçit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-107",
+    "question": "Nuk është kockë faciale:",
+    "answers": [
+      "vomer",
+      "etmoidale",
+      "lakrimale",
+      "maksilare"
+    ],
+    "correct": 1,
+    "explanation": "Etmoidi është kockë kraniale, jo faciale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-108",
+    "question": "Për pozicionin lateral të kockave faciale është e vërtetë që:",
+    "answers": [
+      "RQ është 5 cm mbi meatus akustik ekstern",
+      "Linja interobitomeatale është paralel me aksin e kasetës",
+      "Linja interpupilare paralel me kasetën",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e fytyrës rrezja qendrore kalon mbi meatus akustik ekstern; linja interpupilare është pingule (jo paralele) me kasetën, ndaj nuk janë të gjitha pohimet të sakta."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-109",
+    "question": "Projeksioni tangencial përdoret për të evidentuar:",
+    "answers": [
+      "kockat nazale",
+      "zygomat",
+      "orbitat",
+      "të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Projeksioni tangencial përdoret kryesisht për arkun zigomatik, që tangentohet pa mbivendosje."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-110",
+    "question": "Struktura më proksimale është:",
+    "answers": [
+      "Koka e femurit",
+      "Gjuri",
+      "Kyçi i këmbës",
+      "Gishti i këmbës"
+    ],
+    "correct": 0,
+    "explanation": "Koka e femurit është struktura më proksimale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-111",
+    "question": "Nëse skerma skadon:",
+    "answers": [
+      "I rriten dimensionet e kokrrizave",
+      "I ulen dimensionet e kokrrizave",
+      "I humbet fluoreshenca",
+      "I rritet fluoreshenca"
+    ],
+    "correct": 2,
+    "explanation": "Skerma e skaduar humbet fluoreshencën."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-112",
+    "question": "Përgatitja e pacientit për ekzaminim me kontrast të traktit gastrointestinal bëhet:",
+    "answers": [
+      "2 orë esëll me klizmë",
+      "4 orë esëll pa klizmë",
+      "6 orë esëll pa klizmë",
+      "8 orë esëll me klizmë"
+    ],
+    "correct": 3,
+    "explanation": "Para kontrastit të traktit tretës pacienti agjëron rreth 8 orë dhe pastrohet zorra (klizmë), që të shihet mukoza pa mbetje."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-113",
+    "question": "Roli i dhomës së errët është:",
+    "answers": [
+      "Ajrosja e kabinetit të radiologjisë",
+      "Akomodimi i syrit",
+      "Mbushja dhe zbrazja e kasetave të filmit",
+      "Si garderobë për personelin"
+    ],
+    "correct": 2,
+    "explanation": "Dhoma e errët shërben për mbushjen dhe zbrazjen e kasetave."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-114",
+    "question": "Kurbatura e madhe është pjesë e:",
+    "answers": [
+      "Zorrës së trashë",
+      "Duodenit",
+      "Stomakut",
+      "Ezofagut"
+    ],
+    "correct": 2,
+    "explanation": "Kurbatura e madhe është pjesë e stomakut."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-115",
+    "question": "Cila nga këto kocka faciale nuk është çift:",
+    "answers": [
+      "vomer",
+      "zygomatike",
+      "lakrimale",
+      "palatine"
+    ],
+    "correct": 0,
+    "explanation": "Vomeri nuk është çift."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-116",
+    "question": "Në frakturën e kokës proksimale të radiusit Ro-grafia duhet të përfshijë edhe:",
+    "answers": [
+      "Kokën distale të tij",
+      "Humerusin",
+      "Kokën proksimale të ulnës",
+      "Kokën distale të ulnës"
+    ],
+    "correct": 1,
+    "explanation": "Në frakturën e kokës së radiusit përfshihet edhe humerusi distal, sepse koka radiale artikulon me kapitulumin humeral."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-117",
+    "question": "Cila nga projeksionet e tregon procesin koronoid pa superpozime:",
+    "answers": [
+      "AP e bërrylit",
+      "Medial oblik i bërrylit",
+      "Lateral oblik i bërrylit",
+      "AP e parakrahut"
+    ],
+    "correct": 1,
+    "explanation": "Procesi koronoid shihet pa superpozim në oblik medial."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-118",
+    "question": "Cila nga këto struktura lokalizohet medialisht në projeksionin AP të bërrylit:",
+    "answers": [
+      "Capitulum",
+      "Troklea",
+      "Koka e radiusit",
+      "Troklea dhe koka e radiusit"
+    ],
+    "correct": 1,
+    "explanation": "Medialisht në AP të bërrylit shihet troklea."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-119",
+    "question": "Element i domosdoshëm në ekzaminimin me kontrast të zorrës së trashë është:",
+    "answers": [
+      "Pacienti të ketë një shoqërues",
+      "Kabineti të ketë fluoroskopi televizive",
+      "Të jetë i ospitalizuar (shtruar) paraprakisht",
+      "Dhoma të ketë temperaturë 25 gradë celcius"
+    ],
+    "correct": 1,
+    "explanation": "Ekzaminimi i zorrës së trashë kërkon fluoroskopi televizive."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-120",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon në ndërprerjen e grilës:",
+    "answers": [
+      "Tubi jashtë qendrës",
+      "Tubi i rrezeve është pingul me fletët e grilës",
+      "Distanca e pasaktë mes trupit dhe kasetës",
+      "Grila fillon të lëvizë para se të fillojë ekspozimi"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja pingule me fletët e grilës nuk shkakton ndërprerje."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-121",
+    "question": "Në distancën prej 50 cm ekspozohemi me 200 mr. Si do të jetë ekspozimi në 100 cm:",
+    "answers": [
+      "16 mr",
+      "50 mr",
+      "400 mr",
+      "800 mr"
+    ],
+    "correct": 1,
+    "explanation": "Sipas ligjit të katrorit të anasjelltë: 200 mR × (50/100)² = 50 mR."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-122",
+    "question": "Lokalizimi i rrezes qendrore në projeksionin Townes është:",
+    "answers": [
+      "3.8 cm mbi glabelle",
+      "5 cm mbi glabelle",
+      "6.3 cm nën glabelle",
+      "6.3 cm mbi glabelle"
+    ],
+    "correct": 3,
+    "explanation": "Në Townes rrezja centrohet 6.3 cm mbi glabelle."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-123",
+    "question": "Cila është kocka më e vogël e kyçit:",
+    "answers": [
+      "lunate",
+      "hamate",
+      "pisiform",
+      "scaphoid"
+    ],
+    "correct": 2,
+    "explanation": "Pisiformi është kocka më e vogël e kyçit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-124",
+    "question": "Numri i kockave të dorës është:",
+    "answers": [
+      "25",
+      "27",
+      "33",
+      "22"
+    ],
+    "correct": 1,
+    "explanation": "Dora ka 27 kocka."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-125",
+    "question": "Cila kockë është në focus në projeksionin PA me devijim ulnar të kyçit:",
+    "answers": [
+      "Lunate",
+      "Scaphoid",
+      "Pisiform",
+      "Capitate"
+    ],
+    "correct": 1,
+    "explanation": "Devijimi ulnar evidenton skafoidin."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-126",
+    "question": "Numri i kockave të kyçit të dorës është:",
+    "answers": [
+      "6",
+      "22",
+      "8",
+      "10"
+    ],
+    "correct": 2,
+    "explanation": "Kyçi i dorës ka 8 kocka."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-127",
+    "question": "Për metoden WATER të kokës, koka e pacientit anohet me:",
+    "answers": [
+      "30 gradë",
+      "35 gradë",
+      "37 gradë",
+      "53 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Metoda Waters: koka anohet 37°."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-128",
+    "question": "Metoda WATER njihet gjithashtu dhe si projeksioni:",
+    "answers": [
+      "parietoacanthial",
+      "parietomental",
+      "parietoglabellar",
+      "parietonasal"
+    ],
+    "correct": 0,
+    "explanation": "Metoda Waters njihet si parietoakantial."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-129",
+    "question": "Në telerentgenografi distanca burim rrezatimi kasetë, është:",
+    "answers": [
+      "80 cm",
+      "100 cm",
+      "150 cm",
+      "180 cm"
+    ],
+    "correct": 3,
+    "explanation": "Në telerentgenografi distanca është rreth 180 cm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-130",
+    "question": "Pikat orientuese për radiografinë e bacinit janë:",
+    "answers": [
+      "Umbilikusi",
+      "Dy kristat iliake anterior superior",
+      "Simfiza pubike",
+      "Kokat e femurit"
+    ],
+    "correct": 1,
+    "explanation": "Pikë orientuese janë dy kristat iliake anterosuperiore."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-131",
+    "question": "Në projeksionin OAD pacienti pozicionohet:",
+    "answers": [
+      "45 gradë i rrotulluar djathtas",
+      "90 gradë i rrotulluar djathtas",
+      "45 gradë i rrotulluar majtas",
+      "89 gradë i rrotulluar majtas"
+    ],
+    "correct": 0,
+    "explanation": "OAD: pacienti rrotullohet 45° djathtas."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-132",
+    "question": "Defekografia gjen indikacion në vlerësimin e:",
+    "answers": [
+      "Çrregullimeve të urinimit",
+      "Çrregullimeve të jashtëqitjes",
+      "Çrregullimeve të tretjes",
+      "Çrregullimeve të gëlltitjes"
+    ],
+    "correct": 1,
+    "explanation": "Defekografia vlerëson çrregullimet e jashtëqitjes."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-133",
+    "question": "Ekzaminimi i zgjedhur për zorrën e trashë, është:",
+    "answers": [
+      "Ekografia",
+      "Grafia direkte",
+      "Grafia me kontrast",
+      "Grafia pa kontrast"
+    ],
+    "correct": 2,
+    "explanation": "Zorra e trashë ekzaminohet me grafi me kontrast."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-134",
+    "question": "Efekti dëmtues i rrezatimit ulet, nëse:",
+    "answers": [
+      "Kryejmë më pak ekzaminime",
+      "Nuk lëvizim",
+      "Rrisim distancën nga burimi i rrezeve",
+      "Pijmë më shumë qumësht"
+    ],
+    "correct": 0,
+    "explanation": "Dëmi nga rrezatimi ulet kur bëhen më pak ekzaminime, sepse doza kumulative është ajo që ka efekt biologjik."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-135",
+    "question": "Skerma përforcuese është pjesë e:",
+    "answers": [
+      "Zvilupatrices",
+      "Kasetës së filmit",
+      "Tubit të rrezeve",
+      "Pultit të komandimit"
+    ],
+    "correct": 1,
+    "explanation": "Skerma përforcuese është pjesë e kasetës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-136",
+    "question": "Fazat e urografisë janë:",
+    "answers": [
+      "Cistografike + nefrograma +kalicopielike",
+      "Nefrograma + kalicopielike + cistografike",
+      "Kalicopielike + nefrograma + cistografike",
+      "Cistografike + kalicopielike + nefrograma"
+    ],
+    "correct": 1,
+    "explanation": "Fazat: nefrogramë, kalikopielike, cistografike."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-137",
+    "question": "Olekranon është strukturë e:",
+    "answers": [
+      "Humerusit",
+      "Ulnës",
+      "Radiusit",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Olekranoni është strukturë e ulnës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-138",
+    "question": "Roli i filtrit është:",
+    "answers": [
+      "Të japë rrezatim të dobishëm",
+      "Të reduktojë fushën e rrezatimit",
+      "Të ndalojë rrezet e buta",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Filtri ndalon rrezet e buta."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-139",
+    "question": "Rrezja qëndrore quhet:",
+    "answers": [
+      "Rrezja që bie në qendër të trupit",
+      "Rrezja që prodhohet në qendër të katodës",
+      "Rrezja që ndodhet në mes të tufës së rrezeve X",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Rrezja qendrore është ajo në mes të tufës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-140",
+    "question": "Koha e ekspozimit shkurtohet:",
+    "answers": [
+      "Duke kryer më shumë grafi",
+      "Duke mos përdorur skermat",
+      "Duke përdorur filma me emulsion të dyfishtë",
+      "Duke përdorur filma me ndjeshmeri të lartë"
+    ],
+    "correct": 3,
+    "explanation": "Filmat me ndjeshmëri të lartë shkurtojnë kohën e ekspozimit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-141",
+    "question": "Sialografia studion patologjitë e:",
+    "answers": [
+      "Gjendrës sublinguale",
+      "Gjendrës parotis",
+      "Gjendrës submandibulare",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Sialografia studion gjendrat sublinguale, parotide dhe submandibulare."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-142",
+    "question": "Rrezet sekondare mund të rriten nëse:",
+    "answers": [
+      "ulet distanca vatër - objekt",
+      "përdorim diafragmë",
+      "përdorim filtra",
+      "përdorim grila"
+    ],
+    "correct": 0,
+    "explanation": "Diafragma, filtrat dhe grilat e pakësojnë rrezatimin sekondar; nga alternativat vetëm ulja e distancës vatër-objekt e rrit intensitetin që arrin pacientin dhe kështu shpërndarjen."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-143",
+    "question": "Cili gabim duhet evituar në radiografi dentare:",
+    "answers": [
+      "Drejtimi i rrezes qendrore",
+      "Mbajtja e gabuar",
+      "Vendosja gabim e emrit",
+      "Gabim në larje"
+    ],
+    "correct": 1,
+    "explanation": "Në radiografinë dentare gabimi më i shpeshtë është mbajtja e gabuar e filmit, që sjell prerje apo deformim të imazhit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-144",
+    "question": "Seriografi nënkupton:",
+    "answers": [
+      "Realizim të radiografisë nën kontrollin radiografik",
+      "Realizim të radiografisë njëra pas tjetrës të një strukture",
+      "Realizim të radiografisë me distancë të lartë",
+      "Regjistrim të radiografisë në një film"
+    ],
+    "correct": 1,
+    "explanation": "Seriografia është radiografi e njëpasnjëshme e një strukture."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-145",
+    "question": "Projeksioni oblik kaudal është rreze që hyn:",
+    "answers": [
+      "Pjerrët në drejtim të kokës",
+      "Pjerrët në drejtim të këmbës",
+      "Pjerrët në drejtim majtas",
+      "Pjerrët në drejtim djathtas"
+    ],
+    "correct": 1,
+    "explanation": "Projeksioni kaudal: rreze pjerrët drejt këmbës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-146",
+    "question": "Ekzaminimi i ezofagut me tabletën me barium ka vlerë në diagnostikimin e:",
+    "answers": [
+      "Tumorit të ezofagut",
+      "Strikturës së ezofagut",
+      "Refluksit gastroezogageal",
+      "Ulcerës ezofageale"
+    ],
+    "correct": 1,
+    "explanation": "Tableta me barium diagnostikon strikturën e ezofagut."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-147",
+    "question": "Në projeksionin lateral të kokës rrezja qëndrore centrohet:",
+    "answers": [
+      "5 cm mbi meatusin akustik ekstern",
+      "Në këndin e mandibulës",
+      "5 cm mbi këndin e mandibulës",
+      "Në këndin e syrit"
+    ],
+    "correct": 0,
+    "explanation": "Në lateral rrezja centrohet 5 cm mbi meatus."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-148",
+    "question": "Rrotullimi i kokës, ndodh kur:",
+    "answers": [
+      "Plani koronal nuk është paralel me filmin",
+      "Plani medial sagital nuk është paralel me filmin",
+      "Plani aksial nuk është paralel me filmin",
+      "Plani oblik nuk është paralel me filmin"
+    ],
+    "correct": 1,
+    "explanation": "Rrotullimi ndodh kur plani sagital nuk është paralel me filmin."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-149",
+    "question": "Linja vertebrale posteriore është:",
+    "answers": [
+      "Buza posteriore e trupave të vertebrave",
+      "Kufiri posterior i kanalit spinal",
+      "Majat e proceseve spinoze",
+      "Kufiri posterior i kanalit spinal dhe majat e proceseve spinoze"
+    ],
+    "correct": 0,
+    "explanation": "Linja vertebrale posteriore është buza posteriore e trupave."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-150",
+    "question": "Projeksioni odontoid realizohet me kushtet e mëposhtme:",
+    "answers": [
+      "Pacienti me gojë hapur, me rreze qendrore pingul me kasetën",
+      "Pacienti me gojë hapur, në pozicion lateral me rrezen qendrore pingul me densin",
+      "Pacienti me gojë hapur, me rrezen qendrorë me kënd 20 gradë cranial",
+      "Pacienti me gojë hapur, në pozicion lateral, me rrezen qendrore 20 gradë kaudal me kasetën"
+    ],
+    "correct": 0,
+    "explanation": "Odontoid: gojë hapur, rreze pingule me kasetën."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-151",
+    "question": "Në ro-grafinë AP të kollonës lumbare, është kusht i domosdoshëm:",
+    "answers": [
+      "Centrimi i rrezes qendrore në L2",
+      "Evidentimi i distancës nga T10 deri në koksigeus",
+      "Centrimi i rrezes qendrore me kënd kaudal",
+      "Evidentimi i vertebrave lumbare nga L1 në L5"
+    ],
+    "correct": 3,
+    "explanation": "AP e lumbares kërkon evidentimin e L1-L5."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-152",
+    "question": "Roli i grilës është:",
+    "answers": [
+      "Thithja e rrezatimit përhapës",
+      "Kufizimi i përhapjes së tufës së rrezeve X",
+      "Ulja e intensitetit të rrezeve X",
+      "Rritja e kilovotazhit të rrezeve X"
+    ],
+    "correct": 0,
+    "explanation": "Grila thith rrezatimin përhapës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-153",
+    "question": "Roli i diafragmës është:",
+    "answers": [
+      "Thithja e rrezatimit përhapës",
+      "Kufizimin e përhapjes së tufës së rrezeve X",
+      "Uljen e intensitetit të rrezeve X",
+      "Rritjen e kilovotazhit të rrezeve X"
+    ],
+    "correct": 1,
+    "explanation": "Diafragma kufizon tufën e rrezeve."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-154",
+    "question": "Për kryerjen e koronarografisë punksioni për injektimin e kontrastit bëhet në:",
+    "answers": [
+      "Arterien koronare",
+      "Aortën torakale",
+      "Arterien femorale dexter",
+      "Arterien karotide dexter"
+    ],
+    "correct": 2,
+    "explanation": "Në koronarografi punksioni bëhet te arteria femorale."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-155",
+    "question": "Akalazia evidentohet nëpërmjet:",
+    "answers": [
+      "Ro-grafisë së thjeshtë",
+      "Ro-grafisë me kontrast të Traktit gastrointestinal",
+      "CT me kontrast intravenë",
+      "Rezonancë magnetike"
+    ],
+    "correct": 1,
+    "explanation": "Akalazia evidentohet me grafi me kontrast të TGI."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-156",
+    "question": "Nëse në radiografinë AP të kolonës lumbare shihet një fisurë vertikale në nivel të harqeve posteriorë të L5, patologjia e dyshuar mund të jetë:",
+    "answers": [
+      "Hernia diskale",
+      "Spina bifida",
+      "Artriti reumatoid",
+      "Të gjithë"
+    ],
+    "correct": 1,
+    "explanation": "Fisura vertikale në harkun e L5 sugjeron spina bifida okulte."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-157",
+    "question": "Vlerat e kv në radiografinë abdominale në këmbë, variojnë në vlerat e mëposhtme:",
+    "answers": [
+      "110 - 125 kv",
+      "90 - 100 kv",
+      "80 - 90 kv",
+      "70 - 80 kv"
+    ],
+    "correct": 3,
+    "explanation": "Abdomen në këmbë: 70-80 kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-158",
+    "question": "Vlerat e kv në radiografinë AP të pelvisit, variojnë në vlerat e mëposhtme:",
+    "answers": [
+      "110 - 125 kv",
+      "90 - 100 kv",
+      "80 - 90 kv",
+      "120 - 130 kv"
+    ],
+    "correct": 2,
+    "explanation": "Pelvis AP: 80-90 kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-159",
+    "question": "Vlerat e kv në radiografinë laterale të toraksit, variojnë në vlerat e mëposhtme:",
+    "answers": [
+      "120 - 130 kv",
+      "110 - 125 kv",
+      "90 - 100 kv",
+      "80 - 90 kv"
+    ],
+    "correct": 1,
+    "explanation": "Toraks lateral: 110-125 kV."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-160",
+    "question": "Nëse radionuklidi ka gjysëm jete 14 ditë, sa do të mbetet pas 8 javësh:",
+    "answers": [
+      "16-Jan",
+      "08-Jan",
+      "Jan-32",
+      "04-Jan"
+    ],
+    "correct": 0,
+    "explanation": "8 javë = 56 ditë = 4 gjysmë-jetë → 1/16."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-161",
+    "question": "Në projeksionin fronto oksipital 30 gradë të kokës, rrezja qendrore centrohet:",
+    "answers": [
+      "3 cm mbi radix nasi",
+      "5 cm mbi radix nasi",
+      "6 cm mbi radix nasi",
+      "2 cm mbi radix nasi"
+    ],
+    "correct": 2,
+    "explanation": "Në projeksionin frontooksipital 30° (Towne) rrezja futet rreth 6 cm mbi radix nasi / glabelën, në planin mediosagital."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-162",
+    "question": "Për ekzaminimin e ezofagut:",
+    "answers": [
+      "Pacienti duhet të ketë kryer më parë Skanerin",
+      "Studimi mund të kryhet dhe pa kontrast",
+      "Grafia direkte jep shumë informacion",
+      "Kërkohet kontrast më i hollë se ai që përdoret për stomakun"
+    ],
+    "correct": 1,
+    "explanation": "Studimi i ezofagut mund të bëhet dhe pa kontrast (p.sh. me endoskopi ose CT), ndaj kontrasti nuk është gjithmonë i detyrueshëm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-163",
+    "question": "Rezolucioni i kontrastit është:",
+    "answers": [
+      "Aftësia të dallojë 2 pika të afërta të imazhit me kontrast të ndryshëm indor",
+      "Aftësia të dallojë 2 pika të largëta të imazhit me kontrast të ndryshëm indor",
+      "Aftësia të dallojë 2 pika të afërta të imazhit me kontrast të njëjtë indor",
+      "Aftësia të dallojë 2 pika të largëta të imazhit me kontrast të njëjtë indor"
+    ],
+    "correct": 0,
+    "explanation": "Rezolucioni i kontrastit dallon pika afër me kontrast të ndryshëm."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-164",
+    "question": "Efekti doppler përdoret në:",
+    "answers": [
+      "Grafi direkte",
+      "Urografi",
+      "Histerosalpingografi",
+      "Ekografi"
+    ],
+    "correct": 3,
+    "explanation": "Efekti Doppler përdoret në ekografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-165",
+    "question": "Më shumë rrezatim përhapës, formohet nga:",
+    "answers": [
+      "Filmi",
+      "Tubi i rrezeve",
+      "Kaseta",
+      "Pacienti"
+    ],
+    "correct": 3,
+    "explanation": "Pacienti prodhon më shumë rrezatim përhapës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-166",
+    "question": "Zhvendosja e një vertebre para një tjetre që ndodh zakonisht në L5 - S1, quhet:",
+    "answers": [
+      "Spondilitits",
+      "Spondilolistezis",
+      "Osteoartritis",
+      "Spondilit ankilozant"
+    ],
+    "correct": 1,
+    "explanation": "Spondilolisteza është zhvendosje e vertebrës përpara tjetrës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-167",
+    "question": "Kur pacienti vjen në kabinet me qesen e kateterit urinar Foley, është e rëndësishme:",
+    "answers": [
+      "Të vendoset qesja e drenimit mbi nivelin e vezikës",
+      "Të vendoset qesja e drenimit në nivelin me vezikën",
+      "Të vendoset qesja e drenimit nën nivelin me vezikën",
+      "Të mbyllet kateteri"
+    ],
+    "correct": 2,
+    "explanation": "Qesja e drenimit vendoset nën nivelin e vezikës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-168",
+    "question": "Nëse pacienti ankon për dhimbje të metakarpeve të katërt dhe të pestë të dorës së majtë dhe është kerkuar radiografi e parakrahut të majtë, atëherë:",
+    "answers": [
+      "Kryhet grafi e dorës së majtë",
+      "Kryhet grafi e parakrahut të majtë",
+      "Kryhet grafi e parakrahut dhe dorës së majtë",
+      "Konsultohemi me mjekun"
+    ],
+    "correct": 1,
+    "explanation": "Grafia kryhet siç është kërkuar nga mjeku: parakrahu i majtë; ndryshimi i zonës bëhet vetëm me porosi të mjekut."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-169",
+    "question": "Skanograma është:",
+    "answers": [
+      "Imazh udhëheqës në radiografi",
+      "Imazh udhëheqës në ekografi",
+      "Imazh udhëheqës në CT",
+      "Imazh udhëheqës në MRI"
+    ],
+    "correct": 2,
+    "explanation": "Skanograma është imazh udhëheqës në CT."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-170",
+    "question": "Rritja e distancës objekt - film, do të japë:",
+    "answers": [
+      "Rritje të dozës rrezatuese për pacientin",
+      "Nevojën për uljen e mas",
+      "Rritjen e zmadhimit",
+      "Uljen e turbullirës gjeometrike"
+    ],
+    "correct": 2,
+    "explanation": "Rritja e distancës objekt-film rrit zmadhimin."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-171",
+    "question": "Për studimin e patologjive të ureterit, kryhet:",
+    "answers": [
+      "Cistografia",
+      "Ekografia",
+      "Urografia",
+      "Grafia direkte"
+    ],
+    "correct": 2,
+    "explanation": "Ureteri studiohet me urografi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-172",
+    "question": "Ekzaminimi i parë i testeve, është:",
+    "answers": [
+      "Grafia direkte",
+      "Grafia me kontrast IV",
+      "Skaneri",
+      "Eko doppler"
+    ],
+    "correct": 3,
+    "explanation": "Për testet e para kryhet eko doppler."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-173",
+    "question": "Në shintigrafinë kockore, kontrasti injektohet:",
+    "answers": [
+      "Në kockën në studim",
+      "Subkutan pranë kockës në studim",
+      "Endovenoz",
+      "Endoarterial"
+    ],
+    "correct": 2,
+    "explanation": "Në shintigrafinë kockore radiofarmaku injektohet endovenoz."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-174",
+    "question": "Kockat më pranë kyçit të dorës, janë:",
+    "answers": [
+      "Trapezi + trapezium",
+      "Skafoide + trapezoidum",
+      "Kapitati + trapezium",
+      "Lunatë + skafoide"
+    ],
+    "correct": 3,
+    "explanation": "Lunate dhe skafoidi janë më pranë kyçit."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-175",
+    "question": "Në projeksionin PA të kyçit të këmbës, maleoli medial nuk duhet të vendoset mbi talus. Nëse kjo ndodh, ne duhet të:",
+    "answers": [
+      "Bëjmë imobilizim më të mirë",
+      "Rregullojmë rotacionin e këmbës",
+      "Rrisim dorsi fleksionin e këmbës",
+      "Ndryshojmë drejtimin dhe këndin e rrezes qendrore"
+    ],
+    "correct": 1,
+    "explanation": "Rregullohet rotacioni i këmbës."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-176",
+    "question": "Termi ventral është sinonim i Termit:",
+    "answers": [
+      "Posterior",
+      "Lateral",
+      "Kaudal",
+      "Anterior"
+    ],
+    "correct": 3,
+    "explanation": "Ventral = anterior."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-177",
+    "question": "Nuk bën pjesë në nukleusin e një atomi:",
+    "answers": [
+      "një neutron",
+      "një proton",
+      "një pozitron",
+      "një foton",
+      "një elektron"
+    ],
+    "correct": 4,
+    "explanation": "Elektroni nuk bën pjesë në nukleus."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-178",
+    "question": "I sëmuri mund të largohet nga kabineti:",
+    "answers": [
+      "pasi sigurohemi që është mirë me shëndet",
+      "pasi sigurohemi që ka një shoqërues",
+      "pasi sigurohemi që ka paguar ekzaminimin",
+      "pasi sigurohemi që grafia ka dalë mirë"
+    ],
+    "correct": 3,
+    "explanation": "Pacienti largohet vetëm pasi kontrollohet që grafia ka dalë mirë, që të mos përsëritet ekspozimi."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-179",
+    "question": "Radioaktiviteti:",
+    "answers": [
+      "Një numër fiks atomesh zbërthehen në njësinë e kohës (-)",
+      "Gjysmë jeta efektive është gjithmonë më e shkurtër se sa gjysmë jeta biologjike ose fizike",
+      "Energjia është karakteristike për radionuklidin",
+      "Jodi - 131 emeton pjesëza beta"
+    ],
+    "correct": 2,
+    "explanation": "Energjia e rrezatimit është karakteristike për çdo radionuklid; kjo e përdor mjekësia bërthamore për identifikim."
+  },
+  {
+    "id": "img-03-metodologjia-radiologji-180",
+    "question": "Rrezatimi në dalje (i matur në hyrje të sipërfaqes së trupit të pacientit) nga tubi i rrezeve -X, rritet me:",
+    "answers": [
+      "rritjen e kilovoltazhit",
+      "rritjen e lëvizjes brenda tubit",
+      "rritjes së nr atomik të targetit",
+      "rritjen e distancës me pacientin (-)"
+    ],
+    "correct": 0,
+    "explanation": "Rrezatimi në dalje rritet me kilovoltazhin."
+  }
+]

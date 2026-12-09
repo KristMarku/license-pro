@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-001",
+    "question": "Ku centrohet rrezja qendrore, për projeksionin PA të dorës:",
+    "answers": [
+      "Në mes të karpeve",
+      "Në bazën e metakarpit të tretë",
+      "Në artikulacionin metakarpofalangeal të tretë",
+      "Në artikulacionin interfalangeal proksimal të gishtit të tretë"
+    ],
+    "correct": 2,
+    "explanation": "Në PA të dorës rrezja qendrore centrohet në MCP të tretë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-002",
+    "question": "Duke filluar nga pozicioni pronë, sa gradë duhet të rrotullohet dora për të përftuar projeksionin PA oblik të dorës:",
+    "answers": [
+      "15",
+      "25",
+      "35",
+      "45"
+    ],
+    "correct": 3,
+    "explanation": "Nga pronacioni dora rrotullohet 45° për PA oblik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-003",
+    "question": "Cila manovër në pozicionimin e kyçit të dorës, hap hapesirën interkarpale në grafinë laterale të dorës:",
+    "answers": [
+      "Hiperfleksioni",
+      "Hiperekstensioni",
+      "Devijimi ulnar",
+      "Devijimi radial"
+    ],
+    "correct": 2,
+    "explanation": "Devijimi ulnar hap hapësirën interkarpale në lateralen e dorës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-004",
+    "question": "Cili projeksion i kyçit, korrigjon shkurtimin e kockës skafoide:",
+    "answers": [
+      "PA",
+      "Lateral",
+      "PA me devijim ulnar",
+      "PA me devijim radial"
+    ],
+    "correct": 2,
+    "explanation": "PA me devijim ulnar korrigjon shkurtimin e skafoidit."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-005",
+    "question": "Në cilin projeksion të kyçit të dorës, procesi styloid radial është i mbivendosur mbi procesin stiloid ulnar:",
+    "answers": [
+      "PA",
+      "Lateral",
+      "PA oblik",
+      "PA aksial"
+    ],
+    "correct": 1,
+    "explanation": "Në laterale stiloidet radial dhe ulnar mbivendosen."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-006",
+    "question": "Si duhet të pozicionohet dora dhe kyçi, për të përftuar projeksionin PA oblik të kyçit të dorës:",
+    "answers": [
+      "Dora në pronacion, rrotullohet kyçi me pjesën ulnare lart",
+      "Dora në pronacion, rrotullohet kyçi me pjesën radiale lart",
+      "Dora në supinacion, rrotullohet kyçi me pjesën lunare lart",
+      "Dora në supinacion, rrotullohet kyçi me pjesën radiale lart"
+    ],
+    "correct": 1,
+    "explanation": "PA oblik: dora në pronacion, rrotullim me pjesën radiale lart."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-007",
+    "question": "Cili projeksion i kyçit, tregon më mirë konikën skafoide dhe artikulacionet që lidhen me të:",
+    "answers": [
+      "Projeksioni lateral",
+      "Projeksioni inferosuperior",
+      "Projeksioni me devijim ulnar",
+      "Projeksioni me devijim radial"
+    ],
+    "correct": 2,
+    "explanation": "Devijimi ulnar tregon më mirë skafoidin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-008",
+    "question": "Cili është pozicioni i dorës në radiografinë AP të parakrahut për të evituar mbivendosjen radiale:",
+    "answers": [
+      "Pronacioni i dorës",
+      "Supinacioni i dorës",
+      "Plani koronal i epikondileve të humerusit paralel me kasetën",
+      "Plani koronal i epikondileve të humerusit pingul me kasetën"
+    ],
+    "correct": 2,
+    "explanation": "AP e parakrahut: epikondilet paralel me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-009",
+    "question": "Në cilin projeksion të parakrahut, duhet që bërryli të përthyhet me 90 gradë:",
+    "answers": [
+      "AP",
+      "Lateral",
+      "AP oblik medial",
+      "AP oblik lateral"
+    ],
+    "correct": 1,
+    "explanation": "Bërryli përthyhet 90° në lateralen e parakrahut."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-010",
+    "question": "Cili projeksion i bërrylit tregon kokën radiale pa superpozime:",
+    "answers": [
+      "AP",
+      "Lateral",
+      "AP oblik lateral",
+      "AP oblik medial"
+    ],
+    "correct": 2,
+    "explanation": "Oblik lateral e tregon kokën radiale pa superpozim."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-011",
+    "question": "Si duhet të pozicionohet plani koronal i epikondileve të humerusit në krahasim me kasetën, për të përftuar projeksionin lateral të bërrylit:",
+    "answers": [
+      "Paralel",
+      "Pingul",
+      "45 gradë rrotullim lateral",
+      "45 gradë rrotullim medial"
+    ],
+    "correct": 1,
+    "explanation": "Në lateral epikondilet janë pingule me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-012",
+    "question": "Cili projeksion i ekstremitetit superior, tregon më mirë kokën radiale pa superpozime:",
+    "answers": [
+      "AP oblik lateral i kyçit",
+      "PA oblik medial i kyçit",
+      "AP oblik lateral i bërrylit",
+      "AP oblik medial i bërrylit"
+    ],
+    "correct": 2,
+    "explanation": "AP oblik lateral i bërrylit tregon kokën radiale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-013",
+    "question": "Në cilin projeksion oblik të ekstremitetit superior, duket koka e radiusit e mbivendosur mbi ulnën:",
+    "answers": [
+      "AP oblik lateral i kyçit",
+      "PA oblik medial i kyçit",
+      "AP oblik lateral i bërrylit",
+      "AP oblik medial i bërrylit"
+    ],
+    "correct": 3,
+    "explanation": "Në oblik medial koka radiale mbivendoset mbi ulnën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-014",
+    "question": "Në cilin projeksion të bërrylit, tregohet më mirë olekranoni në profil:",
+    "answers": [
+      "AP",
+      "Lateral",
+      "AP oblik lateral",
+      "AP oblik medial"
+    ],
+    "correct": 1,
+    "explanation": "Lateral tregon olekranonin në profil."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-015",
+    "question": "Cili projeksion i bërrylit tregon olekranonin në fossa olekrane dhe procesin koronoid në profil:",
+    "answers": [
+      "AP",
+      "Lateral",
+      "AP oblik lateral",
+      "AP oblik medial"
+    ],
+    "correct": 3,
+    "explanation": "Në AP oblik medial shihet olekranoni brenda fossa olekrane dhe procesi koronoid në profil."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-016",
+    "question": "Kur realizohet projeksioni AP i humerusit, cili element tregon saktësinë e kryerjes së radiografisë:",
+    "answers": [
+      "Centrimi i rrezes qendrore",
+      "Pozicionimi i epikondileve",
+      "Pozicionimi i kasetës",
+      "Vizualizimi i tuberkulit të vogël në profil"
+    ],
+    "correct": 1,
+    "explanation": "Pozicionimi i epikondileve tregon saktësinë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-017",
+    "question": "Cili kriter vlerësues tregon se, humerusi është pozicionuar korrekt për projeksionin AP:",
+    "answers": [
+      "Epikondilet janë të mbivendosur",
+      "Tuberkuli i vogël duket në profil",
+      "Tuberkuli i madh është i vendosur mbi kokën e humerusit",
+      "Koka humorale dhe tuberkuli i madh duken në profil"
+    ],
+    "correct": 3,
+    "explanation": "Në AP humeri korrekt tregon kokën dhe tuberkulin e madh në profil."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-018",
+    "question": "Duke ju referuar kasetës, si përcaktohet nëse humerusi është i vendosur korrekt për pozicionin lateral të tij:",
+    "answers": [
+      "Dora është në pronacion",
+      "Dora është vendosur në pozicion korrekt lateral",
+      "Plani koronal i epokondileve humorale është paralel",
+      "Plani koronal i epikondileve humorale është pingul"
+    ],
+    "correct": 3,
+    "explanation": "Për lateral epikondilet janë pingul me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-019",
+    "question": "Cili kriter vlerësues tregon se, humerusi është pozicionuar korrekt për projeksionin lateral:",
+    "answers": [
+      "Tuberkuli i vogël duket në profil",
+      "Divergjenca e tufës së rrezeve evidenton artikulacionin e bërrylit",
+      "Koka e humerusit dhe tuberkuli i madh duken në profil",
+      "Vizualizim maksimal i epikondileve pa rrotacion"
+    ],
+    "correct": 0,
+    "explanation": "Në lateral tuberkuli i vogël shihet në profil."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-020",
+    "question": "Cila strukturë e pelvisit artikulon me femurin:",
+    "answers": [
+      "Acetabulum",
+      "Apertura inferiore",
+      "Sipërfaqja artikulare",
+      "Foramen obturator"
+    ],
+    "correct": 0,
+    "explanation": "Acetabulumi artikulon me femurin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-021",
+    "question": "Cilat kocka të pelvisit e përbëjnë acetabulin:",
+    "answers": [
+      "vetëm ilium dhe pubis",
+      "vetëm ilium dhe iskium",
+      "vetëm pubis dhe iskium",
+      "pubis, iskium dhe ilium"
+    ],
+    "correct": 3,
+    "explanation": "Acetabulumi formohet nga ilium, iskium dhe pubis."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-022",
+    "question": "Në cilën kockë lokalizohet ala:",
+    "answers": [
+      "ilium",
+      "pubis",
+      "femur",
+      "iskium"
+    ],
+    "correct": 0,
+    "explanation": "Ala i përket ilium."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-023",
+    "question": "Cilat nga strukturat e mëposhtme pelvike nuk përdoret si një pikë palpuese pozicionimi:",
+    "answers": [
+      "crista iliace",
+      "spina iskiake",
+      "simfiza pubike",
+      "spina anteriore superiore iliace"
+    ],
+    "correct": 1,
+    "explanation": "Spina iskiake nuk përdoret si pikë palpimi."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-024",
+    "question": "Cili segment i kockave të belit, artikulon për të formuar foramen obturator:",
+    "answers": [
+      "vetëm ilium dhe pubis",
+      "vetëm ilium dhe iskium",
+      "vetëm pubis dhe iskium",
+      "pubis, iskium dhe ilium"
+    ],
+    "correct": 2,
+    "explanation": "Foramen obturatorium formohet nga pubisi dhe iskiumi."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-025",
+    "question": "Cili është kufiri që shtrihet në kockat e belit, nga spina iliace posteriore superiore, në spinën iliace anteriore superiore:",
+    "answers": [
+      "crista iliace",
+      "fossa sciatice e madhe",
+      "sipërfaqja artikulare iliace",
+      "buza e pelvisit minor"
+    ],
+    "correct": 0,
+    "explanation": "Crista iliaca shtrihet nga SIPS te SIAS."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-026",
+    "question": "Cili është emri i procesit që ndan fossa sciatice minore, nga fossa sciatice majore në kockat e belit:",
+    "answers": [
+      "spina isciake",
+      "isciak ramus",
+      "inferior ramus i os pubis",
+      "superior ramus i os pubis"
+    ],
+    "correct": 0,
+    "explanation": "Spina iskiake ndan fossa sciatica minore nga ajo major."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-027",
+    "question": "Cila pjesë e kockave të pelvisit duron peshën e trupit, kur një person është në pozicionin ulur:",
+    "answers": [
+      "spina isciake",
+      "tuberositas isciak",
+      "inferior ramus i os pubis",
+      "spina iliace inferiore posteriore"
+    ],
+    "correct": 1,
+    "explanation": "Në ulje pesha mbahet nga tuberositas iskiak."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-028",
+    "question": "Ku është i lokalizuar në pelvis, trupi i os pubis:",
+    "answers": [
+      "bën pjesë në acetabulum",
+      "bën pjesë në simfisën pubik",
+      "është midis inferior dhe superior rami të os pubis",
+      "është midis ramit isckial dhe ramit inferior të os pubis"
+    ],
+    "correct": 1,
+    "explanation": "Trupi i pubisit bën pjesë në simfizën pubike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-029",
+    "question": "Ku duhet të centrohet kaseta për projeksionin AP të pelvisit:",
+    "answers": [
+      "në nivel të crista iliace",
+      "në nivel të simfizës pubike",
+      "5 cm nën trokanterin major",
+      "në mes të linjës që lidh dy spinat iliake anterior superiror dhe simfizës pubike"
+    ],
+    "correct": 3,
+    "explanation": "Kaseta centrohet në mes të linjës SIAS–simfizë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-030",
+    "question": "Ku duhet të hyjë rrezja qendrore në trupin e pacientit, për projeksionin AP të pelvisit:",
+    "answers": [
+      "5 cm mbi crista iliace",
+      "5 cm mbi simfizen pubike",
+      "në nivel me spinën iliace anteriore superiore",
+      "5 cm mbi nivel të spinës iliace antriore superiore"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja hyn 5 cm mbi simfizë pubike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-031",
+    "question": "Cila manovër pozicionimi duhet të performohet, për të vendosur qafën femorale paralel me IR për një projeksion AP të pelvisit:",
+    "answers": [
+      "rrotullo gjymtyrët e poshëtm me 15-20 gradë lateralisht",
+      "rrotullo gjymtyrët e poshtëm 15-20 gradë medialisht",
+      "flexo belin 15-20 gradë dhe extendo gjymtyrët e poshtëm",
+      "flexo belin dhe abducto femurin lateralisht me 15-20 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Rrotullim medial 15-20° vendos qafën femorale paralel."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-032",
+    "question": "Si duhet të drejtohet rrezja qendrore për projeksionin AP oblik (metoda e modifikuar Cleaves), për të treguar pelvisin lateral:",
+    "answers": [
+      "perpendikular",
+      "20 gradë cefalik",
+      "40 gradë cefalik",
+      "paralel me axin e gjatë të femurit"
+    ],
+    "correct": 0,
+    "explanation": "Në metodën e modifikuar Cleaves (frog-leg) rrezja qendrore është perpendikulare mbi kasetë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-033",
+    "question": "Për cilin projeksion të gjymtyrëve të poshtëm ose pelvisit, duhet që të fleksohet pelvisi dhe femuri të abductohet nga linja e mesit e pacientit:",
+    "answers": [
+      "projeksioni AP unilaterale i pelvisit",
+      "projeksioni AP i pelvisit",
+      "projeksioni AP oblik për qafen femorale (metoda e modifikuar Cleaves)",
+      "projeksioni axiolateral i belit (metoda Danelius-Miller një modifikim i metodës Lorenz)"
+    ],
+    "correct": 2,
+    "explanation": "Metoda Cleaves kërkon abduksion të femurit."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-034",
+    "question": "Në cilën zonë të pjesës qendore të pacientit, duhet të drejtohet rrezja qendrore për projeksionin AP oblik (metoda e modifikuar Cleaves):",
+    "answers": [
+      "në nivel të crista iliace",
+      "2.5 cm mbi simfizën pubike",
+      "në nivel të spinës iliace anteriore superiore",
+      "5 cm mbi spinën iliace anteriore superiore"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja drejtohet 2.5 cm mbi simfizën pubike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-035",
+    "question": "Cili projeksion i pelvisit apo i ijeve nuk duhet të performohet, nëse pacienti dyshohet se ka një fracturë intertrokantrike:",
+    "answers": [
+      "Projeksioni AP unilateral i pelvisit",
+      "Projeksioni AP i pelvisit",
+      "Projeksioni lateral i pelvisit (metoda lauenstein)",
+      "Projeksioni axiolateral i belit (metoda Danelius-Miller një modifikim i metodës Lorenz)"
+    ],
+    "correct": 2,
+    "explanation": "Metoda Lauenstein nuk duhet te frakturë intertrokanterike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-036",
+    "question": "Për projeksionin AP oblik (metoda e modifikuar Cleaves), cili është qëllimi i abduksionit me një kënd të caktuar të femurit:",
+    "answers": [
+      "për të pozicionuar pelvisin një një pozicion të vërtetë lateral",
+      "për të parandaluar superpozimin e actabulit me pelvisin",
+      "për të pozicionuar qafën femorale paralel me kasetën",
+      "për të parandaluar superpozimin e kokës femorale me acetabulin"
+    ],
+    "correct": 2,
+    "explanation": "Abduksioni vendos qafën femorale paralel me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-037",
+    "question": "Cila strukture duhet të centrohet në qendrën e tavolinës, kur projeksioni AP oblik përshtatet për të treguar vetëm një ije:",
+    "answers": [
+      "trupi femoral",
+      "simfiza pubike",
+      "trokanteri major",
+      "spina iliace anteriore superiore"
+    ],
+    "correct": 3,
+    "explanation": "Për ijen e vetme centrohet spina iliace anteriore superiore në qendër të tavolinës, që të përfshihet qafa femurale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-038",
+    "question": "Për cilin projeksion të një anë të pelvisit, duhet që ana e paprekur të fleksohet dhe kofsha të largohet nga rrezja qendrore:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral (metoda Lauenstein)",
+      "projeksioni axiolateral i belit ( metoda Danelius-Miller një modifikim i metodës Lorenz)",
+      "projeksioni AP oblik (metoda Danelius-Miller një modifikim i metodës Lorenz)"
+    ],
+    "correct": 2,
+    "explanation": "Në projeksionin axiolateral (Danelius-Miller) këmba e shëndoshë fleksohet dhe largohet nga rrezja, që të mos e mbivendosë ijen e prekur."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-039",
+    "question": "Për cilin projeksion të pelvisit duhet që rrezja qendrore të drejtohet horizontalisht, në drejtim të anës mediale të kofshës së prekur:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral (metoda Lauenstein)",
+      "projeksioni axiolateral i belit (metoda Danelius-Miller një modifikim i metodës Lorenz)",
+      "projeksioni AP oblik (metoda Danelius-Miller një modifikim i metodës Lorenz)"
+    ],
+    "correct": 2,
+    "explanation": "Danelius-Miller: rreze horizontale drejt mediales së kofshës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-040",
+    "question": "Cila nga dy kurbat vertebrale janë anteriorisht konkave:",
+    "answers": [
+      "cervikale dhe lumbare",
+      "cervikale dhe pelvike",
+      "toracike dhe lumbare",
+      "toracike dhe pelvike"
+    ],
+    "correct": 3,
+    "explanation": "Kurbat torakale dhe pelvike (sakrale) janë konkave anteriorisht."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-041",
+    "question": "Cila nga dy kurbat vertebrale kanë një kurvë kifotike:",
+    "answers": [
+      "cervikale dhe lumbare",
+      "cervikale dhe pelvike",
+      "toracike dhe lumbare",
+      "toracike dhe pelvike"
+    ],
+    "correct": 3,
+    "explanation": "Kurbat kifotike: toraksike dhe pelvike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-042",
+    "question": "Cila nga dy kurbat vertebrale janë lordoze:",
+    "answers": [
+      "cervikale dhe lumbare",
+      "cervikale dhe pelvike",
+      "toracike dhe lumbare",
+      "toracike dhe pelvike"
+    ],
+    "correct": 0,
+    "explanation": "Kurbat lordotike: cervikale dhe lumbare."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-043",
+    "question": "Cilat nga dy kurbat vertebrale janë kurbat e para të kolonës:",
+    "answers": [
+      "cervikale dhe lumbare",
+      "cervikale dhe pelvike",
+      "toracike dhe lumbare",
+      "toracike dhe pelvike"
+    ],
+    "correct": 3,
+    "explanation": "Kurbat primare: toraksike dhe pelvike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-044",
+    "question": "Cila gjendje spinale përfshin një kurvatim të ekzagjeruar dorsal të colonës vertebrale toracike:",
+    "answers": [
+      "Lordosis",
+      "Scoliosis",
+      "Kifosis",
+      "Spina bifida"
+    ],
+    "correct": 2,
+    "explanation": "Kifoza është kurvatim dorsal i ekzagjeruar."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-045",
+    "question": "Cila nga gjendjet spinale abdominale, përfshin çfarëdo kurvatim lateral të colonës vertebrale toracike:",
+    "answers": [
+      "Lordosis",
+      "Scoliosis",
+      "Kifosis",
+      "Spina bifida"
+    ],
+    "correct": 1,
+    "explanation": "Skolioza është kurvatim anësor."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-046",
+    "question": "Cili është emri i procesit të shkurtër, të mprehtë që projektohet posteriorisht nga aspekti lateral dhe superior i trupit të një vertebre tipike:",
+    "answers": [
+      "Laminae",
+      "Pedicul",
+      "Procesi spinosus",
+      "Procesi transvers"
+    ],
+    "correct": 2,
+    "explanation": "Procesi i shkurtër i mprehtë: procesi spinoz."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-047",
+    "question": "Nga kryqëzimi i cilave struktura vertebrale, e marin origjinën proceset transverse në një vertebër tipike:",
+    "answers": [
+      "Pedicul dhe trupi",
+      "Pedicul dhe lamina",
+      "Procesi spinoz dhe trupi",
+      "Procesi spinoz dhe lamina"
+    ],
+    "correct": 1,
+    "explanation": "Proceset tërthore (transverse) dalin nga bashkimi i pedikulës me laminën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-048",
+    "question": "Cilat struktura vertebrale, bashkohen në origjinën e procesit spinoz të një vertebre tipike:",
+    "answers": [
+      "të dy laminat",
+      "të dy pedukujt",
+      "pedukuli dhe trupi",
+      "pedukuli dhe procesi transvers"
+    ],
+    "correct": 0,
+    "explanation": "Procesi spinoz formohet nga bashkimi i dy laminave."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-049",
+    "question": "Në cilën strukturë lokalizohet dens-i:",
+    "answers": [
+      "C1",
+      "C2",
+      "Procesi spinoz",
+      "Procesi transvers"
+    ],
+    "correct": 1,
+    "explanation": "Dens ndodhet te C2."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-050",
+    "question": "Cila strukturë njihet si \"atlasi\":",
+    "answers": [
+      "C1",
+      "C2",
+      "Dens",
+      "Prominens vertebra"
+    ],
+    "correct": 0,
+    "explanation": "C1 quhet atlas."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-051",
+    "question": "Cila strukturë njihet si \"axis\":",
+    "answers": [
+      "C1",
+      "C2",
+      "Dens",
+      "Prominens vertebra"
+    ],
+    "correct": 1,
+    "explanation": "C2 quhet axis."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-052",
+    "question": "Cilat struktura vertebrale cervikale, perforohen me një foramen për pasazhin e një arterie vertebrale dhe vene:",
+    "answers": [
+      "trupi",
+      "penduculus",
+      "procesi spinoz",
+      "procesi transvers"
+    ],
+    "correct": 3,
+    "explanation": "Foramen transversarium ndodhet te proceset transverse."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-053",
+    "question": "Vertebrat toraxkale dallojnë nga vertebrat lumbare dhe cervikale, sepse kanë:",
+    "answers": [
+      "Gjysmëfaciet",
+      "Asnjë proces transvers",
+      "Procesin spinoz më të gjatë",
+      "Tipe bifide të procesit spinos"
+    ],
+    "correct": 0,
+    "explanation": "Vertebrat torakale kanë gjysmëfaceta."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-054",
+    "question": "Cilat struktura artikulojnë me gjysmëfaciet vertebrale:",
+    "answers": [
+      "kokat e brinjëve",
+      "tuberculat e brinjëve",
+      "proceset transverse",
+      "artikulacioni sygapophyseal"
+    ],
+    "correct": 0,
+    "explanation": "Kokat e brinjëve artikulojnë me gjysmëfacetat."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-055",
+    "question": "Vertebrat lumbare ndryshojnë nga ato cervikale dhe toracike, sepse vertebrat lumbare kanë:",
+    "answers": [
+      "gjysmëfaciet",
+      "proces spinoz të tipit bifid",
+      "procese spinose më të mëdha e të gjera",
+      "formanina përgjatë procesit transvers"
+    ],
+    "correct": 2,
+    "explanation": "Vertebrat lumbare kanë procese spinoze më të mëdha."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-056",
+    "question": "Cila pjesë e sakrumit artikulon me fletët iliake te pelvisit:",
+    "answers": [
+      "brinja sacrale",
+      "sipërfaqja auriculare",
+      "promontory sacrale",
+      "crisa sacral mediane"
+    ],
+    "correct": 1,
+    "explanation": "Sipërfaqja aurikulare artikulon me iliumin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-057",
+    "question": "Cili projeksion i vertebrës cervikale, tregon imazhin e densit pa foramen magnum:",
+    "answers": [
+      "projeksioni lateral",
+      "projksioni AP axial oblik",
+      "projeksioni AP (gojë hapur)",
+      "projeksioni AP (metoda Futch)"
+    ],
+    "correct": 2,
+    "explanation": "Projeksioni AP gojë hapur tregon densin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-058",
+    "question": "Cila strukturë cervikale, tregohet më mirë në projeksionin AP (gojë hapur):",
+    "answers": [
+      "C1 dhe C2",
+      "proceset spinoze",
+      "proceset transverse",
+      "disqet intervertebrale"
+    ],
+    "correct": 0,
+    "explanation": "Në AP gojë hapur shihen C1 dhe C2."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-059",
+    "question": "Si duhet të drejtohet rrezja qendrore, për projeksionin AP (gojë hapur):",
+    "answers": [
+      "perpendikularisht",
+      "kaudalisht 15 gradë",
+      "cefalik 15 gradë",
+      "20 gradë caudad"
+    ],
+    "correct": 0,
+    "explanation": "Rrezja është pingule për AP gojë hapur."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-060",
+    "question": "Si dhe ku duhet të drejtohet rrezja qendrore, për projeksionin AP axial të colonës vertebrale cervikale:",
+    "answers": [
+      "perpendikular me C4",
+      "perpendikular me C7",
+      "15-20 gradë cefalik me C4",
+      "15-20 gradë cefalik me C7"
+    ],
+    "correct": 2,
+    "explanation": "AP axial cervikal: 15-20° cefalik te C4."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-061",
+    "question": "Sipas Raportit No.91 NCRP (1987), cila është doza aktuale e akumuluar ekuivalente për ekspozimin profesional:",
+    "answers": [
+      "10 SV (1000rems) shumëzuuar me moshën e radiologut",
+      "5 Sv (5000rems) shumëzuar me moshën e radiologut",
+      "10msv (1 rem) shumëzuar me moshën e radiologut",
+      "50 msv ( 5 rem) shumëzuar me moshën e radiologut"
+    ],
+    "correct": 3,
+    "explanation": "Doza kumulative: 5 rem × mosha (50 mSv)."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-062",
+    "question": "Si duhet të pozicionohet kaseta, për projeksionin AP axial të kolonës vertebrale cervikale:",
+    "answers": [
+      "e centruar në C4",
+      "e centruar në majen e mastoidit",
+      "me kufirin e sipërm në nivel të C4",
+      "me kufirin e sipërm në nivelin e majes së mastoidit"
+    ],
+    "correct": 0,
+    "explanation": "Për AP axial cervikal kaseta centrohet në C4 (rreth nivelit të kërcit tiroid)."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-063",
+    "question": "Për cilin projeksion të kolonës cervikale, rrezja qendrore duhet të marë një kënd me rreth 15- 20 gradë cefalik:",
+    "answers": [
+      "projeksioni AP axial",
+      "projeksioni PA Axial oblik",
+      "projeksioni AP (gojën e hapur)",
+      "projeksioni AP ( metoda Fuchs)"
+    ],
+    "correct": 0,
+    "explanation": "AP axial: 15-20° cefalik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-064",
+    "question": "Cila nga kriteret vlerësuese nuk aplikohet në projeksionin Ap axial, për Kolonën vertebrale cervikale:",
+    "answers": [
+      "hapsira e diskut intervertebral duhet të jetë e hapur",
+      "proceset spinoze duhet të ketë një distancë ekuivalente me pedukijt",
+      "këndi mandibular duhet të ketë një distancë ekuivalente me vertebrat",
+      "C1 dhe C2 duhet të shihen pa asnjë superpozim të mandibulës"
+    ],
+    "correct": 1,
+    "explanation": "Procesi spinoz nuk ka distancë të njëjtë me pedikujt."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-065",
+    "question": "Cili projeksion i kolonës vertebrale cervikale, kërkon distancë burim - kasetë prej 180cm:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni PA axial oblik",
+      "projeksioni AP axial oblik"
+    ],
+    "correct": 1,
+    "explanation": "Lateral cervikal kërkon distancë 180 cm."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-066",
+    "question": "Cila manovër duhet të përdoret për të ndihmuar në përfitimin e maksimumit të uljes së skapulave, në projeksionin lateral të colonës vertebrale cervikale:",
+    "answers": [
+      "Drejtimi i rrezes qendrore me 15 gradë caudad",
+      "Drejtimi i rrezes qendrore me 15 gradë cefalik",
+      "Drejtimi perpendikular i rrezes qendrore në C7",
+      "Mbajtja e frymëmarrjes pas një ekspirimi të plotë"
+    ],
+    "correct": 3,
+    "explanation": "Ekspirimi i plotë ul skapulat."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-067",
+    "question": "Çfarë duhet bërë në mënyrë që skapula e zmadhuar më larg nga kaseta, të projektohet nën vertebrat cervikale të poshtme, për projeksionin lateral të colonës vertebrale:",
+    "answers": [
+      "Drejto rrezen qendrore horizonatisht në C4",
+      "Drejto rrezen qendrore horizontalisht në C7",
+      "Kënd i rrezes qendrore me 15 gradë caudad",
+      "Kënd i rrezes qendrore me 15 gradë cefalik"
+    ],
+    "correct": 2,
+    "explanation": "Kënd 15° kaudad për skapulën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-068",
+    "question": "Çfarë duhet të bërë në mënyrë që të evitohet superpozimi i rami mandibulës me vertebrat cervikale, në projeksionin lateral të colonës vertebrale cervikale:",
+    "answers": [
+      "Të ngrihet mjekra",
+      "Të drejtohet kaseta horizontalist në C4",
+      "Të drejtohet kaseta horizontalisht në C7",
+      "Të këndohet kaseta me 15 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "Ngrihet mjekra për të shmangur superpozimin e mandibulës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-069",
+    "question": "Çfarë duhet bërë që të reduktohet zmadhimi i shkaktuar nga rritja e distancës objekt-imazh, në projeksionin lateral të vertebrave cervikale:",
+    "answers": [
+      "Këndo kasetën me 15 gradë cefalik",
+      "Instrukto pacientin që të mbajë pesha në cdo dorë",
+      "Realizo ekspozimin kur të kemi një ndalim të ekspirimit të plotë",
+      "Përdor një burim - kasetë 180 cm"
+    ],
+    "correct": 3,
+    "explanation": "Distanca 180 cm zvogëlon zmadhimin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-070",
+    "question": "Cili projeksion i colonës vertebrale cervikale përdor të njëjtin drejtim dhe qendërzim të rrezes qendrore, si në studimin e hiperekstensionit dhe hiperfleksionit të vertebrave cervikale:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni AP axial",
+      "projeksioni AP axial oblik",
+      "projeksioni AP (gojë të hapur)"
+    ],
+    "correct": 0,
+    "explanation": "Lateral përdor të njëjtin drejtim si hiper-fleksion/ekstension."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-071",
+    "question": "Cili projeksion në vertebrat cervikale, tregon proceset spinoze të ngritura në nivel dhe gjeresisht të ndara nga njëra tjetra:",
+    "answers": [
+      "projeksioni AP axial",
+      "projeksioni AP axial oblik",
+      "projeksioni me hiperfleksion lateral",
+      "projeksioni me hiperekstension lateral"
+    ],
+    "correct": 2,
+    "explanation": "Hiperfleksioni nxjerr proceset spinoze të ngritura dhe të ndara."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-072",
+    "question": "Cili projeksion i vertebrave cervikale, tregon proceset spinoze të shtypura dhe në lidhje të ngushtë:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni AP axial oblik",
+      "projeksioni me hiperfleksion lateral",
+      "projeksioni me hiperekstension lateral"
+    ],
+    "correct": 3,
+    "explanation": "Hiperekstensioni i afron proceset spinoze."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-073",
+    "question": "Cili projeksion i vertebrave cervikale duhet të prodhojë një imazh radiografik, i cili e tregon trupin e mandibulës së pacientit afërsisht perpendikular me kufirin e poshtëm të radiografisë:",
+    "answers": [
+      "projeksioni AP (gojë hapur)",
+      "projeksioni AP axial oblik",
+      "projeksioni me hiperfleksion lateral",
+      "projeksioni me hiperekstension lateral"
+    ],
+    "correct": 2,
+    "explanation": "Hiperfleksioni vendos mandibulën pingule me kufirin e poshtëm."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-074",
+    "question": "Cili projeksion për vertebrat cervikale, duhet të ekspozohet me një rreze qendrore horizontale dhe perpendikulare:",
+    "answers": [
+      "lateral",
+      "AP axial",
+      "AP me gojën e hapur",
+      "AP axial oblik"
+    ],
+    "correct": 0,
+    "explanation": "Lateral: rreze horizontale dhe pingule."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-075",
+    "question": "Si duhet të drejtohet rrezja qendore, për projeksionin AP axial të colonës vertebrale cervikale:",
+    "answers": [
+      "Horizontalisht",
+      "Perpendikularisht",
+      "Kaudad me 15 - 20 gradë",
+      "Cefalik me 15 - 20 gradë"
+    ],
+    "correct": 3,
+    "explanation": "AP axial: 15-20° cefalik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-076",
+    "question": "Si duhet të drejtohet rrezja qendrore, për projeksionin PA axial oblik të kolonës vertebrave cervikale:",
+    "answers": [
+      "Vertikalisht",
+      "Perpendikularisht",
+      "Caudalisht me 15-20 gradë",
+      "Cefalikisht me 15-20 gradë"
+    ],
+    "correct": 2,
+    "explanation": "PA axial oblik: 15-20° kaudal."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-077",
+    "question": "Cili projeksion i colonës vertebrale cervikale, tregon më mirë formanina intervertebrae-n:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni AP axial",
+      "projeksioni AP axial oblik",
+      "projeksioni AP ( gojë hapur)"
+    ],
+    "correct": 2,
+    "explanation": "Oblik tregon më mirë forameninat intervertebrale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-078",
+    "question": "Cili pozicion i colonës vertebrale cervikale, tregon më mirë formaninën intervertebrale të majtë me rrezen qëndrore me kënd 15-20 gradë cefalik:",
+    "answers": [
+      "laterali i majtë",
+      "LAO anteriori oblik i majtë",
+      "LPO posteriori oblik i majtë",
+      "RPO posteriori oblik i djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Foraminat e majta me rreze 15–20° cefalik tregohen më mirë në oblik posterior të djathtë (RPO); në AP oblik foraminat e shfaqura janë ato më larg kasetës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-079",
+    "question": "Cili pozicion i colonës vertebrale cervikale, tregon me së miri formanina intervertebrale të djathtë me rreze qendrore me kënd 15-20 gradë caudad:",
+    "answers": [
+      "laterali i djathtë",
+      "LAO",
+      "LPO",
+      "RAO"
+    ],
+    "correct": 3,
+    "explanation": "RAO me kaudal tregon formaninën e djathtë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-080",
+    "question": "Me sa gradë duhet të rrotullohet i gjithe trupi për projeksionin oblik te kolonës cervikale, nga pozicioni AP ose dhe PA:",
+    "answers": [
+      "15 gradë",
+      "20 gradë",
+      "45 gradë",
+      "90 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Oblik cervikal: rrotullim 45°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-081",
+    "question": "Cili kriter vlerësimi i takon projeksionit AP (metoda Fuchs) të vertebrave cervikale:",
+    "answers": [
+      "Rami mandibular duhet të jetë i superpozuar",
+      "Të 7 vertebrat cervikale duhet të jenë të dukshme",
+      "Foramina intervertebrae dhe hapsira e diskut duhet të jetë e hapur",
+      "I gjithë densi duhet të jetë i dukshëm përmes foramen magnum"
+    ],
+    "correct": 3,
+    "explanation": "Fuchs: densi shihet i plotë nëpërmjet foramen magnum."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-082",
+    "question": "Cili kriter vlerësues, i takon projeksionit AP axial të colonës vertebrale cervikale:",
+    "answers": [
+      "Të 7 vertebrat cervikale duhet të jenë të dukshme",
+      "Proceset spinoze duhet të kenë një distancë të njëjtë me pedukujt",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë pranë me kasetën",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë larg me kasetën"
+    ],
+    "correct": 0,
+    "explanation": "Në AP axial cervikal duhen të dukshme të 7 vertebrat cervikale, me hapësirat intervertebrale të hapura."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-083",
+    "question": "Cili kriter vlerësues i përket projeksionit lateral të colonës vertebrale cervikale:",
+    "answers": [
+      "Të 7 vertebrat cervikale duhet të jenë të dukshme",
+      "Proceset spinoze duhet të kenë një distancë të njëjtë me pedukujt",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë pranë me kasetën",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë larg me kasetën"
+    ],
+    "correct": 0,
+    "explanation": "Në lateral duhet të shihen të 7 vertebrat cervikale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-084",
+    "question": "Cili kriter vlerësues, i përket projeksionit AP aksial oblik të colonës vertebrale cervikale:",
+    "answers": [
+      "Rami mandibule duhet të jetë i superpozuar",
+      "Proceset spinoze duhet të kenë një distancë të njëjtë me pedukujt",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë pranë me kasetën",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë larg me kasetën"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik: foraminat më larg kasetës janë të hapura."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-085",
+    "question": "Cili kriter vlerësues, i përket projeksionit PA oblik axial të colonës vertebrale cervikale:",
+    "answers": [
+      "Rami mandibule duhet të jetë i superpozuar",
+      "Proceset spinoze duhet të kenë një distancë të njëjtë me pedukujt",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë pranë me kasetën",
+      "Foramina intervertebrae duhet të jetë e hapur me ato që janë larg me kasetën"
+    ],
+    "correct": 2,
+    "explanation": "PA oblik: foraminat më pranë kasetës janë të hapura."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-086",
+    "question": "Cili projeksion duhet të përfshihet në një seri cervikale, nëse projeksioni lateral nuk tregon vertebren C7:",
+    "answers": [
+      "projeksioni AP oblik axial",
+      "projeksioni lateral (metoda Twining)",
+      "projeksioni lateral (pozicioni decubitus dorsal)",
+      "projeksioni AP, me një kasetë perpendikulare"
+    ],
+    "correct": 1,
+    "explanation": "Kur C7 nuk shihet, përdoret metoda Twining."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-087",
+    "question": "Për projeksionin lateral (metoda Twining) të vertebrave cervikale, si dhe ku duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "perpendikulare me C4",
+      "perpendikulare me hapsirën e diskut intervertebral të C7-T1",
+      "me kënd 15 gradë cefalik në C4",
+      "me kënd 15 gradë cefalik në hapsirën e diskut intervertebral të C7 dhe T1"
+    ],
+    "correct": 1,
+    "explanation": "Twining: rreze pingule te disku C7-T1."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-088",
+    "question": "Cila nga strukturat e mëposhtme tregohen më së miri në projeksionin lateral (metoda Twining):",
+    "answers": [
+      "vertebrat e poshtme cervikale",
+      "vertebrat e poshtme toraxike",
+      "artikulacionet zygapofise al toraxike",
+      "foramina intervrtebrale toraxike"
+    ],
+    "correct": 0,
+    "explanation": "Twining tregon vertebrat e poshtme cervikale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-089",
+    "question": "Për projeksionin AP të kolonës vertebrale torakale, ku duhet të drejtohet kaseta në murin anterior të kafazit:",
+    "answers": [
+      "në këndin sternal",
+      "në dhëmbëzat superasternale",
+      "lehtësisht mbi këndin sternal",
+      "lehtësisht nën këndin sternal"
+    ],
+    "correct": 2,
+    "explanation": "Kaseta në nivel të këndit sternal."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-090",
+    "question": "Duke iu referuar pacientit, ku duhet të pozicionohet kufiri i sipërm i kasetës për projeksionin AP të kolonës vertebrale torakale:",
+    "answers": [
+      "në nivel të T7",
+      "lehtësisht nën këndin sternal",
+      "në nivel të kurrizit mandibular",
+      "3.8 - 5 cm mbi kufirin e sipërm të skapules"
+    ],
+    "correct": 3,
+    "explanation": "Kufiri i sipërm 3.8-5 cm mbi skapulë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-091",
+    "question": "Për projeksionin AP të kolonës vertebrale torakale me pacientin në pozicionin supin, përse gjunjët dhe beli i pacientit duhet të flektohen:",
+    "answers": [
+      "për të reduktuar kifozen dorsale",
+      "për të rritur kifozen dorsale",
+      "për të ulur diafragmën në nivelin e saj më të ulet",
+      "për të rritur diafragmën në nivelin e saj më të lartë"
+    ],
+    "correct": 0,
+    "explanation": "Fleksioni i gjunjëve ul kifozën dorsale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-092",
+    "question": "Cili projeksion tregon me së miri, foraminën intervertebrale të kolonës vertebrale torakale:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "Nga laterali i vërtetë, pacienti rrotullohet me 20 gradë anteriorisht",
+      "Nga laterali i vërtetë, pacienti rrotullohet me 20 gradë posteriorisht"
+    ],
+    "correct": 1,
+    "explanation": "Foraminat intervertebrale torakale shfaqen mirë në projeksionin lateral."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-093",
+    "question": "Ndërkohë që performohet projeksioni lateral i kolonës torakale, cila është procedura më e preferuar që duhet të performohet kur axi i gjatë i kolonës vertebrale nuk është horizontal:",
+    "answers": [
+      "drejto rrezen qendrore me 10-15 gradë caudad",
+      "drejto rrezen qendrore me 10-15 gradë cefalik",
+      "extendo krahun e majtë të pacientit deri sa e duron koka e pacientit",
+      "ngri regjionin e poshtëm ose të sipërm torakal me një mbështetëse radiotransparente"
+    ],
+    "correct": 3,
+    "explanation": "Kur aksi nuk është horizontal ngrihet pjesa e poshtme me mbështetëse radiotransparente."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-094",
+    "question": "Në cilin nivel të trupit duhet të drejtohet rrezja qendrore, për projeksionin lateral të kolonës vertebrale torakale:",
+    "answers": [
+      "këndin sternal",
+      "kurrizin mandibular",
+      "procesin ksifoid",
+      "këndin inferior të skapules"
+    ],
+    "correct": 3,
+    "explanation": "Rrezja centrohet te këndi inferior i skapulës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-095",
+    "question": "Çfarë kompensimi duhet të bëhet në projeksionin lateral të colonës vertebrale torakale, me një pacient recumbent kur regjioni i poshtëm torakal nuk është paralel me tavolinën radiologjike:",
+    "answers": [
+      "Vendos jastek nën kokën e pacientit",
+      "Drejto rrezen qendrore perpendikular me T10",
+      "këndin e rrezes qendrore me 10-15 gradë caudad",
+      "këndin e rrezes qendrore me 10-15 gradë cefalik"
+    ],
+    "correct": 2,
+    "explanation": "Kompensohet me kënd 10-15° kaudal."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-096",
+    "question": "Cila nga strukturat e mëposhtme, tregon më mirë projeksionin lateral (metoda Twining):",
+    "answers": [
+      "Vertebrat e sipërme cervikale",
+      "Vertebrat e sipërme toraxike",
+      "Artikulacioni zygapofizeal toraxik",
+      "Foramina intervertbrale cervikale"
+    ],
+    "correct": 1,
+    "explanation": "Twining tregon vertebrat e sipërme toraksike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-097",
+    "question": "Cili projeksion i kolonës vertebrale demostron më mirë kyfozen:",
+    "answers": [
+      "projeksioni AP i kolonës vertebrale lumbare",
+      "projeksioni AP i kolonës vertebrale torakale",
+      "projeksioni lateral i kolonës vertebrale lumbare",
+      "projeksioni lateral i kolonës vertebrale torakale"
+    ],
+    "correct": 3,
+    "explanation": "Kifoza demonstrohet në lateral toraksik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-098",
+    "question": "Cili projeksion i kolonës vertebrale tregon më mirë skoliosis:",
+    "answers": [
+      "projksioni PA i colonës vertebrale toraxike",
+      "projeksioni lateral i colonës vertebrale lumbare",
+      "projeksioni lateral i colonës vertebrale toraxike",
+      "projeksioni AP i vertebrave cervikale (gojë hapur)"
+    ],
+    "correct": 0,
+    "explanation": "Skolioza demonstrohet në PA toraksik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-099",
+    "question": "Cili projeksion i kolonës vertebrale tregon më mirë lordosis:",
+    "answers": [
+      "projeksioni AP i kolonës vertebrale lumbare",
+      "projeksioni AP i kolonës vertebrale torakale",
+      "projeksioni lateral i kolonës vertebrale lumbare",
+      "projeksioni lateral i kolonës vertebrale torakale"
+    ],
+    "correct": 2,
+    "explanation": "Lordoza demonstrohet në lateral lumbar."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-100",
+    "question": "Përse duhet ti fleksojë pacienti gjunjët dhe pelvisin, në projeksionin AP të kolonës vertebrale lumbare:",
+    "answers": [
+      "për të rritur kurbën lordike",
+      "për të reduktuar kurbën lordike",
+      "për të rritur diafragmën në nivelin më të lartë të saj",
+      "për ta ulur diafragmën në nivelin më të ulët të saj"
+    ],
+    "correct": 1,
+    "explanation": "Fleksioni i gjunjëve ul kurbën lordike."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-101",
+    "question": "Si duhet të pozicionohet kaseta, për një projeksion AP të kolonës vertebrale lumbare:",
+    "answers": [
+      "e centruar në procesin ksifoid",
+      "e centruar në nivel të crista iliaca",
+      "e centruar në nivel të trochanter major",
+      "në kufirin e sipërm në nivel të crista iliaca"
+    ],
+    "correct": 1,
+    "explanation": "Kaseta centrohet në nivel të cristës iliake."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-102",
+    "question": "Cila manovër pozicioni duhet të performohet, për të reduktuar kurvaturen normale lordike për projeksionin AP të colonës vertebrale lumbare:",
+    "answers": [
+      "ekstendim i plotë i këmbëve",
+      "fleksion i gjunjëve dhe pelvisit",
+      "këndim i rrezes qëndrore me 2 - 8 gradë caudad",
+      "vendosja e jastëkut radiolucent nën spinën lumbare"
+    ],
+    "correct": 1,
+    "explanation": "Fleksioni i gjunjëve dhe pelvisit ul lordozën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-103",
+    "question": "Cili plan ose linjë e pacientit duhet të centrohet në mesin tavolinës për projeksionin AP të kolonës vertebrale lumbare:",
+    "answers": [
+      "oblik",
+      "horizontal",
+      "midsagital",
+      "midcoronal"
+    ],
+    "correct": 2,
+    "explanation": "Plani midsagital centrohet në mes të tavolinës."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-104",
+    "question": "Ku duhet të drejtohet rrezja qendrore për projeksionin AP të kolonës vertebrale lumbare, për një ekzaminim lumbosakral:",
+    "answers": [
+      "L2",
+      "L4",
+      "7.8 cm mbi crista iliaca",
+      "5 cm mbi simfizen pubike"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja drejtohet në L4 për lumbosakral."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-105",
+    "question": "Cili plan ose linjë e pacientit duhet të centrohet në mesin e tavolinës, për projeksionin lateral të kolons vertebrale lumbare:",
+    "answers": [
+      "oblik",
+      "horizontal",
+      "midsagital",
+      "midcoronal"
+    ],
+    "correct": 3,
+    "explanation": "Plani midkoronal centrohet në lateral."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-106",
+    "question": "Cili projeksion i kolonës vertebrale lumbare, tregon më mirë foraminën intervertebrale:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni PA oblik",
+      "projeksioni AP oblik"
+    ],
+    "correct": 1,
+    "explanation": "Forameninat lumbare shihen më mirë në lateral."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-107",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore për projeksionin lateral të kolonës vertebrale lumbare, kur kolona vertebrale është paralel me tavolinën radiologjike:",
+    "answers": [
+      "perpendikularisht",
+      "5 gradë kaudad",
+      "5 gradë cefalik",
+      "8 gradë kaudad"
+    ],
+    "correct": 0,
+    "explanation": "Lateral lumbar me kolonë paralele: rreze pingule."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-108",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore për projeksionin lateral të kolonës vertebrale lumbare, kur kolona vertebrale nuk është paralel me tavolinën radiologjike:",
+    "answers": [
+      "perpendikular për meshkujt, 8 gradë kaudad për femrat",
+      "perpendikular për femrat, 5 gradë kaudad për meshkujt",
+      "5 grad caudad për meshkujt, 8 gradë kaudad për femrat",
+      "5 gradë kaudad për femrat, 8 gradë kaudad për meshkujt"
+    ],
+    "correct": 2,
+    "explanation": "Kolonë jo paralele: 5° kaudal meshkuj, 8° kaudal femra."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-109",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore për projeksionin lateral L5-S1, kur kolona vertebral lumbare është paralel me tavolinën:",
+    "answers": [
+      "perpendikulare",
+      "5 në 8 gradë kaudad",
+      "5 në 8 gradë cefalik",
+      "10 në 15 gradë kaudad"
+    ],
+    "correct": 0,
+    "explanation": "Kur kolona lumbare është paralele me tavolinën, në lateralin L5–S1 rrezja është perpendikulare; këndohet vetëm kur kolona nuk është horizontale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-110",
+    "question": "Cila strukturë vertebrale demostrohet më së miri, nëse një pacient supin rrotullohet me 45 gradë me anën e djathtë të ngritur dhe me një rreze qëndrore perpendikulare që drejtohet në vertebrat lumbare:",
+    "answers": [
+      "formaina intervertebrale",
+      "trupat e vertebrave lumbare në profil",
+      "artikulacioni zygapofiseal në anën e majtë",
+      "artikulacioni zygapofiseal në anën e djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Në oblik me rrotullim 45° artikulacioni zigapofizal më afër kasetës është ai i anës së majtë, kur ana e djathtë është e ngritur."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-111",
+    "question": "Sa gradë janë të nevojshme për rrotullimin e trupit, për projeksionin AP oblik të kolonës lumbare vertebrale:",
+    "answers": [
+      "15-20 gradë",
+      "25-30 gradë",
+      "45 gradë",
+      "70 gradë"
+    ],
+    "correct": 2,
+    "explanation": "AP oblik: rrotullim 45°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-112",
+    "question": "Cili projeksion i colonës vertebrale lumbare, e vendos planin midsagital perpendikular me kasetën:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni Lateral",
+      "projeksioni AP oblik",
+      "projeksioni Lateral , L5-S1"
+    ],
+    "correct": 0,
+    "explanation": "AP vendos planin midsagital pingul me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-113",
+    "question": "Cili projeksion i colonës vertebrale lumbare, e vendos planin midsagital paralel me kasetën:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni LPO",
+      "projeksioni RPO"
+    ],
+    "correct": 1,
+    "explanation": "Lateral vendos planin paralel me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-114",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet kaseta, për projeksionin AP axial të junksionit lumbosakral:",
+    "answers": [
+      "perpendikularisht",
+      "5-8 gradë kaudad",
+      "5-8 gradë cefalik",
+      "30-35 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "AP axial lumbosakral: 30-35° cefalik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-115",
+    "question": "Cili projeksion tregon më mirë artikulacionin sakroiliak të djathtë:",
+    "answers": [
+      "projeksionin AP me pacientin supin",
+      "projeksoni lateral me pacientin recumbent në lateralin e djathtë",
+      "projeksioni PA oblik me pacientin në pozicionin LAO",
+      "projeksioni AP oblik me pacientin në pozicionin LPO"
+    ],
+    "correct": 3,
+    "explanation": "Artikulacioni sakroiliak djathtas: AP oblik LPO."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-116",
+    "question": "Cili projeksion tregon më mirë artikulacionin sakroiliak të majtë:",
+    "answers": [
+      "projeksionin AP me pacientin supin",
+      "projeksoni lateral m pacientin recumbent në lateralin e djathtë",
+      "projeksioni PA oblik me pacientin në pozicionin LAO",
+      "projeksioni AP oblik me pacientin në pozicionin RPO"
+    ],
+    "correct": 3,
+    "explanation": "SI i majtë: AP oblik RPO."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-117",
+    "question": "Sa gradë rrotullimi nevojiten për rrotullimin e trupit nga pozicioni supin, për projeksionin AP oblik të artikulacionit sakroiliak:",
+    "answers": [
+      "15 në 20 gradë",
+      "25 në 30 gradë",
+      "35 në 45 gradë",
+      "45 në 55 gradë"
+    ],
+    "correct": 1,
+    "explanation": "AP oblik SI: rrotullim 25-30°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-118",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin AP axial të sacrumit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "AP axial sakrum: 15° cefalik."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-119",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore nëse, është e nevojshme të kemi një pacient në pozicionin pronë, për një projeksion PA axial të sacrumit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë caudad"
+    ],
+    "correct": 3,
+    "explanation": "PA axial sakrum: 15° kaudal."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-120",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, nëse është e nevojshme të kemi një pacient në pozicionin pronë, për një projeksion PA të koksigeusit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë caudad"
+    ],
+    "correct": 2,
+    "explanation": "Në PA të koksigeusit (pronë) rrezja këndohet 10° cefalik, e kundërta e AP (10° kaudad)."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-121",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin AP të koksigeusit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë caudad"
+    ],
+    "correct": 1,
+    "explanation": "Në AP të koksigeusit rrezja këndohet 10° kaudalisht."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-122",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin lateral të sakrumit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë caudad"
+    ],
+    "correct": 0,
+    "explanation": "Lateral sakrum: rreze pingule."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-123",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin lateral të koksigeusit:",
+    "answers": [
+      "perpendikular",
+      "10 gradë caudad",
+      "10 gradë cefalik",
+      "15 gradë caudad"
+    ],
+    "correct": 0,
+    "explanation": "Lateral koksigeus: rreze pingule."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-124",
+    "question": "Cili projeksion i metodës Ferguson, duhet të performohet për të vlerësuar më mirë skoliozën:",
+    "answers": [
+      "PA në këmbë",
+      "AP në këmbë",
+      "PA shtrirë",
+      "AP shtrirë"
+    ],
+    "correct": 0,
+    "explanation": "Në metodën Ferguson për skoliozën përdoret PA në këmbë, që të ulet doza në gjëndrat e gjirit dhe tiroide."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-125",
+    "question": "Në cilin pozicion duhet të vendoset pacienti, kur performohet një ekzaminim i matjes së kockave të gjata:",
+    "answers": [
+      "Pronë",
+      "Supin",
+      "Vertikalisht",
+      "Lateral"
+    ],
+    "correct": 1,
+    "explanation": "Matja e kockave të gjata bëhet në supin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-126",
+    "question": "Si duhet të pozicionohen gjymtyrët e poshtëm, për projeksionin bilateral të tyre:",
+    "answers": [
+      "në një pozicion lateral me ekstension të plotë",
+      "në një pozicion lateral me fleksion parcial",
+      "në pozicionin anatomik me një rrotullim lehtësisht medial",
+      "në pozicionin anatomik me një rrotullim lehtësisht lateral"
+    ],
+    "correct": 2,
+    "explanation": "Gjymtyrët në pozicion anatomik me rrotullim medial lehtë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-127",
+    "question": "Ku centrohet rrezja qendrore, për projeksionin PA të gishtit të tretë të dorës:",
+    "answers": [
+      "Në kokën e metakarpit të tretë",
+      "Në bazën e metakarpit të tretë",
+      "Në artikulacionin interfalangeal distal të gishtit të tretë",
+      "Në artikulacionin interfalangeal proksimal të gishtit të tretë"
+    ],
+    "correct": 3,
+    "explanation": "PA e gishtit të tretë: në PIP."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-128",
+    "question": "Ku duhet të centrohet rrezja qendrore, në porjeksionin PA të dorës:",
+    "answers": [
+      "Në mes të karpeve",
+      "Në bazën e metakarpit të tretë",
+      "Në artikulacionin metakarpofalangeal të tretë",
+      "Në artikulacionin interfalangeal proksimal të gishtit të tretë"
+    ],
+    "correct": 2,
+    "explanation": "PA e dorës: te MCP i tretë."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-129",
+    "question": "Duke u nisur nga pozicioni pronë, sa gradë duhet të rrotullohet dora për projeksionin PA oblik të saj:",
+    "answers": [
+      "15 gradë",
+      "25 gradë",
+      "35 gradë",
+      "45 gradë"
+    ],
+    "correct": 3,
+    "explanation": "PA oblik: rrotullim 45°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-130",
+    "question": "Cila manovër e kyçit të dorës, hap hapsirën karpale në anën laterale të kyçit:",
+    "answers": [
+      "Hiperfleksioni",
+      "Hiperekstensioni",
+      "Devijimi radial",
+      "Devijimi ulnar"
+    ],
+    "correct": 3,
+    "explanation": "Devijimi ulnar hap hapësirën karpale laterale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-131",
+    "question": "Sëmundja e rrezes është:",
+    "answers": [
+      "E shkaktuar nga rrezet e diellit",
+      "E shkaktuar nga rrezet X",
+      "E padëmshme për njeriun",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja e rrezes shkaktohet nga rrezet X."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-132",
+    "question": "Cili projeksion i kyçit të dorës kërkon kasetën të anohet drejt bërrylit, me kënd 20 gradë me horizontin:",
+    "answers": [
+      "PA",
+      "PA oblik",
+      "PA me devijim ulnar",
+      "PA aksial (Metoda Stecher)"
+    ],
+    "correct": 3,
+    "explanation": "Metoda Stecher: kaseta anohet 20°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-133",
+    "question": "Në cilin projeksion të anësisë së sipërme, gishti i katërt nuk është paralel me kasetën:",
+    "answers": [
+      "Projeksioni PA i dorës",
+      "Projeksioni PA i kyçit",
+      "Projeksioni lateral i gishtit të katërt",
+      "Projeksioni PA oblik i gishtit të katërt"
+    ],
+    "correct": 2,
+    "explanation": "Në lateral gishti i katërt nuk është paralel."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-134",
+    "question": "Cili projeksioni i bërrylit tregon procesin olekranon në profil:",
+    "answers": [
+      "Projeksioni AP",
+      "Projeksioni lateral",
+      "Projeksioni AP lateral oblik",
+      "Projeksioni AP medial oblik"
+    ],
+    "correct": 1,
+    "explanation": "Lateral tregon olekranonin në profil."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-135",
+    "question": "Cili projeksion i kyçit tregon më mirë kockën skafoide dhe artikulacionet e saj:",
+    "answers": [
+      "Projeksioni lateral",
+      "Projeksioni inferosuperior",
+      "Projeksioni me devijim ulnar",
+      "Projeksioni me devijim radial"
+    ],
+    "correct": 2,
+    "explanation": "Devijimi ulnar tregon skafoidin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-136",
+    "question": "Cili projeksion i bërrylit tregon kokat radiale të pambuluara:",
+    "answers": [
+      "AP",
+      "Lateral",
+      "AP lateral oblik",
+      "AP medial oblik"
+    ],
+    "correct": 2,
+    "explanation": "AP oblik lateral tregon kokën radiale."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-137",
+    "question": "Sa duhet të përthyhet bërryli, për projeksionin lateral të tij:",
+    "answers": [
+      "25 gradë",
+      "45 gradë",
+      "90 gradë",
+      "180 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Lateral bërryl: 90°."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-138",
+    "question": "Si duhet të pozicionohet plani koronal i epikondileve të humerusit, në krahasim me kasetën për të përftuar projeksionin AP të bërrylit:",
+    "answers": [
+      "Paralel",
+      "Pingul",
+      "45 gradë rrotullim lateral",
+      "45 gradë rrotullim medial"
+    ],
+    "correct": 0,
+    "explanation": "AP bërryl: epikondilet paralel me kasetën."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-139",
+    "question": "Sa dhe çfarë lloje kockash e përbejnë këmbën dhe kyçin:",
+    "answers": [
+      "14 falange, 5 metatarse dhe 7 tarse",
+      "14 falange, 7 metatarse dhe 5 tarse",
+      "7 falange, 5 metatarse dhe 14 tarse",
+      "7 falange, 14 metatarse dhe 5 tarse"
+    ],
+    "correct": 0,
+    "explanation": "Këmba+kyçi: 14 falanga, 5 metatarse, 7 tarse."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-140",
+    "question": "Në cilin klasifikim kockash bëjnë pjesë tarset:",
+    "answers": [
+      "Të sheshta",
+      "Të gjata",
+      "Të shkurtra",
+      "Të çrregullta"
+    ],
+    "correct": 2,
+    "explanation": "Tarset janë kocka të shkurtra."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-141",
+    "question": "Cila është pjesa më distale e metatarseve:",
+    "answers": [
+      "baza",
+      "koka",
+      "tuberoziteti",
+      "procesi styloid"
+    ],
+    "correct": 1,
+    "explanation": "Koka është pjesa distale e metatarsit."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-142",
+    "question": "Në cilën pjesë të këmbës ndodhet tuberoziteti që është lehtësisht i palpueshëm:",
+    "answers": [
+      "segmenti distal i metatarsit të parë",
+      "segmenti distal i metatarsit të pestë",
+      "segmenti proksimal i metatarsit të parë",
+      "segmenti proksimal i metatarsit të pestë"
+    ],
+    "correct": 3,
+    "explanation": "Tuberoziteti palpohet në metatarsin e pestë proksimal."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-143",
+    "question": "Cila nga kockat tarsale është kocka tarsale më superiore:",
+    "answers": [
+      "Talus",
+      "Cuboid",
+      "Navikular",
+      "Kalkaneus"
+    ],
+    "correct": 0,
+    "explanation": "Talusi është tarsali më superior."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-144",
+    "question": "Cila nga kockat tarsale është kocka më e madhe:",
+    "answers": [
+      "Talus",
+      "Cuboid",
+      "Navikular",
+      "Kalkaneus"
+    ],
+    "correct": 3,
+    "explanation": "Kalkaneusi është tarsali më i madh."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-145",
+    "question": "Cila nga kockat tarsale është e lokalizuar në anën laterale të këmbës, midis kalkaneusit dhe metatarsit të katërt dhe të pestë:",
+    "answers": [
+      "Talus",
+      "Cuboid",
+      "Navikular",
+      "Kuneiformi lateral"
+    ],
+    "correct": 1,
+    "explanation": "Kuboidi: anësor, mes kalkaneusit dhe MT4-5."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-146",
+    "question": "Cila nga kockat tarsale është e lokalizuar në anën mediane të këmbës midis talusit dhe tre kuneiformeve:",
+    "answers": [
+      "Talus",
+      "Kuboid",
+      "Navikular",
+      "Kalkaneus"
+    ],
+    "correct": 2,
+    "explanation": "Navikulari: medialisht mes talusit dhe kuneiformeve."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-147",
+    "question": "Cila kockë artikulon medialisht me kuboidin:",
+    "answers": [
+      "Metatarsi i parë",
+      "Kuneiformi medial",
+      "Kuneiform intermedian",
+      "Kuneiform lateral"
+    ],
+    "correct": 3,
+    "explanation": "Kuneiformi lateral artikulon medialisht me kuboidin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-148",
+    "question": "Cila kockë artikulon superiorisht me kalkaneusin:",
+    "answers": [
+      "Tibia",
+      "Talusi",
+      "Fibula",
+      "Navikular"
+    ],
+    "correct": 1,
+    "explanation": "Talusi artikulon sipër me kalkaneusin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-149",
+    "question": "Cilat kocka artikulojnë distalisht me tarsin navikular:",
+    "answers": [
+      "Falanget",
+      "Kuneiformet",
+      "Metatarset",
+      "Talusi dhe Kalkaneusi"
+    ],
+    "correct": 1,
+    "explanation": "Navikulari artikulon distalisht me kuneiformet."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-150",
+    "question": "Cilat kocka artikulojnë distalisht me tre kuneiformet:",
+    "answers": [
+      "Falanget",
+      "Kuneiformet",
+      "Metatarset",
+      "Talusi dhe Kalkaneusi"
+    ],
+    "correct": 2,
+    "explanation": "Kuneiformet artikulojnë distalisht me metatarset."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-151",
+    "question": "Cilat kocka artikulojnë me metatarset:",
+    "answers": [
+      "Kalkaneus dhe kuboid",
+      "Kalkaneus dhe navikular",
+      "Kuneiform dhe kuboid",
+      "Kuneiform dhe navikular"
+    ],
+    "correct": 2,
+    "explanation": "Metatarset artikulojnë me kuneiformet dhe kuboidin."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-152",
+    "question": "Cila nga kuneiformet është më i madhi:",
+    "answers": [
+      "mediali",
+      "intermediali",
+      "i treti",
+      "laterali"
+    ],
+    "correct": 0,
+    "explanation": "Kuneiformi medial është më i madhi."
+  },
+  {
+    "id": "img-04-radiografia-dore-kembe-kolone-153",
+    "question": "Cili projeksion i kolecistës, mund të realizohet vetëm me rrezen qendrore të drejtuar horizontalisht:",
+    "answers": [
+      "projeksioni PA",
+      "projeksioni lateral i djathtë",
+      "projeksioni PA oblik (pozicioni LAO)",
+      "projeksioni AP, pozicioni dekubitus lateral i djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Rrezja horizontale: AP në decubitus lateral djathtas."
+  }
+]

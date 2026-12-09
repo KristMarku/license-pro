@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-001",
+    "question": "Cili nga indet e mëposhtme humane është më rezistent ndaj rrezatimit:",
+    "answers": [
+      "Lëkura",
+      "Indi i lëmuar",
+      "Ovaret",
+      "Epiteli"
+    ],
+    "correct": 1,
+    "explanation": "Indi i lëmuar/muskulor është më rezistent ndaj rrezatimit se lëkura, ovaret apo epiteli."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-002",
+    "question": "Cila është metodika më e ndjeshme në diagnostikimin e torsionit testicular:",
+    "answers": [
+      "Urografia",
+      "CT",
+      "Ekokolor Doppler",
+      "MRI"
+    ],
+    "correct": 2,
+    "explanation": "Eko-color-doppler është metoda më e ndjeshme për torsionin testikular."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-003",
+    "question": "Radiografia e abdomentit:",
+    "answers": [
+      "Duhet kryer esëll",
+      "Duhet të kryhet para CT",
+      "Indikohet në rast të suspektit të okluzionit intestinal",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia e abdomenit indikohet në okluzion, kryhet esëll dhe para CT."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-004",
+    "question": "Ekzaminimi i zgjedhur për kërkimin e metastazave koskore në një pacient onkologjik asimptomatik është",
+    "answers": [
+      "Shintigrafia kockore",
+      "MRI",
+      "CT",
+      "Radiologjia konvencionale"
+    ],
+    "correct": 0,
+    "explanation": "Shintigrafia kockore është ekzaminimi i zgjedhur për metastazat kockore në pacient asimptomatik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-005",
+    "question": "MRI e trurit është absolutisht e kundraindikuar në:",
+    "answers": [
+      "Pacientët epileptike",
+      "Pacientët e operuar në kokë",
+      "Pacientë me anemi falciforme",
+      "Pacientët me pace maker kardiak"
+    ],
+    "correct": 3,
+    "explanation": "MRI kundërindikohet absolutisht në pacientët me pacemaker kardiak."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-006",
+    "question": "Nëse dyshohet për pneumotoraks, nëse radiodiografia e toraksit nuk është e qartë, cila teknike ka vlera më të mëdha diagnsotike:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Shintigrafi",
+      "Angiografi"
+    ],
+    "correct": 0,
+    "explanation": "Kur radiografia është e paqartë, CT ka vlerën diagnostike më të madhe për pneumotoraksin."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-007",
+    "question": "Cili ekzaminim kryhet i pari në vlerësimin e tendinopative:",
+    "answers": [
+      "Ekografia",
+      "Radiografi e indeve të buta",
+      "CT",
+      "Kse rografi"
+    ],
+    "correct": 0,
+    "explanation": "Ekografia është ekzaminimi i parë në tendinopati."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-008",
+    "question": "Në cilat raste indikohet kolangiografia perkutane:",
+    "answers": [
+      "Kolecistit kronik",
+      "Ikter obstruktiv",
+      "Kolelitiaze",
+      "Cirroze biliare"
+    ],
+    "correct": 1,
+    "explanation": "Kolangiografia perkutane indikohet në ikterin obstruktiv."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-009",
+    "question": "Ekografia transvaginale në studimin e patologjive uterinë është:",
+    "answers": [
+      "E përdorshme shumë pak sepsë ka vlera diagnostike",
+      "Një metodë e saktë edhe për studimin e tumoreve uterine",
+      "E përdorshme vetëm në vlerësimin e malformacioneve uterine",
+      "E vlefshme vetëm nëse kryhet me contrast"
+    ],
+    "correct": 1,
+    "explanation": "Ekografia transvaginale është e saktë edhe për tumoret uterinë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-010",
+    "question": "Diagnostikimi i një pacienti me ematemezë realizohet me:",
+    "answers": [
+      "Radiografi të traktit tretës me contrast",
+      "Radiografi direkte abdomen",
+      "Ekografi",
+      "Endoskopi"
+    ],
+    "correct": 3,
+    "explanation": "Hematemeza diagnostikohet me endoskopi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-011",
+    "question": "CT e toraksit:",
+    "answers": [
+      "Realizohet pas kryerjes së radiografive",
+      "Lejon kryerjen e biopsive perkutane",
+      "Lejon stadifikimin e formacioneve",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "CT e toraksit lejon biopsi perkutane, stadifikim dhe kryhet pas radiografisë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-012",
+    "question": "Në dyshimin kliniko- radiologjik të karcinomës pulmonare, ekzaminimi i indikuar është:",
+    "answers": [
+      "Ekotomografia me color Doppler",
+      "MRI",
+      "CT",
+      "Arteriografia"
+    ],
+    "correct": 2,
+    "explanation": "Në dyshim për karcinomë pulmonare indikohet CT."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-013",
+    "question": "Në rast të hematomës posttraumatike në kofshë, cila teknikë radiografike është më e përshtatshme:",
+    "answers": [
+      "Ekotomografia",
+      "Kserografia",
+      "Termografia",
+      "Grafi direkte"
+    ],
+    "correct": 0,
+    "explanation": "Hematoma e kofshës vlerësohet më mirë me ekotomografi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-014",
+    "question": "Cili është ekzaminimi i parë i zgjedhur për diagnozën e frakturave kockore:",
+    "answers": [
+      "Radiografi direkte në projeksione të ndryshme",
+      "Shintigrafia",
+      "MRI",
+      "CT"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia direkte në disa projeksione është ekzaminimi i parë për frakturat."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-015",
+    "question": "Në emboli pulmonare ekzaminimi më i përshtatshëm është:",
+    "answers": [
+      "Kavografia superior",
+      "CT spirale",
+      "MRI",
+      "Ekokolor Doppler"
+    ],
+    "correct": 1,
+    "explanation": "Në embolinë pulmonare ekzaminimi i përshtatshëm është CT spirale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-016",
+    "question": "Cila lëndë kontrasti indikohet intravenë në CT:",
+    "answers": [
+      "Sulfat barium",
+      "Gadolinio",
+      "Lëndë jodike e tretshme në ujë",
+      "Radiotrasparente"
+    ],
+    "correct": 2,
+    "explanation": "Në CT jepet kontrast jodik i tretshëm në ujë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-017",
+    "question": "Në studimin e veshit të mesëm metodika e zgjedhur është:",
+    "answers": [
+      "MRI",
+      "Radiografi",
+      "Tomografi",
+      "CT me rezolucion të lartë"
+    ],
+    "correct": 3,
+    "explanation": "Veshi i mesëm studiohet me CT me rezolucion të lartë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-018",
+    "question": "Cila nga këto qeliza është më e ndjeshme ndaj rrezatimit:",
+    "answers": [
+      "Limfocitet",
+      "Astrocitet",
+      "Hepatocitet",
+      "Qëlizat nervore"
+    ],
+    "correct": 0,
+    "explanation": "Limfocitet janë më të ndjeshmet ndaj rrezatimit."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-019",
+    "question": "Çfarë është dozimetria:",
+    "answers": [
+      "Matja e dozës së thithur nga organizmi dhe qelizat e tij",
+      "Vlerësimi i dozave të rrezatimit që shkaktojnë dëme të qëndrueshme në organizëm",
+      "Vlerësimi i frekuencës së tumoreve në raport me dozën e rrezatimit",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Dozimetria mat dozën e thithur nga organizmi dhe qelizat."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-020",
+    "question": "Çfarë janë ultratingujt:",
+    "answers": [
+      "Energji mekanike",
+      "Sasi elementare energjie",
+      "Dritë e dukshme",
+      "Valë të radiofrakuencës"
+    ],
+    "correct": 0,
+    "explanation": "Ultratingujt janë energji mekanike."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-021",
+    "question": "Cili është ekzaminimi i parë që kryhet për studimin e bifurkacionit carotid:",
+    "answers": [
+      "Angiomri",
+      "Angiografi",
+      "Ekografi",
+      "MRI"
+    ],
+    "correct": 2,
+    "explanation": "Bifurkacioni karotid studiohet fillimisht me ekografi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-022",
+    "question": "Radiondjeshmëria e indeve varet nga:",
+    "answers": [
+      "Aktiviteti mitotic",
+      "Oksigjenimi",
+      "Sasia e indit dhjamor",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Radiondjeshmëria e indeve varet nga aktiviteti mitotik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-023",
+    "question": "Në rast të osteopenisë, ekzaminimi radiografi standart:",
+    "answers": [
+      "Mundëson diagnozën në fazë fillestare",
+      "Mundëson diagnozën vetëm në fazë të vonshme",
+      "Mundëson humbjen sasiore kockore",
+      "Është i pavlefshëm"
+    ],
+    "correct": 1,
+    "explanation": "Radiografia standarde evidenton osteopeninë vetëm në fazë të vonshme."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-024",
+    "question": "Cila teknikë ekografike përdoret në studimin e enëve të gjakut:",
+    "answers": [
+      "Ekotomografia",
+      "Doppler i vazhdueshëm",
+      "Color Doppler",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Ekotomografia, doppleri i vazhdueshëm dhe color doppleri përdoren për enët."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-025",
+    "question": "Një formacion me përmbajte të ujshme në ekografi, duket:",
+    "answers": [
+      "Hypoekogen",
+      "Anekogen",
+      "Hiperekogen",
+      "Izoekogen"
+    ],
+    "correct": 1,
+    "explanation": "Formacioni me përmbajtje ujore është anekogen."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-026",
+    "question": "MRI e gjirit nuk ka specificitet të lartë në diagnostikim:",
+    "answers": [
+      "Në prani të protezave të gjirit",
+      "Në studimin e mikorkalcifikimeve",
+      "Në monitorim gjatë kimioterapisë",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "MRI e gjirit nuk ka specificitet të lartë për mikrokalcifikimet."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-027",
+    "question": "Në studimin e surrenaleve ekzaminimi i zgjedhur është:",
+    "answers": [
+      "MRI",
+      "CT dhe MRI",
+      "Ekografi",
+      "Angiografi"
+    ],
+    "correct": 1,
+    "explanation": "Surrenalet studiohen me CT dhe MRI."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-028",
+    "question": "Çfarë burimi energjie përdoret në ekografi:",
+    "answers": [
+      "Rrezatimi jonizues",
+      "Valët mekanike",
+      "Valët Infra të kuqe",
+      "Elektromagnetike"
+    ],
+    "correct": 1,
+    "explanation": "Ekografia përdor valë mekanike."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-029",
+    "question": "Cili ekzaminim radiologjik jep pak ose aspak informacion:",
+    "answers": [
+      "Hepatitis akut",
+      "Steatoza",
+      "Cirroza",
+      "Absesi"
+    ],
+    "correct": 0,
+    "explanation": "Hepatiti akut jep pak ose aspak informacion radiologjik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-030",
+    "question": "Cili nga ekzaminimet e mëposhtme përdoret në një traumë kraniale:",
+    "answers": [
+      "MRI",
+      "CT",
+      "Radiografi krani",
+      "EEG"
+    ],
+    "correct": 1,
+    "explanation": "Në trauma kraniale ekzaminimi i zgjedhur është CT."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-031",
+    "question": "Cila është metoda e zgjedhur në studimin e variçelës:",
+    "answers": [
+      "Ekodoppler",
+      "CT",
+      "Linfografia",
+      "Arteriografia selekstive e arteries ipogastrike"
+    ],
+    "correct": 0,
+    "explanation": "Varikocela studiohet me ekodoppler."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-032",
+    "question": "Çlloj rrezatimi përdoret në CT:",
+    "answers": [
+      "Ultraviolet",
+      "Ultratingull",
+      "Rreze X",
+      "Vale elektromagnetike"
+    ],
+    "correct": 2,
+    "explanation": "CT përdor rreze X."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-033",
+    "question": "Në rast se dyshohet për kalkulezë të vijave biliare, cila teknikë diagnostikuese kryhet e para:",
+    "answers": [
+      "Ekografia",
+      "Ekokolor Doppler",
+      "Shintigrafia",
+      "CT"
+    ],
+    "correct": 0,
+    "explanation": "Kalkuloza biliare diagnostikohet fillimisht me ekografi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-034",
+    "question": "Cila është rruga kryesore e eliminimit të lëndëve të kontrastit me përmbajte jodike:",
+    "answers": [
+      "Hepatik",
+      "Renal",
+      "Lëkura",
+      "Salivare"
+    ],
+    "correct": 1,
+    "explanation": "Kontrastet jodike eliminohen kryesisht renalisht."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-035",
+    "question": "Në rast se dyshohet për tumor të prostatës cila nga teknikat e mëposhtme kryhet e para:",
+    "answers": [
+      "CT",
+      "Angiografia",
+      "MRI",
+      "Ekografia transrektale"
+    ],
+    "correct": 3,
+    "explanation": "Në dyshim për tumor prostate kryhet e para ekografia transrektale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-036",
+    "question": "Cila nga metodat e mëposhtme nuk e vizualizon diskun intervertebral:",
+    "answers": [
+      "Radiografia standartë e kolonës vertebrale",
+      "CT me contrast",
+      "CT bazë",
+      "MRI"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia standarde nuk vizualizon diskun intervertebral."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-037",
+    "question": "Në një radiografi toraksi, këndi kostrofrenik është i pozicionuar:",
+    "answers": [
+      "Në hapësirën retrokardiake",
+      "Mes brinjëve dhe sternumit",
+      "Mes trakesë dhe harkut pulmonary",
+      "Në bazën e pulmonit në ekstremin lateral"
+    ],
+    "correct": 3,
+    "explanation": "Këndi kostofrenik ndodhet në bazën e pulmonit lateralisht."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-038",
+    "question": "Në cilat nga rastet e mëposhtme kundraindikohet përdorimi i lëndëve të kontrastit në ekografi:",
+    "answers": [
+      "Insuficience e rëndë hepatike",
+      "Insuficience e rëndë renale",
+      "Insuficience respiratore",
+      "Patologji kardiovaskulare"
+    ],
+    "correct": 3,
+    "explanation": "Kontrasti ekografik (mikroflluska gazi) kundërindikohet në patologji të rënda kardiovaskulare (p.sh. shunt djathtas-majtas), ndërsa insuficienca renale nuk është kundërindikim, sepse nuk është nefrotoksik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-039",
+    "question": "Cila nga këto struktura ndan fossa nasalis nga kaviteti oral:",
+    "answers": [
+      "Palatum molle",
+      "Palatum duro",
+      "Palatum molle e palatum duro",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Qiellza e fortë ndan fosën nazale nga kaviteti oral."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-040",
+    "question": "Flebografia është ekzaminim që diagnostikon:",
+    "answers": [
+      "Arteriet",
+      "Venat",
+      "Artikulacionet",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Flebografia diagnostikon venat."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-041",
+    "question": "Për vlerësimin e lezioneve angiomatoze në parenkimën hepatike cili është protokolli diagnostik:",
+    "answers": [
+      "Ekografi, angiografi, MRI",
+      "Ekografi, CT, MRI",
+      "Angiografi, ekografi, ekokolor Doppler",
+      "MRI, ekografi"
+    ],
+    "correct": 1,
+    "explanation": "Lezionet angiomatoze hepatike vlerësohen me ekografi, CT, MRI."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-042",
+    "question": "Për të bërë diagnozën e hidronefrozës është e mjaftueshme vetëm:",
+    "answers": [
+      "MRI",
+      "CT",
+      "Urografia",
+      "Ekografia"
+    ],
+    "correct": 3,
+    "explanation": "Hidronefroza diagnostikohet mjaftueshëm me ekografi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-043",
+    "question": "Në një pacient me iktus cerebral akut ekzaminimi i parë që kryhet është:",
+    "answers": [
+      "Angiografia cerebrale",
+      "Radiografia e toraksit",
+      "CT",
+      "Elektroencefalograma"
+    ],
+    "correct": 2,
+    "explanation": "Në iktus akut kryhet e para CT."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-044",
+    "question": "MRI e kollonës vertebrale ka vlerë në studimin e:",
+    "answers": [
+      "Medulles spinale dhe rrënjëve nervore",
+      "Komponentit kockor vertebral",
+      "Vaskularizimit të medulles",
+      "Funskionit dinamik të kolonës"
+    ],
+    "correct": 0,
+    "explanation": "MRI vlerëson palcën spinale dhe rrënjët nervore."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-045",
+    "question": "Vizualizimi i ezofagut arrihet me:",
+    "answers": [
+      "Sulfat barium",
+      "Radiografi toraksi",
+      "Ekografi",
+      "Shintigrafi me teknecium"
+    ],
+    "correct": 0,
+    "explanation": "Ezofagu vizualizohet me sulfat barium."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-046",
+    "question": "Urografia intravenoze kundraindikohet në patologjitë e mëposhtme përveç:",
+    "answers": [
+      "Nefritit akut",
+      "Kardiopati e rëndë",
+      "Insuficienca hepatike",
+      "Diabeti insipid"
+    ],
+    "correct": 3,
+    "explanation": "Diabeti insipid nuk është kundërindikacion i urografisë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-047",
+    "question": "Shenjat radiologjike të asbestozës pulmonare janë:",
+    "answers": [
+      "Pllaka pleurale",
+      "Aspect retikuloendotelial i përhapur",
+      "Strije retikulare bazale",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Asbestoza jep pllaka pleurale dhe aspekte retikulare."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-048",
+    "question": "Cili është ekzaminimi i parë i zgjedhur në tumoret e medulles spinale:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Mielografia",
+      "Shintigrafia"
+    ],
+    "correct": 1,
+    "explanation": "MRI është e para në tumoret e palcës spinale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-049",
+    "question": "Në osteoporozë:",
+    "answers": [
+      "Masa kockore është e zvogëluar",
+      "Masa kockore është normale",
+      "Masa kockore është e rritur",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Në osteoporozë masa kockore është e zvogëluar."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-050",
+    "question": "Çfarë tipe radiologjike të kalkulave biliare ekzistojnë:",
+    "answers": [
+      "Vetëm radiopake",
+      "Vetëm radiotrasparente",
+      "Vetëm të përzierë",
+      "Radiopak, radiotrasparente dhe të përzierë"
+    ],
+    "correct": 3,
+    "explanation": "Kalkulat biliare mund të jenë radiopake, radiotransparente ose të përzier."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-051",
+    "question": "Cila teknikë radiologjike vlerëson frakturat kockore faciale që nuk duken mirë në grafi:",
+    "answers": [
+      "Ekografia",
+      "CT me shtresa të holla",
+      "MRI",
+      "Zonografia e fytyrës"
+    ],
+    "correct": 1,
+    "explanation": "CT me shtresa të holla vlerëson frakturat faciale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-052",
+    "question": "Në studimin e Pneumopatisë interstiziale ekzaminimi më i mirë konsiderohet:",
+    "answers": [
+      "Radiografi toraksi",
+      "Ekografia",
+      "CT",
+      "MRI"
+    ],
+    "correct": 2,
+    "explanation": "CT është më e mira për pneumopatinë intersticiale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-053",
+    "question": "Në radiografinë P-A të toraksit, harku kardiak inferior në të djathtë përkon me:",
+    "answers": [
+      "Atriumin e majtë",
+      "Infundibulin e arteries pulmonare",
+      "Ventrikulin e majtë",
+      "Atriumin e djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Harku kardiak inferior djathtas përkon me atriumin e djathtë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-054",
+    "question": "Për evidentimin e metastazave pulmonare ekzaminimi i zgjedhur është:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Angiografi",
+      "Ekografi toraksi"
+    ],
+    "correct": 0,
+    "explanation": "CT është ekzaminimi i zgjedhur për metastazat pulmonare."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-055",
+    "question": "Të gjitha situatat e mëposhtme mund të japin imazh kalcifikimi në radiografinë e andomenit:",
+    "answers": [
+      "Kalkuloza renale",
+      "Aneurizma e ortës",
+      "Pankreatiti kronik",
+      "Divertikuli Meckel"
+    ],
+    "correct": 3,
+    "explanation": "Të gjitha këto mund të japin kalcifikime në radiografinë e abdomenit."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-056",
+    "question": "Në vlerësimin e limfadenopaive retropëritoneale, cila nga teknikat e mëposhtme është më e përshtatshme:",
+    "answers": [
+      "Ekografia endokavitare",
+      "PRT",
+      "CT",
+      "SPECT"
+    ],
+    "correct": 2,
+    "explanation": "CT është më e përshtatshme për limfadenopatitë retroperitoneale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-057",
+    "question": "Cila nga patologjitë e mëposhtme mund të japë metastaza kockore me densitet të rritur:",
+    "answers": [
+      "Carcinoma e prostatës",
+      "Carcinoma e ovarit",
+      "Melanoma",
+      "Carcinoma pulmonbare"
+    ],
+    "correct": 0,
+    "explanation": "Karcinoma e prostatës jep metastaza osteoblastike (me densitet të rritur)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-058",
+    "question": "Cila është metodika më e përshtatshme për studimin e prostatës:",
+    "answers": [
+      "Ekografia transabdominale",
+      "Ekografia trasrektale",
+      "CT",
+      "Cistografia miksionale"
+    ],
+    "correct": 1,
+    "explanation": "Ekografia transrektale është metodika më e përshtatshme për prostatën."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-059",
+    "question": "Në pankreatitin akut është më e vlefshme:",
+    "answers": [
+      "Ekografia",
+      "MRI",
+      "CT",
+      "Radiografia tradicionale"
+    ],
+    "correct": 2,
+    "explanation": "CT është më e vlefshme në pankreatitin akut."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-060",
+    "question": "Cila nga patologjitë e mëposhtme nuk përbën indikacion për Histerosalpingografi:",
+    "answers": [
+      "Steriliteti primar apo sekondar",
+      "Aborti spontan",
+      "Kisti ovarial",
+      "Tumori pelvic"
+    ],
+    "correct": 2,
+    "explanation": "Kisti ovarial nuk është indikacion për histerosalpingografi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-061",
+    "question": "Cila është metodika kryesore që përdoret për follow - up (ndjekje) të pacientit me transplant renal:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Urografi",
+      "Ekografi + ekokolor Doppler"
+    ],
+    "correct": 3,
+    "explanation": "Ndjekja e transplantit renal bëhet me ekografi dhe ekodoppler."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-062",
+    "question": "Në studimin e artikulazionit të shpatullës cila nga ekzaminimet e mëposhtme nuk ka vlerë diagnostike:",
+    "answers": [
+      "Angiografia",
+      "Radiografia e artikulacionit",
+      "CT",
+      "MRI"
+    ],
+    "correct": 0,
+    "explanation": "Angiografia nuk ka vlerë diagnostike për artikulacionin e shpatullës."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-063",
+    "question": "Spondilolistezë do të thotë:",
+    "answers": [
+      "Rrëshkitje prapa të trupit të një vertebre",
+      "Rrëshqitje laterale të trupit të një vertebre",
+      "Rrëshqitje anteriore të trupit të një vertebre",
+      "Frakturë e trupit të një vertebre"
+    ],
+    "correct": 2,
+    "explanation": "Spondilolisteza është rrëshqitje anteriore e trupit vertebral."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-064",
+    "question": "Në tumoret e rektumit, CT është në gjendje të përcaktojë:",
+    "answers": [
+      "Shtrirjen ekstraparietale, limfonodujt lokoregjionale dhe shtrirjen jashtë paretit",
+      "Shkallen e prekjes së paretit rectal",
+      "Shtrirjen jashtë paretit",
+      "Asnjërën"
+    ],
+    "correct": 0,
+    "explanation": "CT në rektum përcakton shtrirjen jashtë paretit dhe limfonodujt."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-065",
+    "question": "Cila është metodika e zgjedhur në studimin e mameles:",
+    "answers": [
+      "Mamografia",
+      "Ekografia",
+      "MRI",
+      "Termografia"
+    ],
+    "correct": 0,
+    "explanation": "Mamografia është metodika e zgjedhur për gjirin."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-066",
+    "question": "Në rast të renit polikistik, urografia intravenoze rezulton:",
+    "answers": [
+      "Ekzaminimi kryesor në protokollin diagnostic",
+      "Ekzaminim sekondar pas ekografisë",
+      "Ekzaminim me vlera nëse kryhet dhe shintigrafia",
+      "Ekzaminim që nuk ka rol në diagnozën diferenciale"
+    ],
+    "correct": 1,
+    "explanation": "Urografia është ekzaminim sekondar pas ekografisë në renin polikistik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-067",
+    "question": "Në cilat nga patologjitë e mëposhtme hepatike, biopsia perkutane nën drejtimin ekografik rezulton metodë komplementare diagnostike:",
+    "answers": [
+      "Angioma e thjeshtë",
+      "Angioma kavernoze",
+      "Në tumoret primitive",
+      "Shunti porto -kaval"
+    ],
+    "correct": 2,
+    "explanation": "Biopsia nën ekografi është komplementare në tumoret primitive hepatike."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-068",
+    "question": "Cila është shenja ekografike që karakterizon kalkujt:",
+    "answers": [
+      "Efekti pasqyrë",
+      "Hija akustike",
+      "Hije posteriorë në forme koni",
+      "Përdorimi paretit posterior"
+    ],
+    "correct": 2,
+    "explanation": "Kalkuli (guri) në ekografi jep hije akustike posteriore, në formë koni, sepse reflektohet gjithë ultratingulli."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-069",
+    "question": "Sa lobe ka pulmoni i djathtë:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 2,
+    "explanation": "Pulmoni i djathtë ka 3 lobe."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-070",
+    "question": "Cila metodë ekzaminimi stadifikon me saktë karcinomen ekstrakapsulare të prostatës:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Urografia",
+      "Ekotrasnrektale"
+    ],
+    "correct": 1,
+    "explanation": "MRI stadifikon më saktë karcinomën ekstrakapsulare të prostatës."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-071",
+    "question": "Komponenti glandular i mameles duket në radiografi:",
+    "answers": [
+      "Radiotrasparente",
+      "Radiopake",
+      "Të kalcifikuar",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Komponenti glandular i gjirit shihet radiopak."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-072",
+    "question": "Në rast pankreatiti kronik cila teknikë jep informacion më të saktë:",
+    "answers": [
+      "Shintigraifa sekuenciale",
+      "CT me dhe pa contrast",
+      "Radiografi direkte abdomen",
+      "Angiografia selective"
+    ],
+    "correct": 1,
+    "explanation": "CT me dhe pa kontrast jep informacion më të saktë në pankreatitin kronik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-073",
+    "question": "Imazhi 'plus' në radiografinë me sulfat barium të stomakut vjen nga:",
+    "answers": [
+      "Gastritis kronik",
+      "Polipi gastric",
+      "Lipoma gastrike",
+      "Ulcera gastrike"
+    ],
+    "correct": 3,
+    "explanation": "Imazhi 'plus' (nishë) vjen nga ulçera gastrike."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-074",
+    "question": "Kur përdoret ekografia në studimin e mamelles:",
+    "answers": [
+      "Vetëm në gratë e reja",
+      "Vetëm në gratë e moshuara",
+      "Kur duhet të diferencohet natyra solide apo likuidiene e një lezioni",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Ekografia përdoret për të dalluar natyrën solide ose likuide të lezionit."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-075",
+    "question": "Ruptura e ligamentit cruciat në artikulacionin e gjurit diagnostikohet më mirë, me:",
+    "answers": [
+      "CT",
+      "Ekografi",
+      "MRI",
+      "Grafi në dy projeksionet e gjurit"
+    ],
+    "correct": 2,
+    "explanation": "Ligamenti kruciat diagnostikohet më mirë me MRI."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-076",
+    "question": "Cili është ekzaminimi i parë që realizohet në studimin e sinuseve paranazale:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Radiografi crani dhe CT",
+      "Ortopantomografia"
+    ],
+    "correct": 2,
+    "explanation": "Në sinuset paranazale kryhet radiografi e kafkës dhe CT."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-077",
+    "question": "Aparatura e osteodensitometrisë kockore shërben:",
+    "answers": [
+      "Për të përshkruar morfologjikisht skeleton",
+      "Për të përcaktuar masën kockore",
+      "Për të matur përmbajtjen dhe densitetin kockor",
+      "Për të bërë diagnozën e hershme të frakturave patologjike"
+    ],
+    "correct": 2,
+    "explanation": "Osteodensitometria mat përmbajtjen dhe densitetin kockor."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-078",
+    "question": "Në radiografinë e toraksit harku i tretë në të majtë i hijes së zemrës, përkon me:",
+    "answers": [
+      "Vena kava",
+      "Ventrikulin e majtë",
+      "Aortën zbritëse",
+      "Atriumin e majtë"
+    ],
+    "correct": 3,
+    "explanation": "Harku i tretë majtas përkon me atriumin e majtë (aurikulën)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-079",
+    "question": "Më i ndjeshëm nga rrezatimi është:",
+    "answers": [
+      "Indi kolagjen",
+      "Indi tiroidien",
+      "Indi hepatic",
+      "Palca e kurrizit"
+    ],
+    "correct": 1,
+    "explanation": "Indi tiroidien është më i ndjeshëm se kolageni, mëlçia dhe palca."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-080",
+    "question": "Shintigrafia:",
+    "answers": [
+      "Kryhet gjithmonë në rast të patologjive traumatike",
+      "Kryhet nëpërmjet injektimit intravenë të tekneziumit 99",
+      "Përdoret në kërkimin e metastazave kockore edhe nëse radiografia është pa problem",
+      "Nuk indikohet në pacientët mbi 60 vjec"
+    ],
+    "correct": 1,
+    "explanation": "Shintigrafia kryhet me injektim intravenoz të teknecium-99."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-081",
+    "question": "Për studimin e pemës vakulare arterioze lënda e kontrastit preferohet të injektohet:",
+    "answers": [
+      "Me rrugë rektale",
+      "Me rrugë venoze",
+      "Me rrugë arteriale",
+      "Me rrugë respiratore"
+    ],
+    "correct": 2,
+    "explanation": "Pema arterioze studiohet me kontrast arterial."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-082",
+    "question": "Në pulmon, shisura e vogël ndan:",
+    "answers": [
+      "Lobin superior nga ai i inferior",
+      "Lobin e mesëm nga ai superior",
+      "Lobin e mesëm nga ai inferior",
+      "Lingulen nga lobi inferior"
+    ],
+    "correct": 1,
+    "explanation": "Shisura e vogël ndan lobin e mesëm nga ai superior."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-083",
+    "question": "Të gjitha patologjitë e mëposhtme japin imazh 'minus' në grafinë me sulfat barium përveç:",
+    "answers": [
+      "Tumorit gastric",
+      "Polipit gastric",
+      "Lipomes gastrike",
+      "Gastritit kronik"
+    ],
+    "correct": 3,
+    "explanation": "Gastriti kronik nuk jep imazh 'minus' sikur tumori, polipi dhe lipoma."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-084",
+    "question": "Një kist renal i thjeshtë në ekzaminimin ekografik do të jetë:",
+    "answers": [
+      "Anekogen",
+      "Hiperekogen",
+      "Hipoekogen",
+      "Izoekogen"
+    ],
+    "correct": 0,
+    "explanation": "Kisti renal i thjeshtë është anekogen."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-085",
+    "question": "Sa sieverts (SV) është i barabartë 1 rem:",
+    "answers": [
+      "0.01",
+      "0.1",
+      "10",
+      "100"
+    ],
+    "correct": 0,
+    "explanation": "1 rem = 0.01 Sv."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-086",
+    "question": "Cili është ndryshimi themelor midis 'rem' dhe njësive të tjera të rrezatimit:",
+    "answers": [
+      "'rem' është njësia në SI për dozën e rrezatimit",
+      "'rem' përdoret vetëm për qëllimin e mbrojtjes ndaj rrezatimit",
+      "'rem' përdoret për të treguar nivelin e aktivitetit të radionuklideve",
+      "rem' përdoret për të treguar shkallën e ekspozimit për një ekspozim të dhënë"
+    ],
+    "correct": 1,
+    "explanation": "'rem' përdoret për qëllimin e mbrojtjes nga rrezatimi."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-087",
+    "question": "Intensiteti i rrezatimit për një ekspozim të dhënë rrezesh X, matet me:",
+    "answers": [
+      "rads (ose Gy)",
+      "rem (ose SV )",
+      "cyrie (ose Bequerels [Bq] )",
+      "milirentgen (ose coulombs [C]/kg)"
+    ],
+    "correct": 3,
+    "explanation": "Intensiteti i ekspozimit matet me milirentgen (C/kg)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-088",
+    "question": "Cila njësi e rrezatimit i referohet shumës së ekspozimit profesional, marrë nga radiologët:",
+    "answers": [
+      "millirads (ose mgy)",
+      "milliroentgen (ose C/kg)",
+      "millicuries (ose mbq)",
+      "millirems (ose msv)"
+    ],
+    "correct": 3,
+    "explanation": "Ekspozimi profesional mesatar shprehet në millirems (mSv)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-089",
+    "question": "Cila njësi e rrezatimit i referohet sasisë së rrezatimit, të marrë nga një pacient gjatë një ekzaminimi:",
+    "answers": [
+      "millirads (ose mgy)",
+      "milliroentgen (ose C/kg)",
+      "millicuries (ose mbq)",
+      "millirems (ose msv)"
+    ],
+    "correct": 3,
+    "explanation": "Doza që merr pacienti në një ekzaminim shprehet me njësinë e dozës ekuivalente (rem/Sv), që lidh dozën e absorbuar me efektin biologjik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-090",
+    "question": "Cila gjendje, konsiderohet si një efekt i hershëm i ekspozimit radiatues:",
+    "answers": [
+      "kancer",
+      "leucemia",
+      "kataraktet",
+      "eritema e lëkurës"
+    ],
+    "correct": 3,
+    "explanation": "Eritema e lëkurës është efekt i hershëm."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-091",
+    "question": "Cila gjendje, konsiderohet si një efekt i vonë i ekspozimit radiatues:",
+    "answers": [
+      "vdekshmeria",
+      "leucemia",
+      "eritema e lëkurës",
+      "depresioni hematologjik"
+    ],
+    "correct": 1,
+    "explanation": "Leucemia është efekt i vonë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-092",
+    "question": "Cila nga efektet e vona të rrezatimit radiatues nuk ekziston më në ditët e sotme si pasojë e përmirësimit të praktikave mbrojtëse rrezatuese:",
+    "answers": [
+      "kanceri",
+      "leucemia",
+      "neuplazia e tumorit solid",
+      "ulja e jetëgjatësisë"
+    ],
+    "correct": 3,
+    "explanation": "Ulja e jetëgjatësisë nuk haset më sot në praktikën e mbrojtur."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-093",
+    "question": "Cili dëmtim radiacioni, përfaqëson një model pragu të lidhjes dozë-përgjigje:",
+    "answers": [
+      "kanceri",
+      "leucemia",
+      "eritema e lëkurës",
+      "neoplazia e tumorit solid"
+    ],
+    "correct": 2,
+    "explanation": "Eritema e lëkurës ka model pragu (efekt deterministik)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-094",
+    "question": "Cila nga pikat e mëposhtme është një shembull i traumës së verber:",
+    "answers": [
+      "morthi",
+      "plag me arme zjarri",
+      "dëmtimi nga carja",
+      "aksident automobilistik"
+    ],
+    "correct": 1,
+    "explanation": "Plaga me armë zjarri është trauma e depërtuese."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-095",
+    "question": "Cila procedurë duhet të kryhet, kur bëhet një radiografi për të lokalizuar penetrimin e një trupi të huaj:",
+    "answers": [
+      "Reduktim i kvp për të përftuar një kontrast me një shkallë të ulët",
+      "Shenjo hyrjen dhe/ose daljen me një markues radioopak",
+      "Siguro një përshkrim me shkrim për lokalizimin e plagës",
+      "Përdor dy here SID e zakonshme për të rritur detajet e strukturës"
+    ],
+    "correct": 1,
+    "explanation": "Hyrja/dalja shënohet me markues radioopak."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-096",
+    "question": "Cilën procedurë duhet të kryejë një radiolog, nëse një pacient traumatik fillon dhe shfaq një krizë:",
+    "answers": [
+      "Siguro pirjen e ujit",
+      "Rrotullo pacientin në anën e duhur",
+      "Informo mjekun ndjekës",
+      "Mbulo pacientin me një kuvertë"
+    ],
+    "correct": 1,
+    "explanation": "Pacienti rrotullohet në anën e duhur gjatë krizës."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-097",
+    "question": "Cila nga arsyet e mëposhtme, nuk është një rregull i duhur për traumat radiografike:",
+    "answers": [
+      "Gjithnjë bëj të paktën tre radiografi për çdo zonë të dëmtuar",
+      "Asnjëherë mos lër një pacient të pa trajtuar gjatë një procedure të marrjes së imazhit",
+      "Mos lëviz asnjëherë një pajisje imobilizimi pa një urdhër të mjekut",
+      "Gjithnjë pyet mjekun përgjegjës përpara se t'i jepni pacientit ndonjë gjë për të ngrenë apo pirë"
+    ],
+    "correct": 0,
+    "explanation": "Rregulli 'tre radiografi për çdo zonë' nuk është i duhur."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-098",
+    "question": "Cili nga projeksionet e mëposhtme duhet të kryhet i pari, për një pacient me trauma multiple:",
+    "answers": [
+      "projeksioni AP lumbar",
+      "projeksioni lateral lumbar, pozicioni decubitus dorsal",
+      "projeksioni AP cervikal",
+      "projeksioni lateral cervikal, pozicioni decubitus dorsal"
+    ],
+    "correct": 3,
+    "explanation": "Fillimisht lateral cervikal në decubitus dorsal për të përjashtuar dëmtimin cervikal."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-099",
+    "question": "Ekzaminimi i parë që kryhet në pacientët me hemoptize është:",
+    "answers": [
+      "Skaneri",
+      "Shintigrafia me gallium",
+      "Shintigrafi me hemogrlobinë të markuar",
+      "Radiografia e toraksit në dy projeksione"
+    ],
+    "correct": 3,
+    "explanation": "Radiografia e toraksit në dy projeksione është e para në hemoptizë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-100",
+    "question": "Në studimin e luksacionit të shpatullës ekzaminimi i indikuar është:",
+    "answers": [
+      "Radiografi me ngarkesë",
+      "Rezonancë pa kontrast",
+      "Rezonancë me kontrast intraartikular",
+      "Skaneri"
+    ],
+    "correct": 0,
+    "explanation": "Në luksacion shpatulle indikohet radiografi me ngarkesë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-101",
+    "question": "Ekzaminimi i parë në iktus hemorragjik është:",
+    "answers": [
+      "Rezonanca magnetike",
+      "Skaneri me kontrast",
+      "Skaneri pa kontrast",
+      "Angiografia dixhitale"
+    ],
+    "correct": 2,
+    "explanation": "CT pa kontrast është e para në iktus hemorragjik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-102",
+    "question": "Cili nga ekzaminimet e mëposhtme indikohet për vlerësimin e medullës spinale:",
+    "answers": [
+      "Skaneri",
+      "Rezonanca magnetike",
+      "Radiografia",
+      "Osteodensitometria kockore"
+    ],
+    "correct": 1,
+    "explanation": "MRI vlerëson palcën spinale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-103",
+    "question": "Në një subjekt me hiperparatiroidizëm primar, cili nga ekzaminimet e mëposhtme nuk është i indikuar:",
+    "answers": [
+      "Ekografia",
+      "Rezoanca magnetike",
+      "Skaneri",
+      "Radiografia e qafës"
+    ],
+    "correct": 3,
+    "explanation": "Në hiperparatiroidizmin primar kërkohen ekografia, CT dhe shintigrafia e paratiroideve; radiografia e qafës nuk jep informacion për adenomën, ndaj nuk indikohet."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-104",
+    "question": "Cila është rruga kryesore e eliminimit të lëndëve të kontrastit jodik nga organizmi:",
+    "answers": [
+      "Anale",
+      "Hepatike",
+      "Salivare",
+      "Renale"
+    ],
+    "correct": 3,
+    "explanation": "Kontrasti jodik eliminohet renalisht."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-105",
+    "question": "Në një radiografi direkte abdomeni, cila është shenja që tregon dyshim klinik të okluzionit intestinal:",
+    "answers": [
+      "Opacitet abdominal i përhapur",
+      "Radiotransparencë abdominale e përhapur",
+      "Nivele hidroaerike abdominale",
+      "Linjë ajri subdiafragmatik"
+    ],
+    "correct": 2,
+    "explanation": "Nivelet hidroaerike sugjerojnë okluzion."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-106",
+    "question": "Në rast traume muskulare me suspekt hematome në pulpën e këmbës, cila metodë është më e përshtatshme:",
+    "answers": [
+      "Skaner pa kontras",
+      "Skaner me kontrast",
+      "Radiografi konvencionale",
+      "Ekografi"
+    ],
+    "correct": 3,
+    "explanation": "Ekografia vlerëson hematomat muskulare."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-107",
+    "question": "Nëse dyshohet për perforacion intestinal, cili është ekzaminimi i parë që duhet kërkuar në urgjencë:",
+    "answers": [
+      "Ekografi abdominale",
+      "Radiografia e traktit tretës me sulfat bariumi",
+      "Klizmë me dopio kontrast",
+      "Radiografi direkte abdomeni"
+    ],
+    "correct": 3,
+    "explanation": "Në perforacion kryhet radiografi direkte e abdomenit."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-108",
+    "question": "Cili ekzaminim është më i indikuar për ndjekjen e pacientit me pankreatit akut:",
+    "answers": [
+      "ERCP",
+      "Kolangio rezonanca",
+      "Kolangiografia",
+      "Ekografia"
+    ],
+    "correct": 3,
+    "explanation": "Ekografia përdoret për ndjekjen e pankreatitit akut."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-109",
+    "question": "Në një pacient mbi 50 vjeç me episode hematurie dhe që ekografikisht nuk rezulton kalkuloze renale, cili është ekzaminimi që duhet kryer:",
+    "answers": [
+      "Radiografi e aparatit urinar",
+      "Ekografi me kontrast",
+      "Urografi",
+      "Uro Skaner"
+    ],
+    "correct": 3,
+    "explanation": "Hematuria mbi 50 vjeç vlerësohet me uro-skaner."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-110",
+    "question": "Nëse dyshohet për frakturë menisku post traumatik, cili ekzaminim duhet kryer:",
+    "answers": [
+      "Radiografi koinvencionale",
+      "Rezonance magnetike",
+      "Ekografi",
+      "Skaner i artikulacionit"
+    ],
+    "correct": 1,
+    "explanation": "MRI është më e indikuara për menisqet."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-111",
+    "question": "Në një grua me diagnozë mamografike të mikroklacifikimeve parenkimale, cili ekzaminim rekomandohet më pas:",
+    "answers": [
+      "Galaktografia",
+      "Biopsia nën eko",
+      "Biosia stereotaksike",
+      "Ekografia"
+    ],
+    "correct": 2,
+    "explanation": "Mikrokalcifikimet parenkimale: biopsi stereotaksike."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-112",
+    "question": "Gjatë kryerjes së projeksionit AP axial oblik për vertebrat cervikale për një pacient traumatik supin, si duhet të drejtohet rrezja qendrore nëse përdoret vetëm një kënd:",
+    "answers": [
+      "15 gradë cefalik",
+      "45 gradë cefalik",
+      "15 gradë lateromedialisht",
+      "45 gradë lateromedialisht"
+    ],
+    "correct": 3,
+    "explanation": "Në pacientin traumatik supin kollona nuk lëvizet; rrezja drejtohet lateromedialisht 45° për të përftuar projeksionin oblik."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-113",
+    "question": "Gjatë kryerjes së projeksionit AP të abdomenit në një pacient traumatik, çfarë duhet të përftohet përpara se të lëvizet pacienti në tavolinën radiologjike:",
+    "answers": [
+      "shenjat vitale",
+      "miratim me shkrim nga pacienti",
+      "leje nga mjeku ndjekës",
+      "vertebra cervikale laterale, pozicioni decubitus dorsal"
+    ],
+    "correct": 3,
+    "explanation": "Në trauma, para se të lëvizet pacienti, duhet të ketë radiografi laterale të vertebrave cervikale në dekubitus dorsal për të përjashtuar frakturën cervikale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-114",
+    "question": "Cila nga procedurat e mëposhtme duhet të performojë radiografi, nëse një pacient traumatik ka gjakosje nga plaga:",
+    "answers": [
+      "Të mbrojë kasetën me plastikë",
+      "Të mbyllë kasetën brenda një jastëk - cantë",
+      "Të sigurojë likide për pacientin oralisht ose në rrugë intravenoze",
+      "Personeli i dhomës së emergjencës të asistojë në procedurë"
+    ],
+    "correct": 0,
+    "explanation": "Kaseta mbrohet me plastikë nga gjaku."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-115",
+    "question": "Përse duhet të përdoret pozicioni decubitus lateral i majtë për të treguar ajrin e lirë brenda në kavitetin abdominal:",
+    "answers": [
+      "Ajri i lirë do të mblidhet nën hemidiafragmën e majtë",
+      "Nivelet e fluidit do të mblidhen nën hemidiafragmën e djathtë",
+      "Densiteti i heparit siguron kontrast të mirë për ajrin e lirë",
+      "Densiteti i stomakut siguron kontrast të mirë për ajrin e lirë"
+    ],
+    "correct": 2,
+    "explanation": "Me decubitus lateral të majtë ajri del mbi mëlçinë (kontrast i mirë)."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-116",
+    "question": "Gjatë kryerjes së projeksionit AP të abdomenit në pozicionin decubitus lateral i majtë, cila nga procedurat e mëposhtme duhet të kryhet ku në interes të parë është niveli i likidit:",
+    "answers": [
+      "Sigurohu që e gjithë ana e majtë të tregohet",
+      "Sigurohu që e gjithe ana e djathtë të tregohet",
+      "Centro kasetën 10 cm mbi crista iliaca për të përfshirë diafragmën",
+      "Sigurohu që pacienti do ta pijë të gjithë gotën me ujë përpara së të bëhet radiografia"
+    ],
+    "correct": 0,
+    "explanation": "Në dekubitus lateral të majtë, lëngu kalon në anën e poshtme (të majtë), prandaj duhet treguar e gjithë ana e majtë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-117",
+    "question": "Cili projeksion i abdomenit duhet të kryhet për të treguar nivelin e ajrit apo fluidit, kur një pacient traumatik është i paaftë të pozicionohet në pozicionin vertikal apo lateralin recumbent:",
+    "answers": [
+      "AP",
+      "AP oblik i majtë",
+      "AP oblik i djathtë",
+      "Lateral, pozicioni dorsal decubitus"
+    ],
+    "correct": 3,
+    "explanation": "Në pacient të paaftë, kryhet lateral me pozicion dorsal decubitus."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-118",
+    "question": "Kur kryhet projeksioni AP për pelvisin në një pacient traumatik, cila nga procedurat e mëposhtme nuk duhet kryer:",
+    "answers": [
+      "Përdor një grillë direkt nën pacientin",
+      "Rrotullo femurin 15 gradë medialisht",
+      "Transfero pacientin në një tavolinë radiografike",
+      "Centro kasetën në nivel 5 cm inferior cristës iliace anterosuperior"
+    ],
+    "correct": 1,
+    "explanation": "Te trauma nuk rrotullohet femuri."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-119",
+    "question": "Cfarë veprimi duhet të realizojë një radiolog, nëse një pacient traumatik gjysmë i vetëdijshëm fillon të vjellë gjatë procedurës radiografike:",
+    "answers": [
+      "Siguro shenjat vitale",
+      "Jepi pacientit një cantë plastike",
+      "Lëvize pacientin në pozicionin ulur",
+      "Rrotulloje pacientin në pozicionin recumbent lateral"
+    ],
+    "correct": 3,
+    "explanation": "Pacienti rrotullohet recumbent lateral për të shmangur aspirimin."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-120",
+    "question": "Cilën nga procedurat e mëposhtme duhet të performojë një radiograf, në një pacient traumatik me një dëmtim në kokë që shfaq pupila të pabarabarta:",
+    "answers": [
+      "Jepi pacientit një gotë me ujë",
+      "Lëviz pajisjen e imobilizimit",
+      "Informo menjëherë mjekun kurues",
+      "Rrotullo pacientin në pozicionin recumbent lateral"
+    ],
+    "correct": 2,
+    "explanation": "Pupila të pabarabarta: informohet menjëherë mjeku."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-121",
+    "question": "Cila nga procedurat e mëposhtme të craniumit do të tregonte më mirë, një frakturë të dyshuar të craniumit posterior:",
+    "answers": [
+      "AP",
+      "PA",
+      "AP axial, Metoda Towne",
+      "Lateral, pozicioni decubitus dorsal"
+    ],
+    "correct": 2,
+    "explanation": "Towne tregon kraniumin posterior."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-122",
+    "question": "Cila linjë e pozicionimit të kokës duhet të jetë afërsisht perpendikulare me kasetën gjatë kryerjes së projeksionit acantioparietal (metoda Reverse Waters), për kockat faciale të një pacienti traumatik supin:",
+    "answers": [
+      "Mentomatal",
+      "Orbitomeatal",
+      "Glabellomeatal",
+      "Infraorbitomeatal"
+    ],
+    "correct": 0,
+    "explanation": "Vija mentomeatale është pingul me kasetën."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-123",
+    "question": "Si duhet të drejtohet rrezja qendrore gjatë performimit të projeksionit acantioparietal (metoda Revers Waters), për kockat faciale në një pacient traumatik supin:",
+    "answers": [
+      "37 gradë cefalik",
+      "Perpendikular me kasetën",
+      "Paralel me linjën mentomeatale",
+      "Paralel me linjën infraorbitomeatale"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja është pingule me kasetën."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-124",
+    "question": "Cila nga rregullat e përgjithshme të mëposhtme duhet të ndiqen gjatë radiografimit të gjymtyrëve të sipërme apo të poshtme, në një pacient traumatik:",
+    "answers": [
+      "Gjithnjë përfto dy radiografi, 90 gradë secila",
+      "Gjithnjë poziciono për një projeksion të vërtetë AP dhe lateral",
+      "Gjatë demostrimit të kockave të gjata, gjithnjë lëviz pajisjen e imobilizimit",
+      "Gjatë demostrimit të kockave të gjata, gjithnjë transfero pacientin në tavolinën radiologjike"
+    ],
+    "correct": 0,
+    "explanation": "Pacienti traumatik: gjithmonë përftohen dy radiografi 90° njëra ndaj tjetrës."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-125",
+    "question": "Cila pajisje përdoret me shpesh, për të matur ekspozimin hyrës në lekurë (ESE):",
+    "answers": [
+      "Dhoma e jonizuar",
+      "Densitometri",
+      "Matësi geiger",
+      "Desitometri termoluminishent (TLD)"
+    ],
+    "correct": 3,
+    "explanation": "TLD mat ekspozimin hyrës në lëkurë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-126",
+    "question": "Cili nga ekzaminimet radiologjike prodhon ekspozimin hyrës më të vogël, në lëkurë:",
+    "answers": [
+      "Kafka",
+      "Toraxi",
+      "Urografia retrograde",
+      "Colona vertebrale toraxike"
+    ],
+    "correct": 1,
+    "explanation": "Toraksi jep ekspozimin më të vogël hyrës."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-127",
+    "question": "Cili ekzaminim radiografik prodhon dozën më të lartë mesatare, për palcen:",
+    "answers": [
+      "Kafka",
+      "Toraxi",
+      "Humerus",
+      "Colona vertebrale lumbare"
+    ],
+    "correct": 3,
+    "explanation": "Kolona lumbare jep dozën më të lartë për palcën."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-128",
+    "question": "Cili nga ekzaminimet radiografike prodhon dozen me të lartë fetale:",
+    "answers": [
+      "Kafka",
+      "Toraxi",
+      "Kolecista",
+      "Colona vertebrale lumbare"
+    ],
+    "correct": 3,
+    "explanation": "Kolona lumbare jep dozën fetale më të lartë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-129",
+    "question": "Ku duhet ta vendosë një radiograf dozimetrin, gjatë procedurës së fluoroskopisë:",
+    "answers": [
+      "Nën përparësen e plumbit, në nivel të belit",
+      "Nën përparësen e plumbit, në nivel të qafes",
+      "Mbi përparësen e plumbit, në nivel të belit",
+      "Mbi përparësen e plumbit, në nivel të qafes"
+    ],
+    "correct": 3,
+    "explanation": "Dozimetri vendoset jashtë përparëses në nivel të qafes."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-130",
+    "question": "Ku duhet ta vendose radiologia shtatëzanë një 'shenues në fetal' (monitor fetal), gjatë procesit të fluoroskopisë:",
+    "answers": [
+      "Nën përparësen e plumbit, në nivel të belit",
+      "Nën përparësen e plumbit, në nivel të qafes",
+      "Mbi përparësen e plumbit, në nivel të belit",
+      "Mbi përparësen e plumbit, në nivel të qafes"
+    ],
+    "correct": 0,
+    "explanation": "Monitori fetal vendoset nën përparëse në bel."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-131",
+    "question": "Cili ekzaminim radiografik, prodhon ekspozimim më të lartë ndaj radiologut:",
+    "answers": [
+      "Kafka",
+      "Fluoroskopia",
+      "Urografia ekskretore",
+      "Colona vertebral lumbare"
+    ],
+    "correct": 1,
+    "explanation": "Fluoroskopia jep ekspozimin më të lartë për radiologun."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-132",
+    "question": "Nëse dyshohet për ikter obstruktiv, cili ekzaminim preferohet të kryhet i pari:",
+    "answers": [
+      "Kolangiorezonancë",
+      "Skaner abdomeni pa kontrast",
+      "Ekografi abdomeni",
+      "Skaner abdomeni me kontrast"
+    ],
+    "correct": 2,
+    "explanation": "Në ikter obstruktiv e para është ekografia."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-133",
+    "question": "Në një grua 25 vjeç me një nodul mamar të prekshëm, cili është ekzaminimi më i indikuar:",
+    "answers": [
+      "Galaktografia",
+      "Ekografia",
+      "Mamografia",
+      "Rezonanca"
+    ],
+    "correct": 1,
+    "explanation": "Në gruan 25-vjeçare e para është ekografia."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-134",
+    "question": "Gadolinio e përshkron barrierën hemato encefalike në:",
+    "answers": [
+      "Rastet e tumoreve",
+      "Kur është dëmtuar barriera hematoencefalike dhe në disa raste të tumoreve",
+      "Asnjëherë",
+      "Gjithmonë"
+    ],
+    "correct": 1,
+    "explanation": "Gadolinio kalon barrierën kur ajo është dëmtuar."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-135",
+    "question": "Cili ekzaminim është më i indikuar në rast të ndjekjes së komplikacioneve të një pankreatiti akut:",
+    "answers": [
+      "Ekografia abdominale",
+      "Radiografia abdominale",
+      "Kolangiorezonanca",
+      "Skaneri me lëndë kontrasti"
+    ],
+    "correct": 3,
+    "explanation": "Skaneri me kontrast ndjek komplikacionet e pankreatitit akut."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-136",
+    "question": "Në filmat dixhitale elementi që nuk duhet të mungojë absolutisht është:",
+    "answers": [
+      "Emri i institucionit spitalor",
+      "Tipi i ekzaminimit",
+      "Data e ekzaminimit",
+      "Emri i pacientit"
+    ],
+    "correct": 3,
+    "explanation": "Emri i pacientit nuk duhet të mungojë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-137",
+    "question": "Në një pacient 70 vjec me gjak okult pozitiv në fece dhe me dyshim për tumor intestinal, cili është ekzaminimi i parë që duhet kryer:",
+    "answers": [
+      "Irigografia me kontrast unik",
+      "Irgografia me dopio kontrast",
+      "Kolonsigmoidoskopia",
+      "Skaner abdomeni me kontrast"
+    ],
+    "correct": 2,
+    "explanation": "Në gjak okult pozitiv: kolonsigmoidoskopia."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-138",
+    "question": "Në një pacient me metastaza kockore cili është ekzaminimi që vlerëson më mirë përhapjen e sëmundjes:",
+    "answers": [
+      "Skaner me kontrast i të gjithë trupit",
+      "Skaner pa kontrast i të gjithë trupit",
+      "Shintigrafia kockore skeletike",
+      "Rezonancë e kollonës lumbare"
+    ],
+    "correct": 2,
+    "explanation": "Shintigrafia skeletike vlerëson më mirë përhapjen kockore."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-139",
+    "question": "Cilat janë burimet e energjisë që përdoren në MRI:",
+    "answers": [
+      "Infrared",
+      "Fusha magnetike dhe valët e radios",
+      "Rrezatimi jonizues",
+      "Ultratingujt"
+    ],
+    "correct": 1,
+    "explanation": "MRI përdor fushë magnetike dhe valë radio."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-140",
+    "question": "Cili është aspekti radiografik tipik i likuidit pleural në radiografinë e pulmonit në pozicion ortostatik:",
+    "answers": [
+      "opacitet modular",
+      "zonë radiotrasparente apikale",
+      "zonë radiotrasparente bazale",
+      "opacitet bazal me kufij të sipërm konkav"
+    ],
+    "correct": 3,
+    "explanation": "Likuidi pleural jep opacitet bazal me kufi të sipërm konkav."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-141",
+    "question": "Në patologjitë koronare acute cili ekzaminim konsiderohet i standartit të lartë për të vlerësuar anatominë e koronareve:",
+    "answers": [
+      "Kardio CT",
+      "Ekokardiografia",
+      "Kardio MRI",
+      "Koronarografia"
+    ],
+    "correct": 3,
+    "explanation": "Koronarografia është standardi i artë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-142",
+    "question": "Në një pacient me kolika renale acute cili është ekzaminimi i parë që realizohet:",
+    "answers": [
+      "Pielo MRI",
+      "Uro MRI",
+      "Ekografi",
+      "Urografi"
+    ],
+    "correct": 2,
+    "explanation": "Në kolikë renale e para është ekografia."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-143",
+    "question": "Në pacientin me arteropati obliteante periferike, cili është ekzaminimi më i mirë për t'u kryer:",
+    "answers": [
+      "Angio MRI",
+      "Angio CT",
+      "Ekokolor Doppler",
+      "Angiografi"
+    ],
+    "correct": 1,
+    "explanation": "Angio CT është ekzaminim i mirë për arteropatinë obliterante."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-144",
+    "question": "Cili ekzaminim indikohet për të vlerësuar funksionin renal:",
+    "answers": [
+      "Uro CT",
+      "Shintigrafia renale",
+      "Urografia",
+      "Uro MRI"
+    ],
+    "correct": 1,
+    "explanation": "Shintigrafia renale vlerëson funksionin."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-145",
+    "question": "Cili është ekzaminimi i parë që realizohet në një pacient me trauma kraniale:",
+    "answers": [
+      "Radiografi crani",
+      "MRI e trurit",
+      "CT bazale",
+      "CT me contrast"
+    ],
+    "correct": 2,
+    "explanation": "CT bazale është e para në trauma kraniale."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-146",
+    "question": "Nëse dyshohet për sëmundje inflamatore kronike intestinale, cili ekzaminim duhet kryer për të përftuar një diagnozë me të saktë:",
+    "answers": [
+      "Entero MRI",
+      "Radiografi e aparatit tretës",
+      "Kolonsigmoidoskopi",
+      "Ekografi me contrast oral"
+    ],
+    "correct": 0,
+    "explanation": "Entero-MRI jep diagnozë më të saktë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-147",
+    "question": "Nëse dyshohet klinikisht për emboli pulmonare cili është ekzaminimi që na jep diagnozën më të saktë:",
+    "answers": [
+      "Radiografi toraksi",
+      "Angio CT e toraksit",
+      "Ekokardiografia",
+      "Ekografia trase zofageale"
+    ],
+    "correct": 1,
+    "explanation": "Angio CT e toraksit jep diagnozën më të saktë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-148",
+    "question": "Kolangio MRI kërkon:",
+    "answers": [
+      "Përdorimin e lëndës së kontrastit",
+      "Mospërdorimin e lëndës së kontrastit",
+      "Kateterizimin e vijave biliare",
+      "Përdorimin në ikterin hepatoqelizor"
+    ],
+    "correct": 1,
+    "explanation": "Kolangio-MRI nuk kërkon kontrast."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-149",
+    "question": "Në rast së dyshohet për perforacion gastric, cili është ekzaminimi i parë që realizohet:",
+    "answers": [
+      "Radiografi me sulfat barium",
+      "Radiografi direkte abdomen në këmbe",
+      "CT abdominal",
+      "Ekografi"
+    ],
+    "correct": 1,
+    "explanation": "Radiografia direkte në këmbë zbulon ajrin e lirë."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-150",
+    "question": "Nëse dyshohet për limfonoduj mediastinale, cila metodikë është më e përshtatshme për të vlerësuar mediastinin:",
+    "answers": [
+      "Ekografia",
+      "CT",
+      "Ekodopler me contrast",
+      "Radiografi direkte e toraksit"
+    ],
+    "correct": 1,
+    "explanation": "CT vlerëson mediastinin."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-151",
+    "question": "Kriteret radiologjike të malinjitetit të një nodusi pulmonary të paqartë, janë:",
+    "answers": [
+      "Formë e çrregullt",
+      "Konture të çrregullt",
+      "Mungesa e kalcifikimeve apo kalcifikime qëndrore",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Të gjitha janë kritere malinjiteti."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-152",
+    "question": "Galaktografia:",
+    "answers": [
+      "Duhet të kryhet gjithmonë kur ka sekrecione seroze pluriorificiare",
+      "Kërkohet para interventit për të përcaktuar vendin e tumorit dhe parenkimën përreth",
+      "Kryhet në rast të pranisë së sekrecioneve mono orificiare",
+      "Kryhet nën kontrollin ekografik"
+    ],
+    "correct": 2,
+    "explanation": "Galaktografia kryhet te sekrecione monoorificiare."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-153",
+    "question": "Nëse dyshohet klinikisht për rupturë të aneurizmës së aortës abdominale nën arterien renale, cili ekzaminim duhet kryer:",
+    "answers": [
+      "Radiografi direkte abdomen",
+      "CT me contrast",
+      "MRI",
+      "Angiografi"
+    ],
+    "correct": 1,
+    "explanation": "Në rupturë kryhet CT me kontrast."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-154",
+    "question": "Koha e përgjysmimit fizik të një izotopi radioaktiv, është:",
+    "answers": [
+      "Koha kur radioaktiviteti fillestar reduktohet me 50%",
+      "Koha kur lënda radioaktive zhduket plotësisht",
+      "Koha brenda së cilës radioizotopi është i përdorshëm",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Gjysmë-jeta është koha kur aktiviteti zvogëlohet me 50%."
+  },
+  {
+    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit-155",
+    "question": "Në studimin e retroperitoneumit metoda diagnostike e preferuar, është:",
+    "answers": [
+      "Urografi",
+      "CT",
+      "Ekografi",
+      "MRI"
+    ],
+    "correct": 1,
+    "explanation": "CT është preferuar për retroperitoneumin."
+  }
+]

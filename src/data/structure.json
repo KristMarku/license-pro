@@ -1,0 +1,106 @@
+{
+    "id": "root",
+    "title": "Imazheri",
+    "type": "root",
+    "description": "Zgjidh provimin ose temat e imazherisë.",
+    "children": [
+        {
+            "id": "exam",
+            "title": "Provimi",
+            "type": "exam",
+            "description": "Simulo provimin me 50 pyetje të rastësishme nga të gjitha temat."
+        },
+        {
+            "id": "imazheri",
+            "title": "Kapitujt Imazheri",
+            "type": "folder",
+            "description": "Zgjidh një temë për të praktikuar të gjitha pyetjet me radhë ose të përziera.",
+            "children": [
+                {
+                    "id": "img-01-teknikat-studimit-llojet-imazheve",
+                    "title": "Teknikat e Studimit dhe Llojet e Imazheve",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-01-teknikat-studimit-llojet-imazheve.json",
+                    "description": "Praktiko: Teknikat e Studimit dhe Llojet e Imazheve."
+                },
+                {
+                    "id": "img-02-radiologjia-urgjences-mbrojtja-rrezatimit",
+                    "title": "Radiologjia e Urgjencës dhe Mbrojtja nga Rrezatimi",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-02-radiologjia-urgjences-mbrojtja-rrezatimit.json",
+                    "description": "Praktiko: Radiologjia e Urgjencës dhe Mbrojtja nga Rrezatimi."
+                },
+                {
+                    "id": "img-03-metodologjia-radiologji",
+                    "title": "Metodologjia në Radiologji",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-03-metodologjia-radiologji.json",
+                    "description": "Praktiko: Metodologjia në Radiologji."
+                },
+                {
+                    "id": "img-04-radiografia-dore-kembe-kolone",
+                    "title": "Radiografia e Dorës, Këmbës dhe Kolonës",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-04-radiografia-dore-kembe-kolone.json",
+                    "description": "Praktiko: Radiografia e Dorës, Këmbës dhe Kolonës."
+                },
+                {
+                    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle",
+                    "title": "Radiologjia e Skeletit Torakal, Pulmonit dhe Shpatullës",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-05-radiologjia-skeleti-torakal-pulmon-shpatulle.json",
+                    "description": "Praktiko: Radiologjia e Skeletit Torakal, Pulmonit dhe Shpatullës."
+                },
+                {
+                    "id": "img-06-radiologjia-ekstremiteteve",
+                    "title": "Radiologjia e Ekstremiteteve",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-06-radiologjia-ekstremiteteve.json",
+                    "description": "Praktiko: Radiologjia e Ekstremiteteve."
+                },
+                {
+                    "id": "img-07-radiologjia-abdomen-tretes-urinar",
+                    "title": "Radiologjia e Abdomenit, Aparatit Tretës dhe Urinar",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-07-radiologjia-abdomen-tretes-urinar.json",
+                    "description": "Praktiko: Radiologjia e Abdomenit, Aparatit Tretës dhe Urinar."
+                },
+                {
+                    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale",
+                    "title": "Radiologjia e Kafkës, Sinuseve dhe Kockave Faciale",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-08-radiologjia-kafke-sinuse-kocka-faciale.json",
+                    "description": "Praktiko: Radiologjia e Kafkës, Sinuseve dhe Kockave Faciale."
+                },
+                {
+                    "id": "img-09-anatomi",
+                    "title": "Anatomi",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-09-anatomi.json",
+                    "description": "Praktiko: Anatomi."
+                },
+                {
+                    "id": "img-10-nefro-neuro",
+                    "title": "Nefrologji dhe Neurologji",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-10-nefro-neuro.json",
+                    "description": "Praktiko: Nefrologji dhe Neurologji."
+                },
+                {
+                    "id": "img-11-shendet-publik",
+                    "title": "Shëndet Publik",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-11-shendet-publik.json",
+                    "description": "Praktiko: Shëndet Publik."
+                },
+                {
+                    "id": "img-12-etike-histologji",
+                    "title": "Etikë dhe Histologji",
+                    "type": "lesson",
+                    "questionFile": "imazheri/img-12-etike-histologji.json",
+                    "description": "Praktiko: Etikë dhe Histologji."
+                }
+            ]
+        }
+    ]
+}

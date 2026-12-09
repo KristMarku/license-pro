@@ -1,0 +1,350 @@
+[
+  {
+    "id": "img-10-nefro-neuro-001",
+    "question": "Cila alternativë përshkruan në mënyrë të saktë, fazat e hemostazës:",
+    "answers": [
+      "koagulim i gjakut, formim i trombit, spazmë e enës së gjakut",
+      "formim i trombit, koagulim i gjakut, spazmë e enës së gjakut",
+      "spazmë e enës së gjakut, formim i tapës trombocitare, formim i koagulit",
+      "spazmë e enës së gjakut, koagulim i enës së gjakut, formim i trombit"
+    ],
+    "correct": 2,
+    "explanation": "Hemostaza ka tri faza: spazmë e enës, formim i tapës trombocitare dhe koagulim."
+  },
+  {
+    "id": "img-10-nefro-neuro-002",
+    "question": "Një person që ka bërë infarkt të muskulit të zemrës, probabilisht ka një bllokim të:",
+    "answers": [
+      "A pulmonare",
+      "v. cava",
+      "vv. coronare",
+      "A coronare"
+    ],
+    "correct": 3,
+    "explanation": "Infarkti i miokardit shkaktohet nga bllokimi i arterieve koronare."
+  },
+  {
+    "id": "img-10-nefro-neuro-003",
+    "question": "Valvulat atrio ventrikulare gjatë ciklit kardiak, mbyllen:",
+    "answers": [
+      "kur pace-makeri dërgon një impuls",
+      "kur presioni brenda atriumeve është më i madh se presioni brenda ventrikujve",
+      "kur ventrikujt kontraktohen",
+      "kur presioni në aortë është më i madh se VM"
+    ],
+    "correct": 2,
+    "explanation": "Valvulat AV mbyllen kur ventrikujt fillojnë të kontraktohen dhe presioni ventrikular tejkalon atë atrial."
+  },
+  {
+    "id": "img-10-nefro-neuro-004",
+    "question": "Cila pjesë e zemrës funksionon si pacemaker duke dërguar impulse:",
+    "answers": [
+      "nyja sino-atriale",
+      "nyja atrio-ventrikulare",
+      "fijet Purkinje",
+      "tufa e Hiss"
+    ],
+    "correct": 0,
+    "explanation": "Nyja sino-atriale është pacemaker-i natyral i zemrës."
+  },
+  {
+    "id": "img-10-nefro-neuro-005",
+    "question": "Kompleksi QRS në ECG tregon:",
+    "answers": [
+      "depolarizim të atriumeve",
+      "depolarizim të ventrikujve para kontraksionit",
+      "repolarizim të ventrikujve",
+      "zemrën në qetësi"
+    ],
+    "correct": 1,
+    "explanation": "Kompleksi QRS tregon depolarizimin e ventrikujve."
+  },
+  {
+    "id": "img-10-nefro-neuro-006",
+    "question": "Ç'lloj imuniteti japin vaksinat:",
+    "answers": [
+      "imunitet artificial të fituar pasiv",
+      "imunitet natyral aktiv",
+      "imunitet natyral pasiv",
+      "imunitet artificial të fituar aktiv"
+    ],
+    "correct": 3,
+    "explanation": "Vaksinat nxisin organizmin të prodhojë vetë antitrupa — imunitet artificial aktiv."
+  },
+  {
+    "id": "img-10-nefro-neuro-007",
+    "question": "Cili është funksioni i mëlçisë në digjestion:",
+    "answers": [
+      "prodhon enzima digjestive",
+      "prodhon lëndë alkaline për të neutralizuar aciditetin e stomakut",
+      "prodhon bilë për të emulguar yndyrnat në zorrën e hollë",
+      "prodhon substanca që ndihmojnë zorrën e trashë në absorbimin e ujit"
+    ],
+    "correct": 2,
+    "explanation": "Mëlçia prodhon bilën, e cila emulgon yndyrnat në zorrën e hollë."
+  },
+  {
+    "id": "img-10-nefro-neuro-008",
+    "question": "Çfarë e inicion reflexin e gëlltitjes:",
+    "answers": [
+      "frika nga gëlltitja",
+      "gjuha që vërtitet në gojë",
+      "receptorët sensorë që ndiejnë ushqimin në farings",
+      "receptorët e shijes"
+    ],
+    "correct": 2,
+    "explanation": "Refleksi i gëlltitjes fillon nga receptorët sensorë në faring."
+  },
+  {
+    "id": "img-10-nefro-neuro-009",
+    "question": "Receptorët e dëgjimit vendosen në:",
+    "answers": [
+      "kanalet semicirkulare",
+      "koklea",
+      "sakula",
+      "vestibule"
+    ],
+    "correct": 1,
+    "explanation": "Receptorët e dëgjimit ndodhen në kokleë."
+  },
+  {
+    "id": "img-10-nefro-neuro-010",
+    "question": "Cilat qeliza të stomakut sekretojnë faktorin intrinsek:",
+    "answers": [
+      "qelizat e mukozës",
+      "qelizat parietale",
+      "qelizat peptike",
+      "qelizat G"
+    ],
+    "correct": 1,
+    "explanation": "Qelizat parietale sekretojnë faktorin intrinsik."
+  },
+  {
+    "id": "img-10-nefro-neuro-011",
+    "question": "Cila nga të mëposhtmet nuk është përbërje e lëngut pankreatik:",
+    "answers": [
+      "kimotripsina",
+      "amilaza",
+      "bikarbonatet",
+      "acidi klorhidrik"
+    ],
+    "correct": 3,
+    "explanation": "Acidi klorhidrik sekretohet nga stomaku, jo nga pankreasi."
+  },
+  {
+    "id": "img-10-nefro-neuro-012",
+    "question": "Yndyrnat thithen në zorrën e hollë si:",
+    "answers": [
+      "acide yndyrore të lira",
+      "kilomikrone",
+      "acide yndyrore me transport aktiv",
+      "triglyceride"
+    ],
+    "correct": 0,
+    "explanation": "Yndyrnat thithen në zorrën e hollë si acide yndyrore të lira dhe monogliceride, që më pas riformojnë trigliceride/kilomikrone."
+  },
+  {
+    "id": "img-10-nefro-neuro-013",
+    "question": "Lipoproteina që ul tensionin sipërfaqësor të alveolave dhe i bën ato të mos kolabohen quhet:",
+    "answers": [
+      "fosfolipid",
+      "lipoproteinë alveolare",
+      "surfactant",
+      "tensinogjen"
+    ],
+    "correct": 2,
+    "explanation": "Surfaktanti ul tensionin sipërfaqësor alveolar."
+  },
+  {
+    "id": "img-10-nefro-neuro-014",
+    "question": "Sasia maksimale e ajrit që një person mund të expirojë pas frymëmarrjes më të thellë të mundshme, është:",
+    "answers": [
+      "kapaciteti pulmonar total",
+      "vëllimi reservë expirator",
+      "vëllimi residual",
+      "vëllimi reservë inspirator"
+    ],
+    "correct": 0,
+    "explanation": "Sasia maksimale e ajrit të nxjerrë pas inspirimit maksimal është kapaciteti vital; nga alternativat e dhëna më afër është kapaciteti pulmonar total (kapaciteti vital + volumi rezidual)."
+  },
+  {
+    "id": "img-10-nefro-neuro-015",
+    "question": "Imuniteti qelizor sigurohet nga:",
+    "answers": [
+      "a .makrofagët",
+      "bazofilet",
+      "qelizat T",
+      "qelizat B"
+    ],
+    "correct": 2,
+    "explanation": "Imuniteti qelizor sigurohet nga limfocitet T."
+  },
+  {
+    "id": "img-10-nefro-neuro-016",
+    "question": "Oksigjeni transportohet në gjak kryesisht si:",
+    "answers": [
+      "O2 i tretur në plazëm",
+      "deoksihemoglobinë",
+      "oksihemoglobinë",
+      "karbaminehemoglobinë"
+    ],
+    "correct": 2,
+    "explanation": "Oksigjeni transportohet kryesisht si oksihemoglobinë."
+  },
+  {
+    "id": "img-10-nefro-neuro-017",
+    "question": "Cili nga të mëposhtmit nuk është funksion i veshkave:",
+    "answers": [
+      "zbërthen lëndët ushqimore të ardhura me gjakun",
+      "ndihmon në kontrollin e prodhimit të eritrociteve",
+      "ndihmon në rregullimin e p. arterial",
+      "rregullon përberjen, vëllimin, pH e lëngjeve të organizmit"
+    ],
+    "correct": 0,
+    "explanation": "Zbërthimi i lëndëve ushqimore është funksion i mëlçisë/traktit tretës, jo i veshkave."
+  },
+  {
+    "id": "img-10-nefro-neuro-018",
+    "question": "Shëndeti sipas teorise Bio-Mjekesore është:",
+    "answers": [
+      "Mireqenie shpirterore",
+      "Mireqenie fizike",
+      "Mungese e semundjes",
+      "Mireqenie mendore"
+    ],
+    "correct": 2,
+    "explanation": "Sipas modelit bio-mjekësor, shëndeti përkufizohet thjesht si mungesë e sëmundjes."
+  },
+  {
+    "id": "img-10-nefro-neuro-019",
+    "question": "Shendeti sipas OBSH eshte:",
+    "answers": [
+      "Gjendja e mireqenies se plote",
+      "Mireqenie fizike dhe shpirterore",
+      "Mireqenie mendore dhe shoqerore",
+      "Mireqenie fizike, mendore dhe shoqerore"
+    ],
+    "correct": 3,
+    "explanation": "OBSH e përkufizon shëndetin si mirëqenie e plotë fizike, mendore dhe shoqërore."
+  },
+  {
+    "id": "img-10-nefro-neuro-020",
+    "question": "Si duhet te konsiderohet shendeti:",
+    "answers": [
+      "Ne nje shkalle lineare",
+      "Ne nje shkalle multidimensionale",
+      "Ne nje shkalle lineare dhe multidimensionale",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Shëndeti konsiderohet dukuri multidimensionale (fizike, mendore, sociale), jo lineare."
+  },
+  {
+    "id": "img-10-nefro-neuro-021",
+    "question": "Shendeti Publik eshte:",
+    "answers": [
+      "Shkenca dhe arti i parandalimit te semundjes",
+      "Veprimtari shoqerore dhe politike",
+      "Shkenca, arti i parandalimit te sëmundjes dhe veprimtari shoqerore dhe politike",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Shëndeti publik është njëkohësisht shkencë/art i parandalimit të sëmundjeve dhe veprimtari shoqërore e politike."
+  },
+  {
+    "id": "img-10-nefro-neuro-022",
+    "question": "Shendeti Publik e ka fokusin:",
+    "answers": [
+      "Ne popullate",
+      "Ne individe",
+      "Ne institucionet shendetesore",
+      "Ne politikat shendetesore"
+    ],
+    "correct": 0,
+    "explanation": "Shëndeti publik fokusohet te popullata."
+  },
+  {
+    "id": "img-10-nefro-neuro-023",
+    "question": "Shendeti Publik e ka fokusin:",
+    "answers": [
+      "Ne parandalimin e semundjeve",
+      "Ne sherbimet shendetesore",
+      "Ne parandalimin e sëmundjeve dhe ne sherbimet shendetesore",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Shëndeti publik fokusohet te parandalimi i sëmundjeve dhe shërbimet shëndetësore."
+  },
+  {
+    "id": "img-10-nefro-neuro-024",
+    "question": "Shendeti publik e ka fokusin:",
+    "answers": [
+      "Diagnostikimin e semundjeve",
+      "Ne trajtimin e semundjeve",
+      "Ne diagnostikimin e hershem te semundjeve",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Shëndeti publik fokusohet te diagnostikimi/depistimi i hershëm i sëmundjeve."
+  },
+  {
+    "id": "img-10-nefro-neuro-025",
+    "question": "Shendeti publik i \"vjeter\" konsistonte ne:",
+    "answers": [
+      "Organizimin e sherbimeve shendetesore",
+      "Sigurine ushqimore",
+      "Organizimin e sherbimeve shendetesore dhe sigurine ushqimore",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Shëndeti publik i vjetër përqendrohej te siguria ushqimore dhe higjiena."
+  },
+  {
+    "id": "img-10-nefro-neuro-026",
+    "question": "Parimet etike te shendetit publik te \"ri\" jane:",
+    "answers": [
+      "Barazia dhe solidariteti",
+      "Vlerat morale",
+      "Mospjesemarrja",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Barazia dhe solidariteti janë parime themelore të shëndetit publik të ri."
+  },
+  {
+    "id": "img-10-nefro-neuro-027",
+    "question": "Karakteristika unike e shendetit publik:",
+    "answers": [
+      "Aplikimi i nje disipline",
+      "Aplikimi i trajtimit",
+      "Aplikimi i parandalimit",
+      "Te gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Karakteristika unike e shëndetit publik është aplikimi i parandalimit."
+  },
+  {
+    "id": "img-10-nefro-neuro-028",
+    "question": "Karakteristika unike e shendetit publik:",
+    "answers": [
+      "Aplikimi i njekohshem i shume disiplinave",
+      "Aplikimi i diagnostikimit",
+      "Perdorimi i burimeve financiare pa eficince",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Karakteristikë unike është zbatimi i njëkohshëm i shumë disiplinave."
+  },
+  {
+    "id": "img-10-nefro-neuro-029",
+    "question": "Funksionet e shendetit publik te \"ri\" :",
+    "answers": [
+      "Forcimi i infrastruktures",
+      "Udheheqja e punes kerkimore-shkencore",
+      "Adaptimi i nje perqasje komunitare",
+      "Te gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Funksionet e shëndetit publik të ri përfshijnë të gjitha këto elemente."
+  }
+]

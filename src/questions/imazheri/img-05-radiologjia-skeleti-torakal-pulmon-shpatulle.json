@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-001",
+    "question": "Në cilin klasifikim kockor grupohen brinjët:",
+    "answers": [
+      "Të sheshta",
+      "Të gjata",
+      "Të shkurtra",
+      "Të çrregullta"
+    ],
+    "correct": 0,
+    "explanation": "Brinjët klasifikohen si kocka të sheshta."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-002",
+    "question": "Në cilin klasifikim kockor grupohet sternumi:",
+    "answers": [
+      "Të sheshta",
+      "Të gjata",
+      "Të shkurtra",
+      "Të çrregullta"
+    ],
+    "correct": 0,
+    "explanation": "Sternumi është kockë e sheshtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-003",
+    "question": "Cilat janë pjesët përbërëse të sternumit:",
+    "answers": [
+      "Koka, trupi dhe procesi ksifoid",
+      "Koka, trupi dhe procesi odontoid",
+      "Manubrium, trupi dhe procesi ksifoid",
+      "Manubrium, trupi dhe procesi odontoid"
+    ],
+    "correct": 2,
+    "explanation": "Sternumi përbëhet nga manubriumi, trupi dhe procesi ksifoid."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-004",
+    "question": "Cila pjesë e sternumit ndodhet me superiorisht:",
+    "answers": [
+      "Koka",
+      "Trupi",
+      "Manubriumi",
+      "Procesi ksifoid"
+    ],
+    "correct": 2,
+    "explanation": "Manubriumi është pjesa më superiore e sternumit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-005",
+    "question": "Cila nga strukturat e mëposhtme artikulon lateralisht me incizuren jugulare:",
+    "answers": [
+      "Brinjët",
+      "Klavikulat",
+      "Trupi i sternumit",
+      "Procesi ksifoid"
+    ],
+    "correct": 1,
+    "explanation": "Klavikulat artikulojnë lateralisht me incizurën jugulare."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-006",
+    "question": ".Në cilën pjesë të sternumit lokalizohet incizura jugulare:",
+    "answers": [
+      "Konturi lateral i sternumit",
+      "Konturi lateral i manubriumit",
+      "Konturi superior i trupit",
+      "Konturi superior i manubriumit"
+    ],
+    "correct": 3,
+    "explanation": "Incizura jugulare ndodhet në konturin superior të manubriumit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-007",
+    "question": "Cila pjesë e sternumit është e lokalizuar në nivel të T10:",
+    "answers": [
+      "Trupi",
+      "Këndet",
+      "Manubriumi",
+      "Procesi ksifoid"
+    ],
+    "correct": 3,
+    "explanation": "Procesi ksifoid ndodhet në nivelin T10."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-008",
+    "question": "Cila pjesë e sternumit artikulon me çiftin e parë të brinjëve",
+    "answers": [
+      "Konturi lateral i manubriumit",
+      "Konturi lateral i trupit",
+      "Konturi superior i manubriumit",
+      "Konturi superior i trupit"
+    ],
+    "correct": 0,
+    "explanation": "Çifti i parë i brinjëve artikulon me konturin lateral të manubriumit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-009",
+    "question": "Cili pozicion radiografik tregon sternumin të projektuar brenda hijes së zemrës:",
+    "answers": [
+      "Oblik anterior i majtë",
+      "Oblik posterior i majtë",
+      "Oblik anterior i djathtë",
+      "Oblik posterior i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "RAO e projekton sternumin brenda hijes së zemrës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-010",
+    "question": "Për pozicionin oblik të sternutmit sa gradë duhet të rrotullohet pacienti:",
+    "answers": [
+      "15 - 20 gradë",
+      "25 - 30 gradë",
+      "30 - 40 gradë",
+      "35 - 45 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Oblik i sternumit: rrotullim 15-20°."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-011",
+    "question": "Si drejtohet rrezja qëndrore për të treguar më mirë sternumin në pozicion oblik:",
+    "answers": [
+      "Pingul",
+      "15 gradë kaudal",
+      "15 gradë cefalik",
+      "20 gradë kaudal"
+    ],
+    "correct": 0,
+    "explanation": "Për sternumin oblik rrezja është pingule."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-012",
+    "question": "Cila procedurë kryhet për të marrë projeksionin lateral të sternumit:",
+    "answers": [
+      "Zhvendosen shpatullat përpara",
+      "I kërkohet pacientit të bëjë frymëmarrje të ngadalta",
+      "Ngre të dy krahët lart dhe mbështet parakrahët mbi kokë",
+      "Rritet distanca burim - kasetë deri në 180 cm"
+    ],
+    "correct": 2,
+    "explanation": "Në lateral sternumi pacienti ngre krahët dhe i mbështet mbi kokë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-013",
+    "question": "Cila procedurë kryhet për të treguar vetëm një artikulacion sterniklavikular në projeksionin PA:",
+    "answers": [
+      "Mbështetet mjekra në trup",
+      "Drejtohet rrezja qëndrore 15 gradë medialisht",
+      "Kthehet koka e pacientit drejt anës në studim",
+      "Ngrihet shpatulla në studim 15 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Për një SC kthehet koka drejt anës në studim."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-014",
+    "question": "Cila procedurë kryhet për të treguar të dy artikulacionet sternoklavikulare në projeksionin PA:",
+    "answers": [
+      "Mbështetet mjekra në trup",
+      "Drejtohet rrezja qëndrore 15 gradë medialisht",
+      "I kërkohet pacientit të bëjë frymëmarrje të ngadaltë",
+      "Drejtohet rrezja qëndrore që të hyje në nivel të T7"
+    ],
+    "correct": 0,
+    "explanation": "Për të dyja SC mjekra mbështetet te trupi."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-015",
+    "question": "Si duhet të drejtohet dhe ku, rrezja qëndrore për projeksionin PA për të dy artikulacionet sternoklavikular:",
+    "answers": [
+      "Pingul në T3",
+      "Pingul në T7",
+      "Medialisht me 15 gradë, që hyn në T3",
+      "Cefalik 15 gradë, që hyn në T7"
+    ],
+    "correct": 0,
+    "explanation": "Për të dy artikulacionet sternoklavikulare PA rrezja është pingule dhe hyn në nivel T3."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-016",
+    "question": "Për të treguar artikulacionet sternoklavikular bilaterelisht, cili kriter vlerësimi tregon se pacienti është pozicionuar korrekt:",
+    "answers": [
+      "Duhet të duket rrotullim i lehtë i anës së prekur",
+      "Sternumi duhet të duket i tëri",
+      "Nuk duket rrotullim i sternoklavikular",
+      "Të dy klavikulat duhet të evidentohen plotësisht"
+    ],
+    "correct": 2,
+    "explanation": "Të dy klavikulat duhet të evidentohen plotësisht."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-017",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun anterior të brinjëve 5 dhe 6 të djathtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik antëriro të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Harku anterior djathtas: PA dhe oblik anterior i djathtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-018",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun anterior të brinjëve 6 dhe 7 të anës së majtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik anterior të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Harku anterior majtas: PA dhe oblik anterior i majtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-019",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun anterior të brinjëve 5 dhe 6 të anës së majtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik antëriro të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Harku anterior majtas: PA dhe oblik anterior i majtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-020",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun anterior të brinjëve 6 dhe 7 të anës së djathtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik antëriro të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Harku anterior djathtas: PA dhe oblik anterior i djathtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-021",
+    "question": "Cila procedurë kryhet për të treguar më mirë harkun anterior të brinjëve 6 dhe 7:",
+    "answers": [
+      "Pacienti në këmbë, grafia kryhet pas mbushjes me frymë",
+      "Pacienti në këmbë, grafia Merret pas nxjerrjes së frymës",
+      "Pacienti shtrirë, grafia Merret pas mbushjes me frymë",
+      "Pacienti shtrirë, grafia Merret pas nxjerrjes së frymës"
+    ],
+    "correct": 0,
+    "explanation": "Për brinjët mbi diafragmë: në këmbë, pas inspirimit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-022",
+    "question": "nëse kushtet e pacientit e lejojnë cila procedurë duhet kryer për të marrë radiografinë më të mirë për harqet posteriorë të brinjëve 10, 11 dhe 12:",
+    "answers": [
+      "Pacienti pronë, grafia kryeht pas mbushjes me frymë",
+      "Pacienti pronë, grafia kryhet pas nxjerrjes së frymës",
+      "Pacienti supinë, grafia kryhet pas nxjerrjes së frymës",
+      "Pacienti supinë, grafia kryhet pas mbushjes me frymë"
+    ],
+    "correct": 2,
+    "explanation": "Brinjët e poshtme: supin, pas ekspirimit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-023",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun posterior të brinjëve 10, 11 dhe 12 të anës së djathtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik antëriro të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Harku posterior djathtas: AP oblik posterior i djathtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-024",
+    "question": "Cili nga dy projeksionet e mëposhtme tregon më mirë harkun anterior të brinjëve 10, 11 dhe 12 të anës së majtë:",
+    "answers": [
+      "PA dhe PA oblik me pacientin në oblik anterior të majtë",
+      "PA dhe PA oblik me pacientin në oblik antëriro të djathtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të majtë",
+      "AP dhe AP oblik me pacientin në oblik posterior të djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Harku anterior majtas: PA oblik anterior i majtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-025",
+    "question": "Cili pozicion radiografik tregon më mirë harkun posterior të brinjës së 11 të pasuperpozuar nga vertebrat:",
+    "answers": [
+      "Oblik anterior të majtë",
+      "Oblik posterior të majtë",
+      "Oblik anterior të djathtë",
+      "Oblik posterior të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Brinja e 11 djathtas: oblik posterior i djathtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-026",
+    "question": "Cili pozicion radiografik tregon më mirë harkun posterior të brinjës së 10 të pasuperpozuar nga vertebrat:",
+    "answers": [
+      "Oblik anterior të majtë",
+      "Oblik posterior të majtë",
+      "Oblik anterior të djathtë",
+      "Oblik posterior të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Pozicioni oblik i duhur e largon harkun posterior të brinjës nga hija e vertebrave; për brinjën e 10-të ky është oblik posterior i djathtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-027",
+    "question": "Cili pozicion radiografik tregon më mirë harkun anterior të brinjës së 6-të djathtas të pasuperpozuar nga vertebrat:",
+    "answers": [
+      "Oblik anterior të majtë",
+      "Oblik posterior të majtë",
+      "Oblik anterior të djathtë",
+      "Oblik posterior të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Për harkun anterior të brinjës së 6-të djathtas, pozicioni oblik posterior i djathtë e largon nga hija e kolonës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-028",
+    "question": "Cili pozicion radiografik tregon më mirë harkun anterior të brinjës së 5 të pasuperpozuar nga vertebrat:",
+    "answers": [
+      "Oblik anterior të majtë",
+      "Oblik posterior të majtë",
+      "Oblik anterior të djathtë",
+      "Oblik posterior të djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Për harkun anterior të brinjës së 5-të, oblik anterior i djathtë e zhvendos brinjën nga mbivendosja me vertebrat."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-029",
+    "question": "Duke ju referuar pacientit, ku dihet të lokalizohet buza e sipërme e kasetës për të treguar brinjët mbi diafragmë në projeksionin PA të brinjëve:",
+    "answers": [
+      "Në nivel të T7",
+      "Në nivel të klavikulës",
+      "3.8 cm mbi shpatull",
+      "3.8 cm mbi këndin sternal"
+    ],
+    "correct": 2,
+    "explanation": "Buza e sipërme e kasetës 3.8 cm mbi shpatull."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-030",
+    "question": "Për projeksionin AP që tregon brinjët mbi diafragmë kur duhet të mbahet fryma dhe fare efekti ka:",
+    "answers": [
+      "Në inspirim të plotë, do të ulë diafragmën",
+      "Në inspirim të plotë , do të ngrejë diagragmën",
+      "Në ekspirim të plotë, do të ulë diafragmën",
+      "Në ekspirim të plotë, do të ngrejë diafragmën"
+    ],
+    "correct": 0,
+    "explanation": "Brinjët mbi diafragmë: inspirim i plotë ul diafragmën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-031",
+    "question": "Për projeksionin AP që tregon brinjët nën diafragmë kur duhet të mbahet fryma dhe çfarë efekti ka:",
+    "answers": [
+      "Në inspirim të plotë, do të ulë diafragmën",
+      "Në inspirim të plotë , do të ngrejë diagragmën",
+      "Në ekspirim të plotë, do të ulë diafragmën",
+      "Në ekspirim të plotë, do të ngrejë diafragmën"
+    ],
+    "correct": 3,
+    "explanation": "Brinjët nën diafragmë: ekspirim i plotë ngre diafragmën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-032",
+    "question": "Për projeksionin AP që tregon brinjët nën diafragmë, ku lokalizohet kaseta në lidhje me pacientin:",
+    "answers": [
+      "Centrohet kaseta në nivel të L3",
+      "Centrohet kaseta në nivel të kreshtës iliake",
+      "Buza e poshtme e kasetës në nivel të L3",
+      "Buza e poshtme e kasetës në nivel të kreshtave iliake"
+    ],
+    "correct": 3,
+    "explanation": "Për brinjët nën diafragmë buza e poshtme e kasetës vendoset në nivel të kreshtave iliake."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-033",
+    "question": "Cili projeksion tregon më mirë pjesën aksilare të brinjëve:",
+    "answers": [
+      "AP",
+      "PA",
+      "Lateral",
+      "AP oblik"
+    ],
+    "correct": 3,
+    "explanation": "Pjesa aksilare shihet më mirë në AP oblik."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-034",
+    "question": "Cila procedurë mund të tregojë më mirë brinjët 7, 8 dhe 9 të zhvendosur nga hija e diafragmës:",
+    "answers": [
+      "Rrezja qëndrore pingul me T7",
+      "Frymëmarrje të shpejta për të turbulluar diafragmën",
+      "Centrim i lartë dhe kënd kaudal i rrezes qëndrore",
+      "Centrim i lartë dhe kënd cefalik i rrezes qëndrore"
+    ],
+    "correct": 2,
+    "explanation": "Brinjët 7–9 zhvendosen nga hija e diafragmës me centrim të lartë dhe kënd kaudal të rrezes."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-035",
+    "question": "Si emërtohet zona mes dy kavitetëve pleurave:",
+    "answers": [
+      "Hilus",
+      "Mediastin",
+      "Hapësira pleurave",
+      "Kavitetit torakal"
+    ],
+    "correct": 1,
+    "explanation": "Zona mes dy kavitetëve pleurale është mediastini."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-036",
+    "question": "Cila strukture nuk duket në mediastin në radiografinë PA të toraksit:",
+    "answers": [
+      "Zemra",
+      "Trakea",
+      "Diafragma",
+      "Ezofagu"
+    ],
+    "correct": 3,
+    "explanation": "Ezofagu nuk duket në mediastin në PA të toraksit pa kontrast, sepse ka të njëjtin densitet me indet përreth."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-037",
+    "question": "Cila patologji e pulmonit shoqërohet me zëvendësimin e ajrit me likuid në nivel të intersticiumit pulmonar dhe alveolar:",
+    "answers": [
+      "Atelektaza",
+      "Tuberkulozi",
+      "Pneumotoraksi",
+      "Edema"
+    ],
+    "correct": 3,
+    "explanation": "Edema pulmonare zëvendëson ajrin me likuid."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-038",
+    "question": "Pse radiografia e toraksit realizohet në distancë 180 cm:",
+    "answers": [
+      "Për të eliminuar lëvizjen e pavullnetshme të zemrës",
+      "Për të minimizuar zmadhimin e zemrës",
+      "Për të rritur zmadhimin e zemrës",
+      "Për të projektuar klavikulat mbi apekset"
+    ],
+    "correct": 1,
+    "explanation": "Distanca 180 cm minimizon zmadhimin e zemrës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-039",
+    "question": "Pse radiografia e pulmonit realizohet pas mbajtjes së frymës:",
+    "answers": [
+      "Për të eliminuar shenjat e brinjëve",
+      "Për të hapur më mirë pulmonet",
+      "Për të treguar më mirë pulmonin e kolabuar",
+      "Për të reduktuar lëvizjen kardiake"
+    ],
+    "correct": 1,
+    "explanation": "Mbajtja e frymës hap pulmonet."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-040",
+    "question": "Si është plani midsagital dhe midkoronal në PA e pulmonit në lidhje me kasetën:",
+    "answers": [
+      "Midsagital:paralel; midkoronal:paralel",
+      "Midsagital:paralel; midkoronal: pingul",
+      "Midsagital:pingul; midkoronal:paralel",
+      "Midsagital:pingul; midkoronal:pingul"
+    ],
+    "correct": 2,
+    "explanation": "PA pulmoni: midsagital pingul, midkoronal paralel me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-041",
+    "question": "Për projeksionin PA të toraksit, cila manovër realizohet për të larguar shpatullat nga fusha pulmonare:",
+    "answers": [
+      "Vendosen duart në bel",
+      "Rrotullohen shpatullat përpara",
+      "Kryqëzohen duart mbi kokë",
+      "Vendosen duart pas kurrizit"
+    ],
+    "correct": 0,
+    "explanation": "Duart në bel largojnë shpatullat nga fushat pulmonare."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-042",
+    "question": "Pse realizohen dy radiografi PA të pulmonit (në inspirim dhe ekspirim)",
+    "answers": [
+      "Për të treguar Pneumotoraksin:",
+      "Për të vlerësuar zemrën dhe vazat e medha",
+      "Për të matur gjeresinë e mediastinit",
+      "Për të demonstruar lëvizjen e diafragmës"
+    ],
+    "correct": 0,
+    "explanation": "Dy PA (inspirim/ekspirim) tregojnë pneumotoraksin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-043",
+    "question": "Cila është mënyra me e mirë për parë rrotullimin e pacientit në radiografinë PA të pulmonit:",
+    "answers": [
+      "Numri i brinjëve të evidentuara mbi diafragmë",
+      "Pamja asimetrike e e artikulacioneve sternoklavikular bilateral",
+      "Sasia e ajrit apikal që duket mbi klavikula",
+      "Pamja e kufijve laterale të kapules jashtë fushës pulmonare"
+    ],
+    "correct": 1,
+    "explanation": "Rrotullimi shihet nga asimetria e SC bilaterale."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-044",
+    "question": "Për cilin projeksion të kraharorit duhet që plani midsagital të jetë paralel me kasetën:",
+    "answers": [
+      "Projeksioni PA",
+      "Projeksionim lateral",
+      "Projeksioni AP (dekupitus lateral të majtë)",
+      "Projeksioni AP aksial"
+    ],
+    "correct": 1,
+    "explanation": "Në lateral plani midsagital është paralel me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-045",
+    "question": "Si është plani midsagital dhe midkoronal në projeksionin lateral të pulmonit në lidhje me kasetën:",
+    "answers": [
+      "Midsagital:paralel; midkoronal:paralel",
+      "Midsagital:paralel; midkoronal: pingul",
+      "Midsagital:pingul; midkoronal:paralel",
+      "Midsagital:pingul; midkoronal:pingul"
+    ],
+    "correct": 1,
+    "explanation": "Në lateral midsagital paralel, midkoronal pingul."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-046",
+    "question": "Cili projeksion i kraharorit tregon më mirë apekset pulmonare të pambuluara nga klavikulat:",
+    "answers": [
+      "Projeksioni PA",
+      "Projeksioni lateral i majtë",
+      "Projeksioni AP",
+      "Projeksioni AP aksial"
+    ],
+    "correct": 3,
+    "explanation": "AP aksial tregon apeksët pa klavikula."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-047",
+    "question": "Sa gradë duhet të rrotullohet pacienti në projeksionin PA oblik për të vlerësuar zemrën dhe vazat e medha:",
+    "answers": [
+      "Oblik anterior të djathtë 45 gradë, oblik anterior të majtë 45 gradë",
+      "Oblik anterior të djathtë 45 gradë, oblik anterior të majtë 55 -60 gradë",
+      "Oblik anterior të djathtë 55 - 60 gradë, oblik anterior të majtë 45 gradë",
+      "Oblik anterior të djathtë 55 - 60 gradë, oblik anterior të majtë 55 - 60 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Zemra: RAO 45°, LAO 55-60°."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-048",
+    "question": "Sa gradë dueht të rrotullohet pacienti për projeksionin PA oblik për të vlerësuar fushën pulmonare:",
+    "answers": [
+      "Oblik anterior të djathtë 45 gradë, oblik anterior të majtë 45 gradë",
+      "Oblik anterior të djathtë 45 gradë, oblik anterior të majtë 55 -60 gradë",
+      "Oblik anterior të djathtë 55 - 60 gradë, oblik anterior të majtë 45 gradë",
+      "Oblik anterior të djathtë 55 - 60 gradë, oblik anterior të majtë 55 - 60 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Fushat pulmonare: 45° të dyja anët."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-049",
+    "question": "Në pozicionin dekupitus lateral në rast të pacientit që nuk qëndron dot në këmbë cila patologji duket më mirë:",
+    "answers": [
+      "Fraktura e brinjëve",
+      "Kardiomegalia",
+      "Kolapsi pulmonar",
+      "Niveli i likuidit apo i ajrit"
+    ],
+    "correct": 3,
+    "explanation": "Në decubitus lateral duket niveli i likuidit/ajrit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-050",
+    "question": "Si është plani midsagital dhe midkoronal në projeksionin AP (në dekupitus lateral të majtë) të pulmonit në lidhje me kasetën:",
+    "answers": [
+      "Midsagital:paralel; midkoronal:paralel",
+      "Midsagital:paralel; midkoronal: pingul",
+      "Midsagital:pingul; midkoronal:paralel",
+      "Midsagital:pingul; midkoronal:pingul"
+    ],
+    "correct": 1,
+    "explanation": "AP decubitus: midsagital paralel, midkoronal pingul."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-051",
+    "question": "Cila gjendje patologjike tregohet më mirë në projeksionin AP (dekupitus lateral të majtë ) të pulmonit:",
+    "answers": [
+      "Ajri i lirë në të dy anët e pulmonit",
+      "Nivelet e likuidit në dy anët e pulmonit",
+      "Ajri i lirë në të majtë dhe likuidi i lirë në të djathtë",
+      "Likuidi i lirë në të majtë dhe ajri i lirë në të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Decubitus majtas: likuid majtas, ajër djathtas."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-052",
+    "question": "Cila gjendje patologjike tregohet më mirë në projeksionin AP (dekupitus lateral të djathtë) të pulmonit:",
+    "answers": [
+      "Ajri i lirë në të dy anët e pulmonit",
+      "Nivelet e likuidit në dy anët e pulmonit",
+      "Ajri i lirë në të majtë dhe likuidi i lirë në të djathtë",
+      "Likuidi i lirë në të majtë dhe ajri i lirë në të djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Decubitus djathtas: ajër majtas, likuid djathtas."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-053",
+    "question": "Cili pozicion kërkon vendosjen e pacientin supinë me kasetën të vendosur vertikalisht mbështetur në anën e djathtë dhe me rreze qëndrore paralel drejt kasetës:",
+    "answers": [
+      "Dekupitus ventral",
+      "Dekupitus dorsal",
+      "Dekupitus lateral i djathtë",
+      "Dekupitus lateral i majtë"
+    ],
+    "correct": 1,
+    "explanation": "Pacienti supinë me kasetë vertikale dhe rreze horizontale është dekubitus dorsal."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-054",
+    "question": "Cili pozicion radiografik kërkon vendosjen e pacientit pronë:",
+    "answers": [
+      "Dekupitus ventral",
+      "Dekupitus dosrsal",
+      "Dekupitus lateral i djathtë",
+      "Dekupitus lateral i majtë"
+    ],
+    "correct": 0,
+    "explanation": "Decubitus ventral kërkon pacientin pronë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-055",
+    "question": "Cili është kriteri vlerësues për radiografinë PA të pulmonit:",
+    "answers": [
+      "Brinjët duhet të duken të shtrembëruara",
+      "Sternumi duhet të jetë lateral jo i rrotulluar",
+      "Harku posterior i brinjëve duhet të duket mbi diafragmë",
+      "Harku posterior i brinjëve duhet të mbulohen nga kollona vertebrale"
+    ],
+    "correct": 2,
+    "explanation": "PA pulmoni: harku posterior duket mbi diafragmë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-056",
+    "question": "Cili është kriteri vlerësues në radiografinë laterale të pulmonit:",
+    "answers": [
+      "Në të djathtë duhet të duket një pjesë e vogël e zemrës",
+      "Harku posterior i brinjëve duket pas kollonës vertebrale",
+      "Një hije e lehtë e vertebrale torakale superior shihet pas hijes së zemrës",
+      "Distanca nga kolona vertebrale në kufirin lateral të brinjëve duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 1,
+    "explanation": "Në lateralin e toraksit harku posterior i brinjëve duhet të duket pas kolonës vertebrale; tregon qartësi dhe simetri të projeksionit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-057",
+    "question": "Cili është kriteri vlerësues për radiografinë AP aksiale të pulmonit:",
+    "answers": [
+      "Brinjët duhet të duken të shtrembëruara",
+      "Klavikula shtrihet nën apekset pulmonare",
+      "Sternumi duhet të jetë lateral jo i rrotulluar",
+      "Hapësira intervertebrale torakale duhet të jetë ehapur"
+    ],
+    "correct": 3,
+    "explanation": "Në AP axial (lordotik) kriteri është që hapësirat intervertebrale torakale të jenë të hapura, ndryshe pacienti nuk është pozicionuar mirë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-058",
+    "question": "Cili është kriteri vlerësues për radiografinë AP aksiale të pulmonit:",
+    "answers": [
+      "Klavikulat duhet të ndodhen mbi apekset pulmonare",
+      "Hapësira intervertebrale torakale duhet të jetë hapur",
+      "Brinjët të vendosura pas kollonës torakale",
+      "5 cm nga apekset pulmonare duhet të shihen mbi klavikula"
+    ],
+    "correct": 3,
+    "explanation": "AP aksial: 5 cm apekse mbi klavikula."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-059",
+    "question": "Në cilin klasifikim kockor futet skapula:",
+    "answers": [
+      "Të sheshtë",
+      "Të gjatë",
+      "Të shkurtër",
+      "Të çrregullt"
+    ],
+    "correct": 0,
+    "explanation": "Skapula është kockë e sheshtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-060",
+    "question": "Në cilin klasifikim kockor futet klavikula:",
+    "answers": [
+      "Të sheshtë",
+      "Të gjatë",
+      "Të shkurtër",
+      "Të çrregullt"
+    ],
+    "correct": 1,
+    "explanation": "Klavikula është kockë e gjatë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-061",
+    "question": "Si quhet fossa në sipërfaqen anteriore të klavikulës:",
+    "answers": [
+      "Subskapulare",
+      "Infraspinale",
+      "Supraspinate",
+      "Nyja skapulare"
+    ],
+    "correct": 0,
+    "explanation": "Fossa në sipërfaqen anteriore (të brendshme) të skapulës është fossa subskapulare."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-062",
+    "question": "Ku ndeshet procesi korakoid në lidhje me trupin e skapules:",
+    "answers": [
+      "Medial dhe superior",
+      "Medial dhe inferior",
+      "Lateral dhe superior",
+      "Lateral dhe inferior"
+    ],
+    "correct": 2,
+    "explanation": "Procesi korakoid ndodhet anash dhe lart."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-063",
+    "question": "Cilet nga dy kontruet e skapules bashkohen për të formuar këndin medial:",
+    "answers": [
+      "Medial dhe lateral",
+      "Medial dhe superior",
+      "Aksial dhe lateral",
+      "Aksial dhe superior"
+    ],
+    "correct": 1,
+    "explanation": "Këndi medial formohet nga kontura mediale dhe superiore."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-064",
+    "question": "Ku lokalizohet fossa supraspinoze në skapule:",
+    "answers": [
+      "Në sipërfaqen anteriore, mbi spina skapule",
+      "Në sipërfaqen anteriore, nën spina skapule",
+      "Në sipërfaqen posteriore, mbi spina skapule",
+      "Në sipërfaqen posteriore, nën spina skapule"
+    ],
+    "correct": 2,
+    "explanation": "Fossa supraspinoze: sipërfaqe posteriore mbi spinën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-065",
+    "question": "Ku lokalizohet fossa infraspinoze në skapule:",
+    "answers": [
+      "Në sipërfaqen anteriore, mbi spina skapule",
+      "Në sipërfaqen anteriore, nën spina skapule",
+      "Në sipërfaqen posteriore, mbi spina skapule",
+      "Në sipërfaqen posteriore, nën spina skapule"
+    ],
+    "correct": 3,
+    "explanation": "Fossa infraspinoze: posteriore nën spinën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-066",
+    "question": "Ku centrohet rrezja qendrore në projeksionin AP të shpatullës:",
+    "answers": [
+      "2.5 cm medial procesit korakoid",
+      "2.5 cm inferior procesit korakoid",
+      "5 cm medial procesit korakoid",
+      "5 cm inferior procesit korakoid"
+    ],
+    "correct": 1,
+    "explanation": "AP shpatulla centrohet 2.5 cm inferior procesit korakoid."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-067",
+    "question": "Si duhet të pozicionohen epikondilet humorale në lidhje me planin e kasetës, në projeksionin Ap të shpatullës me rrotullim ekstern:",
+    "answers": [
+      "Paralel",
+      "Pingul",
+      "Oblik lateral me kënd 45 gradë",
+      "Oblik medial me kënd 45 gradë"
+    ],
+    "correct": 0,
+    "explanation": "Rrotullim ekstern: epikondilet paralel me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-068",
+    "question": "Si duhet të pozicionohen epikondilet humorale në lidhje me planin e kasetës, në projeksionin Ap të shpatullës me rrotullim intern:",
+    "answers": [
+      "Paralel",
+      "Pingul",
+      "Oblik lateral me kënd 45 gradë",
+      "Oblik medial me kënd 45 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Rrotullim intern: epikondilet pingul me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-069",
+    "question": "Si duhet të pozicionohen epikondilet humorale në lidhje me planin e kasetës, në projeksionin Ap të shpatullës me rrotullim neutral:",
+    "answers": [
+      "Paralel",
+      "Pingul",
+      "Oblik lateral me kënd 45 gradë",
+      "Oblik medial me kënd 45 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Neutral: epikondilet 45° medial."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-070",
+    "question": "Cili projeksion i shpatullës, tregon më mirë tuberkulën e madhe të humerusit në profil:",
+    "answers": [
+      "Projeksioni lateral transtorakal",
+      "Projeksioni AP me rrotullim neutral",
+      "Projeksioni AP me rrotullim ekstern",
+      "Projeksioni AP me rrotullim intern"
+    ],
+    "correct": 2,
+    "explanation": "Rrotullim ekstern tregon tuberkulin e madh në profil."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-071",
+    "question": "Cili projeksion i shpatullës, tregon më mirë kokën e humerusit në profil:",
+    "answers": [
+      "Projeksioni lateral transtorakal",
+      "Projeksioni AP me rrotullim neutral",
+      "Projeksioni AP me rrotullim ekstern",
+      "Projeksioni AP me rrotullim intern"
+    ],
+    "correct": 3,
+    "explanation": "Rrotullim intern tregon kokën e humerusit në profil."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-072",
+    "question": "Cili projeksion i shpatullës, tregon më mirë tuberkulën e vogël të humerusit në profil dhe të orientuar drejt kavitetit glenoid:",
+    "answers": [
+      "Projeksioni lateral transtorakal",
+      "Projeksioni AP me rrotullim neutral",
+      "Projeksioni AP me rrotullim ekstern",
+      "Projeksioni AP me rrotullim intern"
+    ],
+    "correct": 3,
+    "explanation": "Rrotullim intern: tuberkuli i vogël në profil drejt glenoidit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-073",
+    "question": "Cili projeksion i shpatullës, përftohet kur pacienti është supinë me shpatullën e djathtë të mbështetur në kasetë, rrezja qendrore vertikale pingul në kasetë dhe epikondilet humorale paralel me kasetën:",
+    "answers": [
+      "Projeksioni lateral transtorakal",
+      "Projeksioni PA oblik (shkapular)",
+      "Projeksioni AP me rrotullim ekstern",
+      "Projeksioni AP me rrotullim intern"
+    ],
+    "correct": 2,
+    "explanation": "Rrotullim ekstern: epikondilet paralel me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-074",
+    "question": "Si realizohet projeksioni lateral transtorakal(Metoda Lawrence), nëse pacienti nuk e ngre dot lart krahun e shëndoshë:",
+    "answers": [
+      "Rregullojmë procedurën e frymëmarrjes",
+      "Rregullojmë këndin e rrezes qëndrore",
+      "Rregullojmë vendosjen e kasetës",
+      "Rrotullojmë pacientin"
+    ],
+    "correct": 1,
+    "explanation": "Nëse krahu nuk ngrihet, rregullohet këndi i rrezes."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-075",
+    "question": "Cili projeksion i ekstremitetit të sipërm, kryhet për të treguar frakturën e humerusit proksimal kur krahu nuk mund të lëvizet:",
+    "answers": [
+      "Projeksioni tangencial, modifikimi Fisk",
+      "Projeksioni AP i shpatullës me rrotullim interno",
+      "Projeksioni AP me rrotullim ekstern",
+      "Projeksioni lateral transtorakal"
+    ],
+    "correct": 3,
+    "explanation": "Kur krahu nuk lëviz përdoret lateral transtorakal."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-076",
+    "question": "Kur realizojmë metodën Lawrence, cilën teknikë frymëmarrjeje realizojmë për të përmirësuar kontrastin:",
+    "answers": [
+      "Frymëmarrje të shkurtra, të shpejta",
+      "Frymëmarrje të thella",
+      "Mbahet fryma në fund të ekspirimit",
+      "Mbahet fryma në fund të inspirimit"
+    ],
+    "correct": 3,
+    "explanation": "Në metodën Lawrence frymëmarrja mbahet në fund të inspirimit, që mushkëria e mbushur me ajër të shërbejë si kontrast."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-077",
+    "question": "Cili projeksion i shpatullës, kërkon që rrezja qendrore të jetë me kënd 15 - 30 gradë medial dhe të hyjë në aksialen e krahut të sëmurë:",
+    "answers": [
+      "Projeksioni AP",
+      "Projeksioni PA oblik",
+      "Projeksioni aksial inferosuperiror",
+      "Projeksioni lateral transtorakal"
+    ],
+    "correct": 2,
+    "explanation": "Aksial inferosuperior: rreze 15-30° medial."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-078",
+    "question": "Si dyhet të drejtohet rrezja qendrore për të përftuar projeksionin PA oblik të shpatullës (Projeksionin Y):",
+    "answers": [
+      "Cefalik 10 -15 gradë",
+      "Cefalik 15- 20 gradë",
+      "Cefalik 25- 30 gradë",
+      "Pingul me kasetën"
+    ],
+    "correct": 3,
+    "explanation": "Në projeksionin Y (PA oblik, trupi rrotullohet rreth 45–60°) rrezja qendrore është pingule me kasetën dhe drejtohet në nyjen glenohumerale."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-079",
+    "question": "Në cilin pozicion vendoset pacienti për të treguar shpatullën e majtë, në projeksionin PA oblik (shkapular Y):",
+    "answers": [
+      "Oblik anterior të majtë",
+      "Oblik posterior të majtë",
+      "Oblik anterior të djathtë",
+      "Oblik posterior të djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Shpatulla e majtë: oblik anterior i majtë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-080",
+    "question": "Cili projeksion i shpatullës kërkon pacientin e rrotulluar, deri sa plani midkoronal të formojë një kënd 45 - 60 gradë me planin e kasetës:",
+    "answers": [
+      "Projeksioni lateral transtorakal",
+      "Projeksioni oblik PA",
+      "Projeksioni AP me rrotullim interno",
+      "Projeksioni AP me rrotullim ekstern"
+    ],
+    "correct": 1,
+    "explanation": "Oblik PA: plani midkoronal 45-60° me kasetën."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-081",
+    "question": "Nëse e lejojnë kushtet e pacientit, cili artikulacion duket me pacientin në këmbë:",
+    "answers": [
+      "Glenohumeral",
+      "Skapulohumeral",
+      "Sternoklavikular",
+      "Akromioklavikular"
+    ],
+    "correct": 3,
+    "explanation": "Me pacientin në këmbë, me peshë në duar, vlerësohet më mirë artikulacioni akromioklavikular."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-082",
+    "question": "Sa gradë dhe në cilin drejtim drejtohet rrezja qendrore, për të përftuar projeksionin PA aksial të klavikulës:",
+    "answers": [
+      "15-30 gradë kaudal",
+      "15-30 gradë cefalik",
+      "25-30 gradë kaudal",
+      "25-30 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "PA aksial klavikulë: 15-30° kaudal."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-083",
+    "question": "Sa gradë dhe në cilin drejtim drejtohet rrezja qendrore, për të përftuar projeksionin PA aksial të klavikulës me pacientin supin:",
+    "answers": [
+      "15-30 gradë kaudal",
+      "15-30 gradë cefalik",
+      "25-30 gradë kaudal",
+      "25-30 gradë cefalik"
+    ],
+    "correct": 1,
+    "explanation": "AP aksial klavikulë supin: 15-30° cefalik."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-084",
+    "question": "Kur realizohet projeksioni AP i kapules, rrezja qëndrore drejtohet në një pikë 5 cm drejt procesit korakoid:",
+    "answers": [
+      "Lateral",
+      "Medial",
+      "Inferior",
+      "Superior"
+    ],
+    "correct": 2,
+    "explanation": "Në AP të skapulës rrezja drejtohet në një pikë 5 cm inferior ndaj procesit korakoid."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-085",
+    "question": "Cili faktor kontrollon kontrastin radiografik:",
+    "answers": [
+      "Koha e ekspozimit",
+      "Miliamperazhi",
+      "Kilovoltazhi",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Kilovoltazhi kontrollon kontrastin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-086",
+    "question": "Cili term radiografik, i referohet shkallës së errësirës mes dy zonave fqinjë në një radiografi:",
+    "answers": [
+      "Densiteti",
+      "Kontrasti",
+      "Zmadhimi",
+      "Detajet e ruajtura"
+    ],
+    "correct": 1,
+    "explanation": "Kontrasti është ndryshimi i errësirës mes dy zonave."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-087",
+    "question": "Cili nga faktorët e mëposhtëm kontrollon distorcionin (shtrembërimin):",
+    "answers": [
+      "Vendosja",
+      "Miliamperazhi",
+      "Miliamper për sekondë",
+      "Distanca burim - film"
+    ],
+    "correct": 3,
+    "explanation": "Distanca burim-film kontrollon distorcionin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-088",
+    "question": "Cili është përgjegjës për marrjen e historisë së sëmundjes, nëse radiologu nuk e sheh pacientin:",
+    "answers": [
+      "Tekniku radiolog",
+      "Infermieria radiologe",
+      "Shefi i teknikëve radiologe",
+      "Recepsionistja e departamentit"
+    ],
+    "correct": 0,
+    "explanation": "Tekniku merr historinë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-089",
+    "question": "Cila metodë përdoret për pastrimin e zorrëve, në një pacient që kryen ekzaminim radiografik të barkut:",
+    "answers": [
+      "Laksative, enema, ushtrime",
+      "Dietë e kufizuar, enema, ushtrime",
+      "Dietë e kufizuar, laksative, enema",
+      "Dietë e kufizuar, laksative, ushtrime"
+    ],
+    "correct": 2,
+    "explanation": "Pastrim zorrësh: dietë, laksative, enemë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-090",
+    "question": "Cili është indi që prodhon peristaltike:",
+    "answers": [
+      "Kardiak",
+      "Lidhor",
+      "I butë",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Indi i lëmuar (muskuli i butë) prodhon peristaltikë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-091",
+    "question": "Cili nga kushtet e mëposhtme patologjike kërkon ulje të vlerave të faktorëve teknikë, krahasuar me procedurën e zakonshme:",
+    "answers": [
+      "Edema",
+      "Pneumonia",
+      "Emfizema",
+      "Likidi pleural"
+    ],
+    "correct": 2,
+    "explanation": "Emfizema kërkon ulje të faktorëve teknikë."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-092",
+    "question": "Cfarë ndryshojmë në faktorët teknikë për të evituar lëvizjet e vullnetshme në pacientët e vjetër ose me sëmundje mendore:",
+    "answers": [
+      "Rrisim miliamperazhin",
+      "Ulim miliamperazhin",
+      "Rrisim kohën e ekspozimit",
+      "Ulim kohën e ekspozimit"
+    ],
+    "correct": 3,
+    "explanation": "Për të evituar lëvizjen ulet koha e ekspozimit."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-093",
+    "question": "Cila procedurë redukton mundësinë e lëvizjes nga ana e pacientit:",
+    "answers": [
+      "Rritja e miliamperazhit",
+      "Rritja e kohës së ekspozimit",
+      "Dhënia e udhëzimeve të kujdesshme pacientit",
+      "Përdorimi i skermave për detaje të imta"
+    ],
+    "correct": 2,
+    "explanation": "Udhëzimet e kujdesshme reduktojnë lëvizjen."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-094",
+    "question": "Cili rregull përdoret për vendosjen e markuesve, në radiografinë AP oblike të kollonës cervikale:",
+    "answers": [
+      "Përdoret kryesisht shënuesi D (djathtas)",
+      "Përdoret kryesisht shënuesi S (majtas)",
+      "Vendoset markuesi për të treguar anën më pranë kasetës",
+      "Vendoset markuesi për të treguar anën më larg kasetës"
+    ],
+    "correct": 2,
+    "explanation": "Në AP oblik cervikal markuesi tregon anën më pranë kasetës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-095",
+    "question": "Cili informacion nuk është pjesë e informacionit të shënuar në radiografi:",
+    "answers": [
+      "Emri i pacientit",
+      "Data e ekzaminimit",
+      "Emri i teknikut",
+      "Emri i spitalit"
+    ],
+    "correct": 2,
+    "explanation": "Emri i teknikut nuk shënohet në radiografi."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-096",
+    "question": "Pse është e nevojshme që diafragma të përfshijë vetëm zonën e interesit:",
+    "answers": [
+      "Zgjeron kontrastin",
+      "Redukton miliamperazhin e nevojshem",
+      "Redukton rrezatimin shpërndarës",
+      "Kompeson rritjen e distancës objekt -kasetë"
+    ],
+    "correct": 2,
+    "explanation": "Diafragma redukton rrezatimin shpërndarës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-097",
+    "question": "Si ndikon në imazhin radiografik përqëndrimi i tufës së rrezeve, vetëm mbi zonën e ekzaminimit:",
+    "answers": [
+      "Përmirëson detajet dhe rrit kontrastin radiografik",
+      "Përmirëson detajet dhe rrit densitetin radiografik",
+      "Redukton pjesërisht zmadhimin dhe rrit densitetin radiografik",
+      "Redukton pjesërisht zmadhimin dhe rrit kontrastin radiografik"
+    ],
+    "correct": 0,
+    "explanation": "Kolimimi përmirëson detajet dhe kontrastin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-098",
+    "question": "Në një radiografi të sternum, cili nga faktorët e mëposhtëm ndikon në përmirësimin e imazhit radiografik:",
+    "answers": [
+      "Rritja e distancës objekt - film",
+      "Ulja e distancës burim - film",
+      "Ulja e distancës burim - objekt",
+      "Dritarja e diagragmës në fushë 35 x 43 cm duke përfshirë zonën e interesit"
+    ],
+    "correct": 3,
+    "explanation": "Kolimim në zonën e interesit përmirëson imazhin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-099",
+    "question": "Në cilin ekzaminim është i nevojshëm përdorimi i mbrojtësëve të plumbit, në pacientët në moshë fertiliteti (riprodhimi):",
+    "answers": [
+      "Kyçi i dorës",
+      "Koka",
+      "Kraharori",
+      "Zona sakrale"
+    ],
+    "correct": 3,
+    "explanation": "Mbrojtësit e plumbit në zonën sakrale (organe riprodhimi)."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-100",
+    "question": "Cila është struktura muskulomembranoze e lokalizuar përpara vertebres dhe pas hundës, gojës dhe laringut:",
+    "answers": [
+      "Glotis",
+      "Trakea",
+      "Faringu",
+      "Ezofagu"
+    ],
+    "correct": 2,
+    "explanation": "Faringu është struktura muskulomembranoze pas hundës, gojës dhe laringut."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-101",
+    "question": "Cila strukturë e qafës është përafersisht 4cm në gjeresi dhe e lokalizuar nën tavanin e gjuhës, përpara faringut laringeal:",
+    "answers": [
+      "laringu",
+      "trakea",
+      "ezofagu",
+      "orofaringu"
+    ],
+    "correct": 0,
+    "explanation": "Laringu është 4 cm i gjerë nën tavanin e gjuhës."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-102",
+    "question": "Cila strukturë formon prominence laringeale:",
+    "answers": [
+      "Epiglotis",
+      "Cordat e vërteta vokale",
+      "Kartilagu cricoid",
+      "Kartilagu tiroid"
+    ],
+    "correct": 3,
+    "explanation": "Kartilagu tiroid formon prominencën laringeale."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-103",
+    "question": "Cila strukturë ndalon rrjedhën në laring, gjatë përtypjes:",
+    "answers": [
+      "faringu",
+      "epiglotis",
+      "cartilagu cricoid",
+      "kartilagu tiroid"
+    ],
+    "correct": 1,
+    "explanation": "Epiglotisi mbyll laringun gjatë përtypjes."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-104",
+    "question": "Cila strukture e qafës është e lokalizuar me superiorisht:",
+    "answers": [
+      "Laringu",
+      "Glotis",
+      "Faringu",
+      "Epiglotis"
+    ],
+    "correct": 3,
+    "explanation": "Epiglotisi është më superior."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-105",
+    "question": "Për projeksionin AP i cili tregon faringun dhe laringun, në cilin nivel duhet të drejtohet rrezja qëndrore:",
+    "answers": [
+      "C1",
+      "C7",
+      "angulus mandibule",
+      "promimencia laringeale"
+    ],
+    "correct": 3,
+    "explanation": "AP faring/laring: rreze te prominencia laringeale."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-106",
+    "question": "Për AP paraprake dhe projeksionin lateral që tregon laringun dhe faringun, kur duhet të bëhet ekspozimi për të siguruar mbushjen e lumenit të fytit me ajër:",
+    "answers": [
+      "gjatë ekspirimit",
+      "gjatë insiprimit",
+      "pas suspensionit të ekspirimit",
+      "pas suspensionit të inspirimit"
+    ],
+    "correct": 3,
+    "explanation": "Ekspozimi pas suspensionit të inspirimit mbush lumenin me ajër."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-107",
+    "question": "Cili pozicionim i trupit duhet të përdoret për ekzaminimin tomografik të faringut dhe laringut:",
+    "answers": [
+      "Pronë",
+      "Supin",
+      "Vertikal lateral",
+      "Recumbent lateral"
+    ],
+    "correct": 1,
+    "explanation": "Tomografia kryhet në pozicion supin."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-108",
+    "question": "Për projeksionin lateral që tregon orofaringun, në cilin nivel pacienti, duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "C7",
+      "angulus mandibule",
+      "prominencia laringeale",
+      "meatus akusticus externus"
+    ],
+    "correct": 1,
+    "explanation": "Lateral orofaring: rreze te angulus mandibulae."
+  },
+  {
+    "id": "img-05-radiologjia-skeleti-torakal-pulmon-shpatulle-109",
+    "question": "Cilën procedurë duhet të performojë pacienti, për studime tomografike të strukturave faringolaringeale:",
+    "answers": [
+      "Inspirim i qetë me hundë",
+      "Fonimi i \"e-e-e\" me zë të lartë",
+      "Suspensioni i frymëmarjes pas espirimit",
+      "Suspensioni i frymëmarjes pas inspirimit"
+    ],
+    "correct": 1,
+    "explanation": "Tomografia: fonim 'e-e-e'."
+  }
+]

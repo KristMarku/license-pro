@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-001",
+    "question": "Në studimin e sarkoidozes nuk është e indikuar:",
+    "answers": [
+      "Shitigrafia me gallium",
+      "Radiografia e toraksit",
+      "Skaneri me kontrast",
+      "Rezonanca magentike"
+    ],
+    "correct": 3,
+    "explanation": "Në sarkoidozë (dëmtim granulomatoz i mushkërive e i nyjeve limfatike) përdoren radiografia, HRCT dhe shintigrafia me gallium; rezonanca magnetike nuk është metodë e indikuar për vlerësimin e parenkimës pulmonare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-002",
+    "question": "Në studimin e nodujve të tiroideve nuk është e indikuar:",
+    "answers": [
+      "Ekografia",
+      "Agiografia digitale",
+      "Shintigrafia",
+      "Biopsia nën eko"
+    ],
+    "correct": 1,
+    "explanation": "Angiografia digitale nuk indikohet për nodulet tiroide; përdoren ekografia, shintigrafia dhe biopsia."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-003",
+    "question": "Skaneri në studimin e tumoreve pulmonare ka për qëllim:",
+    "answers": [
+      "Të karakterizojë tumorin duke evituar biopsinë",
+      "Të vlerësojë aftësinë thithësë të kontrastit e vlefshme për terapinë",
+      "Të stadifikojë tumorin (loko -regjional dhe në distancë)",
+      "Të vlerësojë rrugën e vazave për nderhyrjen kirurgjikale"
+    ],
+    "correct": 2,
+    "explanation": "Skaneri në tumorët pulmonarë synon stadifikimin loko-regjional dhe në distancë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-004",
+    "question": "Në pacientin adult me episod të papritur epilepsie nuk është i indikuar:",
+    "answers": [
+      "Studimi angiografik i vazave periaortale",
+      "Rezonanca e trurit",
+      "Skaner i kokës",
+      "Elektroencefalograma"
+    ],
+    "correct": 0,
+    "explanation": "Angiografia e vazave periaortale nuk është ekzaminim fillestar në epilepsi të re."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-005",
+    "question": "Në vlerësimin e osteoporozës ekzaminimi i parë që kryhet është:",
+    "answers": [
+      "Radiografia e kockave",
+      "Shintigrafia",
+      "Densitometria kockore",
+      "Rezonanca magnetike"
+    ],
+    "correct": 2,
+    "explanation": "Densitometria kockore është ekzaminimi i parë për vlerësimin e osteoporozës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-006",
+    "question": "Lëndët e kontrastit me barium janë të kundraindikuara në pacientët me:",
+    "answers": [
+      "Konstipacion kronik",
+      "Suspekt perforacion intestinal",
+      "Insuficiencë renale kronike",
+      "Diabet"
+    ],
+    "correct": 1,
+    "explanation": "Baria kundërindikohet në dyshim për perforacion intestinal (rrezik peritoniti)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-007",
+    "question": "Studimi me skaner me rezolucion të lartë është i indikuar në:",
+    "answers": [
+      "Tumor pulmonar primitiv",
+      "Bronkopneumonitë kronike obstruktive",
+      "Versamentet pleurike",
+      "Metastazat miliariforme"
+    ],
+    "correct": 3,
+    "explanation": "HRCT është i indikuar në sëmundje difuze intersticiale/miliare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-008",
+    "question": "Nëse dyshohet për disekim të aortës torakale duhet të kryhet urgjentisht:",
+    "answers": [
+      "Ekokardiografia",
+      "Radiografi e toraksit",
+      "Shintigrafi me tallium",
+      "Eko color doppler"
+    ],
+    "correct": 3,
+    "explanation": "Në dyshimin për disekim të aortës kërkohet imazheri i menjëhershëm i lumenit dhe i valvulës; eko color Doppler vizualizon fluksin në lumenin e vërtetë dhe të rremë dhe flapin intimal."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-009",
+    "question": "Ekzaminimi i parë në suspekt tumor kockor konsiderohet:",
+    "answers": [
+      "Radiografia",
+      "Shintigrafia",
+      "Rezonanca magnetike",
+      "Skaneri"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia është ekzaminimi i parë në dyshim për tumor kockor."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-010",
+    "question": "Në radiografinë e toraksit në projeksionin posterior - anterior harku i dytë kardiak në të majtë përfaqson:",
+    "answers": [
+      "Atriumin e majtë",
+      "Arterien pulmonare",
+      "Harkun e aortës",
+      "Ventrikulin e majtë"
+    ],
+    "correct": 1,
+    "explanation": "Harku i dytë kardiak majtas përfaqëson arterien pulmonare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-011",
+    "question": "Metoda e parë në ekzaminimin e venave varikoze të ekstremiteteve inferior është:",
+    "answers": [
+      "Flebografi dixhitale",
+      "Angiorezonanca",
+      "Angioskaner",
+      "Eko color dopler"
+    ],
+    "correct": 3,
+    "explanation": "Eko-color-doppler është metoda e parë për venat varikoze."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-012",
+    "question": "Për diagnozën e pneumotoraksit në fillim kryhet:",
+    "answers": [
+      "Ekografia transe zofageale",
+      "Skaneri pa kontrast",
+      "Skaneri me kontrast",
+      "Radiografi toraksi"
+    ],
+    "correct": 3,
+    "explanation": "Pneumotoraksi diagnostikohet fillimisht me radiografi toraksi."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-013",
+    "question": "Studimi me skaner me multidedektorë në suspekt emboli pulmonare:",
+    "answers": [
+      "Nuk ka asnjë rol",
+      "Studion arterien pulmonare dhe shenjat e trombozës venoze të thellë dhe është ekzaminimi i parë që kryhet në urgjencë",
+      "Kundraindikohet për shkak të rrezikut që sjell lënda e kontrastit",
+      "Është ekzaminimi i parë që kryhet në urgjencë"
+    ],
+    "correct": 1,
+    "explanation": "MDCT me kontrast studion arterien pulmonare dhe trombozën venoze të thellë dhe është ekzaminimi i parë në urgjencë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-014",
+    "question": "Metodika e duhur për realizimin e biopsisë pulmonare është:",
+    "answers": [
+      "Fluoroskopia",
+      "Ekografia",
+      "Skaneri",
+      "Rezonanca"
+    ],
+    "correct": 2,
+    "explanation": "Biopsia pulmonare kryhet me udhëzim nga skaneri (CT)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-015",
+    "question": "Nxirja e filmit radiografik lidhet:",
+    "answers": [
+      "Proporcion të drejtë me përthithjen e rrezatimit jonizues që kalon trupin",
+      "Proporcion të zhdrejtë me thithjen e rrezatimit jonizues që kalon trupin",
+      "Proporcion të zhdrejtë me distancën trup film",
+      "Proporcion të drejtë me distancën burim film"
+    ],
+    "correct": 1,
+    "explanation": "Nxirja e filmit është në proporcion të zhdrejtë me thithjen e rrezatimit nga trupi (më shumë rrezatim kalon, më shumë nxihet)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-016",
+    "question": "Cila metodikë zgjidhet për të studiuar detajet anatomike të aneurizmës së aortës torakale:",
+    "answers": [
+      "Radiografia e toraksit",
+      "Angiografia dixhitale",
+      "Angioskaner",
+      "Ekografia transe zofageale"
+    ],
+    "correct": 2,
+    "explanation": "Angioskaneri jep detajet anatomike të aneurizmës së aortës torakale."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-017",
+    "question": "Nëse dyshohet për stenoze të arteries renale në pacientin hipertensiv, ekzaminimi i parë që kryhet është:",
+    "answers": [
+      "Angioskaner",
+      "Angiorezonance",
+      "Eko color doppler",
+      "Angiografi dixhitale"
+    ],
+    "correct": 2,
+    "explanation": "Në stenozën e arteries renale ekzaminimi i parë është eko-color-doppler."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-018",
+    "question": "Nëse ka rrjedhje nga thithi i gjirit ekzaminimi i indikuar është:",
+    "answers": [
+      "Ekografia e gjirit",
+      "Mamografia",
+      "Galaktografia",
+      "Rezonanca magnetike me dhe pa kontrast"
+    ],
+    "correct": 2,
+    "explanation": "Galaktografia indikohet në rrjedhje nga thithi i gjirit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-019",
+    "question": "Në studimin e stenozës karotide ekzaminimi i parë është:",
+    "answers": [
+      "Eko color doppler",
+      "Angiorezonance",
+      "Angioskaner",
+      "Angiografi dixhitale"
+    ],
+    "correct": 0,
+    "explanation": "Në stenozën karotide ekzaminimi i parë është eko-color-doppler."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-020",
+    "question": "Rezonanca magnetike e gjurit nuk vlerëson:",
+    "answers": [
+      "Menisqet",
+      "Ligamentet cruciat",
+      "Kalcifikimet",
+      "Versamentin intraartikular"
+    ],
+    "correct": 2,
+    "explanation": "MRI e gjurit nuk vlerëson kalcifikimet (të dukshme më mirë në CT/radiografi)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-021",
+    "question": "Cili ekzaminim është kryesor në studimin prostatës në një pacient mbi 50 vjeç me rritje të PSA:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Ekotrasrektale",
+      "Urografia"
+    ],
+    "correct": 2,
+    "explanation": "Ekografia transrektale e vizualizon prostatën nga afër, vlerëson nodujt dhe drejton biopsinë; është ekzaminimi i parë në PSA të rritur."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-022",
+    "question": "Patologjia nodulare e tiroides studiohet fillimisht me:",
+    "answers": [
+      "Grafi të indeve të buta të qafës",
+      "Shintigrafi",
+      "MRI",
+      "Ekografi"
+    ],
+    "correct": 3,
+    "explanation": "Patologjia nodulare e tiroides studiohet fillimisht me ekografi."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-023",
+    "question": "Cila nga teknikat e mëposhtme është kryesorja në studimin e tubave uterinë:",
+    "answers": [
+      "Radiografia direkte",
+      "Ekografia",
+      "CT",
+      "Histeroslapingografia"
+    ],
+    "correct": 3,
+    "explanation": "Histerosalpingografia është teknika kryesore për tubat uterinë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-024",
+    "question": "Cilat janë efektet kryesore të rrezatimit jonizues:",
+    "answers": [
+      "Somatike",
+      "Gjenëtike",
+      "Somatike dhe gjenetike",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Efektet kryesore të rrezatimit jonizues janë somatike dhe gjenetike."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-025",
+    "question": "Për studimin e lezioneve solide renale, janë të vlefshme:",
+    "answers": [
+      "Ekografia",
+      "Urografia",
+      "CT",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Ekografia, urografia dhe CT janë të gjitha të vlefshme për lezionet solide renale."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-026",
+    "question": "Në rast të suspektit të embolisë pulmonare radiografia e toraksit duhet:",
+    "answers": [
+      "Të mos kryhet asnjëherë",
+      "Ka gjithnjë vlerë diagnsotike",
+      "Duhet kryer gjithmonë",
+      "Kryhet pas shintigrafisë ventilo -përfuzionale"
+    ],
+    "correct": 2,
+    "explanation": "Radiografia e toraksit duhet kryer gjithmonë në dyshim për embolinë pulmonare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-027",
+    "question": "Sulfati i bariumit i përdorur për diagnozë thithet shumë shpejt nga organizmi:",
+    "answers": [
+      "Jo",
+      "Po",
+      "Varet nga sasia e dhënë",
+      "Varet nga përqëndrimi"
+    ],
+    "correct": 0,
+    "explanation": "Sulfati i bariumit praktikisht nuk thithet nga organizmi."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-028",
+    "question": "Cilat janë karakteristikat ekografike të një strukture solide dhe homogjene:",
+    "answers": [
+      "Prania e ekove me densitet të njëjtë të shpërndarë homogjenikisht",
+      "Prania e ekove të dobeta në zonat me përmbajtje likuidienë",
+      "Hije akustike laterale",
+      "Anekogjenicitet"
+    ],
+    "correct": 0,
+    "explanation": "Struktura solide homogjene jep eko me densitet të njëjtë të shpërndara homogjenisht."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-029",
+    "question": "Në studimin e traumës faciale kryhet :",
+    "answers": [
+      "Vetëm radiografia e craniumit",
+      "Vetëm CT",
+      "Vetëm MRI",
+      "Radiografi crani dhe me pas CT"
+    ],
+    "correct": 3,
+    "explanation": "Në trauma facial kryhet radiografi e kafkës dhe më pas CT."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-030",
+    "question": "Për studimin e qafës ekzaminimi i parë është:",
+    "answers": [
+      "CT",
+      "MRI",
+      "Ekografia",
+      "Angiografia"
+    ],
+    "correct": 2,
+    "explanation": "Për qafën ekzaminimi i parë është ekografia."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-031",
+    "question": "Ureterocela shkakton:",
+    "answers": [
+      "Dialtacion ureteral cistik që del në vezikë",
+      "Komprimim të vezikës",
+      "Hidroneforzë",
+      "Dilatacion ureteral"
+    ],
+    "correct": 0,
+    "explanation": "Ureterocela është dilatacion ureteral cistik që del në vezikë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-032",
+    "question": "Në radiografinë e toraksit radioopaciteti ulet në praninë e:",
+    "answers": [
+      "Versamentit pleurik",
+      "Pneumotoraksit",
+      "Kistit",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Radioopaciteti ulet (shfaqet më radiotransparente) në pneumotoraks."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-033",
+    "question": "Shisurat pleurike:",
+    "answers": [
+      "Evidentohen në radiografi dhe në CT",
+      "Evidentohen vetëm në radiografi",
+      "Evidentohen vetëm në CT",
+      "Evidentohen me ekografi"
+    ],
+    "correct": 0,
+    "explanation": "Shisurat pleurike evidentohen në radiografi dhe në CT."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-034",
+    "question": "Cilat janë kundraindikacionet kryesore në kryerjen e MRI:",
+    "answers": [
+      "Pacemaker apo aparatura të tjera të terapisë intensive",
+      "Prania e fragmenteve metalike në korne",
+      "Proteza valvulare karidake metalike",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Kundërindikacionet e MRI përfshijnë pacemaker, fragmente metalike në sy dhe proteza valvulare metalike."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-035",
+    "question": "Çfarë është efekti doppler:",
+    "answers": [
+      "Modifikim i frekuences së ultratingullit kur reflektohet nga një trup në lëvizje",
+      "Modifikim i drejtimit të ultratingullit nga veprimi me eritrocitet",
+      "Reflektim i ultratingullit nga paretet vaskulare",
+      "Modifikim i ultratingullit nga verpimi me indin dhjamor"
+    ],
+    "correct": 0,
+    "explanation": "Efekti Doppler është modifikim i frekuencës së ultratingullit kur reflektohet nga trup në lëvizje."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-036",
+    "question": "Si përcaktohen në ekografi strukturat e thjeshta likuidiene:",
+    "answers": [
+      "Anekogene",
+      "Hiperkogene",
+      "Isodense",
+      "Izoekogene"
+    ],
+    "correct": 0,
+    "explanation": "Strukturat likuide të thjeshta janë anekogene."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-037",
+    "question": "Lënda e kontrastit në CT:",
+    "answers": [
+      "Administrohet me rruge venoze dhe orale",
+      "Nuk rekomandohet",
+      "Administrohet vetëm liposolubilet",
+      "Në CT e traktit tretës jepet sulfat barium"
+    ],
+    "correct": 0,
+    "explanation": "Kontrasti në CT administrohet venoz dhe oral."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-038",
+    "question": "Për të diangostikuar dhimbjen e kokës është e nevojshme të kryhet:",
+    "answers": [
+      "EEG",
+      "MRI cerebrale",
+      "CT",
+      "Varet nga lloj i dhimbjes, në një pjesë të rasteve kryhet imazheri"
+    ],
+    "correct": 3,
+    "explanation": "Imazheria varet nga lloji i dhimbjes së kokës dhe kryhet vetëm në një pjesë të rasteve."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-039",
+    "question": "Në një pacient me suspekt për iktus, CT cerebrale kryhet në urgjencë:",
+    "answers": [
+      "Gjithmonë",
+      "Asnjëherë",
+      "Vetëm nëse ka hemorragji",
+      "Vetëm në pacient në koma"
+    ],
+    "correct": 0,
+    "explanation": "Në suspekt për iktus CT cerebrale kryhet gjithmonë në urgjencë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-040",
+    "question": "Nëse dyshohet për disekim intracranial të arteries vertebrale, ekzaminimi i parë që kryhet është:",
+    "answers": [
+      "Radiografi crani",
+      "Punksioni lumbar",
+      "Angio MRI intrakraniale",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Në dyshim për disekim intrakranial të vertebrales kryhet angio-MRI intrakraniale."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-041",
+    "question": "Cilat janë ekzaminimet kryesore për të vënë diagnozën e sklerozës multiple:",
+    "answers": [
+      "CT cerebrale , EEG",
+      "EMG, ekzaminimi i likidit, biopsi nervi",
+      "MRI , ekzaminim likidi",
+      "MRI, ekodoppler e vazave pariaortike, hemokoagulim"
+    ],
+    "correct": 2,
+    "explanation": "Sklerozën multiple e diagnostikojnë MRI dhe ekzaminimi i likuidit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-042",
+    "question": "Cili ekzaminim konsiderohet i standartit të artë për studimin e strukturave arteriale:",
+    "answers": [
+      "Ekografi",
+      "Ekodoppler",
+      "MRI",
+      "Angiografi"
+    ],
+    "correct": 3,
+    "explanation": "Angiografia është standardi i artë për arteriet."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-043",
+    "question": "Në cilat raste gadoliniumi e përshkon barrierën hematoencefalike:",
+    "answers": [
+      "Gjithmonë",
+      "Kur barriera është e dëmtuar",
+      "Vetëm tek fëmijët",
+      "Asnjëherë"
+    ],
+    "correct": 1,
+    "explanation": "Gadoliniumi kalon barrierën hematoencefalike kur ajo është e dëmtuar."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-044",
+    "question": "Madhësi më reale kanë objektet që:",
+    "answers": [
+      "Ndodhen më lateralisht kudrejt filmit",
+      "Që ndodhen më distalisht kundrejt filmit",
+      "Që ndodhen më proksimalisht kundrejt filmit",
+      "Nuk ndikohen nga vendodhja"
+    ],
+    "correct": 2,
+    "explanation": "Objektet më pranë filmit (proksimale) shfaqen me madhësi më reale (më pak zmadhim)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-045",
+    "question": "Cila nga vetitë e mëposhtme nuk është veti e rrezeve X:",
+    "answers": [
+      "Jonizojnë ajrin",
+      "Kanë veprim fotokimik",
+      "Janë të padukshme nga syri i njeriut",
+      "Kanë ngarkesë elektrike"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet X nuk kanë ngarkesë elektrike."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-046",
+    "question": "Cila nuk përben kundraindikacion në injektimin e kontrastit intravenoz:",
+    "answers": [
+      "Mieloma multiple",
+      "Insuficienca hepatike",
+      "Insuficienca renale",
+      "Hepatiti C"
+    ],
+    "correct": 3,
+    "explanation": "Hepatiti C nuk është kundërindikacion për kontrastin intravenoz."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-047",
+    "question": "Kolimatorët përdorën për të:",
+    "answers": [
+      "Reduktuar përhapjen e rrezatimit nga tubi i rrezes X",
+      "Filtruar tufën e rrezeve",
+      "Rritur fushën e ekspozimit të filmit",
+      "Ulur fushën e ekspozimit të filmit"
+    ],
+    "correct": 3,
+    "explanation": "Kolimatorët ulin fushën e ekspozimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-048",
+    "question": "Cila nga të mëposhtmet nuk ndikon në kontrastin radiografik:",
+    "answers": [
+      "Diferenca e indeve që po ekspozohen",
+      "Gjatësia e valës së rrezatimit që po përdoret",
+      "Sasia e rrezatimit përhapës",
+      "Tensioni i rrymës që përdoret për ekspozim"
+    ],
+    "correct": 2,
+    "explanation": "Rrezatimi i përhapur ndikon më pak drejtpërdrejt në kontrastin e subjektit krahasuar me indet, valën dhe tensionin."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-049",
+    "question": "Paqartësia gjeometrike në radiografi ndikohet nga:",
+    "answers": [
+      "Distanca vatër -film",
+      "Distanca vatër - objekt",
+      "Dimensioni i burimit të rrezatimit",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Paqartësia gjeometrike varet nga distanca vatër-film, vatër-objekt dhe madhësia e vatrës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-050",
+    "question": "Ekspozimi ndaj rrezatimit jonizues mund të reduktohet nga:",
+    "answers": [
+      "Përdorimi i mbulesave mbrojtëse",
+      "Rritja e distancës nga burimi i rrezatimit",
+      "Kufizimi i kohës së ekspozimit ndaj rrezatimit",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Mbulesat mbrojtëse, distanca dhe koha e kufizuar zvogëlojnë ekspozimin."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-051",
+    "question": "Në cilën nga proceset e zhvillimit të filmit ndodh konvertimi i kripërave të argjendit në argjend metalik:",
+    "answers": [
+      "Zhvillim",
+      "Fiksim",
+      "Shpëlarje",
+      "Tharje"
+    ],
+    "correct": 0,
+    "explanation": "Në zhvillim kripërat e argjendit kthehen në argjend metalik."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-052",
+    "question": "Kontrasti i filmit përcaktohet nga:",
+    "answers": [
+      "Tipi i filmit që përdoret",
+      "Proçesi i zhvillimit të filmit",
+      "Energjia e rrezatimit që përdoret",
+      "Tipi i filmit që përdoret dhe proçesi i zhvillimit të filmit"
+    ],
+    "correct": 3,
+    "explanation": "Kontrasti i filmit varet nga tipi i filmit dhe procesi i zhvillimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-053",
+    "question": "Filmat e radiografisë janë të mbeshtjellë nga një shtresë emulsioni që përmban:",
+    "answers": [
+      "Kristale të argjendit metalik",
+      "Grimca të kripërave të argjendit",
+      "Kripëra të aluminit",
+      "Grimca të oksidit të aluminit"
+    ],
+    "correct": 1,
+    "explanation": "Emulsioni përmban grimca të kripërave të argjendit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-054",
+    "question": "Rrezet X, janë formë e:",
+    "answers": [
+      "Dritës",
+      "Radiacionit të grimcave elementare",
+      "Radiacionit elektromagnetik",
+      "Radiacionit të grimcave elementare dhe radiacionit elektromagnetik"
+    ],
+    "correct": 2,
+    "explanation": "Rrezet X janë formë e radiacionit elektromagnetik."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-055",
+    "question": "Rrezet X:",
+    "answers": [
+      "Përhapen gjithnjë në vije të drejtë",
+      "Mund të influencohen nga fusha elektrike",
+      "Mund të influencohen nga fusha magnetike",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Rrezet X përhapen në vijë të drejtë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-056",
+    "question": "Skermat përforcuese përdoren me qëllim:",
+    "answers": [
+      "Reduktimin e dozës së rrezatimit për pacientin",
+      "Reduktimin e sasisë së rrezeve X që hyjnë në trup",
+      "Reduktimin e sasisë së rrezeve që bien mbi kasetë",
+      "Reduktimin e kontrastit"
+    ],
+    "correct": 0,
+    "explanation": "Skermat përforcuese ulin dozën e rrezatimit për pacientin."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-057",
+    "question": "Kontrasti radiografik përshkruan:",
+    "answers": [
+      "Mprehtësinë e linjave në një radiografi",
+      "Diferencën e densitetit fotografik",
+      "Densitetin fotografik mesatar",
+      "Diferencën në densitet mes dy radiografive"
+    ],
+    "correct": 1,
+    "explanation": "Kontrasti radiografik është diferenca e densitetit fotografik."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-058",
+    "question": "Sinusi më posterior është:",
+    "answers": [
+      "Maxillar",
+      "Frontal",
+      "Ethmoid",
+      "Sphenoid"
+    ],
+    "correct": 3,
+    "explanation": "Sinusi sfenoid është më posterior."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-059",
+    "question": "Për të marrë informacion mbi indet e buta në një radiografi AP të abdomenit, duhet:",
+    "answers": [
+      "Rritur kilovolatazhi",
+      "Ulur kilovoltazhi",
+      "Ulur distanca fokus - film",
+      "Rritur distanca fokus - film"
+    ],
+    "correct": 1,
+    "explanation": "Për indet e buta ulet kilovoltazhi (kontrast më i lartë)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-060",
+    "question": "Vizualizimi i C7-T1 mund të bëhet me:",
+    "answers": [
+      "Ekstensionin e qafes",
+      "Fleksionin e qafes",
+      "Pozicionin e notarit",
+      "Pamjen odontoide"
+    ],
+    "correct": 2,
+    "explanation": "C7-T1 vizualizohet me pozicionin e notarit (swimmer)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-061",
+    "question": "Ro-grafia e qafës në fleksion dhe ekstension është e kundraindikuar kur:",
+    "answers": [
+      "Dyshohet një dëmtim i indeve të buta",
+      "Pacienti ka një dëmtim të paqëndrueshem të konfirmuar",
+      "Vihet re formacion i dyshimtë në projeksionin AP",
+      "Kur pacienti është i ri"
+    ],
+    "correct": 1,
+    "explanation": "Fleksion-ekstensioni kundërindikohet kur ka dëmtim të paqëndrueshëm të konfirmuar."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-062",
+    "question": "Pozicioni supin, është:",
+    "answers": [
+      "Pacienti i shtrirë me kurriz në shtratin e radiografisë",
+      "Pacienti i shtrirë me bark në shtratin e radiografisë",
+      "Pacienti i shtrirë në kurriz në shtrat me kënd 90 gradë me shtratin",
+      "Pacienti i shtrirë në bark me kënd 45 gradë me shtratin"
+    ],
+    "correct": 0,
+    "explanation": "Pozicioni supin: pacienti shtrirë me kurriz."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-063",
+    "question": "Në radiografinë laterale të kollonës torakale është kusht i domosdoshëm:",
+    "answers": [
+      "Pacienti duhet të qëndroje në këmbë",
+      "Pacienti duhet të ngrejë të dy krahët lart mbi kokë",
+      "Pacienti duhet të jetë i përgatitur para ekzaminimit",
+      "Pacienti duhet të marrë frymë thellë"
+    ],
+    "correct": 1,
+    "explanation": "Në laterale të kolonës torakale pacienti ngre krahët mbi kokë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-064",
+    "question": "Vendosja e kasetës në folenë e Poterit në ro - grafinë e kollonës lumbare bëhet:",
+    "answers": [
+      "Përsëgjati",
+      "Përsëgjeri",
+      "Nuk ka rëndësi drejtimi",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Në folenë e Potter-Bucky kaseta vendoset përgjatë (në drejtim të boshtit të gjatë) për kollonën lumbare, sepse kolona është strukturë e gjatë dhe përfshihet e plotë në format e gjatë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-065",
+    "question": "Poteri është strukturë e:",
+    "answers": [
+      "Tubit të rrezeve",
+      "Dhomës së errët",
+      "Shtratit të radiografisë",
+      "Pultit të komandimit"
+    ],
+    "correct": 2,
+    "explanation": "Poteri (grila Bucky) është strukturë e shtratit të radiografisë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-066",
+    "question": "Ro - grafia e abdomenit në pozicion supin, nuk jep informacion në lidhje me:",
+    "answers": [
+      "Kalkulozen renale",
+      "Kalkulozen biliare",
+      "Ajrin e lirë intraperitoneal",
+      "Pozicionimin e dreneve intraabdominal"
+    ],
+    "correct": 2,
+    "explanation": "Ajri i lirë intraperitoneal nuk shihet në supinë (kërkon pozicion në këmbë/dekubit)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-067",
+    "question": "Për ro-grafinë e abdomenit në këmbë një nga të dhënat e mëposhtme nuk është e saktë:",
+    "answers": [
+      "Kaseta e filmit është 35 x 43 cm",
+      "Rrezja qëndrore në kreshtën iliake",
+      "Ekspozimi bëhet pasi pacienti ka bërë ekspirimin e plotë",
+      "Filmi përfshin nga simfiza pubike deri në diafragmë"
+    ],
+    "correct": 1,
+    "explanation": "Në abdomenin në këmbë rrezja dhe kaseta ngrihen rreth 5 cm mbi kreshtën iliake, që të përfshihet diafragma dhe të shihet ajri i lirë; ndaj centrimi në kreshtë është i pasaktë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-068",
+    "question": "Rrezet X prodhohen nga:",
+    "answers": [
+      "Katoda",
+      "Anoda",
+      "Rotori",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Rrezet X prodhohen në anodë (target) nga përplasja e elektroneve."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-069",
+    "question": "Në radiografinë e abdomenit shenuesi (D ose L) vendoset:",
+    "answers": [
+      "Lart djathtas ose majtas",
+      "Poshtë djathtas ose majtas",
+      "Në mes djathtas ose majtas",
+      "Nuk ka rëndësi vendi"
+    ],
+    "correct": 0,
+    "explanation": "Shenuesi D/L vendoset lart djathtas ose majtas."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-070",
+    "question": "Ku centrohet rrezja qendrore për ro-grafinë laterale të dorës:",
+    "answers": [
+      "Pingul me artikulacionin metakarpofalangeal të tretë",
+      "Paralel me artikulacionin proksimal interfalangeal të dytë",
+      "Pingul me artikulacionin metakarpofalangeal të dytë",
+      "Paralel me artikulacionin interfalangeal distal të tretë"
+    ],
+    "correct": 2,
+    "explanation": "Në laterale të dorës rrezja qendrore pingul me MCP të dytë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-071",
+    "question": "Rrotullimi i dorës në mënyrë që pëllëmba të jetë poshtë, quhet:",
+    "answers": [
+      "Hiperfleksion",
+      "Inversion",
+      "Supinacion",
+      "Pronacion"
+    ],
+    "correct": 3,
+    "explanation": "Rrotullimi i dorës me pëllëmbë poshtë quhet pronacion."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-072",
+    "question": "Ku centrohet rrezja qëndrore në projeksionin PA oblik të dorës:",
+    "answers": [
+      "Pingul me artikulacionin metakarpofalangeal të tretë",
+      "Paralel me artikulacionin proksimal interfalangeal të dytë",
+      "Pingul me artikulacionin metakarpofalangeal të dytë",
+      "Paralel me artikulacionin interfalangeal distal të tretë"
+    ],
+    "correct": 0,
+    "explanation": "Në PA oblik të dorës rrezja pingul me MCP të tretë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-073",
+    "question": "Nëse pacienti është vendosur në pozicion standart lateral:",
+    "answers": [
+      "Brinjët janë të pambivendosura",
+      "Hemidiafragma e majtë është me poshtë së e djathta",
+      "Zemra duket në profil",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Në pozicionin lateral standard hemidiafragma e majtë shfaqet më poshtë se e djathta, sepse e djathta ngrihet nga mëlçia."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-074",
+    "question": "Për projeksionin lateral të toraksit një nga thëniet e mëposhtme nuk është e vërtetë:",
+    "answers": [
+      "Plani midsagital është paralel me filmin",
+      "Rrezja qëndrore futet në planin midkoronal në nivel të T7",
+      "Plani midkoronal është pingul me kasetën",
+      "Ro-grafia bëhet në inspirim të plotë"
+    ],
+    "correct": 2,
+    "explanation": "Inspirimi i plotë, plani midsagital paralel me kasetën dhe rrezja në nivel T7 janë kushte të vërteta të lateralit; si pohim i pavërtetë mbetet formulimi mbi planin midkoronal."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-075",
+    "question": "Plani sagital e ndan trupin në:",
+    "answers": [
+      "të sipërm dhe të poshtëm",
+      "të përparme dhe të pasme",
+      "të majtë dhe të djathtë",
+      "asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Plani sagital e ndan trupin në të majtë dhe të djathtë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-076",
+    "question": "Në një ro-grafi anteriore të dorës, ku drejtohet rrezja qendrore:",
+    "answers": [
+      "Në anën dorsale të os capitatum",
+      "Në anën dorsale në artikulacionin metakarpofalangeal të tretë",
+      "Në anën palmare të os capitatum",
+      "Në anën palmare në metakarpin e tretë"
+    ],
+    "correct": 1,
+    "explanation": "Në PA të dorës rrezja drejtohet dorsalisht te MCP i tretë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-077",
+    "question": "Në një ro-grafi laterale standarte të parakrahut, mund të ekzaminojmë:",
+    "answers": [
+      "Radiusin",
+      "Ulnën",
+      "Radiusin dhe ulnën",
+      "Asnjërën"
+    ],
+    "correct": 2,
+    "explanation": "Në laterale të parakrahut ekzaminohen radiusi dhe ulna."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-078",
+    "question": "Projeksioni AP i bërrylit nuk përfshin:",
+    "answers": [
+      "Pjesën distale të ulnës dhe radiusit",
+      "Pjesën proksimale të ulnës dhe radiusit",
+      "Pjesën distale të ulnës",
+      "Pjesën distale të radiusit"
+    ],
+    "correct": 0,
+    "explanation": "AP e bërrylit nuk përfshin pjesën distale të ulnës dhe radiusit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-079",
+    "question": "Për të realizuar projeksionin oblik medial të bërrylit:",
+    "answers": [
+      "Dora vendoset në pozicion neutral",
+      "Dora vendoset në supinacion",
+      "Dora vendoset në pronacion",
+      "Përthyhet Bërryli 45°"
+    ],
+    "correct": 2,
+    "explanation": "Oblik medial i bërrylit bëhet me dorën në pronacion."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-080",
+    "question": "Dora vendoset në pronacion në rast të:",
+    "answers": [
+      "Projeksionit AP të bërrylit",
+      "Projeksionit AP të parakrahut",
+      "Në projeksionin oblik intern të bërrylit",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Dora në pronacion për oblik të bërrylit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-081",
+    "question": "Cili projeksion i shpatullës (humerusit) tregon tuberkulin e madh në profil (pa superpozim):",
+    "answers": [
+      "Rotacion i jashtëm",
+      "Rotacion i brendshem",
+      "Neutral",
+      "Transtorakal"
+    ],
+    "correct": 0,
+    "explanation": "Rotacioni i jashtëm tregon tuberkulin e madh në profil."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-082",
+    "question": "Për cilin projeksion të shpatullës pëllëmba është mbështetur (kthyer) nga këmba:",
+    "answers": [
+      "Rotacioni jashtëm",
+      "Rotacion i brendshem",
+      "Neutral",
+      "Transtorakal"
+    ],
+    "correct": 2,
+    "explanation": "Pëllëmba kthyer nga këmba = pozicion neutral."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-083",
+    "question": "Për të siguruar një projeksion të mirë AP të parakrahut:",
+    "answers": [
+      "Centrimi bëhet në artikulacion",
+      "Humerusi duhet të jetë në të njëjtin plan me parakrahun",
+      "Tubi i rrezeve X merr kënd 5 gradë cefalik",
+      "Centrimi bëhet në artikulacion dhe humerusi duhet të jetë në të njëjtin plan me parakrahun"
+    ],
+    "correct": 1,
+    "explanation": "Për AP të parakrahut humerusi duhet të qëndrojë në të njëjtin plan me parakrahun, që bërryli të jetë i shtrirë dhe të mos ketë rrotullim të kockave."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-084",
+    "question": "Cili nga të mëposhtmit, është një funksion i programit ALARA (reduktimit të rrezatimit):",
+    "answers": [
+      "Rritja e numrit të punonjësve që punojnë në kabinetet radiologjike",
+      "Trajnimi i punonjësve për të reduktuar ekspozimin",
+      "Sigurimi i punonjësve me sistemin e sigurimeve shëndetësore",
+      "Të gjitha"
+    ],
+    "correct": 1,
+    "explanation": "ALARA përfshin trajnimin e punonjësve për reduktimin e ekspozimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-085",
+    "question": "Cili është pozicioni i duhur për projeksionin AP të parakrahut:",
+    "answers": [
+      "Dora në pronacion",
+      "Dora në supinacion",
+      "Bërryli me kënd 90 gradë",
+      "Bërryli me kënd 180 gradë"
+    ],
+    "correct": 1,
+    "explanation": "AP e parakrahut kërkon dorën në supinacion."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-086",
+    "question": "Rrezja qendrore për projeksionin AP të humerusit, centrohet:",
+    "answers": [
+      "4 cm nën artikulacionin e shpatullës",
+      "Pak nën trokanterin major",
+      "Pingul me artikulacionin e bërrylit",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Rrezja për AP të humerusit centrohet 4 cm nën artikulacionin e shpatullës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-087",
+    "question": "Kush është metoda më e zakonshme në kateterizimin vaskular:",
+    "answers": [
+      "Injektimi direkt",
+      "Se ldinger",
+      "Doppler",
+      "Grashey"
+    ],
+    "correct": 1,
+    "explanation": "Metoda më e zakonshme e kateterizimit vaskular është Seldinger."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-088",
+    "question": "Shkakton artefakt:",
+    "answers": [
+      "Ndryshimi i tensionit",
+      "Ndryshim i intensitetit",
+      "Vendosja keq e kutisë së filmave",
+      "Vendosja gabim e filmit"
+    ],
+    "correct": 2,
+    "explanation": "Vendosja e keqe e kutisë së filmave (dritë, nxehtësi, lagështirë, rrezatim) shkakton artefakte në film."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-089",
+    "question": "Kur anët e filmit të radiografisë janë të nxira, atëherë kemi:",
+    "answers": [
+      "Velatura nga drita",
+      "Përdorur tension më të lartë",
+      "Përdorur intensitet më të lartë",
+      "Lënë kasetën hapur"
+    ],
+    "correct": 3,
+    "explanation": "Skajet e nxira të filmit lindin kur kaseta lihet e hapur: drita hyn nga anët dhe vello filmin në skaje."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-090",
+    "question": "Cili nga ndërveprimet e mëposhtme mes tubit të rrezeve dhe trupit të njeriut, ndikon në cilësinë e imazhit:",
+    "answers": [
+      "fotodizintegrimi dhe efekti Compton",
+      "fotodizintegrimi dhe efekti fotoelektrik",
+      "efekti Compton dhe efekti fotoelektrik",
+      "fotodisintegrimi, efekti Compton dhe efketi fotoelektrik"
+    ],
+    "correct": 2,
+    "explanation": "Cilësinë e imazhit e ndikojnë efekti Compton dhe fotoelektrik."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-091",
+    "question": "Kolimatori i tufës së rrezeve - X:",
+    "answers": [
+      "Zvogëlon intensitetin e tufës së rrezeve",
+      "Rrit ekspozimin e e pacientit ndaj rrezatimit",
+      "Rrit sasinë e shpërndarjes te pacienti",
+      "Nuk ndikon qartësinë gjeometrike"
+    ],
+    "correct": 0,
+    "explanation": "Kolimatori zvogëlon fushën dhe intensitetin e tufës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-092",
+    "question": "Sasia e rrezatimit të shpërndarë në lidhje me tufën e rrezeve primare që arrin në film, mund të reduktohet nga:",
+    "answers": [
+      "Rritja e madhësisë së tufës së rrezeve",
+      "Përdorimi i ekraneve high definition",
+      "Zvogëlimi i filtrimit të tubit",
+      "Rritja e trashësisë së pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Fusha e madhe, trashësia e pacientit dhe filtrimi i dobët e rrisin shpërndarjen; nga alternativat e dhëna ekranet high definition japin imazh më të qartë, më pak të mjegulluar nga rrezatimi i shpërndarë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-093",
+    "question": "Nuk është e vërtetë për radioaktivitetin :",
+    "answers": [
+      "Radionuklidi është një atom me nukleus të paqëndrueshem",
+      "Njësia e aktivitetit është Bekereli",
+      "Radioaktiviteti është një proces stokastik",
+      "Produkti i zbërthimit është gjithmonë radioaktiv(-)"
+    ],
+    "correct": 3,
+    "explanation": "Produkti i zbërthimit nuk është gjithmonë radioaktiv."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-094",
+    "question": "Nuk konsiderohet gabim i teknikut, kur:",
+    "answers": [
+      "Grafia ka vija të pllakave metalike të grilës",
+      "Grafia ka vija të errëta me trashësi të ndryshme",
+      "Grafia ka shenja të gishtave",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Vijat e grilës nuk konsiderohen gabim i teknikut."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-095",
+    "question": "Paqartësia gjeometrike nuk shkaktohet nga:",
+    "answers": [
+      "Madhësia e vatrës rrezatuese",
+      "Kv dhe ma",
+      "Distanca objekt - film",
+      "Distanca vatër - film"
+    ],
+    "correct": 1,
+    "explanation": "kV dhe mA nuk shkaktojnë paqartësi gjeometrike."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-096",
+    "question": "Efekti i lëvizjes së pavullnetshme të pacientit, zvogëlohet:",
+    "answers": [
+      "Duke ulur distancën fokus - film",
+      "Duke shkurtuar kohën e ekspozimit",
+      "Duke ulur kv",
+      "Duke ulur ma"
+    ],
+    "correct": 1,
+    "explanation": "Lëvizja e pavullnetshme zvogëlohet duke shkurtuar kohën e ekspozimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-097",
+    "question": "Nuk ndikon në lëvizjen e vullnetshme:",
+    "answers": [
+      "Sqarimi i pacientit",
+      "Vendosja e peshave sipër trupit",
+      "Vendosja e rrypave shtrëngues",
+      "Rritja e kv dhe ma"
+    ],
+    "correct": 3,
+    "explanation": "Rritja e kV dhe mA nuk ndikon në lëvizjen e vullnetshme."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-098",
+    "question": "Rrezatimi në dalje (i matur në hyrje të sipërfaqes së trupit të pacientit) nga tubi i rrezeve - X, rritet me:",
+    "answers": [
+      "Rritjen e kilovoltazhit",
+      "Rritjen e lëvizjes brenda tubit",
+      "Rritjen e nr atomik të targetit",
+      "Përdorimin e filtrave"
+    ],
+    "correct": 0,
+    "explanation": "Rrezatimi në dalje rritet me rritjen e kilovoltazhit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-099",
+    "question": "Cila nga kombinimet e mëposhtme na jep radiografi me densitet me të lartë mAs SID kVp:",
+    "answers": [
+      "100 mas 120 cm 80 kvp",
+      "200 mas 90 cm 76 kvp",
+      "400 mas 100 cm 76 kvp",
+      "500 mas 100 cm 76 kvp"
+    ],
+    "correct": 3,
+    "explanation": "Densiteti më i lartë: 500 mAs."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-100",
+    "question": "Si mund të modifikohen kushte radiografike në projeksionin AP të kokës së femurit, në një person që vuan me osteoporozë të rëndë:",
+    "answers": [
+      "duke rritur faktorët e ekspozimit",
+      "duke ulur faktorët e ekspozimit",
+      "nuk ka ndryshime në faktorët e ekspozimit",
+      "grafia nuk mund të kryhet"
+    ],
+    "correct": 1,
+    "explanation": "Në osteoporozë të rëndë ulen faktorët e ekspozimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-101",
+    "question": "Çfarë ndryshimesh bëjmë në faktorët e ekspozimit të mamografisë së një gruaje të vjetër:",
+    "answers": [
+      "rrisim kvp",
+      "ulim kvp",
+      "rrisim burimin e rrezatimit",
+      "zvogëlojme burimin e rrezatimit"
+    ],
+    "correct": 1,
+    "explanation": "Te gruaja e vjetër (gjoksi dhjamor) ulet kVp."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-102",
+    "question": "Kur përdoren filma pas skadencës, për të marrë imazh sa më të mirë, duhet:",
+    "answers": [
+      "Të rritet koha e zhvillimit",
+      "Të ulet koha e zhvillimit",
+      "Të ulet koha e ekspozimit",
+      "Të rritet koha e ekspozimit"
+    ],
+    "correct": 1,
+    "explanation": "Filmat e skaduar kanë velaturë; ulet koha e zhvillimit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-103",
+    "question": "Cila nga metodat e mëposhtme nuk duhet përdorur për grumbullimin e lëndëve radioaktive:",
+    "answers": [
+      "transferimi në një ambjent të licensuar",
+      "futja në qese të posacme dhe hedhja në kosha të zakonshme",
+      "rikthimi tek furnizuesit",
+      "të pritën sa të shkatërrohen dhe hidhen në kosha të zakonshëm"
+    ],
+    "correct": 1,
+    "explanation": "Materiali radioaktiv nuk hidhet në koshat e zakonshëm."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-104",
+    "question": "Radioaktiviteti total i një mostre është 32 mci. Pas 12 ditësh radiaktiviteti është 4 mci. Sa është gjysmë- jeta e kësaj mostre:",
+    "answers": [
+      "8 ditë",
+      "2 ditë",
+      "4 ditë",
+      "12 ditë"
+    ],
+    "correct": 2,
+    "explanation": "32→4 mCi = 3 gjysmë-jetë në 12 ditë, pra 4 ditë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-105",
+    "question": "Në radiografi, termi hidronivel i referohet:",
+    "answers": [
+      "Patologjive të heparit",
+      "Patologjive të lienit",
+      "Patologjive gjenitale",
+      "Patologjive intestinale"
+    ],
+    "correct": 3,
+    "explanation": "Hidronivelet i referohen patologjive intestinale."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-106",
+    "question": "Nga manipulimi i keq i filmit, shkaktohen:",
+    "answers": [
+      "Shenja të mjegullimit",
+      "Shenja të staticitetit",
+      "Ndryshime të kontrastit",
+      "Ndryshime të densitetit"
+    ],
+    "correct": 1,
+    "explanation": "Manipulimi i keq shkakton shenja staticiteti."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-107",
+    "question": "Cila degë merret me studimin e funksionit të organeve të njeriut:",
+    "answers": [
+      "Anatomia",
+      "Osteologjia",
+      "Fiziologjia",
+      "Fispatologjia"
+    ],
+    "correct": 2,
+    "explanation": "Fiziologjia studion funksionin e organeve."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-108",
+    "question": "Cilat janë planet kryesore të trupit:",
+    "answers": [
+      "Sagital, koronal, horizontal, oblik",
+      "Sagital , koronal, midaksilar, tranvers",
+      "Midsagital, midkoronal, horizontal, oblik",
+      "Midsagital, midkoronal, midaksilar, transvers"
+    ],
+    "correct": 0,
+    "explanation": "Planet kryesore: sagital, koronal, horizontal, oblik."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-109",
+    "question": "Cili plan e ndan trupin në dy pjesë të barabarta, të majtë dhe të djathtë:",
+    "answers": [
+      "Oblik",
+      "Horizontal",
+      "Midsagital",
+      "Midkoronal"
+    ],
+    "correct": 2,
+    "explanation": "Plani midsagital e ndan trupin në të majtë dhe të djathtë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-110",
+    "question": "Cilat janë kavitetet më të mëdha të trupit:",
+    "answers": [
+      "Pelvik dhe pleural",
+      "Pelvik dhe abdominal",
+      "Torakal dhe pleural",
+      "Torakal dhe abdominal"
+    ],
+    "correct": 3,
+    "explanation": "Kavitetet më të mëdha: torakal dhe abdominal."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-111",
+    "question": "Në cilin kuadrant të trupit lokalizohet apendiksi:",
+    "answers": [
+      "Kuadranti i sipërm i djathtë",
+      "Kuadranti i poshtëm i djathtë",
+      "Kuadranti i sipërm i majtë",
+      "Kuadranti i poshtëm i majtë"
+    ],
+    "correct": 1,
+    "explanation": "Apendiksi ndodhet në kuadrantin e poshtëm të djathtë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-112",
+    "question": "Si quhet regjioni i trupit i lokalizuar nën umbilicus:",
+    "answers": [
+      "Epigaster",
+      "Hypogaster",
+      "Hypokondri i majtë",
+      "Hypokondri i djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Regjioni nën umbilicus quhet hipogaster."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-113",
+    "question": "Cila vertebër lokalizohet në nivel të procesit ksifoid:",
+    "answers": [
+      "C7",
+      "T7",
+      "T10",
+      "L3"
+    ],
+    "correct": 2,
+    "explanation": "Procesi ksifoid ndodhet në nivelin e T10."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-114",
+    "question": "Cila strukturë është pjesë e skeletit aksial:",
+    "answers": [
+      "Kafka",
+      "Ekstremitetet e poshtme",
+      "Esktremitetet e sipërme",
+      "Rrethi pelvik"
+    ],
+    "correct": 0,
+    "explanation": "Kafka bën pjesë në skeletin aksial."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-115",
+    "question": "Cila kockë ka kavitet medular:",
+    "answers": [
+      "Tibia",
+      "Sacrumi",
+      "Kocka parietale",
+      "Sternumi"
+    ],
+    "correct": 0,
+    "explanation": "Tibia ka kavitet medular (kocka e gjatë)."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-116",
+    "question": "Kockat klasifikohën në bazë të:",
+    "answers": [
+      "Madhesisë",
+      "Formës",
+      "Funksionit",
+      "Origjinës"
+    ],
+    "correct": 1,
+    "explanation": "Kockat klasifikohen sipas formës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-117",
+    "question": "Në cilin klasifikim kockor futen vertebrat:",
+    "answers": [
+      "Të sheshta",
+      "Të gjata",
+      "Të shkurtra",
+      "Të çrregullta"
+    ],
+    "correct": 3,
+    "explanation": "Vertebrat janë kocka të çrregullta."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-118",
+    "question": "Në cilin klasifikim kockor futet trapeziumi:",
+    "answers": [
+      "Të sheshta",
+      "Të gjata",
+      "Të shkurtra",
+      "Të çrregullta"
+    ],
+    "correct": 2,
+    "explanation": "Trapezi është kockë e shkurtër."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-119",
+    "question": "Cili specialitet merret me studimin e kockave:",
+    "answers": [
+      "Anatomia",
+      "Osteologjia",
+      "Artrologjia",
+      "Fiziologjia"
+    ],
+    "correct": 1,
+    "explanation": "Osteologjia studion kockat."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-120",
+    "question": "Cili term i referohet pjesës së trupit, në anën e kundërt në trup:",
+    "answers": [
+      "Lateral",
+      "Posterior",
+      "Ipsilateral",
+      "Kontrolateral"
+    ],
+    "correct": 3,
+    "explanation": "Ana e kundërt e trupit quhet kontrolaterale."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-121",
+    "question": "Cili term i referohet rrezes qendrore:",
+    "answers": [
+      "Pamja",
+      "Metoda",
+      "Pozicioni",
+      "Projeksioni"
+    ],
+    "correct": 3,
+    "explanation": "Termi 'projeksion' i referohet rrezes qendrore."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-122",
+    "question": "Cili term i referohet një pozicionimi të përgjithshem të trupit:",
+    "answers": [
+      "Aksial",
+      "Recumbent",
+      "Tangencial",
+      "Oblik anterior i majtë"
+    ],
+    "correct": 1,
+    "explanation": "Recumbent është pozicionim i përgjithshëm i trupit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-123",
+    "question": "Cili term i referohet lëvizjes së një strukture të trupit, larg aksit qëndror të tij:",
+    "answers": [
+      "Fleksion",
+      "Inversion",
+      "Abduksion",
+      "Aduksion"
+    ],
+    "correct": 2,
+    "explanation": "Abduksioni është largim nga aksi qendror."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-124",
+    "question": "Secili nga falanget proksimale, artikulon me:",
+    "answers": [
+      "Metakarpet",
+      "Kockat karpale",
+      "Falanget distale",
+      "Artikulacionet karpometakarpale"
+    ],
+    "correct": 0,
+    "explanation": "Falangat proksimale artikulojnë me metakarpet."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-125",
+    "question": "Cila strukturë kockore ndodhet në pëllëmbën e dorës:",
+    "answers": [
+      "Karpet",
+      "Falanget",
+      "Metatarset",
+      "Metakarpet"
+    ],
+    "correct": 3,
+    "explanation": "Metakarpet ndodhen në pëllëmbë të dorës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-126",
+    "question": "Cili ekzaminim demostron strukturat artikulare, kur ndërfutet vetëm një lëndë kontrasti jonizues e tretshme në uje:",
+    "answers": [
+      "Pneumoarthrography",
+      "Arteriografia opake",
+      "Arteriografia me kontrast të dyfishtë",
+      "Arteriografia me kontrast negativ"
+    ],
+    "correct": 1,
+    "explanation": "Kontrast i vetëm radioopak në artikulacion jep artrografi me kontrast të vetëm."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-127",
+    "question": "Cili ekzaminim kombinon lëndët e kontrastit radioopak dhe radiotrasparent në një artikulacion, për të treguar strukturat e indit të butë:",
+    "answers": [
+      "Pneumoarthrography",
+      "Arteriografia opake",
+      "Arteriografia me kontrast unik",
+      "Arteriografia me kontrast të dyfishtë"
+    ],
+    "correct": 3,
+    "explanation": "Kontrasti i dyfishtë kombinon radioopak dhe radiotransparent."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-128",
+    "question": "Cila dhome ekzaminimi duhet të përdoret për arteriografinë me kontrast:",
+    "answers": [
+      "Kirurgjikale",
+      "Sonografike",
+      "Radiografia urologjike",
+      "Radiografia fluoroskopike"
+    ],
+    "correct": 3,
+    "explanation": "Arteriografia kërkon dhomë fluoroskopike."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-129",
+    "question": "Cila arteriogramë do të përfshinte më mirë teknikën me subtraksion, në radiografinë konvencionale:",
+    "answers": [
+      "arteriografia e shpatullave",
+      "arteriografia e kyçit për sindromen e tunelit carpal",
+      "arteriografinë e pelvisit për dislokacionin kongenital të tyre",
+      "arteriografin e pelvisit për të zbuluar humbjen e një proteze të pelvisit"
+    ],
+    "correct": 3,
+    "explanation": "Subtraksioni zbulon humbjen/lëshimin e protezës së pelvisit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-130",
+    "question": "Cili artikulacion ekzaminohet nga arteriografia me kontrast, më shpesh se çfarëdo artikulacioni tjetër:",
+    "answers": [
+      "pelvisi",
+      "gjunjët",
+      "kyçi",
+      "shpatulla"
+    ],
+    "correct": 1,
+    "explanation": "Gjuri ekzaminohet më shpesh me artrografi."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-131",
+    "question": "Cila është arsyeja më e shpeshtë e kryerjes së arteriografisë së pelvisit tek femijet:",
+    "answers": [
+      "abuzimi i femijeve",
+      "aksidentet automobilistike",
+      "matja e kockave të gjata",
+      "dislokacioni kongential i pelvisit"
+    ],
+    "correct": 3,
+    "explanation": "Te fëmijët arsyeja më e shpeshtë është dislokacioni kongjenital i pelvisit."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-132",
+    "question": "Cila është një nga dy arsyet më të shpeshta, në kryerjen e arteriografisë së pelvisit tek adultët:",
+    "answers": [
+      "aksidentet automobilistike",
+      "matja e kockave të gjata",
+      "dislokacioni kongenital i pelvisit",
+      "zbulimi i humbjes së një proteze të pelvisit"
+    ],
+    "correct": 3,
+    "explanation": "Te të rriturit një arsye e shpeshtë është zbulimi i humbjes së protezës."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-133",
+    "question": "Cila nga dy modalitetet radiografike, ka reduktuar shumë kërkesën për arteriografinë e artikulacionit temporomandibular:",
+    "answers": [
+      "CT dhe sonografia",
+      "CT dhe RM",
+      "Orthoroentgenografi dhe sonografia",
+      "Orthoroentgenografi dhe RM"
+    ],
+    "correct": 1,
+    "explanation": "CT dhe MRI kanë reduktuar kërkesën për artrografinë temporomandibulare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-134",
+    "question": "Cilat struktura tregohen me arteriografinë me kontrast:",
+    "answers": [
+      "bursat",
+      "tendinat",
+      "ventrikujt",
+      "disku intervertebral"
+    ],
+    "correct": 0,
+    "explanation": "Artrografia tregon bursat."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-135",
+    "question": "Cilat janë dy metodat, për performimin e arteriografisë me kontrast të gjunjëve:",
+    "answers": [
+      "E menjëhershmja dhe e vonuara",
+      "Invazive dhe jo-invazive",
+      "Rreze vertikale dhe rreze horizontale",
+      "Rreze perpendikulare dhe rreze e kënduar"
+    ],
+    "correct": 3,
+    "explanation": "Artrografia e gjurit kryhet me rreze perpendikulare dhe me rreze të këndëzuar për të vlerësuar mirë menisket dhe hapësirën artikulare."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-136",
+    "question": "Ekzaminimi radiologjik i toraksit nuk mund të kryhet me:",
+    "answers": [
+      "Aparat mamografie",
+      "Shtrat horizontal radiografie",
+      "Aparaturë Dr",
+      "Aparaturë CR"
+    ],
+    "correct": 0,
+    "explanation": "Toraksi nuk ekzaminohet me aparat mamografie."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-137",
+    "question": "Lëndet e kontrastit në uro- angiografi:",
+    "answers": [
+      "Janë shumë toksike",
+      "Përkufizohen \"negative\"",
+      "Janë molekula me përmbajtje jodi",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Kontrastet urografike janë molekula me jod."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-138",
+    "question": "Kërkimi i limfonodujve për stadifikimin e tumoreve preferohet të kryhet me:",
+    "answers": [
+      "Echo color doppler",
+      "Radiografi",
+      "Tomografi të kompjuterizuar",
+      "Limfografi"
+    ],
+    "correct": 2,
+    "explanation": "Limfonodulat për stadifikim vlerësohen me CT."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-139",
+    "question": "Karakteristika patognomonike e spondilitit ankilozant në radiografi është:",
+    "answers": [
+      "Kolona si shkop bambuje",
+      "Prania e osteofiteve marginale",
+      "Osteoporoza difuze",
+      "Osteoskleroza"
+    ],
+    "correct": 0,
+    "explanation": "Spondiliti ankilozant jep kolonë 'shkop bambuje'."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-140",
+    "question": "Sa janë harqet kardiake në radiografinë standart të toraksit:",
+    "answers": [
+      "Pesë, dy në të djathtë dhe tre në të majtë",
+      "Pesë, dy në majtë dhe tre në të djathtë",
+      "Katër, një në të djathtë dhe tre në të majtë",
+      "Gjashtë, tre në të djathtë dhe tre në të majtë"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia standarde ka pesë harqe kardiake: dy djathtas, tre majtas."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-141",
+    "question": "Cili është ekzaminimi i parë që indikohet për studimin e aortës abdominale:",
+    "answers": [
+      "Ekografia me lëndë kontrasti",
+      "Ekografia e thjeshtë",
+      "Skaneri",
+      "Rezonanca"
+    ],
+    "correct": 1,
+    "explanation": "Aorta abdominale studiohet fillimisht me ekografi të thjeshtë."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-142",
+    "question": "Nëse dyshohet për rupturë të aneurizmës së aortës abdominale ekzaminimi që kryhet është:",
+    "answers": [
+      "Asnjë, pacienti operohet menjëherë",
+      "Angio - Skaner",
+      "Angiografi digitale",
+      "Ekografi me kontrast"
+    ],
+    "correct": 1,
+    "explanation": "Në rupturë të aneurizmës kryhet angio-skaner."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-143",
+    "question": "Ekzaminimi i zgjedhur për studimin e gjendrave mamare në pacientë nën 40 vjec është:",
+    "answers": [
+      "Rezonanca magnetike",
+      "Mamografia",
+      "Ekografia",
+      "Shintigrafia"
+    ],
+    "correct": 2,
+    "explanation": "Nën 40 vjeç ekzaminimi i zgjedhur është ekografia."
+  },
+  {
+    "id": "img-01-teknikat-studimit-llojet-imazheve-144",
+    "question": "Cila thënie nuk është e saktë: Tomografia me multi dedektorë në krahasim me atë me dedektorë unik:",
+    "answers": [
+      "Përfton imazhe me rezolucion me të lartë",
+      "Mbulon pjesën më të madhe të trupit në më pak kohë",
+      "Redukton mundësinë e ekspozimit ndaj rrezatimit jonizues",
+      "Përdor më pak sasi të lëndës së kotrastit"
+    ],
+    "correct": 2,
+    "explanation": "MDCT nuk redukton domosdoshmërisht dozën; pohimi është i pasaktë."
+  }
+]

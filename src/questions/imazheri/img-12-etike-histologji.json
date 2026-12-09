@@ -1,0 +1,614 @@
+[
+  {
+    "id": "img-12-etike-histologji-001",
+    "question": "Për eozinofilet nuk është e vërtetë që:",
+    "answers": [
+      "Bëjnë pjesë në seritë granulocitare",
+      "Kanë granula specifike me nuancë portokalli",
+      "Kanë bërthamë të rrumbullakët",
+      "Rritja e numrit të tyre quhet eozinofili"
+    ],
+    "correct": 2,
+    "explanation": "Eozinofilet kanë bërthamë bilobuar, jo të rrumbullakët."
+  },
+  {
+    "id": "img-12-etike-histologji-002",
+    "question": "Cili funksion nuk i përket neuroglisë:",
+    "answers": [
+      "mbështetës",
+      "ushqyes",
+      "përcjellës",
+      "kufizues"
+    ],
+    "correct": 2,
+    "explanation": "Funksioni përcjellës i impulsit i përket neuroneve, jo neuroglisë."
+  },
+  {
+    "id": "img-12-etike-histologji-003",
+    "question": "Cilat qeliza nuk përbëjnë mukozën e kavitetit nazal:",
+    "answers": [
+      "olfaktore",
+      "parietale",
+      "mbështetëse",
+      "kaliciforme"
+    ],
+    "correct": 1,
+    "explanation": "Qelizat parietale janë të stomakut, jo të mukozës nazale."
+  },
+  {
+    "id": "img-12-etike-histologji-004",
+    "question": "Në lëkurën e hollë mungon shtresa:",
+    "answers": [
+      "Bazale",
+      "E shndritshme",
+      "Kokrrizore",
+      "E brirëzuar"
+    ],
+    "correct": 1,
+    "explanation": "Shtresa e shndritshme (stratum lucidum) mungon në lëkurën e hollë, gjendet vetëm në atë të trashë."
+  },
+  {
+    "id": "img-12-etike-histologji-005",
+    "question": "Gjeni pohimin e gabuar mbi uterusin:",
+    "answers": [
+      "Përbëhet nga tre shtresa",
+      "Eshtë vendi i implantimit të vezës së fekonduar",
+      "Epiteli i tij përbëhet nga dy shtresa",
+      "Shtresa muskulore është më e holla"
+    ],
+    "correct": 3,
+    "explanation": "Shtresa muskulore (miometri) është shtresa më e trashë e uterusit, jo më e holla."
+  },
+  {
+    "id": "img-12-etike-histologji-006",
+    "question": "Fibrocitet kanë tipar karakteristik:",
+    "answers": [
+      "Praninë e zgjatimeve të shumta citoplazmatike",
+      "Organelet citoplazmatike të zhvilluara",
+      "Formën boshtore të bërthamës",
+      "Bërthamën eukromatinike"
+    ],
+    "correct": 2,
+    "explanation": "Fibrocitet kanë bërthamë boshtore."
+  },
+  {
+    "id": "img-12-etike-histologji-007",
+    "question": "Eritrocitet kanë tipar karakteristik:",
+    "answers": [
+      "Gjatësinë 60-80 milimetër",
+      "Ngjyrën blu të bërthamës",
+      "Diametrin 7-8 mikrometër",
+      "Formën bikonvekse"
+    ],
+    "correct": 2,
+    "explanation": "Eritrocitet kanë diametër tipik 7-8 mikrometër."
+  },
+  {
+    "id": "img-12-etike-histologji-008",
+    "question": "Bazofilia:",
+    "answers": [
+      "Është mungesa e qelizave bazale",
+      "Nuk egziston sepse bazofilet përbëjnë më pak se 1% të leukociteve",
+      "Është ulja e sasise së bazofileve",
+      "Është rritje e numrit të bazofileve"
+    ],
+    "correct": 3,
+    "explanation": "Bazofilia është rritja e numrit të bazofileve në gjak."
+  },
+  {
+    "id": "img-12-etike-histologji-009",
+    "question": "Palca e kockave nuk ka funksion:",
+    "answers": [
+      "Hematoklazik",
+      "Lokomotor",
+      "Retikulo-endotelial",
+      "Hemopoetik"
+    ],
+    "correct": 1,
+    "explanation": "Palca e kockave nuk ka funksion lokomotor."
+  },
+  {
+    "id": "img-12-etike-histologji-010",
+    "question": "Fijet muskulare të skeletit, në prerje tërthore janë:",
+    "answers": [
+      "Me formë poligonale",
+      "Me pamje të vijëzuar",
+      "Pa bërthamë",
+      "Me bërthamë në qendër të qelizës"
+    ],
+    "correct": 0,
+    "explanation": "Në prerje tërthore fibrat muskulare skeletike duken poligonale."
+  },
+  {
+    "id": "img-12-etike-histologji-011",
+    "question": "Qelizat e mikroglisë në sistemin nervor qendror janë:",
+    "answers": [
+      "Me funksion përcjellës",
+      "Me origjinë nga indi muskulor",
+      "Me funksion fagocitar",
+      "Përbërëse të mielinës"
+    ],
+    "correct": 2,
+    "explanation": "Mikroglia ka funksion fagocitar (mbrojtje imune) në SNQ."
+  },
+  {
+    "id": "img-12-etike-histologji-012",
+    "question": "Mukoza olfaktore në kavitetin nazal mbulon:",
+    "answers": [
+      "Gjithë sipërfaqen",
+      "Pjesën superiore",
+      "Pjesën më të madhe",
+      "Pjesën inferiore"
+    ],
+    "correct": 1,
+    "explanation": "Mukoza olfaktore mbulon pjesën superiore të kavitetit nazal."
+  },
+  {
+    "id": "img-12-etike-histologji-013",
+    "question": "Gjendrat sublinguale:",
+    "answers": [
+      "Prodhojnë sekrecion të përzier",
+      "Prodhojnë sekrecion vetëm seroz",
+      "Nuk kanë gjysmehënëza të xhianucit",
+      "Kanë qeliza centroacinare"
+    ],
+    "correct": 0,
+    "explanation": "Gjëndrat sublinguale prodhojnë sekrecion të përzier (mukoz dhe seroz)."
+  },
+  {
+    "id": "img-12-etike-histologji-014",
+    "question": "Në përbërje të acinusit pankreatik marrin pjesë edhe:",
+    "answers": [
+      "Ishujt e langerhansit",
+      "Qelizat sertoli",
+      "Qelizat centroacinare",
+      "Qelizat beta"
+    ],
+    "correct": 2,
+    "explanation": "Qelizat centroacinare bëjnë pjesë në acinusin pankreatik ekzokrin."
+  },
+  {
+    "id": "img-12-etike-histologji-015",
+    "question": "Në glomerula:",
+    "answers": [
+      "Përqëndrohet urina",
+      "Ka qeliza mezangiale",
+      "Nuk ka podocite",
+      "Sintetizohet eritropoetina dhe renina"
+    ],
+    "correct": 1,
+    "explanation": "Në glomerula gjenden qelizat mezangiale."
+  },
+  {
+    "id": "img-12-etike-histologji-016",
+    "question": "Në terrenet qelizore nuk nevojiten:",
+    "answers": [
+      "Kushtet aseptike",
+      "Antinflamatorët",
+      "Bujonet organike",
+      "Antibiotikët"
+    ],
+    "correct": 3,
+    "explanation": "Antibiotikët nuk nevojiten në terrenet qelizore kur ruhen kushtet aseptike."
+  },
+  {
+    "id": "img-12-etike-histologji-017",
+    "question": "Eutanazia pasive:",
+    "answers": [
+      "Eshte e pranueshme në stadin terminal të një sëmundje të pashërueshme",
+      "Kërkon dhënien e një sërë medikamentesh që përshpejtojnë vdekjen",
+      "Zgjat vuajtjen e pacientit",
+      "Zbatimi i saj është në kundërshtim me konceptin e së drejtës për të vdekur"
+    ],
+    "correct": 0,
+    "explanation": "Eutanazia pasive është e pranueshme në stadin terminal."
+  },
+  {
+    "id": "img-12-etike-histologji-018",
+    "question": "Egzaminimi objektiv nga pikëpamja etike:",
+    "answers": [
+      "merr për bazë edhe faktorët psikologjikë, shumë të rëndësishëm për pacientin",
+      "është më i rëndësishëm se egzaminimi subjektiv",
+      "mund të jetë i barasvlefshëm me egzaminimin subjektiv",
+      "duhet të jetë gjithmonë i barasvlefshëm me ekzaminimin subjektiv"
+    ],
+    "correct": 2,
+    "explanation": "Ekzaminimi objektiv mund të jetë i barasvlefshëm (jo domosdoshmërisht epërsor) me atë subjektiv."
+  },
+  {
+    "id": "img-12-etike-histologji-019",
+    "question": "Në gjendjen vegjetative ndërprerja e ushqyerjes nazogastrike, është e pranueshme sipas:",
+    "answers": [
+      "parimit të totalitetit",
+      "konceptit të cilësisë së jetës",
+      "konceptit të shenjtërimit të jetës",
+      "parimit të konfidencialitetit"
+    ],
+    "correct": 1,
+    "explanation": "Konceptit të cilësisë së jetës mbështet ndërprerjen e mjeteve artificiale kur jeta biologjike vazhdon pa cilësi."
+  },
+  {
+    "id": "img-12-etike-histologji-020",
+    "question": "Sjellja regresive e pacientit e shfaqur gjatë periudhës kalimtare ose të tranzicionit:",
+    "answers": [
+      "është e pakthyeshme",
+      "vonon kohën e shërimit të pacientit",
+      "është karakteristikë për stadin e tretë ose të konvalishencës",
+      "është e nevojshme për pacientin"
+    ],
+    "correct": 2,
+    "explanation": "Sjellja regresive gjatë tranzicionit është karakteristikë e stadit të tretë (konvalishencës)."
+  },
+  {
+    "id": "img-12-etike-histologji-021",
+    "question": "Kujdesi mjekësor paliativ:",
+    "answers": [
+      "konsiston në zgjatjen e jetës së pacientit",
+      "vepron mbi shkakun e një sëmundjeje",
+      "përdoret në stadin terminal të një sëmundjeje të pashërueshme",
+      "përfshin vetëm terapinë psikologjike të pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Kujdesi paliativ përdoret në stadin terminal."
+  },
+  {
+    "id": "img-12-etike-histologji-022",
+    "question": "Eutanazia pasive:",
+    "answers": [
+      "zgjat jetën e pacientit",
+      "kërkon përdorimin e terapisë intensive",
+      "zbatohet në sëmundje të pashërueshme, pavarësisht stadit të sëmundjes",
+      "refuzon teprimin terapeutik"
+    ],
+    "correct": 3,
+    "explanation": "Eutanazia pasive refuzon teprimin terapeutik."
+  },
+  {
+    "id": "img-12-etike-histologji-023",
+    "question": "Konsenti është shprehje e parimit:",
+    "answers": [
+      "utilitarist",
+      "të pavarësisë dhe paprekshmërisë së personit",
+      "të totalitetit",
+      "konfidencialitetit"
+    ],
+    "correct": 1,
+    "explanation": "Konsenti i informuar është shprehje e parimit të autonomisë/pavarësisë së personit."
+  },
+  {
+    "id": "img-12-etike-histologji-024",
+    "question": "Cila nga simptomat e mëposhtme është shenja kryesore e jatrogjenive:",
+    "answers": [
+      "pagjumësia",
+      "djersitja e shtuar",
+      "dobësia e përgjithshme",
+      "frika (fobia) nga vdekja ose nga ndonjë sëmundje e pashërueshme"
+    ],
+    "correct": 3,
+    "explanation": "Frika/fobia nga vdekja apo sëmundja e pashërueshme është shenjë klasike e efektit jatrogjen."
+  },
+  {
+    "id": "img-12-etike-histologji-025",
+    "question": "Cila nga shprehjet e mëposhtme mbi Moralin është e gabuar:",
+    "answers": [
+      "ka të bëjë drejtpërdrejt me veprimet që pasqyrojnë sjelljet e njerëzve",
+      "tek morali normat janë të dhëna",
+      "ka një domethenie më të gjerë dhe me të thellë sesa Etika",
+      "në themel të cdo veprimi moral qëndron fjala \"duhet\""
+    ],
+    "correct": 2,
+    "explanation": "Etika ka kuptim më të gjerë se morali, prandaj pohimi është i pasaktë."
+  },
+  {
+    "id": "img-12-etike-histologji-026",
+    "question": "Në teoritë e jo pasojave:",
+    "answers": [
+      "veprimi është i drejtë nëse ai është i bazuar vetëm në ligje apo rregullore",
+      "veprimi është korrekt nëse funksionon dhe nëse është mëse i domosdoshëm",
+      "veprimi është i mirë për aq kohë sa efektet janë të mira",
+      "veprimi është i mirë nëse nga ky përfiton vetë personi"
+    ],
+    "correct": 0,
+    "explanation": "Sipas teorive jo-pasojash (deontologjike), veprimi cilësohet i drejtë bazuar në rregulla/ligje, jo në pasoja."
+  },
+  {
+    "id": "img-12-etike-histologji-027",
+    "question": "Terapia \"mbështetëse\" në stadin e tretë të periudhës kalimtare ose të tranzicionit të pacientit:",
+    "answers": [
+      "kryhet nga infermieri",
+      "kryhet nga vetë pacienti",
+      "kërkon një eksperiencë mjekësore të personelit mjekësor",
+      "asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Terapia mbështetëse në fazën e tretë kryhet nga infermieri."
+  },
+  {
+    "id": "img-12-etike-histologji-028",
+    "question": "Mjekimi paliativ:",
+    "answers": [
+      "përdoret te një sëmundje e pakurueshme pavarësisht stadit të sëmundjes",
+      "përfshin vetëm mjekimin me barna të pacientit",
+      "ruan dinjitetin dhe pavarësinë e pacientit",
+      "përdoret tek pacientët që vuajnë nga sëmundje kronike"
+    ],
+    "correct": 0,
+    "explanation": "Mjekimi paliativ përdoret te sëmundja e pakurueshme, pavarësisht stadit."
+  },
+  {
+    "id": "img-12-etike-histologji-029",
+    "question": "Për cilën nga stadet e periudhës kalimtare ose të tranzicionit, për pacientin është karakteristike sjellja regresive:",
+    "answers": [
+      "stadin e parë",
+      "stadin e dytë",
+      "stadin e tretë",
+      "në të tre stadet"
+    ],
+    "correct": 2,
+    "explanation": "Sjellja regresive është karakteristikë e stadit të tretë."
+  },
+  {
+    "id": "img-12-etike-histologji-030",
+    "question": "Koncepti i cilesisë së jetës, në rrethanat kur jeta e pacientit mbahet në kushte artificiale:",
+    "answers": [
+      "vë theksin tek ekzistenca biologjike e jetës, pavarësisht cilësisë së saj",
+      "mbështet konceptin e karakterit të shenjtë të jetës",
+      "thekson se jeta e njeriut nuk duhet të zgjatet",
+      "mbështet zgjatjen e jetës së pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Koncepti i cilësisë së jetës kundërshton zgjatjen artificiale të jetës kur cilësia e saj mungon."
+  },
+  {
+    "id": "img-12-etike-histologji-031",
+    "question": "Mohimi i sëmundjes, për cilin stad të periudhës kalimtare ose të tranzicionit është karakteristike:",
+    "answers": [
+      "stadin e parë",
+      "stadin e dytë",
+      "stadin e tretë",
+      "të 3 stadet"
+    ],
+    "correct": 0,
+    "explanation": "Mohimi i sëmundjes është karakteristikë e stadit të parë."
+  },
+  {
+    "id": "img-12-etike-histologji-032",
+    "question": "Plotësimi i detyrës së parandalimit të sëmundjeve, ka çuar në konflikt me parimin e:",
+    "answers": [
+      "universalitetit",
+      "mirëbërësisë",
+      "konfidencialitetit",
+      "barazisë"
+    ],
+    "correct": 2,
+    "explanation": "Detyra e parandalimit (p.sh. raportimi i sëmundjeve) shpesh bie ndesh me ruajtjen e konfidencialitetit."
+  },
+  {
+    "id": "img-12-etike-histologji-033",
+    "question": "Parimi i pavarësisë së pacientit për të refuzuar mjekimin, hyn në konflikt me parimin:",
+    "answers": [
+      "utilitarist",
+      "të barazisë",
+      "drejtësisë dhe paanshmërisë",
+      "mirëbërësisë"
+    ],
+    "correct": 3,
+    "explanation": "Refuzimi i mjekimit nga pacienti mund të vijë në kundërshtim me parimin e mirëbërjes (beneficencës)."
+  },
+  {
+    "id": "img-12-etike-histologji-034",
+    "question": "Simptoma e hospitalitetit është karakteristike për ata pacientë, të cilët:",
+    "answers": [
+      "nuk e durojne dot varësinë nga të tjerët",
+      "e kanë të vështirë të zbatojnë regjimin e këshilluar",
+      "fillojnë të preokupohen për vetveten që të rifillojnë punën sa më parë",
+      "e pelqejnë shumë regresionin dhe duan që ta zgjasin atë pambarim"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma e hospitalizmit karakterizohet nga një dëshirë për të vazhduar në gjendjen e varësisë/regresionit."
+  },
+  {
+    "id": "img-12-etike-histologji-035",
+    "question": "Në cilin rast nuk duhet të respektohet sekreti mjekësor:",
+    "answers": [
+      "sëmundje të trashëguara",
+      "somnambulizmi",
+      "disa sëmundje të rënda infektive",
+      "enuresis nokturna"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundjet e rënda infektive raportueshme përbëjnë përjashtim ligjor nga sekreti mjekësor."
+  },
+  {
+    "id": "img-12-etike-histologji-036",
+    "question": "Cili nga pohimet mbi fatkeqësinë mjekësore është i gabuar:",
+    "answers": [
+      "ështe e lidhur me sëmundje të rënda të pacientit",
+      "vjen si pasojë e veçorive individuale të organizmit",
+      "vjen si pasojë e një gabimi apo pakujdesie të njeriut të shëndetësisë",
+      "është pasojë e ndërlikimeve gjatë proçedurave të ndryshme mjekësore"
+    ],
+    "correct": 2,
+    "explanation": "Fatkeqësia mjekësore nuk është gabim i shëndetësisë."
+  },
+  {
+    "id": "img-12-etike-histologji-037",
+    "question": "Jatrogjenitë mund të njihen ndryshe dhe si:",
+    "answers": [
+      "gabime diagnostike",
+      "fatkeqësi mjekësore",
+      "sëmundje sugjestionuese në mjekësi",
+      "gabime terapeutike"
+    ],
+    "correct": 2,
+    "explanation": "Jatrogjenitë njihen ndryshe si 'sëmundje sugjestionuese në mjekësi'."
+  },
+  {
+    "id": "img-12-etike-histologji-038",
+    "question": "Lëvizja \"Hospike\" iu ofron ndihmë:",
+    "answers": [
+      "të sëmurëve kronikë",
+      "pacientëve me nivel të ulët ekonomik",
+      "të sëmurëve të pashpresë për jetën",
+      "të sëmurëve handikapatë"
+    ],
+    "correct": 2,
+    "explanation": "Lëvizja Hospis ofron kujdes për të sëmurët terminalë (të pashpresë)."
+  },
+  {
+    "id": "img-12-etike-histologji-039",
+    "question": "Tek pacientet e moshuar, ka:",
+    "answers": [
+      "shtim të perceptimit të dhimbjes",
+      "ulje të pragut të dhimbjes",
+      "dhimbje atipike",
+      "rigjenerim të neuroneve në palcën shpinore"
+    ],
+    "correct": 2,
+    "explanation": "Pacientët e moshuar shpesh paraqesin dhimbje atipike (manifestim jo tipik)."
+  },
+  {
+    "id": "img-12-etike-histologji-040",
+    "question": "Cili nga pohimet që lidhen me Teprimin terapeutik, është i gabuar:",
+    "answers": [
+      "përdoret tek pacientet në stadin terminal të sëmundjes",
+      "ka për qëllim zgjatjen e jetës së pacientit",
+      "nga pikëpamja etike pranohet në bazë të konceptit të së drejtës për te vdekur",
+      "është në përputhje me konceptin e shenjtërimit të jetës"
+    ],
+    "correct": 2,
+    "explanation": "Teprimi terapeutik NUK pranohet etikisht sipas konceptit të së drejtës për të vdekur — përkundrazi, ai kundërshtohet prej tij."
+  },
+  {
+    "id": "img-12-etike-histologji-041",
+    "question": "Testamenti i jetës:",
+    "answers": [
+      "i paraprin përdorimit të eutanazisë aktive",
+      "shkruhet nga pacienti në momentet e fundit të jetës së tij",
+      "hyn në fuqi pas vdekjes së pacientit",
+      "mbështetet në zbatimin e konsentit"
+    ],
+    "correct": 3,
+    "explanation": "Testamenti i jetës mbështetet në konsent."
+  },
+  {
+    "id": "img-12-etike-histologji-042",
+    "question": "Pranimi zyrtar i eutanazisë aktive, do të rritë mundësitë për:",
+    "answers": [
+      "kërkime në fushën e mjekësisë paliative",
+      "zbulimin e ndonjë medikamenti të ri për shpëtimin e pacientit",
+      "abuzime të ndryshme me pacientët",
+      "përjashtimin e ndonjë diagnoze të gabuar në lidhje me pacientin"
+    ],
+    "correct": 2,
+    "explanation": "Kundërshtarët e legalizimit argumentojnë se kjo rrit rrezikun për abuzim me pacientët e cenueshëm."
+  },
+  {
+    "id": "img-12-etike-histologji-043",
+    "question": "Gabimet mjekësore të shkaktuara nga vetë njerëzit e shëndetësisë, quhen:",
+    "answers": [
+      "gabime diagnostike",
+      "jatrogjeni",
+      "gabime tekniko - kuruese",
+      "gabime taktiko - kuruese"
+    ],
+    "correct": 1,
+    "explanation": "Gabimet e shkaktuara nga vetë personeli shëndetësor njihen si jatrogjeni."
+  },
+  {
+    "id": "img-12-etike-histologji-044",
+    "question": "Cila nga alternativat e mëposhtme në lidhje me Dashjen kriminale është e gabuar:",
+    "answers": [
+      "bën pjesë ne Shkeljet e Kodit Penal",
+      "quhet krim mjekësor",
+      "bën pjesë ne shkeljet e Kodit Deontologjik",
+      "kryhet me qëllim nga njeriu i shëndetësisë"
+    ],
+    "correct": 2,
+    "explanation": "Dashja kriminale bën pjesë në shkeljet e Kodit Penal, jo thjesht të Kodit Deontologjik."
+  },
+  {
+    "id": "img-12-etike-histologji-045",
+    "question": "Në dhimbjen kronike, pacienti:",
+    "answers": [
+      "shfaq grimasa në fytyrë",
+      "flet shumicën e kohës për dhimbjen",
+      "qan dhe rënkon gjithë kohën nga dhimbja",
+      "ka shenja depresioni"
+    ],
+    "correct": 3,
+    "explanation": "Në dhimbjen kronike shfaqen shenja depresioni."
+  },
+  {
+    "id": "img-12-etike-histologji-046",
+    "question": "Vaksinat japin:",
+    "answers": [
+      "imunitet artificial te fituar pasiv",
+      "imunitet natyral aktiv",
+      "imunitet natyral pasiv",
+      "imunitet artificial te fituar aktiv"
+    ],
+    "correct": 3,
+    "explanation": "Vaksinat nxisin organizmin të prodhojë vetë antitrupa — imunitet artificial aktiv."
+  },
+  {
+    "id": "img-12-etike-histologji-047",
+    "question": "Nuk luan rol mbrojtes ne traktin respirator:",
+    "answers": [
+      "hunda",
+      "goja",
+      "epiteli respirator",
+      "leukocitet"
+    ],
+    "correct": 1,
+    "explanation": "Goja nuk luan rol mbrojtës specifik të njëjtë si hunda/epiteli/leukocitet në traktin respirator."
+  },
+  {
+    "id": "img-12-etike-histologji-048",
+    "question": "Ajri rezidual i mushkerive:",
+    "answers": [
+      "matet me spirometer",
+      "varion nga 2000-3000 ml",
+      "quhet sasia e ajrit qe mbetet ne mushkeri pas nje frymenxjerrje te sforcuar",
+      "quhet sasia e ajrit qe del gjate nje frymenxjerrje normale"
+    ],
+    "correct": 2,
+    "explanation": "Ajri rezidual është sasia që mbetet në mushkëri pas frymenxjerrjes së sforcuar (nuk matet direkt me spirometer)."
+  },
+  {
+    "id": "img-12-etike-histologji-049",
+    "question": "Nuk eshte shenje e inflamacionit:",
+    "answers": [
+      "dhimbja",
+      "skuqja",
+      "ethja",
+      "enjtja"
+    ],
+    "correct": 2,
+    "explanation": "Ethja nuk bën pjesë në shenjat klasike lokale të inflamacionit."
+  },
+  {
+    "id": "img-12-etike-histologji-050",
+    "question": "Adrenalina prodhohet ne:",
+    "answers": [
+      "koren e surenales",
+      "pankreas",
+      "hipofizen e perparme",
+      "koren renale"
+    ],
+    "correct": 0,
+    "explanation": "Adrenalina prodhohet në gjëndrën surrenale."
+  },
+  {
+    "id": "img-12-etike-histologji-051",
+    "question": "Nivelet mesatare te ekspozimit:",
+    "answers": [
+      "Te destinuara per ekspozimet 15 minuteshe",
+      "Te destinuara per ekspozimet 8 oreshe",
+      "Nuk duhen tejkaluar per asnje moment",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Nivelet mesatare të ekspozimit janë për ekspozime 8-orëshe."
+  }
+]

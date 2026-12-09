@@ -1,0 +1,191 @@
+#root:has(.fieldPicker) {
+  width: 100%;
+  max-width: none;
+  min-height: 100svh;
+  border: 0;
+  text-align: left;
+  background: var(--page-bg);
+}
+
+.fieldPicker {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(224, 229, 255, .46), transparent 43%),
+    var(--page-bg);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.fieldHeader {
+  height: 82px;
+  padding: 0 clamp(24px, 7vw, 108px);
+  padding-right: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.brandMark {
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -1.1px;
+  text-decoration: none;
+}
+
+.brandMark span { color: #7665df; }
+
+.accountChip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.accountAvatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.accountChevron { margin-left: 5px; color: var(--muted); font-size: 16px; }
+
+.fieldContent {
+  width: min(100% - 40px, 930px);
+  margin: auto;
+  padding: 74px 0 68px;
+  text-align: center;
+}
+
+.welcomeTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.55px;
+}
+
+.welcomeDot { width: 7px; height: 7px; border-radius: 50%; background: #8a7be8; box-shadow: 0 0 0 4px #ebe9ff; }
+
+.fieldContent h1 {
+  margin: 17px 0 10px;
+  color: var(--ink);
+  font-size: clamp(36px, 5vw, 49px);
+  font-weight: 720;
+  letter-spacing: -2px;
+  line-height: 1.1;
+}
+
+.fieldIntro { color: var(--muted); font-size: 15px; line-height: 1.7; }
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 43px;
+  text-align: left;
+}
+
+.fieldCard {
+  min-height: 205px;
+  padding: 22px 24px 19px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: 0 5px 20px rgba(35, 42, 76, .035);
+  cursor: pointer;
+  text-align: left;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.fieldCard:hover, .fieldCard:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+  outline: none;
+}
+
+.fieldCard--soon { cursor: default; }
+.fieldCard--soon .fieldCardAction { color: var(--muted); }
+
+.fieldCardTop { width: 100%; display: flex; align-items: center; justify-content: space-between; }
+.fieldIcon { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 12px; font-size: 24px; font-weight: 600; }
+.fieldNumber { color: var(--muted); font-family: ui-monospace, monospace; font-size: 11px; letter-spacing: 1px; }
+.fieldCardTitle { margin-top: 17px; font-size: 19px; font-weight: 680; letter-spacing: -.35px; }
+.fieldCardTitle--short { display: none; }
+.fieldCardSubtitle { margin-top: 5px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.fieldCardAction { width: 100%; margin-top: auto; padding-top: 13px; display: flex; justify-content: space-between; color: var(--accent); font-size: 11px; font-weight: 650; }
+.fieldCardAction span { font-size: 15px; line-height: 11px; }
+.fieldCard--rose .fieldIcon { color: #c75d7e; background: #fff0f4; }
+.fieldCard--blue .fieldIcon { color: #4d81bd; background: #edf5ff; }
+.fieldCard--amber .fieldIcon { color: #b58234; background: #fff6e5; }
+.fieldCard--violet .fieldIcon { color: #7163cf; background: #f0edff; }
+
+.fieldFootnote { margin-top: 24px; color: var(--muted); font-size: 12px; }
+.fieldFootnote span { margin-right: 6px; color: var(--accent); }
+.fieldFooter { min-height: 62px; padding: 0 clamp(24px, 7vw, 108px); display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border); color: var(--muted); font-size: 10px; letter-spacing: .55px; }
+.fieldFooter > span:first-child { font-weight: 700; letter-spacing: 1px; }
+.footerDot { margin: 0 5px; color: var(--accent); }
+
+.fieldSwitch {
+  position: absolute;
+  top: 18px;
+  right: 156px;
+  z-index: 2;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+@media (max-width: 620px) {
+  .fieldHeader { display: none; }
+  .fieldContent { width: min(100% - 32px, 450px); padding: 64px 0 45px; }
+  .fieldContent h1 { letter-spacing: -1.4px; }
+  .fieldIntro { max-width: 330px; margin: auto; font-size: 13px; }
+  .fieldGrid { grid-template-columns: 1fr; gap: 12px; margin-top: 30px; }
+  .fieldCard { min-height: 0; padding: 15px 18px; align-items: center; }
+  .fieldCardTop, .fieldCardSubtitle, .fieldCardAction { display: none; }
+  .fieldCardTitle { margin-top: 0; font-size: 16px; }
+  .fieldCardTitle--full { display: inline; }
+  .fieldCardTitle--short { display: none; }
+  .fieldFooter { padding: 14px 20px; gap: 8px; flex-direction: column; justify-content: center; }
+  .accountChip { font-size: 0; }
+  .accountAvatar { font-size: 13px; }
+  .themeToggle { width: 38px; min-width: 38px; min-height: 38px; padding: 0; gap: 0; font-size: 0; }
+  .themeToggle span { font-size: 17px; }
+  .fieldSwitch { right: 142px; }
+}
+
+.appShell[data-theme="dark"] .fieldCard--rose .fieldIcon { color: #ff9ab5; background: #492a3a; }
+.appShell[data-theme="dark"] .fieldCard--blue .fieldIcon { color: #8fc1ff; background: #243a55; }
+.appShell[data-theme="dark"] .fieldCard--amber .fieldIcon { color: #ffd38a; background: #493b26; }
+.appShell[data-theme="dark"] .fieldCard--violet .fieldIcon { color: #c4bdff; background: #302b50; }
+.appShell[data-theme="dark"] .fieldPicker {
+  background: radial-gradient(ellipse at 50% 38%, rgba(126, 111, 238, .11), transparent 43%), var(--page-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fieldCard { transition: none; }
+}

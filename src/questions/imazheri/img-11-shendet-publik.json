@@ -1,0 +1,494 @@
+[
+  {
+    "id": "img-11-shendet-publik-001",
+    "question": "Fushat e veprimit te shendetit publik te ri:",
+    "answers": [
+      "Adaptimi i nje perqasje multi-faktoriale",
+      "Sigurimi i pjesemarrjes se gjere te komunitetit",
+      "Forcimi i kapaciteteve institucionale",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Shëndeti publik i ri përfshin pjesëmarrjen e gjerë të komunitetit."
+  },
+  {
+    "id": "img-11-shendet-publik-002",
+    "question": "Sfidat e shendetit publik te ri:",
+    "answers": [
+      "Obeziteti",
+      "Asbestoza",
+      "Kanceri i endometrit",
+      "Te gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Obeziteti është një ndër sfidat kryesore moderne të shëndetit publik."
+  },
+  {
+    "id": "img-11-shendet-publik-003",
+    "question": "Epidemiologjia studion:",
+    "answers": [
+      "Statistiken",
+      "Higjenen",
+      "Shpeshtesine e semundjeve",
+      "Metodat"
+    ],
+    "correct": 2,
+    "explanation": "Epidemiologjia studion shpeshtësinë dhe shpërndarjen e sëmundjeve."
+  },
+  {
+    "id": "img-11-shendet-publik-004",
+    "question": "Faktoret demografike kane te bejne me:",
+    "answers": [
+      "Nivelin e enzimave",
+      "Aktivitetin fizik",
+      "Grupet etnike",
+      "Grupin e gjakut"
+    ],
+    "correct": 2,
+    "explanation": "Faktorët demografikë përfshijnë karakteristika si grupet etnike, mosha, gjinia."
+  },
+  {
+    "id": "img-11-shendet-publik-005",
+    "question": "Faktoret biologjike jane si p.sh.:",
+    "answers": [
+      "Gjendja e punesimit",
+      "Anti-trupat",
+      "Sjelljet seksuale",
+      "Te gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Antitrupat janë faktorë biologjikë; punësimi dhe sjelljet seksuale janë faktorë socialë/sjelljes."
+  },
+  {
+    "id": "img-11-shendet-publik-006",
+    "question": "Faktoret gjenetike jane:",
+    "answers": [
+      "Mosha",
+      "Duhanpirja",
+      "Konsumi i alkolit",
+      "Asnjera"
+    ],
+    "correct": 3,
+    "explanation": "Mosha, duhani dhe alkooli nuk janë faktorë gjenetikë; kështu asnjëra nuk i përshtatet."
+  },
+  {
+    "id": "img-11-shendet-publik-007",
+    "question": "Faktoret socio-ekonomike jane:",
+    "answers": [
+      "Aktiviteti fizik",
+      "Profesioni",
+      "Perdorimi i drogave",
+      "Te gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Profesioni është faktor socio-ekonomik; aktiviteti fizik dhe drogat janë faktorë sjelljeje."
+  },
+  {
+    "id": "img-11-shendet-publik-008",
+    "question": "Stili dhe menyra e jeteses kane te bejne me:",
+    "answers": [
+      "Duhanpirjen",
+      "Sjelljet seksuale",
+      "Faktoret dietetike",
+      "Te gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Stili i jetesës përfshin duhanin, sjelljet seksuale dhe faktorët dietetikë."
+  },
+  {
+    "id": "img-11-shendet-publik-009",
+    "question": "Qellimi i nje kerkimi epidemiologjik eshte:",
+    "answers": [
+      "Ndricimi i faktoreve etiologjike",
+      "Studimet eksperimentale",
+      "Studimet transversale",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Qëllimi kryesor i kërkimit epidemiologjik është ndriçimi i faktorëve etiologjikë."
+  },
+  {
+    "id": "img-11-shendet-publik-010",
+    "question": "Randomizimi ndodh ne:",
+    "answers": [
+      "Studimet transversale",
+      "Studimet rast-kontroll",
+      "Studimet kohorte",
+      "Asnjera"
+    ],
+    "correct": 3,
+    "explanation": "Randomizimi është karakteristikë e studimeve eksperimentale, jo e këtyre studimeve observuese."
+  },
+  {
+    "id": "img-11-shendet-publik-011",
+    "question": "Epidemia i referohet:",
+    "answers": [
+      "Rritjes se incidences",
+      "Rritjes se prevalences",
+      "Rritjes se rriskut relativ",
+      "Te gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Pandemia i referohet rritjes së madhe të incidencës në shkallë globale."
+  },
+  {
+    "id": "img-11-shendet-publik-012",
+    "question": "Pandemia i referofehet:",
+    "answers": [
+      "Rritjes incidences",
+      "Rritjes se rriskut relativ",
+      "Rritjes se prevalences",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Pandemia i referohet rritjes së madhe të incidencës në shkallë globale."
+  },
+  {
+    "id": "img-11-shendet-publik-013",
+    "question": "Kurba epidemike perfaqeson:",
+    "answers": [
+      "Incidencen",
+      "Imunitetin e grupit",
+      "Shperndarjen e periudhave te inkubacionit",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Në një epidemi me burim të përbashkët kurba epidemike pasqyron shpërndarjen e periudhave të inkubacionit të të sëmurëve."
+  },
+  {
+    "id": "img-11-shendet-publik-014",
+    "question": "Fluoroza eshte nje:",
+    "answers": [
+      "Pandemi",
+      "Endemi",
+      "Epidemi",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Fluoroza konsiderohet gjendje endemike, e lidhur me përqendrime të larta fluori në zona të caktuara."
+  },
+  {
+    "id": "img-11-shendet-publik-015",
+    "question": "Survejanca epidemiologjike eshte:",
+    "answers": [
+      "Pasive",
+      "Sentinele",
+      "Aktive",
+      "Te gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Survejanca epidemiologjike mund të jetë pasive, sentinelë ose aktive."
+  },
+  {
+    "id": "img-11-shendet-publik-016",
+    "question": "Incidenca eshte:",
+    "answers": [
+      "Numri i rasteve te reja",
+      "Prevalence",
+      "Studim rasti",
+      "Te gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Incidenca është numri i rasteve të reja të një sëmundjeje."
+  },
+  {
+    "id": "img-11-shendet-publik-017",
+    "question": "Prevalenca eshte:",
+    "answers": [
+      "Incidence",
+      "Epidemi",
+      "Rrisk relativ",
+      "Asnjera"
+    ],
+    "correct": 3,
+    "explanation": "Asnjëra nga opsionet e listuara nuk përkufizon saktë prevalencën."
+  },
+  {
+    "id": "img-11-shendet-publik-018",
+    "question": "Studimet deskriptive jane:",
+    "answers": [
+      "Analitike",
+      "Vezhguese",
+      "Eksperimentale",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Studimet deskriptive janë vëzhguese (nuk testojnë hipoteza shkakësore)."
+  },
+  {
+    "id": "img-11-shendet-publik-019",
+    "question": "Studimet analitike:",
+    "answers": [
+      "Zbulojne lidhje",
+      "Provojne hipoteza",
+      "Rrezojne hipoteza",
+      "Te gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Studimet analitike zbulojnë lidhje dhe testojnë hipoteza."
+  },
+  {
+    "id": "img-11-shendet-publik-020",
+    "question": "Ne cilat studime, studiuesi luan rol aktiv:",
+    "answers": [
+      "Studimet kohorte",
+      "Studimet eksperimentale",
+      "Studimet trasversale",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Në studimet eksperimentale studiuesi ndërhyn aktivisht (cakton ekspozimin)."
+  },
+  {
+    "id": "img-11-shendet-publik-021",
+    "question": "Studimet kohorte njehsojne:",
+    "answers": [
+      "Prevalencen",
+      "Incidencen",
+      "Prevalencen dhe incidencen",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Studimet kohorte njehsojnë incidencën (ndjekin subjektet në kohë)."
+  },
+  {
+    "id": "img-11-shendet-publik-022",
+    "question": "Studimet rast-kontroll:",
+    "answers": [
+      "Jane me kosto te ulet",
+      "Jane me kosto te larte",
+      "Jane me kosto mesatare",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Studimet rast-kontroll kanë kosto të ulët krahasuar me kohortet."
+  },
+  {
+    "id": "img-11-shendet-publik-023",
+    "question": "Rreziku absolut eshte:",
+    "answers": [
+      "Incidenca e semundjes",
+      "Prevalenca e semundjes",
+      "Diferenca e rriskut",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Rreziku absolut është incidenca e sëmundjes në grupin e ekspozuar."
+  },
+  {
+    "id": "img-11-shendet-publik-024",
+    "question": "Madhesite e shoqerimit jane:",
+    "answers": [
+      "Madhesi te shpeshtesise",
+      "Madhesi te frekuences",
+      "Madhesi te semundjes",
+      "Asnjera"
+    ],
+    "correct": 3,
+    "explanation": "Madhësitë e shoqërimit (RR, OR) nuk janë madhësi të shpeshtësisë, frekuencës apo sëmundjes; përgjigjja e dhënë është 'asnjëra'."
+  },
+  {
+    "id": "img-11-shendet-publik-025",
+    "question": "Studimet kohorte jane:",
+    "answers": [
+      "Kosto te ulet",
+      "Kosto te larte",
+      "Me periudhe te shkurter per tu zhvilluar",
+      "Te gjitha"
+    ],
+    "correct": 1,
+    "explanation": "Studimet kohorte kërkojnë kohë të gjatë ndjekjeje dhe kanë kosto të lartë."
+  },
+  {
+    "id": "img-11-shendet-publik-026",
+    "question": "Studimet eksperimentale jane:",
+    "answers": [
+      "Eksperimente te mirefillta",
+      "Pseudo-eksperimente",
+      "Eksperimente te mirëfillta dhe pseudo-eksperimente",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Studimet eksperimentale përfshijnë si eksperimentet e mirëfillta ashtu edhe pseudo-eksperimentet."
+  },
+  {
+    "id": "img-11-shendet-publik-027",
+    "question": "Studimet vezhguese jane:",
+    "answers": [
+      "Observuese",
+      "Analitike",
+      "Deskriptive",
+      "Asnjera"
+    ],
+    "correct": 0,
+    "explanation": "Studimet vëzhguese janë observuese (studiuesi vëzhgon pa ndërhyrë)."
+  },
+  {
+    "id": "img-11-shendet-publik-028",
+    "question": "Nje lidhje mund te jete:",
+    "answers": [
+      "Statistikore",
+      "Shkakesore",
+      "Statistikore dhe shkakesore",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Një lidhje mund të jetë statistikore, shkakësore ose të dyja."
+  },
+  {
+    "id": "img-11-shendet-publik-029",
+    "question": "Për ribozomet nuk është e vërtetë që:",
+    "answers": [
+      "Në to kryhet sinteza e proteinave",
+      "Përmbajnë arn",
+      "Përbëhen nga subuniteti i madh dhe i vogël",
+      "Nuk përmbajnë proteina strukturore"
+    ],
+    "correct": 3,
+    "explanation": "Ribozomet PËRMBAJNË proteina strukturore, prandaj pohimi i kundërt është i gabuar."
+  },
+  {
+    "id": "img-11-shendet-publik-030",
+    "question": "Nuk është e vërtetë që bërthama:",
+    "answers": [
+      "Ka përmasa të ndryshme në qeliza të ndryshme",
+      "Ka forma të ndryshme ne qeliza të ndryshme",
+      "Permban material gjenetik ne trajten e adn",
+      "Vendoset gjithmonë në qendër të qelizës"
+    ],
+    "correct": 3,
+    "explanation": "Bërthama nuk vendoset gjithmonë në qendër të qelizës (p.sh. te qelizat dhjamore)."
+  },
+  {
+    "id": "img-11-shendet-publik-031",
+    "question": "Gjeni pohimin e gabuar për indin epitelial:",
+    "answers": [
+      "Ka pozicion kufitar",
+      "Ka enë gjaku",
+      "Ka veti rigjeneruese",
+      "Ka polaritet të theksuar në disa lloje qelizash"
+    ],
+    "correct": 1,
+    "explanation": "Epiteli është avaskular; ushqehet me difuzion nga indi lidhor."
+  },
+  {
+    "id": "img-11-shendet-publik-032",
+    "question": "Cili pohim është i gabuar për adn:",
+    "answers": [
+      "Gjendet vetëm në bërthamë",
+      "Shoqërohet nga proteinat histone",
+      "Organizohet në kromozome",
+      "Organizohet në kromatinë"
+    ],
+    "correct": 0,
+    "explanation": "ADN gjendet edhe në mitokondrie."
+  },
+  {
+    "id": "img-11-shendet-publik-033",
+    "question": "Formimi i njëkohshëm i eritrocitit, trombocitit dhe granulociteve realizohet në:",
+    "answers": [
+      "Nyjen limfatike",
+      "Lien",
+      "Palcën e kuqe të kockave",
+      "Hepar"
+    ],
+    "correct": 2,
+    "explanation": "Hematopoeza (eritrocite, trombocite, granulocite) ndodh në palcën e kuqe të kockave."
+  },
+  {
+    "id": "img-11-shendet-publik-034",
+    "question": "Për neuronin është e gabuar që:",
+    "answers": [
+      "është njësia morfologjike dhe funksionale e indit nervor",
+      "nuk ka aftësi të shumohet",
+      "aksonet e tij permbajne lende tigroide",
+      "dentritet janë më të shkurtër se aksoni"
+    ],
+    "correct": 2,
+    "explanation": "Lëndët tigroide (trupat Nissl) ndodhen në trupin qelizor/dendritet, jo në akson."
+  },
+  {
+    "id": "img-11-shendet-publik-035",
+    "question": "Për pankreasin është e gabuar që:",
+    "answers": [
+      "ka funksion endokrin dhe ekzokrin",
+      "indi ekzokrin paraqitet ne trajten e ishujve te langehansit",
+      "pjesa ekzokrine përbën pjesën më të madhe të gjendrës",
+      "pjesa endokrine prodhon glukagon"
+    ],
+    "correct": 1,
+    "explanation": "Indi ekzokrin nuk formon ishujt e Langerhansit; ishujt përbëjnë pjesën endokrine."
+  },
+  {
+    "id": "img-11-shendet-publik-036",
+    "question": "Në veshkë sintetizohen substancat e mëposhtme, përveç:",
+    "answers": [
+      "Reninës",
+      "Eritropoetinës",
+      "Aldosteronit",
+      "Angiotensinogjenit"
+    ],
+    "correct": 3,
+    "explanation": "Angiotensinogjeni sintetizohet në mëlçi, jo në veshkë."
+  },
+  {
+    "id": "img-11-shendet-publik-037",
+    "question": "Epiteli i kavitetit oral është:",
+    "answers": [
+      "Më i keratinizuari i trupit të njeriut",
+      "Pseudo-shumështresor prizmatik",
+      "I mbuluar në sipërfaqe nga indi muskulor",
+      "Shumështresor i sheshtë"
+    ],
+    "correct": 3,
+    "explanation": "Epiteli i kavitetit oral është shumështresor i sheshtë."
+  },
+  {
+    "id": "img-11-shendet-publik-038",
+    "question": "Cili është pohim i gabuar për kompleksin golxhi:",
+    "answers": [
+      "vendoset përballë bërthamës",
+      "është më i shprehur në qelizat sekretore",
+      "në të kryhet trafiku më i madh i makromolekulave",
+      "ndërmjet tij dhe rep-it ka komunikim direkt"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi mes Golgi dhe RE bëhet nëpërmjet vezikulave, jo direkt."
+  },
+  {
+    "id": "img-11-shendet-publik-039",
+    "question": "Gjeni pohimin e gabuar në lidhje me bërthamën:",
+    "answers": [
+      "Madhësia e saj është e ndryshme në qeliza të ndryshme",
+      "Qelizat kanë gjithmonë vetëm një bërthamë",
+      "Ajo mund të gjendet në dy gjendje fizike",
+      "Kromatina është përbërja kryesore e bërthamës"
+    ],
+    "correct": 1,
+    "explanation": "Disa qeliza (p.sh. osteoklastet) mund të kenë më shumë se një bërthamë."
+  },
+  {
+    "id": "img-11-shendet-publik-040",
+    "question": "Cila nga qelizat e mëposhtme nuk është autoktone në indin lidhor:",
+    "answers": [
+      "Fibroblastet",
+      "Eozinofilet",
+      "Qelizat mezenkimale",
+      "Mastocitet"
+    ],
+    "correct": 1,
+    "explanation": "Eozinofilet janë qeliza migratore, jo autoktone (rezidente) të indit lidhor."
+  },
+  {
+    "id": "img-11-shendet-publik-041",
+    "question": "Për eritrocitet është e gabuar që:",
+    "answers": [
+      "Kanë bërthamë",
+      "Përmbajnë proteinën hemoglobinë",
+      "Kanë formën e diskut bikonkav",
+      "Kanë funksion transportin e oksigjenit dhe dioksidit të karbonit"
+    ],
+    "correct": 0,
+    "explanation": "Eritrocitet e pjekura NUK kanë bërthamë."
+  }
+]

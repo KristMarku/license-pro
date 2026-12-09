@@ -1,0 +1,674 @@
+[
+  {
+    "id": "img-09-anatomi-001",
+    "question": "Cila nga brinjët e mëposhtme nuk është atipike:",
+    "answers": [
+      "Brinja e parë",
+      "Brinja dytë",
+      "Brinja e tretë",
+      "Brinja e dymbëdhjetë"
+    ],
+    "correct": 2,
+    "explanation": "Brinja e tretë (deri në të nëntën) konsiderohet 'tipike'; brinjët 1,2,10,11,12 janë atipike."
+  },
+  {
+    "id": "img-09-anatomi-002",
+    "question": "Brinjët e vërteta janë brinjët :",
+    "answers": [
+      "Nga 1-7",
+      "Nga 1-10",
+      "Nga 1-12",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Brinjët e vërteta (të lidhura drejtpërdrejt me sternumin) janë 1-7."
+  },
+  {
+    "id": "img-09-anatomi-003",
+    "question": "Angulus sternum formohet nëpërmjet:",
+    "answers": [
+      "Manubrium sternum dhe corpus sterni",
+      "Manubrium sternum dhe incisura costale",
+      "Manubrium sternum dhe brinjës",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Angulus sterni formohet nga bashkimi i manubrium sterni me corpus sterni."
+  },
+  {
+    "id": "img-09-anatomi-004",
+    "question": "Shtylla kurrizore ka funksionet e mëposhtme :",
+    "answers": [
+      "Mbrojtës",
+      "Mbështetës",
+      "Lëvizor",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Shtylla kurrizore ka funksione mbrojtëse, mbështetëse dhe lëvizore."
+  },
+  {
+    "id": "img-09-anatomi-005",
+    "question": "Incisura costale ndodhet në:",
+    "answers": [
+      "Vetëm në Manubrium sternumi",
+      "Corpus sternumi",
+      "Mandibul",
+      "Vetëm në brinjë"
+    ],
+    "correct": 1,
+    "explanation": "Incisurat kostale (vendet e lidhjes së kërcit kostal) ndodhen në anët e korpusit të sternumit (dhe manubriumit)."
+  },
+  {
+    "id": "img-09-anatomi-006",
+    "question": "Shtylla kurrizore paraqitet e lëvizshme me përjashtim të regjionit:",
+    "answers": [
+      "Cervical",
+      "Thoracal",
+      "Lumbar",
+      "Sacro-cocsigeal"
+    ],
+    "correct": 3,
+    "explanation": "Regjioni sakro-koksigjeal është i fiksuar (vertebrat e shkrira), jo i lëvizshëm."
+  },
+  {
+    "id": "img-09-anatomi-007",
+    "question": "Shtylla kurrizorre paraqitet më e shkurtër tek:",
+    "answers": [
+      "Adulti",
+      "Moshuari",
+      "Adulti dhe i moshuari",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Me moshën, diskat intervertebrale dhe trupat vertebralë humbasin lartësi, prandaj shtylla kurrizore është më e shkurtër tek moshuari."
+  },
+  {
+    "id": "img-09-anatomi-008",
+    "question": "Brinjët nuk lidhen me:",
+    "answers": [
+      "Proceset transversal të vertebrave",
+      "Sternumi",
+      "Scapula",
+      "Trupat e vertebrave"
+    ],
+    "correct": 2,
+    "explanation": "Brinjët lidhen me vertebrat (trupat dhe proceset tërthore) dhe me sternumin, jo me skapulën."
+  },
+  {
+    "id": "img-09-anatomi-009",
+    "question": "Procesi spinos i vertebrave torakale është:",
+    "answers": [
+      "Në formë katrore",
+      "Spina bifida",
+      "Në formë të tjegullave të catisë",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Procesi spinos i vertebrave torakale ka formë tjegullash çatie (mbivendosje)."
+  },
+  {
+    "id": "img-09-anatomi-010",
+    "question": "Nuk ka trup asnjë nga kockat e:",
+    "answers": [
+      "Klonoses vertebrale",
+      "Rregjionit krural",
+      "Karpeve",
+      "Femuri"
+    ],
+    "correct": 2,
+    "explanation": "Kockat karpale janë kocka të shkurtra, pa trup (diafizë) si kockat e gjata."
+  },
+  {
+    "id": "img-09-anatomi-011",
+    "question": "Mbledhja e muskujve quhet:",
+    "answers": [
+      "Aduksion",
+      "Abduksion",
+      "Flexion",
+      "Extension"
+    ],
+    "correct": 2,
+    "explanation": "Fleksioni është lëvizja e përkuljes/mbledhjes së një artikulacioni, ndryshe nga adduksioni që është lëvizje drejt boshtit të trupit."
+  },
+  {
+    "id": "img-09-anatomi-012",
+    "question": "Pelvisi formohet nga kockat e mëposhtme me përjashtim të:",
+    "answers": [
+      "Oss coxae",
+      "Oss sacrum",
+      "Oss coccygeum",
+      "Vertebrës lumbare të pestë"
+    ],
+    "correct": 3,
+    "explanation": "Vertebra e pestë lumbare nuk bën pjesë strukturisht në pelvis."
+  },
+  {
+    "id": "img-09-anatomi-013",
+    "question": "Skapula nuk ka:",
+    "answers": [
+      "Fose glenoidale",
+      "Fose subskapulare",
+      "Fose supraspinate",
+      "Fose infraspinate"
+    ],
+    "correct": 0,
+    "explanation": "Zona artikulare e skapulës për humerusin quhet saktësisht 'cavitas glenoidalis', jo 'fossa glenoidalis'."
+  },
+  {
+    "id": "img-09-anatomi-014",
+    "question": "Humerusi nuk ka:",
+    "answers": [
+      "Fose olekrani",
+      "Fose kapitis",
+      "Fose radiale",
+      "Fose koroide"
+    ],
+    "correct": 1,
+    "explanation": "Humerusi nuk ka 'fossa kapitis'; ka fossa olecrani, coronoidea dhe radialis."
+  },
+  {
+    "id": "img-09-anatomi-015",
+    "question": "Nuk i takon kafkës:",
+    "answers": [
+      "Calvaria",
+      "Promontorium",
+      "Glabella",
+      "Clivus"
+    ],
+    "correct": 1,
+    "explanation": "Promontoriumi i takon sakrumit/pelvisit, jo kafkës."
+  },
+  {
+    "id": "img-09-anatomi-016",
+    "question": "Procesi zigomatik mungon tek:",
+    "answers": [
+      "Kocka frontale",
+      "Kocka zigomatike",
+      "Kocka temporale",
+      "Maxilla"
+    ],
+    "correct": 1,
+    "explanation": "Vetë kocka zigomatike nuk ka 'proces zigomatik' (ajo formon pjesën zigomatike të harkut); janë kockat e tjera që kanë procese zigomatike drejt saj."
+  },
+  {
+    "id": "img-09-anatomi-017",
+    "question": "Atlasi nuk ka:",
+    "answers": [
+      "Procese artikulare",
+      "Foramen transversal",
+      "Fovea dentis",
+      "Dy tuberkulume"
+    ],
+    "correct": 0,
+    "explanation": "Atlasi nuk ka trup vertebral tipik dhe procese artikulare të plota si vertebrat e tjera; ka vetëm facete artikulare mbi masat laterale."
+  },
+  {
+    "id": "img-09-anatomi-018",
+    "question": "Është proces i skeletit torakal:",
+    "answers": [
+      "Procesus stiloideus",
+      "Procesus xipfoideus",
+      "Procesus mamillaris",
+      "Procesus zygomatikus"
+    ],
+    "correct": 1,
+    "explanation": "Procesi ksifoid i përket sternumit, pjesë e skeletit torakal."
+  },
+  {
+    "id": "img-09-anatomi-019",
+    "question": "Nuk e gjejmë tek sacrum:",
+    "answers": [
+      "Facies artikularis",
+      "Linea transversal",
+      "Cornua sacralia",
+      "Spina sacralis"
+    ],
+    "correct": 3,
+    "explanation": "Spina sacralis nuk ekziston në sakrum; ka crista sacralis."
+  },
+  {
+    "id": "img-09-anatomi-020",
+    "question": "Cili nga muskujt e mëposhtëm nuk fillon me dy koka:",
+    "answers": [
+      "Rectus femoris",
+      "Digastrikus",
+      "Pronator teres",
+      "Gastrocnemius"
+    ],
+    "correct": 0,
+    "explanation": "Rectus femoris ka dy koka origjine (drejtuese dhe reflektuese), ndërsa digastriku ka dy 'barqe' të lidhur nga një tendinë, jo dy koka origjine."
+  },
+  {
+    "id": "img-09-anatomi-021",
+    "question": "Artikulacioni temporomandibular është i tipit:",
+    "answers": [
+      "Cilindrik",
+      "Sferik",
+      "Elipsoid",
+      "Enarthrozis"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni temporomandibular klasifikohet si tip elipsoid/kondilar."
+  },
+  {
+    "id": "img-09-anatomi-022",
+    "question": "Muskujt pektoralë i takojnë:",
+    "answers": [
+      "Abdomenit",
+      "Pelvisit",
+      "Shpinës",
+      "Toraksit"
+    ],
+    "correct": 3,
+    "explanation": "Muskujt pektoralë i takojnë rajonit të toraksit."
+  },
+  {
+    "id": "img-09-anatomi-023",
+    "question": "Muskujt e përtypjes inervohen nga:",
+    "answers": [
+      "N. facial",
+      "N. vagus",
+      "N.trigeminal",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Muskujt e përtypjes inervohen nga dega mandibulare e nervit trigeminal (V)."
+  },
+  {
+    "id": "img-09-anatomi-024",
+    "question": "Muskujt e mimikës:",
+    "answers": [
+      "Lëvizin manibulën",
+      "Inervohen nga n. facial",
+      "Kanë inervime të ndryshme nga njëra -tjetra",
+      "Kanë dy pika fiksimi në kocka"
+    ],
+    "correct": 1,
+    "explanation": "Muskujt e mimikës inervohen nga nervi facial (VII)."
+  },
+  {
+    "id": "img-09-anatomi-025",
+    "question": "Shtrin parakrahun:",
+    "answers": [
+      "m.ekstensor karpi radial longus",
+      "m.ekstensor karpi radial bravis",
+      "m.ekstensor karpi ulnar",
+      "m.triceps brakial"
+    ],
+    "correct": 3,
+    "explanation": "Triceps brachial është muskuli kryesor që shtrin (ekstenon) parakrahun në bërryl."
+  },
+  {
+    "id": "img-09-anatomi-026",
+    "question": "M.deltoideus fiksohet në:",
+    "answers": [
+      "Oss scapula",
+      "Oss Clavikula",
+      "Oss humerusi",
+      "Vertebra e tretë"
+    ],
+    "correct": 2,
+    "explanation": "Muskuli deltoid fiksohet (insertohet) në humerus."
+  },
+  {
+    "id": "img-09-anatomi-027",
+    "question": "Artikulacioni coxo-femoralis është:",
+    "answers": [
+      "Inkogurent",
+      "Kongurent",
+      "Pjesërisht inkogurent",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Artikulacioni koksofemoral konsiderohet inkongruent, pasi koka femorale dhe acetabuli nuk përputhen plotësisht në çdo pozicion lëvizjeje."
+  },
+  {
+    "id": "img-09-anatomi-028",
+    "question": "Në artikulacionin coxo-femoralis bëhen lëvizjet rreth:",
+    "answers": [
+      "Tre boshteve",
+      "Dy boshteve",
+      "Tre dhe më shumë boshteve",
+      "Vetëm rreth një boshti"
+    ],
+    "correct": 0,
+    "explanation": "Koksofemorali është artikulacion sferik (enartrozë) me lëvizje rreth tre boshteve."
+  },
+  {
+    "id": "img-09-anatomi-029",
+    "question": "Artikulacioni genu realizohet ndërmjet:",
+    "answers": [
+      "Femurit, tibies, fibules",
+      "Femurit, tibies, patelles",
+      "Femurit dhe tibies",
+      "Femurit, fibules dhe patelles"
+    ],
+    "correct": 1,
+    "explanation": "Artikulacioni i gjurit realizohet mes femurit, tibies dhe patelës."
+  },
+  {
+    "id": "img-09-anatomi-030",
+    "question": "Në lidhjet e kafkës mbizotërojnë:",
+    "answers": [
+      "Artikulacionet",
+      "Suturat",
+      "Ligamentet",
+      "Sinkondrozat"
+    ],
+    "correct": 1,
+    "explanation": "Në kafkë mbizotërojnë suturat (lidhje fibroze fikse)."
+  },
+  {
+    "id": "img-09-anatomi-031",
+    "question": "Cili nga të mëposhtmit, është funksion i membranës qelizore:",
+    "answers": [
+      "inicion transduksionin e sinjalit",
+      "transporton jone dhe molekula te tjera",
+      "formon kanale selective",
+      "të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Membrana qelizore kryen të gjitha këto funksione."
+  },
+  {
+    "id": "img-09-anatomi-032",
+    "question": "Qelizat shpenzojnë rreth 40% të energjisë së tyre ditore në procesin e:",
+    "answers": [
+      "transport aktiv",
+      "endocitoze",
+      "exocytose",
+      "difuzion të lehtësuar"
+    ],
+    "correct": 0,
+    "explanation": "Transporti aktiv konsumon rreth 40% të energjisë qelizore ditore."
+  },
+  {
+    "id": "img-09-anatomi-033",
+    "question": "Me cilin lloj procesi transportohet glukoza prej proteinës mbartëse nga një zonë me përqendrim më të lartë, drejt një zone me përqendrim më të ulët:",
+    "answers": [
+      "transport aktiv",
+      "endocitozë",
+      "difuzion i lehtësuar",
+      "difuzion i thjeshtë"
+    ],
+    "correct": 2,
+    "explanation": "Transporti nga zonë e lartë drejt e ulët nëpërmjet proteinës mbartëse është difuzion i lehtësuar."
+  },
+  {
+    "id": "img-09-anatomi-034",
+    "question": "Pjesa e sistemit nervor që konsiderohet e pavullnetshme është:",
+    "answers": [
+      "SN somatic",
+      "SN autonom",
+      "SN sensor",
+      "SN motor"
+    ],
+    "correct": 1,
+    "explanation": "Sistemi nervor autonom kontrollon funksionet e pavullnetshme."
+  },
+  {
+    "id": "img-09-anatomi-035",
+    "question": "Invaginimet e sarkolemës që formojnë zgjatime në formë gishtërinjsh, që depërtojnë në brendësi të fibrës muskulare quhen:",
+    "answers": [
+      "retikulum sarkoplazmik",
+      "retikulum endoplazmatik",
+      "tubujt T",
+      "filamentet e aktines"
+    ],
+    "correct": 2,
+    "explanation": "Këto invaginime quhen tubujt T (transversal)."
+  },
+  {
+    "id": "img-09-anatomi-036",
+    "question": "Segmenti i miofibrilit i quajtur sarkomer, gjendet midis:",
+    "answers": [
+      "dy linjave Z",
+      "dy bandave A",
+      "dy zonave H",
+      "dy aktinave"
+    ],
+    "correct": 0,
+    "explanation": "Sarkomeri gjendet midis dy linjave Z."
+  },
+  {
+    "id": "img-09-anatomi-037",
+    "question": "Në një sinaps neuro-muskular, neuroni e çliron neurotransmetuesin në:",
+    "answers": [
+      "pllakën motore",
+      "citoplazmën e qelizës muskulare",
+      "cisternat terminale",
+      "hapësirën sinaptike"
+    ],
+    "correct": 3,
+    "explanation": "Neurotransmetuesi çlirohet në hapësirën sinaptike."
+  },
+  {
+    "id": "img-09-anatomi-038",
+    "question": "Një njësi motore përbëhet nga:",
+    "answers": [
+      "të gjitha fibrat muskulare brenda një muskuli të caktuar",
+      "nga një neuron motor dhe fibrat muskulare që ai kontrakton",
+      "të gjitha neuronet që inervojnë një pjesë të caktuar të trupit",
+      "një muskul dhe një nerv"
+    ],
+    "correct": 1,
+    "explanation": "Njësia motore përfshin një neuron motor dhe fibrat muskulare që ai inervon."
+  },
+  {
+    "id": "img-09-anatomi-039",
+    "question": "Nuk është shenjë e inflamacionit:",
+    "answers": [
+      "Dhimbja",
+      "Skuqja",
+      "Temperatura",
+      "Hypertensioni arterial"
+    ],
+    "correct": 3,
+    "explanation": "Hipertensioni arterial nuk është shenjë inflamacioni."
+  },
+  {
+    "id": "img-09-anatomi-040",
+    "question": "Një nga molekulat e mëposhtme bën të mundur që muskuli të sigurojë energjinë e nevojshme për kontraksion, duke gjeneruar ATP prej ADP. Ajo është:",
+    "answers": [
+      "creatin fosfati",
+      "fosfokinaza",
+      "acetilkolinesteraza",
+      "katalaza"
+    ],
+    "correct": 0,
+    "explanation": "Kreatin fosfati rigjeneron ATP nga ADP shpejt gjatë kontraksionit muskular."
+  },
+  {
+    "id": "img-09-anatomi-041",
+    "question": "Ku ndryshon fizilogjia e kontraksionit muskular midis muskulit të lëmuar dhe atij të strijuar:",
+    "answers": [
+      "muskuli i lëmuar kontraktohet më shpejt se ai i strijuar",
+      "muskuli i strijuar përdor dy neurotransmetues, ai i lëmuar vetëm një",
+      "muskuli i lëmuar shfaq aktivitet spontan dhe mund të modifikohet nga veprimi i HO",
+      "muskuli i lëmuar nuk përmban të njëjtët elemente tkurrës si ai i strijuar"
+    ],
+    "correct": 2,
+    "explanation": "Muskuli i lëmuar shfaq aktivitet spontan dhe modifikohet nga hormonet."
+  },
+  {
+    "id": "img-09-anatomi-042",
+    "question": "Cila nga qelizat e mëposhtme prodhon antikorpe:",
+    "answers": [
+      "limfocitet T",
+      "limfocitet B",
+      "monocitet",
+      "fagocitet"
+    ],
+    "correct": 1,
+    "explanation": "Limfocitet B prodhojnë antikorpe."
+  },
+  {
+    "id": "img-09-anatomi-043",
+    "question": "Degëzimet nervore të cilat përcjellin impulsin drejt trupit të neuronit, quhen:",
+    "answers": [
+      "aksone",
+      "dentrite",
+      "trupa Nissl",
+      "neurofibrile"
+    ],
+    "correct": 1,
+    "explanation": "Dentritet përcjellin impulsin drejt trupit të neuronit."
+  },
+  {
+    "id": "img-09-anatomi-044",
+    "question": "Sistemi nervor autonom nuk inervon:",
+    "answers": [
+      "muskulin kardiak",
+      "gjendrat egzokrine",
+      "muskulin skeletik",
+      "traktin tretës"
+    ],
+    "correct": 2,
+    "explanation": "SNA nuk inervon muskulin skeletik, i cili kontrollohet nga SN somatik."
+  },
+  {
+    "id": "img-09-anatomi-045",
+    "question": "Lidhur me përçimin e impulsit nevor, nuk është e saktë që:",
+    "answers": [
+      "përçimi i impulsit nervor bëhet sipas ligjit gjithcka ose asgjë",
+      "një stimulim me intensitet më të lartë shkakton impulse më të fuqishme",
+      "përçimi i impulsit në fibrat e mielinizuara bëhet me kërcim nga një nyje Ranvier në tjetrën",
+      "arritja e potencialit të veprimit rrit përshkueshmërinë e membranës aksonale"
+    ],
+    "correct": 1,
+    "explanation": "Sipas ligjit 'gjithçka ose asgjë', intensiteti i stimulit nuk ndryshon fuqinë e impulsit."
+  },
+  {
+    "id": "img-09-anatomi-046",
+    "question": "Neurotransmetuesit të cilët rrisin permeabilitetin e membranës post sinaptike për jonet Na dhe potencojnë impulsin nervor, quhen neurotransmetues:",
+    "answers": [
+      "inhibitorë",
+      "eksitues",
+      "aktive",
+      "neutral"
+    ],
+    "correct": 1,
+    "explanation": "Neurotransmetuesit që rrisin depolarizimin quhen eksitues."
+  },
+  {
+    "id": "img-09-anatomi-047",
+    "question": "Pjesa fillestare e harkut reflektor është:",
+    "answers": [
+      "interneuroni",
+      "fijet efektore",
+      "receptorët ndijesor",
+      "neuroni motor"
+    ],
+    "correct": 2,
+    "explanation": "Harku reflektor fillon me receptorët ndijësorë."
+  },
+  {
+    "id": "img-09-anatomi-048",
+    "question": "Aktiviteti elektrik i muskulit, vlerësohet me:",
+    "answers": [
+      "EEG",
+      "EMG",
+      "ECG",
+      "MRI"
+    ],
+    "correct": 1,
+    "explanation": "EMG mat aktivitetin elektrik të muskujve."
+  },
+  {
+    "id": "img-09-anatomi-049",
+    "question": "Cili është rajoni i retinës që përgjigjet për mprehtësinë e pamjes:",
+    "answers": [
+      "sclera",
+      "lëngu qelqor",
+      "fovea centralis",
+      "disku optic"
+    ],
+    "correct": 2,
+    "explanation": "Fovea centralis është rajoni i mprehtësisë maksimale të shikimit."
+  },
+  {
+    "id": "img-09-anatomi-050",
+    "question": "Shkopinjtë janë qeliza fotoreceptore, që përgjigjen për:",
+    "answers": [
+      "informacionin në errësirrë",
+      "për ngjyrën dhe detajet e objekteve",
+      "informacionin në dritë të bollshme",
+      "për ngjyrën, detajet e objekteve dhe informacionin në dritë të bollshme"
+    ],
+    "correct": 0,
+    "explanation": "Shkopinjtë (rods) janë përgjegjës për shikimin në kushte drite të dobët/errësirë."
+  },
+  {
+    "id": "img-09-anatomi-051",
+    "question": "Kontrolli i çlirimit hormonal bëhet nga organizmi me të gjitha rrugët e mëposhtme, përveç:",
+    "answers": [
+      "feed-back negative",
+      "stimulim nervor",
+      "çlirim i HO kontrolluese",
+      "auto destruksion i gjendrës endocrine"
+    ],
+    "correct": 3,
+    "explanation": "Vetëshkatërrimi i gjëndrës nuk është mekanizëm rregullues hormonal."
+  },
+  {
+    "id": "img-09-anatomi-052",
+    "question": "Hormonet e mëposhtme çlirohen nga antehipofiza, përveç:",
+    "answers": [
+      "FSH",
+      "TSH",
+      "ACTH",
+      "HAD"
+    ],
+    "correct": 3,
+    "explanation": "HAD (ADH) sekretohet nga hipofiza e pasme, jo nga antehipofiza."
+  },
+  {
+    "id": "img-09-anatomi-053",
+    "question": "Hormoni i prodhuar në kortexin e gjendrës mbiveshkore që vepron në veshkë duke mbajtur Na e duke eliminuar K dhe që indirekt ndikon në ruajtjen e presionit arterial, është:",
+    "answers": [
+      "aldosteroni",
+      "epinefrina",
+      "kortizoli",
+      "adrenalina"
+    ],
+    "correct": 0,
+    "explanation": "Aldosteroni rregullon Na dhe K në veshkë."
+  },
+  {
+    "id": "img-09-anatomi-054",
+    "question": "Rritja e nivelit të hormoneve të tiroides në gjak jep efektet e mëposhtme, përveç:",
+    "answers": [
+      "rënie në peshë",
+      "rritje të metabolizmit bazal",
+      "rritje të debitit kardiak",
+      "rënie të metabolizmit të karbohidrateve"
+    ],
+    "correct": 3,
+    "explanation": "Hormonet tiroide RRISIN, jo ulin, metabolizmin e karbohidrateve."
+  },
+  {
+    "id": "img-09-anatomi-055",
+    "question": "Cila pjesë (element) i eritrocitit mund të riciklohet në palcën e kockave, për prodhimin e eritrociteve të reja:",
+    "answers": [
+      "globina",
+      "i gjithë eritrociti",
+      "biliverdina",
+      "hekuri"
+    ],
+    "correct": 3,
+    "explanation": "Hekuri riciklohet për prodhimin e eritrociteve të reja."
+  },
+  {
+    "id": "img-09-anatomi-056",
+    "question": "Cili nga përbërësit ushqimor është më i rëndësishëm për prodhimin e eritrociteve:",
+    "answers": [
+      "Ca",
+      "Na",
+      "proteinat",
+      "vitamina B12 dhe acid Folik"
+    ],
+    "correct": 3,
+    "explanation": "Vitamina B12 dhe acidi folik janë thelbësorë për eritropoezën."
+  }
+]

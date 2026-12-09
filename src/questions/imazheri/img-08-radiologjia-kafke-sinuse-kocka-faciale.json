@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-001",
+    "question": "Cila pikë orientuese pozicioni, ndodhet në bazën e spinës nazale:",
+    "answers": [
+      "Nasion",
+      "Canthus",
+      "Glabela",
+      "Acantioni"
+    ],
+    "correct": 3,
+    "explanation": "Akantioni ndodhet në bazën e spinës nazale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-002",
+    "question": "Cili projeksion është një ngritje e lehtë që lokalizohet midis harqeve syoerciliare:",
+    "answers": [
+      "Nasion",
+      "Canthus",
+      "Glabela",
+      "Acantioni"
+    ],
+    "correct": 2,
+    "explanation": "Glabela është ngritja midis harqeve superciliare."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-003",
+    "question": "Cila pikë orientuese pozicioni, ndodhet në pikën më superiore të kockave nasale:",
+    "answers": [
+      "Nasion",
+      "Canthus",
+      "Glabela",
+      "Acantioni"
+    ],
+    "correct": 0,
+    "explanation": "Nasioni është pika më superiore e kockave nazale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-004",
+    "question": "Cila pikë orientuese pozicioni ndodhet më superiorisht:",
+    "answers": [
+      "Nasion",
+      "Gonion",
+      "Glabela",
+      "Acantioni"
+    ],
+    "correct": 2,
+    "explanation": "Glabela është pika më superiore."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-005",
+    "question": "Në cilin regjion të kafkës lokalizohet gonion:",
+    "answers": [
+      "midis orbitave",
+      "në pjesën anteriore të kockës frontale",
+      "në pjesën posteriore të kockës oksipitale",
+      "në pjesën lateroposteriore të mandibules"
+    ],
+    "correct": 3,
+    "explanation": "Gonioni ndodhet lateroposteriorisht në mandibulë."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-006",
+    "question": "Në cilin rajon të kafkës lokalizohet canthus-i i jashtëm:",
+    "answers": [
+      "midis orbitave",
+      "në këndin mandibular",
+      "përgjatë cdo eminence parietale",
+      "në kufirin lateral të cdo orbite"
+    ],
+    "correct": 3,
+    "explanation": "Cantusi i jashtëm është në kufirin lateral të orbitës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-007",
+    "question": "Cila pikë orientuese pozicioni, ndodhet në segmentin anterior të mandibules:",
+    "answers": [
+      "Nasion",
+      "Gonion",
+      "Acantion",
+      "Mentus"
+    ],
+    "correct": 3,
+    "explanation": "Mentusi ndodhet në pjesën anteriore të mandibulës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-008",
+    "question": "Cila suturë artikulon kockën frontale me të dy kockat parietale:",
+    "answers": [
+      "Sagitale",
+      "Koronale",
+      "Skuamoza",
+      "Lamdoidea"
+    ],
+    "correct": 1,
+    "explanation": "Suturë koronale lidh frontalen me parietalet."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-009",
+    "question": "Cila suturë bashkon të dy kockat parietale, në nivel të verteksit të kafkës:",
+    "answers": [
+      "sagitale",
+      "coronale",
+      "skuamozale",
+      "lamdoidea"
+    ],
+    "correct": 0,
+    "explanation": "Suturë sagitale lidh parietalet."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-010",
+    "question": "Cila suturë bashkon kockën parietale, bashkë me kockën sfenoidale dhe temporale:",
+    "answers": [
+      "sagitale",
+      "coronale",
+      "skuamozale",
+      "lambdoidea"
+    ],
+    "correct": 2,
+    "explanation": "Suturë skuamoze lidh parietalen me temporalen/sfenoidin."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-011",
+    "question": "Cila suturë bashkon kockat parietale me kockën oksipitale:",
+    "answers": [
+      "sagitale",
+      "coronale",
+      "sakumozale",
+      "lamdoidea"
+    ],
+    "correct": 3,
+    "explanation": "Lambdoidea lidh parietalet me oksipitalen."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-012",
+    "question": "Fontanela lokalizohet në junksionin e suturave:",
+    "answers": [
+      "coronale dhe sagitale",
+      "coronale dhe skuamozale",
+      "lambdoidea dhe sagitale",
+      "lambdoidea dhe skuamozale"
+    ],
+    "correct": 0,
+    "explanation": "Fontanela e përparme (bregma) formohet në bashkimin e suturës koronale me atë sagitale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-013",
+    "question": "Lambda frontale lokalizohet në junksionin e suturave:",
+    "answers": [
+      "coronale dhe sagitale",
+      "coronale dhe skuamozale",
+      "lambdoidea dhe sagitale",
+      "lambdoidea dhe skaumozale"
+    ],
+    "correct": 0,
+    "explanation": "Bregma (lambda frontale) është pika e bashkimit të suturave koronale dhe sagitale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-014",
+    "question": "Fontanela frontale, lokalizohet në junksionin e ciles prej kockave kraniale:",
+    "answers": [
+      "frontale dhe të dy parietalet",
+      "oksipitale dhe të dy parietalet",
+      "frontale dhe sfenoidale",
+      "oksipitale dhe sfenoidale"
+    ],
+    "correct": 0,
+    "explanation": "Fontanela frontale (e përparme) shtrihet midis kockës frontale dhe të dy parietaleve."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-015",
+    "question": "Fontanela lambda, lokalizohet në junksionin e cilës prej kockave kraniale:",
+    "answers": [
+      "frontale dhe të dy parietalet",
+      "oksipitale dhe të dy parietalet",
+      "frontale dhe sfenoidale",
+      "oksipitale dhe sfenoidale"
+    ],
+    "correct": 1,
+    "explanation": "Fontanela lambda (e pasme) formohet midis kockës oksipitale dhe të dy parietaleve."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-016",
+    "question": "Në cilën prej kockave kraniale lokalizohen harqet superciliare:",
+    "answers": [
+      "frontale",
+      "parietale",
+      "etmoide",
+      "oksipitale"
+    ],
+    "correct": 0,
+    "explanation": "Harqet superciliare ndodhen te frontalja."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-017",
+    "question": "Në cilën prej kockave kraniale lokalizohet pllaka cibriforme:",
+    "answers": [
+      "frontale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka kribroze i përket etmoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-018",
+    "question": "Në cilën prej kockave kraniale lokalizohet crista galli:",
+    "answers": [
+      "etomidale",
+      "oksipitale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 0,
+    "explanation": "Crista galli i përket etmoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-019",
+    "question": "Cila prej kockave kraniale ka një piramize petroze:",
+    "answers": [
+      "parietale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 2,
+    "explanation": "Piramida petroze i përket temporalit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-020",
+    "question": "Në cilën prej kockave kraniale lokalizohet sellaturcika:",
+    "answers": [
+      "frontale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 3,
+    "explanation": "Sella turcica i përket sfenoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-021",
+    "question": "Cila prej kockave kraniale ka një proces mastoid:",
+    "answers": [
+      "parietale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 2,
+    "explanation": "Procesi mastoid është i temporalit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-022",
+    "question": "Në cilën prej kockave kraniale lokalizohet pllaka perpendikulare:",
+    "answers": [
+      "parietale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 1,
+    "explanation": "Pllaka perpendikulare i përket etmoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-023",
+    "question": "Cila prej kockave kraniale, ka si krahët e vogla dhe ato të mëdha:",
+    "answers": [
+      "etmoidi",
+      "oksipitale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 3,
+    "explanation": "Sfenoidi ka krahë të vegjël dhe të mëdhenj."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-024",
+    "question": "Me cilën prej kockave kraniale artikulon vertebra e parë cervikale:",
+    "answers": [
+      "etmoidin",
+      "oksipitalen",
+      "temporalen",
+      "sfenoidalen"
+    ],
+    "correct": 1,
+    "explanation": "Atlasi artikulon me oksipitalen."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-025",
+    "question": "Inferiorisht cilës prej kockave kraniale i projektohet procesi pterigoid:",
+    "answers": [
+      "frontale",
+      "etmoidale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 3,
+    "explanation": "Procesi pterigoid i përket sfenoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-026",
+    "question": "Pjesë e cilës prej kockave kraniale është foramen magnium:",
+    "answers": [
+      "frontale",
+      "oksipitale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 1,
+    "explanation": "Foramen magnum është i oksipitales."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-027",
+    "question": "Pjesë e cilës prej kockave kraniale, është procesi zygomatik:",
+    "answers": [
+      "frontale",
+      "parietale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 2,
+    "explanation": "Procesi zigomatik është i temporalit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-028",
+    "question": "Pjesë e cilës prej kockave kraniale është Meatus akustikus ekster:",
+    "answers": [
+      "frontale",
+      "parietale",
+      "temporale",
+      "sfenoidale"
+    ],
+    "correct": 2,
+    "explanation": "Meatusi akustik ekstern është i temporalit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-029",
+    "question": "Posteriorisht cilës nga kockat kraniale, i projektohet procesi temporal:",
+    "answers": [
+      "vomer",
+      "maxilla",
+      "zygoma",
+      "temporal"
+    ],
+    "correct": 2,
+    "explanation": "Procesi temporal i takon kockës zigomatike (zygoma), që bashkohet me procesin zigomatik të temporalit për të formuar harkun zigomatik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-030",
+    "question": "Cila kockë përfshin kockat e hundës:",
+    "answers": [
+      "nasal",
+      "lacrimal",
+      "palatin",
+      "maxilla"
+    ],
+    "correct": 0,
+    "explanation": "Kockat e hundës janë kockat nazale, çift kockash të vogla që formojnë urën e hundës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-031",
+    "question": "Me cilën prej kockat e mëposhtme artikulon mandibula:",
+    "answers": [
+      "hioid",
+      "maxilla",
+      "zygoma",
+      "temporal"
+    ],
+    "correct": 3,
+    "explanation": "Mandibula artikulon me temporalen."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-032",
+    "question": "Ku lokalizohen kockat lakrimale:",
+    "answers": [
+      "brenda kavitetit nasal",
+      "në murin lateral të cdo orbite",
+      "në murin medial të cdo orbite",
+      "inferiorisht sinuseve maksilare"
+    ],
+    "correct": 2,
+    "explanation": "Kockat lakrimale janë në murin medial të orbitës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-033",
+    "question": "Ku mund ta gjejme os vomer:",
+    "answers": [
+      "posteriorisht kockës nazale",
+      "në dyshemenë e kavitetit nazal",
+      "në murin lateral të orbitave",
+      "në anën posteriore të tavanit të gojës"
+    ],
+    "correct": 1,
+    "explanation": "Vomeri ndodhet në dyshemenë e kavitetit nazal."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-034",
+    "question": "Cila prej kockave, përfshin pjesën më të madhe të murit lateral të kaviteteve orbitale:",
+    "answers": [
+      "maxila",
+      "lakrimal",
+      "palatinë",
+      "zygomatike"
+    ],
+    "correct": 3,
+    "explanation": "Muri lateral i orbitës formohet kryesisht nga kocka zigomatike (me krahun e madh të sfenoidit)."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-035",
+    "question": "Cili term i referohet procesit anterior të ramus mandibule:",
+    "answers": [
+      "brinja",
+      "condile",
+      "corakoid",
+      "coronoid"
+    ],
+    "correct": 3,
+    "explanation": "Procesi coronoid është anterior."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-036",
+    "question": "Cili term i referohet procesit posterior të ramus mandibule:",
+    "answers": [
+      "brinja",
+      "condile",
+      "corakoid",
+      "coronoid"
+    ],
+    "correct": 1,
+    "explanation": "Condyle është procesi posterior."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-037",
+    "question": "Cila prej kockave faciale ka procese alveolare:",
+    "answers": [
+      "vomer dhe mandibula",
+      "vomer dhe zigmoatik",
+      "maxila dhe mandibula",
+      "maxila dhe zygomatik"
+    ],
+    "correct": 2,
+    "explanation": "Maxila dhe mandibula kanë procese alveolare."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-038",
+    "question": "Cila prej kockave formon 1/4 e tavanit të gojës:",
+    "answers": [
+      "maxila",
+      "palatin",
+      "zygomatik",
+      "nazale inferiore"
+    ],
+    "correct": 1,
+    "explanation": "Palatini formon 1/4 e tavanit të gojës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-039",
+    "question": "Cila prej strukturave lokalizohet në maxile:",
+    "answers": [
+      "nasion",
+      "hunda",
+      "akantion",
+      "pika mentale"
+    ],
+    "correct": 2,
+    "explanation": "Akantioni lokalizohet te maxila."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-040",
+    "question": "Cila prej dy linjave apo pllakave të pozicionimit, duhet të jetë perpendikular e me kasetën për projeksionin PA të kafkës:",
+    "answers": [
+      "linja orbitomeatale dhe plani midsagital",
+      "linja orbitomeatale dhe linja intrerpupilare",
+      "linja infraorbitomeatale dhe plani midsagital",
+      "linja infraorbitomeatale dhe linja interpupilare"
+    ],
+    "correct": 0,
+    "explanation": "Për PA kafkë linja orbitomeatale dhe plani midsagital janë pingule me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-041",
+    "question": "Duke iu referuar pacientit, ku duhet të centrohet kaseta për projeksionin PA të kafkes:",
+    "answers": [
+      "nasion",
+      "glabella",
+      "acantion",
+      "pika mentale"
+    ],
+    "correct": 1,
+    "explanation": "Kaseta centrohet te glabela në PA."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-042",
+    "question": "Duke iu referuar pacientit, ku duhet të centrohet kaseta për projeksionin lateral të kafkes:",
+    "answers": [
+      "nasion",
+      "meautus akustikus external",
+      "5 cm mbi meatus akustikus eksternal",
+      "5 cm nën meautus akustikus eksternal"
+    ],
+    "correct": 2,
+    "explanation": "Në lateral kaseta centrohet 5 cm mbi meatus."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-043",
+    "question": "Duke iu referuar kasetës, si duhet të pozicionohet linja interpupilare dhe plani midsagital për projeksionin lateral të kafkës:",
+    "answers": [
+      "linja interpupilare: paralele; plani midsagital: paralel",
+      "linja interpupilare: paralele; plani midsagital: perpendikular",
+      "linja interpupilare: perpendikulare; plani midsagital: paralel",
+      "linja interpupilare: perpendikulare; plani midsagital: perpendikulare"
+    ],
+    "correct": 2,
+    "explanation": "Në lateralin e kafkës linja interpupilare është pingule me kasetën dhe plani midsagital paralel me të."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-044",
+    "question": "Për projeksionin AP axial, metoda Towne e kafkës, me sa gradë dhe në çfarë drejtimi duhet të centrohet rrezja qendrore, kur linja orbitomeatale është perpendikulare me kasetën:",
+    "answers": [
+      "30 gradë kaudad",
+      "30 gradë cefalik",
+      "37 gradë kaudad",
+      "37 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "Kur OML është pingule me kasetën, në Towne rrezja kaudale është 30°."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-045",
+    "question": "Cila linjë pozicioni duhet të jetë paralel me kasetën, për projeksionin submentovertikal të kafkes:",
+    "answers": [
+      "linja orbitomeatale",
+      "linja glabellomeatale",
+      "linja acantiomeatale",
+      "linja infraorbitomeatale"
+    ],
+    "correct": 3,
+    "explanation": "Në submentovertikal (SMV) kolla hiperekstendohet dhe linja infraorbitomeatale vendoset paralele me kasetën, që rrezja pingule ta kalojë bazën e kafkës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-046",
+    "question": "Cili projeksion i kafkes mund të performohet korrektësisht, me rreze qendrore me kënd 37 gradë:",
+    "answers": [
+      "Ap axial, metoda Towne",
+      "PA axial, metoda Haas",
+      "PA axial, metoda Caldwell",
+      "oblik perpendikular, metoda Rhese"
+    ],
+    "correct": 0,
+    "explanation": "Towne përdor rreze 37° (kur infraorbitomeatale është pingule)."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-047",
+    "question": "Cili projeksion i kafkës mund të performohet korrektësisht, me rrezen qendrore me kënd 15 gradë:",
+    "answers": [
+      "submetovertikal",
+      "Ap axial, metoda Towne",
+      "PA axial, metoda Haas",
+      "PA axial, metoda Caldwell"
+    ],
+    "correct": 3,
+    "explanation": "Metoda Caldwell kërkon rreze 15° kaudale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-048",
+    "question": "Cili projeksion i kafkës, prodhon një imazh me paraqitje të plotë të bazës së kraniumit:",
+    "answers": [
+      "lateral",
+      "PA axial, metoda towne",
+      "PA me rreze qendrore perpendukulare",
+      "Submentovertikal, metoda Schuller"
+    ],
+    "correct": 3,
+    "explanation": "Submentovertikali jep bazën e kafkës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-049",
+    "question": "Cili projeksion i kafkës projekton kockën petroze, në një të tretën e poshtë të orbitave:",
+    "answers": [
+      "Ap axial, metoda Towne",
+      "PA axial, metoda Haas",
+      "PA axial, metoda Caldwell",
+      "Pa me perpendikulare"
+    ],
+    "correct": 2,
+    "explanation": "Në Caldwell kocka petroze projektohet në një të tretën e poshtme të orbitave."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-050",
+    "question": "Cili projeksion i kafkës duhet të përftohet, kur kocka frontale është në interes të parë:",
+    "answers": [
+      "PA axial, metoda Haas",
+      "Ap axial, metoda Towne",
+      "PA axial, metoda Caldwell",
+      "Pa me rreze qendrore perpendikulare"
+    ],
+    "correct": 3,
+    "explanation": "Kur kocka frontale është në interes, përdoret PA me rreze qendrore perpendikulare."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-051",
+    "question": "Cili kriter vlerësues i përket projeksionit AP axial, metoda Towne e kafkës:",
+    "answers": [
+      "tavani i orbitave duhet të jetë i superozuar",
+      "protuberanca mentale duhet ti mbivendoset kockës anteriore frontale",
+      "pjesa e sella turcika duhet të shihet brenda në formanen magnium",
+      "distanca nga kufiri lateral i kafkës në kufirin lateral të orbitës, duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 2,
+    "explanation": "Në Towne, kur pozicionimi është korrekt, dorsum sellae shihet brenda foramen magnum."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-052",
+    "question": "Cili nga kriteret vlerësuese, i përket projeksionit PA të kafkes:",
+    "answers": [
+      "tavani i orbitave duhet të jetë i superpozuar",
+      "protuberanca mentale duhet ti mbivendoset kockës anteriore frontale",
+      "pjesa e sellaturcika duhet të shihet brenda në formanen magnium",
+      "distanca nga kufiri lateral i kafkës në kufirin lateral të orbitës, duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 3,
+    "explanation": "Në PA kafke distanca nga skaji lateral i kafkës në atë të orbitës duhet të jetë e njëjtë (pa rrotullim)."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-053",
+    "question": "Cili kriter vlerësues, i përket projeksionit lateral të kafkes:",
+    "answers": [
+      "tavani i orbitave duhet të jetë i superpozuar",
+      "protuberanca mentale duhet ti mbivendoset kockës anteriore frontale",
+      "pjesa e sellaturcika duhet të shihet brenda në formanen magnium",
+      "distanca nga kufiri lateral i kafkës në kufirin lateral të orbitës, duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e kafkës tavanet e orbitave dhe krahët e mëdhenj të sfenoidit duhet të jenë të superpozuar, që do të thotë se koka nuk është rrotulluar apo anuar."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-054",
+    "question": "Cili kriter vlerësues, i përket projeksionit Submentovertikal të kafkes:",
+    "answers": [
+      "tavani i orbitave duhet të jetë i superpozuar",
+      "protuberanca mentale duhet ti mbivendoset kockës anteriore frontale",
+      "pjesa e sellaturcika duhet të shihet brenda në formanen magnium",
+      "distanca nga kufiri lateral i kafkës në kufirin lateral të orbitës, duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 1,
+    "explanation": "Në projeksionin submentovertikal protuberanca mentale mbivendoset me kockën frontale anteriore, shenjë e hiperekstendimit të duhur të kokës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-055",
+    "question": "Për projeksionin PA axial, metoda Haas e kafkes, ku duhet të hyjë rrezja qendrore në kokën e pacientit:",
+    "answers": [
+      "nasion",
+      "acantion",
+      "3.8 cm mbi protubernancen oksipitale eksternale",
+      "3.8 cm nën protuberancen oksipitale eksternale"
+    ],
+    "correct": 3,
+    "explanation": "Në Haas rrezja futet 3.8 cm nën protuberancën oksipitale të jashtme dhe del në nasion, me kënd 25° cefalik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-056",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin PA axial, metoda Haas e kafkes:",
+    "answers": [
+      "15 gradë kaudad",
+      "15 gradë cefalik",
+      "25 gradë kaudad",
+      "25 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "Në Haas rrezja është 25° cefalik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-057",
+    "question": "Për projeksionin oblik parietoorbital, metoda Rhese e kafkes, cila linjë e pozicionit duhet të jetë perpendikulare me kasetën:",
+    "answers": [
+      "orbitomeatale",
+      "glabellomeatale",
+      "acantiomeatale",
+      "infraorbitomeatale"
+    ],
+    "correct": 2,
+    "explanation": "Në Rhese linja akantomeatale është pingule me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-058",
+    "question": "Duke iu referuar orbitave ku duhet të meret imazhi i formanenit optik në radiografi, për të indikuar pozicionimin korrekt të pacientit për projeksionin oblik parietoorbital, metoda Rhese e kafkes:",
+    "answers": [
+      "brenda kuadrantit të brendshëm të poshtëm",
+      "brenda kuadrantit të jashtëm të poshtëm",
+      "brenda kuadrantit të brendshëm të sipërm",
+      "brenda kuadrantit të jashtëm të sipërm"
+    ],
+    "correct": 1,
+    "explanation": "Në Rhese, kur pozicionimi është i saktë, foramen optik shfaqet në kuadrantin e poshtëm të jashtëm të orbitës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-059",
+    "question": "Për projeksionin oblik parietoorbital, metoda Rhese e kafkes, sa gradë duhet të formohet midis palnit midsagital dhe kasetës:",
+    "answers": [
+      "25 gradë",
+      "37 gradë",
+      "53 gradë",
+      "55 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Në Rhese (oblik parietoorbital) plani midsagital formon 53° me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-060",
+    "question": "Duke iu referuar kasetës, si duhet të pozicionohet linja interpupilare dhe plani midsagital për projeksionin lateral, për të treguar sella trucika:",
+    "answers": [
+      "linja interpupilare: paralele; plani midsagital: paralel",
+      "linja interpupilare: paralele; plani midsagital: perpendikular",
+      "linja interpupilare: perpendikular e; plani midsagital: paralel",
+      "linja interpupilare: perpendikular e; plani midsagital: perpendikulare"
+    ],
+    "correct": 2,
+    "explanation": "Në lateralin e sela turcica linja interpupilare është pingule dhe plani midsagital paralel me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-061",
+    "question": "Për projeksionin lateral për të treguar sellaturciken, ku duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "1.9 cm anterior dhe 1.9 cm inferiorisht meatus akustikus ekstern",
+      "1.9 cm anterior dhe 1.9 cm superiorisht meatus akustikus ekstern",
+      "1.9 cm posterior dhe 1.9 cm inferiorisht meatus akustikus ekstern",
+      "1.9 cm posterior dhe 1.9 cm superiorisht meatus akustikus ekstern"
+    ],
+    "correct": 1,
+    "explanation": "Për sella turcica rrezja futet 1.9 cm anterior dhe 1.9 cm superior ndaj meatusit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-062",
+    "question": "Duke iu referuar pacientit, ku dhe çfarë drejtimi duhet të ketë rrezja qendrore, për projeksionin lateral të kockave faciale:",
+    "answers": [
+      "Zygoma",
+      "Kocka nazale",
+      "Cantusi i jashtëm",
+      "1.9 cm anterior dhe 1.9 cm superior meatusit akustik ekstern"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e kockave faciale rrezja qendrore drejtohet në zigomë."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-063",
+    "question": "Duke iu referuar kasetës, si duhet të drejtohet rrezja qendrore për projeksionin parietocantial, metoda Waters:",
+    "answers": [
+      "perpendikular",
+      "15 gradë kaudad",
+      "23 gradë kaudad",
+      "37 gradë kaudad"
+    ],
+    "correct": 0,
+    "explanation": "Waters: rreze pingule."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-064",
+    "question": "Ku duhet të shihet në imazh crista petroze, në projeksionin parietocantial të kockave faciale:",
+    "answers": [
+      "superiorisht ndaj orbitave",
+      "në 1/3 e poshtme të orbitave",
+      "përmes sinuseve maxilare",
+      "poshtë sinuseve maxilare"
+    ],
+    "correct": 3,
+    "explanation": "Waters: crista petroze poshtë sinuseve maxilare."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-065",
+    "question": "Cila linjë pozicioni dhe cili kënd indikon pozicionin e saktë të kokës për projeksionin parietocantial, metoda Waters:",
+    "answers": [
+      "linja orbitomeatale: 37 gradë me kasetën",
+      "linja orbitomeatale: perpendikulare me kasetën",
+      "linja infraorbitomeatale: 37 gradë me kasetën",
+      "linja infraorbitomeatale: perpendikulare me kasetën"
+    ],
+    "correct": 0,
+    "explanation": "Në Waters linja orbitomeatale formon 37° me kasetën (mentomeatalja afërsisht pingule), që piramidat petroze të projektohen poshtë sinuseve maksilarë."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-066",
+    "question": "Cili kriter vlerësues i përket projeksionit parietoacantial, metoda Waters:",
+    "answers": [
+      "dyshemeja orbitale duhet të jetë e superpozuar",
+      "crista petroze duhet të jetë e projektuar brenda orbitave",
+      "harqet zygomatike duhet të jenë të lira nga mbivendosja e strukturave",
+      "crista petroze duhet të jetë projektuar menjëhere nën sinuset maxilare"
+    ],
+    "correct": 3,
+    "explanation": "Në Waters crista petroze projektohet menjëherë nën dyshemenë e sinuseve maksilarë, shenjë e këndit korrekt të kokës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-067",
+    "question": "Cili kriter vlerësues i përket projeksionit parietocantial, metoda Waters:",
+    "answers": [
+      "dyshemeja orbitale duhet të jetë e superpozuar",
+      "crista petroze duhet të jetë e projektuar brenda orbitave",
+      "harqet zygomatike duhet të jenë të lira nga mbivendosja e strukturave",
+      "distanca midis kufijve lateral të kafkës dhe orbitave duhet të jetë e njëjtë në të dy anët"
+    ],
+    "correct": 2,
+    "explanation": "Në Waters, me kokën pa rrotullim e në pozicion korrekt, harqet zigomatike shfaqen të lira nga mbivendosja e strukturave."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-068",
+    "question": "Cili kriter vlerësues i përket projeksiont lateral të kockave faciale:",
+    "answers": [
+      "dyshemeja orbitale duhet të jetë e superpozuar",
+      "crista petroze duhet të jetë e projektuar brenda orbitave",
+      "harqet zygomatike duhet të jenë të lira nga mbivendosja e strukturave",
+      "crista petroze duhet të jetë projektuar menjëherë nën sinuset maxilare"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e kockave faciale dyshemetë e orbitave duhet të jenë të superpozuara, që tregon se koka nuk është rrotulluar."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-069",
+    "question": "Cili kriter vlerësues i përket projeksionit submentovertical, për harqet bilaterale zygomatike:",
+    "answers": [
+      "dyshemeja orbitale duhet të jetë e superpozuar",
+      "harqet zygomatike duhet të jenë të superimpozuara",
+      "crista petroze duhet të jetë e projektuar brenda orbitave",
+      "harqet zygomatike nuk duhet të jenë të mbuluara nga strukturat e tjera"
+    ],
+    "correct": 3,
+    "explanation": "Në submentovertikal për harqet zigomatike këto duhet të jenë të lira nga mbulimi nga struktura të tjera, që të shihen të plota."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-070",
+    "question": "Duke iu referuar kasetës, si duhet të rregullohet plani midsagital për projeksionin tangencial, duke treguar cdo hark zygomatik në mënyrë individuale:",
+    "answers": [
+      "paralel me kasetën",
+      "15 gradë nga perpendikularja",
+      "37 gradë për kasetën",
+      "53 gradë për kasetën"
+    ],
+    "correct": 0,
+    "explanation": "Në projeksionin tangencial harku zigomatik tregohet më vete kur plani midsagital rregullohet paralel me kasetën dhe rrezja kalon tangent ndaj harkut, pa e mbivendosur me kafkën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-071",
+    "question": "Për të treguar trupin e mandibules me projeksionin axiolateral oblik, si duhet të pozicionohet koka e pacientit:",
+    "answers": [
+      "Të mbaje kokën në pozicionin e vërtetë lateral",
+      "Nga laterali i vërtetë, rrotullo kokën me 15 gradë në drejtim të kasetës",
+      "Nga laterali i vërtetë, rrotullo kokën me 30 gradë në drejtim të kasetës",
+      "Nga laterali i vërtetë, rrotullo kokën me 45 gradë në drejtim të kasetës"
+    ],
+    "correct": 2,
+    "explanation": "Për trupin e mandibulës në axiolateral oblik koka rrotullohet 30° nga lateral i vërtetë (45° për simfizën, 0° për ramusin)."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-072",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin axiolateral oblik të mandibules:",
+    "answers": [
+      "15 gradë kaudad",
+      "15 gradë cefalik",
+      "25 gradë kaudad",
+      "25 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "Në axiolateral oblik të mandibulës rrezja është 25° cefalik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-073",
+    "question": "Cili projeksion performohet me kokën e pacientit, të pozicionuar në pozicionin e vërtetë lateral dhe me rreze qendrore të drejtuar 25 gradë cefalik:",
+    "answers": [
+      "projeksioni axiolateral oblik i artikulacionit temporomandibular",
+      "projeksioni axiolateral oblik i mandibules",
+      "projeksioni parietocantial i kockave faciale",
+      "projeksioni tangencial i harqeve bilaterale zygomatike"
+    ],
+    "correct": 1,
+    "explanation": "Me kokë në lateral të vërtetë dhe rreze 25° cefalik kryhet axiolateral oblik i mandibulës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-074",
+    "question": "Cili kriter vlerësues i përket projeksionit axiolateral oblik të mandibules:",
+    "answers": [
+      "rami mandibule duhet të jetë i superimpozuar",
+      "ana e kundert e mandibules nuk duhet të jetë e mbivendosur nga ramus mandibul",
+      "condilet mandibulare duhet të jetë anteriorisht cristës petroze",
+      "protuberanca mentale duhet të jetë e superimpozuar anteriorisht nga kocka frontale"
+    ],
+    "correct": 1,
+    "explanation": "Në axiolateral oblik të mandibulës ana e kundërt e mandibulës nuk duhet të mbivendoset mbi zonën e interesit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-075",
+    "question": "Cila nga strukturat e mëposhtme, mund të tregohet mirë në një projeksion axiolateral oblik:",
+    "answers": [
+      "kockat faciale",
+      "harqet zygomatik",
+      "sinuset maxilare",
+      "artikulacioni temporomandibular"
+    ],
+    "correct": 3,
+    "explanation": "Axiolateral oblik (me rreze të këndëzuar) përdoret për artikulacionin temporomandibular, që shfaqet pa mbivendosje të kafkës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-076",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, në projeksionin axiolateral oblik të artikulacionit temporomandibular:",
+    "answers": [
+      "15 gradë kaudad",
+      "15 gradë cefalik",
+      "25 gradë kaudad",
+      "25 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "Në axiolateral oblik të ATM rrezja këndëzohet 15° kaudad."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-077",
+    "question": "Për projeksionin AP axial të artikulacionit temporomandibular, ku duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "nasion",
+      "glabela",
+      "axantion",
+      "7.6 cm mbi nasion"
+    ],
+    "correct": 3,
+    "explanation": "Në AP axial të ATM rrezja drejtohet 7.6 cm mbi nasion."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-078",
+    "question": "Duke iu referuar pacientit, ku duhet të centrohet kaseta për pjeksionin axiolateral oblik të artikulacionit temporomandibular:",
+    "answers": [
+      "në glabele",
+      "1.2 cm anteriorisht meatusit akustik ekstern",
+      "2.5 cm posterior meatusit akustik ekstern",
+      "5 cm mbi meatusit akustik ekstern"
+    ],
+    "correct": 1,
+    "explanation": "Në axiolateral oblik të ATM kaseta centrohet rreth 1.2 cm anterior ndaj meatusit akustik të jashtëm, ku ndodhet nyja."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-079",
+    "question": "Cila strukture duhet të radiografohet, duke e patur pacientin gjithnjë në pozicionin vertikal:",
+    "answers": [
+      "orbitat",
+      "mastoidet",
+      "harqet zygomatike",
+      "sinuset paranazale"
+    ],
+    "correct": 3,
+    "explanation": "Sinuset paranazale radiografohen gjithmonë në pozicion vertikal, sepse vetëm kështu shihen nivelet ajër-lëng."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-080",
+    "question": "Cila nga të mëposhtmit është projeksioni i vetëm për sinuset paranazale, që tregon në mënyrë të plotë të katërt grupet e sinuseve:",
+    "answers": [
+      "lateral",
+      "sybmentovertikal",
+      "PA axial, metoda Caldwell",
+      "parietoacantial, metoda Waters"
+    ],
+    "correct": 1,
+    "explanation": "Submentovertikali tregon të katër grupet."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-081",
+    "question": "Duke iu referuar cantusit të jashtëm, ku duhet të drejtohet rrezja qendrore për projeksionin lateral të sinusit:",
+    "answers": [
+      "inferior",
+      "superior",
+      "anterior",
+      "posterior"
+    ],
+    "correct": 3,
+    "explanation": "Për lateralin e sinuseve rrezja drejtohet posterior ndaj cantusit të jashtëm."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-082",
+    "question": "Cili grup i sinuseve është i rëndësisë së parë, në projeksionin lateral të sinuseve:",
+    "answers": [
+      "frontal",
+      "maxilar",
+      "etmoidal",
+      "sfenoidal"
+    ],
+    "correct": 3,
+    "explanation": "Sfenoidali ndodhet në qendër të kafkës dhe në lateral shihet më mirë pa mbivendosje; ky grup ka rëndësi parësore në këtë projeksion."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-083",
+    "question": "Cili grup i sinuseve tregohet më mirë në projeksionin PA axial, metoda Caldwell:",
+    "answers": [
+      "frontali dhe sfenoidali",
+      "frontali dhe etnoidali anterior",
+      "maxilari dhe sfenoidali",
+      "maxilari dhe etmoidali anterior"
+    ],
+    "correct": 1,
+    "explanation": "Në Caldwell shihen mirë sinuset frontale dhe etmoidale anteriore, sepse piramidat petroze projektohen poshtë tyre."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-084",
+    "question": "Për projeksionin PA, metoda Caldwell e sinuseve, cila linjë pozicioni në lidhje me planin midsagital ,duhet të jetë perpendikulare me kasetën:",
+    "answers": [
+      "orbitomatal",
+      "interpupilar",
+      "glabelomeatal",
+      "infraorbitomeatal"
+    ],
+    "correct": 0,
+    "explanation": "Në Caldwell për sinuset linja orbitomeatale vendoset pingule me kasetën, ndërsa rrezja këndëzohet 15° kaudad."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-085",
+    "question": "Ku duhet të shihet crista petroze në imazhin e përftuar nga projeksioni PA axial, metoda Caldwell e sinuseve:",
+    "answers": [
+      "superior orbitave",
+      "një e treta e poshtme e orbitave",
+      "përmes sinuseve maxilare",
+      "nën sinuset maxilare"
+    ],
+    "correct": 1,
+    "explanation": "Në Caldwell për sinuset kocka petroze shihet në një të tretën e poshtme të orbitave."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-086",
+    "question": "Cila linjë pozicioni duhet të formojë një kënd 37 gradë me kasetën për projeksionin parietoacantial, metoda Waters:",
+    "answers": [
+      "orbitomeatal",
+      "glabelomeatal",
+      "acantiomeatal",
+      "infraorbitomeatal"
+    ],
+    "correct": 0,
+    "explanation": "Në Waters linja orbitomeatale formon 37° me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-087",
+    "question": "Duke iu referuar kasetës, si duhet të drejtohet rrezja qendrore për projeksionin Parietoacantial, metoda Waters:",
+    "answers": [
+      "perpendikular",
+      "15 gradë kaudad",
+      "23 gradë kaudad",
+      "37 gradë kaduad"
+    ],
+    "correct": 0,
+    "explanation": "Në Waters rrezja qendrore është pingule me kasetën, ndërsa këndi arrihet duke anuar kokën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-088",
+    "question": "Cili grup i sinusve paranazale tregohet më mirë në projeksionin parietoacantial, metoda Waters:",
+    "answers": [
+      "frontal",
+      "maxilar",
+      "etmoidal",
+      "sfenoidal"
+    ],
+    "correct": 1,
+    "explanation": "Në Waters shfaqen më mirë sinuset maksilarë, sepse piramidat petroze projektohen poshtë tyre."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-089",
+    "question": "Ku duhet të shihet crista petroze në imazhin e përftuar nga projeksioni parietoacantial, metoda Waters e sinuseve paranazale:",
+    "answers": [
+      "superior orbitave",
+      "në një të tretën e poshtme të orbitave",
+      "përmes sinuseve maxilare",
+      "nën sinuset maxilare"
+    ],
+    "correct": 3,
+    "explanation": "Në Waters crista petroze projektohet nën sinuset maksilarë, jo mbi ta."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-090",
+    "question": "Në projeksionin parietoacantial, metoda Waters, në cilën strukturë duhet të dalë rrezja qendrore:",
+    "answers": [
+      "nasion",
+      "glabella",
+      "acantion",
+      "pika mentale"
+    ],
+    "correct": 2,
+    "explanation": "Në Waters rrezja del në akantion."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-091",
+    "question": "Cili grup i sinusve paranazale, nuk tregohet më mirë në imazhin e përftuar nga projeksioni parietoacantial, metoda Waters:",
+    "answers": [
+      "frontal",
+      "maxilar",
+      "etmoidal",
+      "sfenoidal"
+    ],
+    "correct": 3,
+    "explanation": "Sinusi sfenoidal nuk shihet më mirë në Waters, por në submentovertikal."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-092",
+    "question": "Cili prej dy grupeve të sinuseve paranazale, tregohet më mirë në projeksionin Submentovertikal, krahasuar me sinuset e tjera:",
+    "answers": [
+      "forntal dhe maxilar",
+      "frontal dhe sfenoidalanterior të bazës së kafkes",
+      "etmoidal dhe maxilar",
+      "etmoidal dhe sfenoidal"
+    ],
+    "correct": 3,
+    "explanation": "Submentovertikali tregon më mirë sinuset etmoidalë dhe sfenoidalë, pasi i nxjerr në plan bazal pa mbivendosjen e kafkës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-093",
+    "question": "Cili projeksion i sinuseve, tregon një imazh simetrik të pjesës anteriore të bazës së kafkes:",
+    "answers": [
+      "lateral",
+      "submentovertikale",
+      "PA axial, metoda Caldwell",
+      "parietocantial, metoda Waters"
+    ],
+    "correct": 1,
+    "explanation": "Submentovertikali jep pamje simetrike të pjesës së përparme të bazës së kafkës."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-094",
+    "question": "Në cilin projeksion të sinuseve, kaseta është e centruar në nasion:",
+    "answers": [
+      "lateral",
+      "submentovertikale",
+      "PA axial, metoda Caldwell",
+      "parietocantial, metoda Waters"
+    ],
+    "correct": 2,
+    "explanation": "Në Caldwell kaseta centrohet në nasion, ku del rrezja qendrore."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-095",
+    "question": "Në cilin projeksion të sinuseve, linja mentomeatale është afërsisht perpendikulare me planin e kasetës:",
+    "answers": [
+      "lateral",
+      "submentovertikale",
+      "PA axial, metoda Caldwell",
+      "parietocantial, metoda Waters"
+    ],
+    "correct": 3,
+    "explanation": "Në Waters linja mentomeatale është afërsisht pingule me kasetën."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-096",
+    "question": "Në cilin projeksion të sinuseve, linja orbitomeatale duhet të formojë një kënd 15 gradë me kasetën:",
+    "answers": [
+      "lateral",
+      "submentovertikale",
+      "PA axial, metoda Caldwell",
+      "parietocantial, metoda Waters"
+    ],
+    "correct": 2,
+    "explanation": "Në Caldwell rrezja këndëzohet 15° kaudad, ndaj piramidat petroze projektohen në një të tretën e poshtme të orbitave."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-097",
+    "question": "Cili kriter vlerësues i përket projeksionit lateral të sinuseve paranazale:",
+    "answers": [
+      "duhet të përfshihen të katërt grupet e sinuseve",
+      "piramida petroze duhet të shtrihet në një të tretën e poshtme të orbitave",
+      "protuberanca mentale duhet të jetë e superimpozuar nga kocka frontale anteriore",
+      "piramida petroze duhet të shtrihet nën dyshemenë e sinuseve maxilare"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e sinuseve kriteri është që të përfshihen të katër grupet e sinuseve paranazale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-098",
+    "question": "Cili kriter vlerësues i përket projeksionit lateral të sinuseve paranazale:",
+    "answers": [
+      "dyshemetë e orbitave duhet të jenë të superimpozuar",
+      "piramida petroze duhet të shtrihet në një të tretën e poshtme të orbitave",
+      "kondilet mandibulare duhet të jenë anterioriosht cristës petroze",
+      "protuberanca mentale duhet të jetë e superimpozuar nga kocka frontale anteriore"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin e sinuseve dyshemetë e orbitave duhet të jenë të superpozuara."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-099",
+    "question": "Cili kriter vlerësues i përket projeksionit PA axial, metoda Caldwell e sinuseve:",
+    "answers": [
+      "duhet të përfshihen të katërt grupet e sinuseve",
+      "duhet të vizualizohen sinuset frontale dhe etmoidale",
+      "kondilet mandibulare duhet të jenë anterioriosht piramidave petroze",
+      "piramida petroze duhet të shtrihet nën dyshemenë e sinuseve maxilare"
+    ],
+    "correct": 1,
+    "explanation": "Në Caldwell duhet të shihen qartë sinuset frontale dhe etmoidale anteriore."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-100",
+    "question": "Cili kriter vlerësues i përket projeksionit parietoacantial, metoda Waters e sinuseve paranazale:",
+    "answers": [
+      "duhet të përfshihen të katërt grupet e sinuseve",
+      "piramida petroze duhet të shtrihet në një të tretën e poshtme të orbitave",
+      "protuberanca mentale duhet të jetë e superimpozuar nga kocka frontale anteriore",
+      "piramida petroze duhet të shtrihet nën dyshemenë e sinuseve maxilare"
+    ],
+    "correct": 3,
+    "explanation": "Në Waters piramidat petroze duhet të shtrihen nën dyshemenë e sinuseve maksilarë, shenjë e pozicionimit korrekt."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-101",
+    "question": "Cili kriter vlerësues i përket projeksionit submentovertikal të sinuseve paranazale:",
+    "answers": [
+      "rami mandibular duhet të jetë i superimpozuar",
+      "sinusi frontal dhe etmoidal duhet të shihen qartë",
+      "protuberanca mentale duhet të mbivendoset me kockës anteriore frontale",
+      "crista petroze duhet të shtrihet nën dyshemenë e sinuseve maxilare"
+    ],
+    "correct": 1,
+    "explanation": "Në submentovertikal sinuset e bazës së kafkës (etmoidal e sfenoidal) duhet të shihen qartë në pamje simetrike; të tjerat janë kritere të projeksioneve të tjera."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-102",
+    "question": "Cili kriter vlerësues i përket projeksionit submentovertikal të sinuseve:",
+    "answers": [
+      "crista petroze duhet të shtrihet në një të tretën e poshtme të orbitave",
+      "condilet mandibulare duhet të jenë anteriorisht cristës petroze",
+      "condilet madnibulare duhet të jenë postriorisht cristës petroze",
+      "crista petroze duhet të shtrihet menjëhere nën dyshemenë e sinuseve maxilare"
+    ],
+    "correct": 1,
+    "explanation": "Në submentovertikal kondilet mandibulare janë anteriore ndaj cristës petroze."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-103",
+    "question": "Cila metode projeksioni prodhon një pamje axiolaterale të mastoidit:",
+    "answers": [
+      "metoda Watrers",
+      "metoda Arcelin",
+      "metoda Stevens",
+      "metoda Law e modifikuar"
+    ],
+    "correct": 3,
+    "explanation": "Law e modifikuar jep pamje axiolaterale të mastoidit."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-104",
+    "question": "Cili projeksion kërkon që rrezja qendrore, të jetë e drejtuar 15 gradë kaudalisht:",
+    "answers": [
+      "pariatoacantial, metoda Waters",
+      "axiolateral oblik (metoda Arcelin, profili anterior)",
+      "axiolateral oblik (metoda Stevens, profili posterior)",
+      "axiolateral (metoda Law e modifikuar, këndim me tube të vetëm)"
+    ],
+    "correct": 3,
+    "explanation": "Metoda Law e modifikuar përdor rreze 15° kaudale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-105",
+    "question": "Cili projeksion kërkon që koka e pacientit të rrotullohet nga projeksioni i vërtetë lateral, duke e lëvizur fytyren afer kasetës derisa plani midsagital të formojë një kënd 15 gradë me kasetën:",
+    "answers": [
+      "pariatoacantial, metoda Waters",
+      "axiolateral oblik (metoda Arcelin, profili anterior)",
+      "axiolateral oblik (metoda Stevens, profili posterior)",
+      "axiolateral (metoda Law e modifikuar, këndim me tube të vetëm)"
+    ],
+    "correct": 3,
+    "explanation": "Në Law e modifikuar fytyra afrohet kasetës me plan midsagital 15°."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-106",
+    "question": "Cili projeksion kërkon që rrezja qendrore, të hyje me rreth 5 cm posteriorisht dhe 5 cm superiorisht meatusit akustik ekstern:",
+    "answers": [
+      "pariatoacantial, metoda Waters",
+      "axiolateral oblik (metoda Arcelin, profili anterior)",
+      "axiolateral oblik (metoda Stevens, profili posterior)",
+      "axiolateral (metoda Law e modifikuar, këndim me tube të vetëm)"
+    ],
+    "correct": 3,
+    "explanation": "Në Law e modifikuar (këndim me një tub) rrezja hyn rreth 5 cm posterior dhe 5 cm superior ndaj meatusit akustik, me kënd 15° kaudad."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-107",
+    "question": "Për projeksionin aksiolateral (metoda Law e modifikuar, këndim me tub të vetëm), me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "10 gradë kaudad",
+      "10 gradë cefalik",
+      "15 gradë kaudad",
+      "15 gradë cefalik"
+    ],
+    "correct": 2,
+    "explanation": "Law e modifikuar: 15° kaudal."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-108",
+    "question": "Cili kriter vlerësues i përket projeksionit axiolateral (metoda Law e modifikuar, këndim me tub të vetëm):",
+    "answers": [
+      "crista petroze duhet të shtrihet në 1/3 e poshtme të orbitave",
+      "crista petroze duhet të jetë e treguar në profil pa distrocion",
+      "procesi mastoid duhet të jetë i projektuar nën hijen e kockave oksipitale",
+      "mastoidi pranë kasetës duhet të përfshihet, me qelizat e ajrit të demostruara dhe të centruara në kasetë"
+    ],
+    "correct": 2,
+    "explanation": "Në Law kriteri është projeksioni i procesit mastoid nën hijen e kockave oksipitale."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-109",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore për projeksionin axiolateral oblik (metoda Stevens, profili posterior):",
+    "answers": [
+      "10 gradë kaudad",
+      "10 gradë cefalik",
+      "12 gradë kaudad",
+      "12 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "Në metodën Stenvers rrezja është 12° cefalik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-110",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qendrore, për projeksionin axiolateral oblik (metoda Arcelin, profili anterior):",
+    "answers": [
+      "10 gradë kaudad",
+      "10 gradë cefalik",
+      "12 gradë kaudad",
+      "12 gradë cefalik"
+    ],
+    "correct": 1,
+    "explanation": "Në metodën Arcelin (profili anterior) rrezja këndëzohet 10° cefalik; në Stenvers (profili posterior) 12° cefalik."
+  },
+  {
+    "id": "img-08-radiologjia-kafke-sinuse-kocka-faciale-111",
+    "question": "Cili kriter i përket projeksionit axiolateral oblik (metoda Stevens, profili posterior):",
+    "answers": [
+      "crista petroze duhet të shtrihet në 1/3 e poshtme të orbitave",
+      "crista petroze duhet të jetë e treguar në profil pa shtremberime",
+      "procesi mastoid duhet të jetë i projektuar nën hijen e kockave oksipitale",
+      "mastoidi pranë kasetës duhet të përfshihet, me qelizat e ajrit të demostruara dhe të centruara në kasetë"
+    ],
+    "correct": 1,
+    "explanation": "Në metodën Stenvers (profili posterior) crista petroze duhet të shfaqet në profil, pa shtrembërim."
+  }
+]

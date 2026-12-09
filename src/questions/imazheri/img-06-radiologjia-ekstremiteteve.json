@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-001",
+    "question": "Cili artikulacion i dorës, është i formuar nga artikulimi i kokës së metakarpit me gishtin:",
+    "answers": [
+      "Karpometakarpal",
+      "Metakarpofalangeal",
+      "Interfalangeal distal",
+      "Interfalangeal proksimal"
+    ],
+    "correct": 1,
+    "explanation": "Artikulacioni metakarpofalangeal formohet nga koka e metakarpit dhe falanga proksimale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-002",
+    "question": "Cilat kocka lokalizohen në rreshtin proksimal të kyçit:",
+    "answers": [
+      "Skafoidi, lunatic, kapitati, hamate",
+      "Skafoidi, lunate, pisiform, trikuentum",
+      "Trapezium, trikuentrum, lunatic dhe skafoidi",
+      "Trapezium, trapezoidi, kapitati dhe hamati"
+    ],
+    "correct": 1,
+    "explanation": "Rreshti proksimal: skafoid, lunate, trikuetrum, pisiform."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-003",
+    "question": "Ku lokalizohet kocka skafoide:",
+    "answers": [
+      "Ana mediale e rreshtit distal",
+      "Ana mediale e rreshtit proksimal",
+      "Ana laterale e rreshtit distal",
+      "Ana laterale e rreshtit proksimal"
+    ],
+    "correct": 3,
+    "explanation": "Skafoidi ndodhet në anën laterale të rreshtit proksimal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-004",
+    "question": "Ku lokalizohet trapeziumi:",
+    "answers": [
+      "Ana mediale e rreshtit distal",
+      "Ana mediale e rreshtit proksimal",
+      "Ana laterale e rreshtit distal",
+      "Ana laterale e rreshtit proksimal"
+    ],
+    "correct": 2,
+    "explanation": "Trapeziumi është në anën laterale të rreshtit distal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-005",
+    "question": "Ku lokalizohet kocka hamate:",
+    "answers": [
+      "Ana mediale e rreshtit distal",
+      "Ana mediale e rreshtit proksimal",
+      "Ana laterale e rreshtit distal",
+      "Ana laterale e rreshtit proksimal"
+    ],
+    "correct": 0,
+    "explanation": "Hamati është në anën mediale të rreshtit distal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-006",
+    "question": "Cilat kocka, klasifikohen në kockat e shkurtra:",
+    "answers": [
+      "Karpet",
+      "Vertebrat",
+      "Falanget",
+      "Metakarpet"
+    ],
+    "correct": 0,
+    "explanation": "Karpet janë kocka të shkurtra."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-007",
+    "question": "Cili është artikulacioni më distal kyçit të dorës:",
+    "answers": [
+      "Interkarpal",
+      "Radiokarpal",
+      "Karpometakarpal",
+      "Metakarpofalangeal"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni karpometakarpal është më distal i kyçit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-008",
+    "question": "Cili është artikulacioni me proskimal i kyçit të dorës:",
+    "answers": [
+      "Interkarpal",
+      "Radiokarpal",
+      "Karpometakarpal",
+      "Metakarpofalangeal"
+    ],
+    "correct": 1,
+    "explanation": "Artikulacioni radiokarpal është më proksimal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-009",
+    "question": "Cila strukturë kockore është e lokalizuar në fundin distal të radiusit:",
+    "answers": [
+      "Koka",
+      "Qafa",
+      "Tuberkuli",
+      "Procesi stiloid"
+    ],
+    "correct": 3,
+    "explanation": "Procesi stiloid ndodhet në fundin distal të radiusit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-010",
+    "question": "Cilat struktura kockore janë të lokalizuar në fundin proksimal të radiusit:",
+    "answers": [
+      "Koka dhe tuberkuli",
+      "Koka dhe procesi stiloid",
+      "Olekranoni dhe tuberkuli",
+      "Olekranoni dhe procesi stiloid"
+    ],
+    "correct": 0,
+    "explanation": "Në fundin proksimal të radiusit ndodhen koka dhe tuberoziteti."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-011",
+    "question": "Cilat janë strukturat kockore të parakrahut:",
+    "answers": [
+      "Radiusi dhe ulna",
+      "Radiusi dhe karpet",
+      "Humerusi dhe ulna",
+      "Humerusi dhe karpet"
+    ],
+    "correct": 0,
+    "explanation": "Parakrahu përbëhet nga radiusi dhe ulna."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-012",
+    "question": "Cila strukturë kockore, në pjesën distale të parakrahut ndodhet lateralisht:",
+    "answers": [
+      "Koka e ulnes",
+      "Koka e radiusit",
+      "Procesi stiloid ulnar",
+      "Procesi stiloid radial"
+    ],
+    "correct": 3,
+    "explanation": "Distalisht anash ndodhet procesi stiloid radial."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-013",
+    "question": "Cila strukturë e kockave të gjata, lokalizohet lehtë duke prekur pjesën posteriore proksimale të parakrahut:",
+    "answers": [
+      "Procesi stiloid",
+      "Tuberoziteti radial",
+      "Procesi koronoid",
+      "Olekranoni"
+    ],
+    "correct": 3,
+    "explanation": "Olekranoni palpohet lehtë pas bërrylit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-014",
+    "question": "Cila strukturë kockore, në pjesën distale të parakrahut ndodhet medialisht:",
+    "answers": [
+      "Procesi koronoid",
+      "Olekranoni",
+      "Procesi stiloid ulnar",
+      "Procesi stiloid radial"
+    ],
+    "correct": 2,
+    "explanation": "Medialisht ndodhet procesi stiloid ulnar."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-015",
+    "question": "Cila nga këto dy struktura, artikulon për të formuar artikulacionin radioulnar distal:",
+    "answers": [
+      "Koka e ulnës dhe fundi radial i ulnës",
+      "Koka e ulnës dhe fundi ulnar i radiusit",
+      "Koka e radiusit dhe fundi radial i ulnës",
+      "Koka e radiusit dhe fundi ulnar i radiusit"
+    ],
+    "correct": 1,
+    "explanation": "Artikulimi radioulnar distal: koka e ulnës dhe fundi ulnar i radiusit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-016",
+    "question": "Cila strukturë artikulon me os kapitatum:",
+    "answers": [
+      "Koka ulnare",
+      "Koka radiale",
+      "Fosa glenoide",
+      "Koka humerale"
+    ],
+    "correct": 1,
+    "explanation": "Koka radiale është ajo që artikulon me kapitulumin e humerusit, ndaj nga alternativat e dhëna kjo është struktura që formon nyje me këtë kockë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-017",
+    "question": "Cila strukturë artikulon me troklean:",
+    "answers": [
+      "Ulna distale",
+      "Radiusi distal",
+      "Ulna proksimale",
+      "Radiusi proksimal"
+    ],
+    "correct": 2,
+    "explanation": "Troklea artikulon me ulnën proksimale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-018",
+    "question": "Në cilin artikulacion ndodhet kapitulumi:",
+    "answers": [
+      "Te kyçi i dorës",
+      "Te kyçi i këmbës",
+      "Te bërryli",
+      "Te shpatulla"
+    ],
+    "correct": 2,
+    "explanation": "Kapitulumi ndodhet te bërryli."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-019",
+    "question": "Cili proces kockor, ndeshet në sipërfaqen anteriore të humerusit proksimal:",
+    "answers": [
+      "Tuberkuli i vogël",
+      "Tuberkuli i madh",
+      "Epikondili lateral",
+      "Epikondili medial"
+    ],
+    "correct": 0,
+    "explanation": "Tuberkuli i vogël ndodhet në faqen anteriore të humerusit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-020",
+    "question": "Cila strukturë artikulon me ulnën, për të formuar artikulacionin humeroulnar:",
+    "answers": [
+      "Troklea",
+      "Kapitulumi",
+      "Koka radiale",
+      "Koka humerale"
+    ],
+    "correct": 0,
+    "explanation": "Troklea artikulon me ulnën."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-021",
+    "question": "Sa artikulacione ka humerusi:",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "explanation": "Humerusi artikulon në tri nyje: glenohumerale, humeroulnare dhe humeroradiale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-022",
+    "question": "Cila strukturë artikulon me radiusin, për të formuar artikulacionin humeroradial:",
+    "answers": [
+      "Troklea",
+      "Kapitulumi",
+      "Fundi radiale",
+      "Koka humerale"
+    ],
+    "correct": 1,
+    "explanation": "Kapitulumi artikulon me radiusin."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-023",
+    "question": "Për të përftuar radiografinë laterale të gishtit të 2-5 të dorës, në cilën artikulacion drejtohet rrezja qëndrore:",
+    "answers": [
+      "Karpometakarpal",
+      "Metakarpofalangeal",
+      "Interfalangeal distal",
+      "Interfalangeal proksimal"
+    ],
+    "correct": 3,
+    "explanation": "Lateral i gishtave 2-5: rreze te PIP."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-024",
+    "question": "Nga pozicioni pronë sa gradë duhet të rrotullohet gishti, për të marrë projeksionin PA oblik të këtij gishti:",
+    "answers": [
+      "15",
+      "30",
+      "45",
+      "90"
+    ],
+    "correct": 2,
+    "explanation": "PA oblik i gishtit: rrotullim 45°."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-025",
+    "question": "Cila nga kockat e mëposhtme, artikulon me bazën e kockave metakarpale:",
+    "answers": [
+      "Karpet",
+      "Falanget",
+      "Parakrahu",
+      "Artikulacionet metakarpofalangeal"
+    ],
+    "correct": 0,
+    "explanation": "Baza e metakarpeve artikulon me karpet."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-026",
+    "question": "Si duhet të pozicionohet dora, për projeksionin PA medial oblik të dorës:",
+    "answers": [
+      "Nga pozicioni pronë, rrotullohet dora lart drejt anës ulnare",
+      "Nga pozicioni pronë, rrotullohet dora lart drejt anës radiale",
+      "Nga pozicioni supin, rrotullohet dora lart drejt anës ulnare",
+      "Nga pozicioni supin, rrotullohet dora lart drejt anës radiale"
+    ],
+    "correct": 0,
+    "explanation": "PA oblik medial: dora rrotullohet drejt anës ulnare."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-027",
+    "question": "Cili lloj i dëmtimit rrezatues, shkakton sëmundje malinje:",
+    "answers": [
+      "Efekti i vonshëm gjenetik",
+      "Efekti i vonshëm somatik",
+      "Efekti i hershëm gjentik",
+      "Efekti i hershëm somatik"
+    ],
+    "correct": 1,
+    "explanation": "Efekti i vonshëm somatik shkakton sëmundje malinje."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-028",
+    "question": "Cilat dëmtime rrezatuese, nuk janë zbuluar tek njerëzit:",
+    "answers": [
+      "tumoret neoplazike solide",
+      "dëmtimet e efekteve të vonshme gjenetike",
+      "dëmtimet e efekteve të vonshme semitike",
+      "dëmtimet e efekteve të hershme somatike"
+    ],
+    "correct": 1,
+    "explanation": "Efektet e vonshme gjenetike nuk janë provuar te njeriu."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-029",
+    "question": "Kush frazë përshkruan më mirë, rrezatimin që shkakton katarakt:",
+    "answers": [
+      "dozë e ulët, dëmtim me efekt të vonshëm",
+      "dozë e ulët, dëmtim me efekt të hershëm",
+      "dozë e lartë, dëmtim me efekt të vonshëm",
+      "dozë e lartë, dëmtim me efekt të hershëm"
+    ],
+    "correct": 2,
+    "explanation": "Katarakti: dozë e lartë, efekt i vonshëm."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-030",
+    "question": "Me sa rad është i barabartë 1gray (Gy):",
+    "answers": [
+      "1",
+      "10",
+      "100",
+      "1000"
+    ],
+    "correct": 2,
+    "explanation": "1 Gy = 100 rad."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-031",
+    "question": "Në cilën zonë të këmbës, lokalizohet kocka kuneiforme:",
+    "answers": [
+      "Midis kuboidit dhe kalkaneusit",
+      "Midis kuboidit dhe metatarseve",
+      "Midis navikularit dhe kalkaneusit",
+      "Midis navikularit dhe metatarseve"
+    ],
+    "correct": 3,
+    "explanation": "Kuneiformet ndodhen mes navikularit dhe metatarseve."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-032",
+    "question": "Cilat nga dy kockat tarsale artikulojnë me njëra tjetrën me anë të tre faqeve:",
+    "answers": [
+      "talusi dhe kuboidi",
+      "talusi dhe kalkaneusi",
+      "navikulari dhe kuboidi",
+      "navikulari dhe kalkaneusi"
+    ],
+    "correct": 1,
+    "explanation": "Talusi dhe kalkaneusi artikulojnë me tri faqe."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-033",
+    "question": "Cila nga pjesët e talusit artikulon me tibian distale:",
+    "answers": [
+      "stiloidi",
+      "tuberkuli",
+      "troklea",
+      "epikondili"
+    ],
+    "correct": 2,
+    "explanation": "Troklea e talusit artikulon me tibian distale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-034",
+    "question": "Ku lokalizohet në këmbë malleolusi medial:",
+    "answers": [
+      "tibia distale",
+      "fibula distale",
+      "tibia proksimale",
+      "fibula proksimale"
+    ],
+    "correct": 0,
+    "explanation": "Malleoli medial është në tibian distale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-035",
+    "question": "Ku lokalizohet në këmbë malleolusi lateral:",
+    "answers": [
+      "tibia distale",
+      "fibula distale",
+      "tibia proksimale",
+      "fibula proksimale"
+    ],
+    "correct": 1,
+    "explanation": "Malleoli lateral është në fibulën distale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-036",
+    "question": "Cila strukturë lokalizohet në fundin proksimal të fibulës:",
+    "answers": [
+      "baza",
+      "apexi",
+      "tuberoziteti",
+      "trokanteri"
+    ],
+    "correct": 1,
+    "explanation": "Apeksi ndodhet në fundin proksimal të fibulës."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-037",
+    "question": "Ku lokalizohet eminenca intercondilare:",
+    "answers": [
+      "tibia distale",
+      "femuri distal",
+      "tibia proksimale",
+      "femuri proksimal"
+    ],
+    "correct": 2,
+    "explanation": "Eminenca interkondilare është në tibian proksimale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-038",
+    "question": "Ku lokalizohet platea tibiale:",
+    "answers": [
+      "tibia distale",
+      "femuri distal",
+      "tibia proksimale",
+      "femuri proksimal"
+    ],
+    "correct": 2,
+    "explanation": "Platoja tibiale është në tibian proksimale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-039",
+    "question": "Në cilën anë të tibias lokalizohet 'krista':",
+    "answers": [
+      "laterale",
+      "mediale",
+      "anterior",
+      "posterior"
+    ],
+    "correct": 2,
+    "explanation": "Krista ndodhet në anën anteriore të tibias."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-040",
+    "question": "Cili term i referohet kurrizit të mprehtë në kufirin anterior të tibias:",
+    "answers": [
+      "apexi",
+      "kresta",
+      "tuberkuli",
+      "eminenca"
+    ],
+    "correct": 1,
+    "explanation": "Kresta është kurrizi i mprehtë anterior i tibias."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-041",
+    "question": "Cili term i referohet procesit prominent në sipërfaqen anteriore të tibias proksimale, e cila është pikërisht inferiorisht kondileve:",
+    "answers": [
+      "apexi",
+      "styloidi",
+      "eminenca",
+      "tuberoziteti"
+    ],
+    "correct": 3,
+    "explanation": "Tuberoziteti tibial është poshtë kondileve."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-042",
+    "question": "Cili artikulacion, është i formuar nga artikulacioni i kokës së fibulës me kondilin lateral të tibias:",
+    "answers": [
+      "gjuri",
+      "kyçi këmbës",
+      "tibiofibulari distal",
+      "tibiofibulari proksimal"
+    ],
+    "correct": 3,
+    "explanation": "Artikulacioni tibiofibular proksimal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-043",
+    "question": "Cila strukturë është e lokalizuar në kokën e fibulës:",
+    "answers": [
+      "apexi",
+      "kondili",
+      "malleolusi lateral",
+      "malleolusi medial"
+    ],
+    "correct": 0,
+    "explanation": "Apeksi ndodhet në kokën e fibulës."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-044",
+    "question": "Me cilën strukturë artikulon koka e fibulës:",
+    "answers": [
+      "malleolusi lateral",
+      "malleolusi medial",
+      "condili tibial lateral",
+      "condili tibial medial"
+    ],
+    "correct": 2,
+    "explanation": "Koka e fibulës artikulon me kondilin lateral të tibias."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-045",
+    "question": "Cili term i referohet majës inferiore të patelës:",
+    "answers": [
+      "baza",
+      "apexi",
+      "stiloid",
+      "tuberkul"
+    ],
+    "correct": 1,
+    "explanation": "Apeksi është maja inferiore e patelës."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-046",
+    "question": "Cila pjesë e patelës, është baza:",
+    "answers": [
+      "apexi",
+      "kufiri lateral",
+      "kufiri medial",
+      "kufiri superior"
+    ],
+    "correct": 3,
+    "explanation": "Baza e patelës është kufiri superior."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-047",
+    "question": "Në cilën pjesë të femurit, lokalizohet trokanteri major:",
+    "answers": [
+      "lateralisht dhe inferiorisht",
+      "lateralisht dhe superiorisht",
+      "medialisht dhe inferiorisht",
+      "medialisht dhe superiorisht"
+    ],
+    "correct": 1,
+    "explanation": "Trokanteri major: lateral dhe superior."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-048",
+    "question": "Në cilën pjesë të femurit, lokalizohet trokanteri minor:",
+    "answers": [
+      "lateralisht dhe inferiorisht",
+      "lateralisht dhe superiorisht",
+      "medialisht dhe inferiorisht",
+      "medialisht dhe superiorisht"
+    ],
+    "correct": 2,
+    "explanation": "Trokanteri minor: medial dhe inferior."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-049",
+    "question": "Ku lokalizohet fovea capitis:",
+    "answers": [
+      "tibia distale",
+      "femur distal",
+      "tibia proksimale",
+      "femuri proksimal"
+    ],
+    "correct": 3,
+    "explanation": "Fovea capitis ndodhet te femuri proksimal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-050",
+    "question": "Cila strukturë femorale, artikulon me tibian:",
+    "answers": [
+      "condilet",
+      "tuberkulat",
+      "trokanterat",
+      "epikondilet"
+    ],
+    "correct": 0,
+    "explanation": "Kondilet e femurit artikulojnë me tibian."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-051",
+    "question": "Me cilën strukturë, artikulon koka e femurit:",
+    "answers": [
+      "kondil",
+      "trokanter",
+      "epikondil",
+      "acetabulum"
+    ],
+    "correct": 3,
+    "explanation": "Koka e femurit artikulon me acetabulumin."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-052",
+    "question": "Në projeksionin AP të shputës së këmbës, me sa gradë dhe në çfarë drejtimi duhet të drejtohet rrezja qëndrore:",
+    "answers": [
+      "10 gradë kaudalisht(drejt gishtave)",
+      "10 gradë cefalisht(drejt thembrës)",
+      "15 gradë kaudalisht(drejt gishtave)",
+      "15 gradë cefalisht(drejt thembrës)"
+    ],
+    "correct": 1,
+    "explanation": "AP aksial i këmbës: 10° kah thembra."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-053",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të rrotullohet këmba për projeksionin AP oblik, për të treguar gishtin e dytë:",
+    "answers": [
+      "15 në 25 gradë medialisht",
+      "13 në 25 gradë lateralisht",
+      "30 në 45 gradë medialisht",
+      "30 në 45 gradë lateralisht"
+    ],
+    "correct": 2,
+    "explanation": "Gishti i dytë: rrotullim medial 30-45°."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-054",
+    "question": "Si dhe në cilën pikë qëndrore duhet të drejtohet rrezja qëndrore për projeksionin AP oblik, për të treguar të pestë gishtat e këmbës:",
+    "answers": [
+      "pingul me artikulacionin interfalangeal të gishtit të tretë",
+      "pingul me artikulacionin e tretë metatarsofalangeal",
+      "15 gradë posteriorisht (në drejtim të thembres) në artikulacionin interfalangeal proksimal të gishtit të tretë",
+      "15 gradë posteriorisht (në drejtim të thembres)në artikulacionin metatarsofalangeal"
+    ],
+    "correct": 1,
+    "explanation": "Oblik për gishtin e pestë: rreze pingule te MTP i tretë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-055",
+    "question": "Me sa gradë dhe në çfarë drejtimi duhet të rrotullohet këmba për projeksionin AP oblik, për të treguar gishtin e madh:",
+    "answers": [
+      "10 dhe 15 gradë medialisht",
+      "10 dhe 15 gradë lateralisht",
+      "30 dhe 45 gradë medialisht",
+      "30 dhe 45 gradë lateralisht"
+    ],
+    "correct": 2,
+    "explanation": "Oblik: rrotullim medial 30-45°."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-056",
+    "question": "Çfarë termi tjetër, i referohet projeksionit AP të këmbës:",
+    "answers": [
+      "Plantodorsal",
+      "Dorsoplantar",
+      "Inferosuperior",
+      "Superoinferior"
+    ],
+    "correct": 1,
+    "explanation": "AP quhet edhe dorsoplantar."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-057",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të rrotullohet rrezja qendrore, për projeksionin AP aksial të këmbës:",
+    "answers": [
+      "10 gradë kaudalisht (drejt gishtave)",
+      "10 gradë cefalisht (drejt thembrës)",
+      "15 gradë kaudalisht (drejt gishtave)",
+      "15 gradë cefalisht (drejt thembrës)"
+    ],
+    "correct": 1,
+    "explanation": "AP aksial: 10° kah thembra."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-058",
+    "question": "Cili projeksion i këmbës, demostron më së miri kuboidin dhe artikulacionin e tij:",
+    "answers": [
+      "lateral",
+      "dorsoplantar",
+      "AP lateral oblik",
+      "AP medial oblik"
+    ],
+    "correct": 3,
+    "explanation": "Në AP oblik me rrotullim medial kuboidi dhe artikulacioni i tij me kalkaneusin shihen pa mbivendosje."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-059",
+    "question": "Sa gradë dhe në çfarë drejtimi duhet të rrotullohet këmba, për projeksionin AP oblik:",
+    "answers": [
+      "15 gradë lateralisht",
+      "30 gradë medialisht",
+      "45 gradë lateralisht",
+      "45 gradë medialisht"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik: 45° medialisht."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-060",
+    "question": "Sa gradë dhe në çfarë drejtimi duhet të rrotullohet këmba për projeksionin AP oblik, për të treguar më mirë kuboidin dhe artikulacionin e tij:",
+    "answers": [
+      "30 gradë lateralisht",
+      "30 gradë medialisht",
+      "45 gradë lateralisht",
+      "45 gradë medialisht"
+    ],
+    "correct": 3,
+    "explanation": "Për kuboid 45° medial."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-061",
+    "question": "Si dhe në drejtim të çfarë pike, duhet drejtuar rrezja qendrore për projeksionin AP oblik për këmbën:",
+    "answers": [
+      "perpendikularisht me kokën e metatarsit të tretë",
+      "perpendikularisht me bazën e metatarsit të tretë",
+      "10 gradë posteriorisht (në drejtim të themmbrës) kokës së metatarsit të tretë",
+      "10 gradë posteriorisht (në drejtim të thembrës) bazës së metatarsit të tretë"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja pingule te baza e metatarsit të tretë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-062",
+    "question": "Ku duhet të centrohet rrezja qëndrore, për projeksionin AP oblik të këmbës:",
+    "answers": [
+      "në bazën e metatarsit të tretë",
+      "në kokën e metatarsit të tretë",
+      "në artikulacionin metatarsofalangeal të gishtit t tretë",
+      "në artikulacionin interfalangeal proksimal të gishtit të tretë"
+    ],
+    "correct": 0,
+    "explanation": "Centrohet te baza e metatarsit të tretë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-063",
+    "question": "Pavarësisht nga gjendja e pacientit, cili manovrim i pozicionit duhet të kryhet për të pozicionuar këmbën për projeksionin lateral:",
+    "answers": [
+      "fleksion-plantare të këmbës",
+      "rrotullimi i këmbës lateralisht deri sa gjuri të jetë përkundrejt tavolinës",
+      "sigurohemi që sipërfaqa plantare të jetë në kontakt me kasetën",
+      "sigurohemi që sipërfaqa plantare të jetë perpendikular me kasetën"
+    ],
+    "correct": 3,
+    "explanation": "Për lateralin e këmbës sipërfaqja plantare duhet të jetë pingule me kasetën."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-064",
+    "question": "Si duhet drejtuar rrezja qendrore, për të treguar sa më mirë hapësirat e artikulacionit tarsometatarseale për projeksionin AP të këmbës:",
+    "answers": [
+      "perpendikular",
+      "10 gradë posteriorisht (në drejtim të thembrës)",
+      "15 gradë posteriorisht (në drejtim të thembrës)",
+      "20 gradë posteriorisht (në drejtim të thembrës)"
+    ],
+    "correct": 1,
+    "explanation": "10° kah thembra hap tarsometatarsalet."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-065",
+    "question": "Cili projeksion i këmbës tregon më mirë, sinus tarsi:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 3,
+    "explanation": "Në AP oblik me rrotullim medial shihet sinus tarsi."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-066",
+    "question": "Cili projeksion i këmbës tregon më mirë shumicen e tarseve, me sa më pak superimpozim:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateralisht)",
+      "projeksioni AP oblik (rrotullim medialisht)"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik medial tregon tarset me pak superpozim."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-067",
+    "question": "Cili projeksion i këmbës tregon më mirë bazat e metatarseve të katërt dhe pestë, të lirë nga superimpozimi:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim në lateral)",
+      "projeksioni AP oblik (rrotullim në anën mediale)"
+    ],
+    "correct": 3,
+    "explanation": "Bazat e MT4-5 shihen në oblik medial."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-068",
+    "question": "Cili projeksion i këmbës mund të tregojë metatarset, gati të mbivendosur mbi njeri tjetrin:",
+    "answers": [
+      "projksioni AP",
+      "projeksioni lateral",
+      "projeksioni oblik AP (rrotullim në lateral)",
+      "projeksioni oblik AP (rrotullim në anën mediale)"
+    ],
+    "correct": 1,
+    "explanation": "Në projeksionin lateral metatarset mbivendosen pothuajse plotësisht."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-069",
+    "question": "Cilët projeksione përfshijnë seritë tipike që tregojnë më së miri kalkaneusin:",
+    "answers": [
+      "projeksionet AP (dorsoplantar) dhe lateral",
+      "projeksionet AP (dorsoplantar) dhe oblik medial",
+      "projeksionet axial (plantodorsal) dhe lateral",
+      "projeksionet axial (plantodorsal) dhe oblik medial"
+    ],
+    "correct": 2,
+    "explanation": "Kalkaneusi: aksial dhe lateral."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-070",
+    "question": "Sa gradë dhe në çfarë drejtim, i duhet drejtuar/centruar rrezja qendrore për projeksionin axial (plantodorsal) të Kalkaneusit:",
+    "answers": [
+      "10 gradë kaudat",
+      "10 gradë cefalik",
+      "40 gradë kaudat",
+      "40 gradë cefalik"
+    ],
+    "correct": 3,
+    "explanation": "Aksial i kalkaneusit: 40° cefalik."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-071",
+    "question": "Në cilin nivel të sipërfaqes plantare, duhet të centrohet rrezja qendrore për projeksionin aksial (plantodorsal) të kalkaneusit:",
+    "answers": [
+      "në qendër të kalkaneusit",
+      "në tuberositetin e kalkaneusit",
+      "në bazën e metatarsit të tretë",
+      "në kokën e metatarsit të tretë"
+    ],
+    "correct": 2,
+    "explanation": "Rrezja centrohet te baza e metatarsit të tretë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-072",
+    "question": "Ku duhet të drejtohet rrezja qendrore, për projeksionin lateral të Kalkaneusit:",
+    "answers": [
+      "në drejtim të qendrës së këmbës",
+      "në drejtim të qendrës së Kalkaneusit",
+      "në drejtim të bazës së metatarsit të tretë",
+      "në drejtim të kokës së metatarsit të tretë"
+    ],
+    "correct": 1,
+    "explanation": "Lateral i kalkaneusit: drejt qendrës së kalkaneusit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-073",
+    "question": "Ku duhet të drejtohet rrezja qendrore, për projeksionin lateral të kyçit:",
+    "answers": [
+      "malleolus latral",
+      "malleulus medial",
+      "në qënder të Kalkaneusit",
+      "në bazën e metatarsit të tretë"
+    ],
+    "correct": 1,
+    "explanation": "Lateral i kyçit: te malleoli medial."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-074",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të rrotullohet shputa dhe këmba, për të treguar më mirë artikulacionin mortise për projeksionin AP oblik të kyçit:",
+    "answers": [
+      "15-20 gradë lateralisht",
+      "15-20 gradë medialisht",
+      "40-45 gradë lateralisht",
+      "40-45 gradë medialisht"
+    ],
+    "correct": 1,
+    "explanation": "Mortise: rrotullim 15-20° medialisht."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-075",
+    "question": "Cili projeksion i kyçit tregon me së miri hapësirën e lirë të artikulacionit talo-fibular, nga superpozimi i kockave:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik medial hap hapësirën talofibulare."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-076",
+    "question": "Cili artikulacion duhet të shihet në profil, me anë të projeksionit AP oblik (rrotullim medial) të kyçit:",
+    "answers": [
+      "subtalar",
+      "talofibular",
+      "talokalkaneal",
+      "tibofibular distal"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik medial tregon tibiofibularin distal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-077",
+    "question": "Duke iu referuar planit të kasetës, si duhet të pozicionohet malleoli për projeksionin AP oblik të kyçit për të treguar të hapur artikulacionin mortise:",
+    "answers": [
+      "paralel",
+      "perpendikular",
+      "45 gradë me rrotullim lateral",
+      "45 gradë me rrotullim medial"
+    ],
+    "correct": 0,
+    "explanation": "Mortise: malleolet paralel me kasetën (rreth)."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-078",
+    "question": "Cili projeksion i kyçit duhet të performohet, për të treguar më mirë një ndërprerje ligamentoze:",
+    "answers": [
+      "projeksioni AP me inversion",
+      "projeksioni AP me dorsifleksion",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 0,
+    "explanation": "Inversioni tregon rupturën ligamentoze."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-079",
+    "question": "Për projeksionin lateral të gjurit, me sa gradë duhet të fleksohet gjuri:",
+    "answers": [
+      "10 në 20 gradë",
+      "20 në 30 gradë",
+      "30 në 40 gradë",
+      "40 në 50 gradë"
+    ],
+    "correct": 1,
+    "explanation": "Lateral gjuri: fleksion 20-30°."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-080",
+    "question": "Duke iu referuar gjurit, ku duhet të centrohet kaseta për projeksionin PA Aksial të gjurit (metoda Holmblad):",
+    "answers": [
+      "Në apeksin e patelës",
+      "Në piken më superiore të patelës",
+      "2 inch (5cm) nën apeksin e patelës",
+      "2 inch (5cm) mbi hapsirën e artikulacionit femuro-tibial"
+    ],
+    "correct": 0,
+    "explanation": "Për Holmblad kaseta centrohet në apeksin e patelës."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-081",
+    "question": "Me sa gradë duhet të jetë këndi që duhet të formohet midis femurit dhe tavolinës radiografike, për projeksionin PA aksial të gjurit (metoda Holmblad):",
+    "answers": [
+      "20 gradë",
+      "45 gradë",
+      "70 gradë",
+      "90 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Në metodën Holmblad femuri formon 70° me tavolinën."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-082",
+    "question": "Cili nga projeksionet e mëposhtme të gjurit, tregon më së miri fossa interkondilare:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim medial)",
+      "projeksioni PA aksial (metoda Holmblad)"
+    ],
+    "correct": 3,
+    "explanation": "Holmblad/Camp-Coventry tregon fossa interkondilare."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-083",
+    "question": "Me sa gradë dhe në cilin drejtim duhet të drejtohet rrezja qëndrore, për projeksionin lateral të gjurit:",
+    "answers": [
+      "perpendikular",
+      "5 në 7 gradë kaudad",
+      "5 në 7 gradë cefalik",
+      "10 gradë cefalik"
+    ],
+    "correct": 2,
+    "explanation": "Lateral gjuri: 5-7° cefalik."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-084",
+    "question": "Cila strukturë e gjurit tregohet më së miri në projeksionin tangencial:",
+    "answers": [
+      "patella",
+      "fossa interkondilare",
+      "hapsira artikulare e gjurit",
+      "eminencia interkondylare"
+    ],
+    "correct": 0,
+    "explanation": "Tangenciali tregon patellën."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-085",
+    "question": "Cila strukturë e gjurit tregohet më së miri në projeksionin PA aksial (metoda Holmblad):",
+    "answers": [
+      "patella",
+      "crista tibiale",
+      "artikulacioni tibio-fibular",
+      "fossa femorale interkondylare"
+    ],
+    "correct": 3,
+    "explanation": "Holmblad tregon fossa interkondilare."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-086",
+    "question": "Cili projeksion i gjurit tregon me së miri artikulacionin proksimal tibio fibular, pa superpozim kockash:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 3,
+    "explanation": "AP oblik medial tregon tibiofibularin proksimal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-087",
+    "question": "Cili projeksion i gjurit, tregon me së miri hapsirën patello-femorale:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)",
+      "projeksioni PA axial (metoda Holmblad)"
+    ],
+    "correct": 3,
+    "explanation": "Holmblad/tangencial tregon hapësirën patelofemorale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-088",
+    "question": "Cilat nga kriteret vlerësuese të mëposhtme, indikojnë që gjuri të jetë pozicionuar saktë për një projeksion latreral:",
+    "answers": [
+      "kondilet femorale janë të superpozuara",
+      "artikulacioni proksimal tibio-fibular është i hapur",
+      "patella është paralele me receptorin e imazhit",
+      "kondilet femorale janë paralele me receptorin e imazhit"
+    ],
+    "correct": 0,
+    "explanation": "Në lateral kondilet femorale duhet të jenë të superpozuara."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-089",
+    "question": "Çfarë duhet bërë për të parandaluar që hapsira artikulare e gjurit të mbulohet nga hija e zmadhuar e kondilit femoral medial, kur performohet projeksioni lateral i gjurit:",
+    "answers": [
+      "qese me rërë për të mbështetur gjurin",
+      "rrezja qëndrore të drejtohet perpendikularisht",
+      "rrezja qëndrore të centrohet 5 deri në 7 gradë cefalik",
+      "të ulet distanca burim-receptor imazhi"
+    ],
+    "correct": 2,
+    "explanation": "Rrezja 5-7° cefalik shmang mbulimin e hapësirës."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-090",
+    "question": "Cila nga kriteret vlersuese të mëposhtme indikon ose tregon që gjuri është pozicionuar saktë për projeksionin AP:",
+    "answers": [
+      "hapsira femuro-tibiale është e hapur",
+      "kondilet femurale janë perpendikulare",
+      "artikulacioni proksimal tibio-fibular është i hapur",
+      "patella është perpendikulare me receptorin e imazhit"
+    ],
+    "correct": 0,
+    "explanation": "AP: hapësira femurotibiale e hapur."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-091",
+    "question": "Ku duhet të tregohet patella, në radiografinë e projeksionit AP oblik të gjurit me rrotullim medial:",
+    "answers": [
+      "mbi kondilin lateral të femurit",
+      "mbi kondilin medial të femurit",
+      "e centruar midis kondileve femorale",
+      "e superpozuar me artikulacionin tibio-fibular"
+    ],
+    "correct": 0,
+    "explanation": "Rrotullim medial: patella mbi kondilin lateral."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-092",
+    "question": "Ku duhet të tregohet patella, në radiografinë e projeksionit AP oblik të gjurit me rrotullim lateral:",
+    "answers": [
+      "mbi kondilin lateral femoral",
+      "mbi kondilin medial femoral",
+      "e centruar midis kondileve femorale",
+      "e superpozuar me artikulacionin femuro-tibial"
+    ],
+    "correct": 2,
+    "explanation": "Rrotullim lateral: patella e centruar midis kondileve."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-093",
+    "question": "Cila zonë e trupit mund të përballojë më së miri efekt e radiacionit:",
+    "answers": [
+      "Kafka",
+      "Duart",
+      "Parakrahët",
+      "Lens (në sy)"
+    ],
+    "correct": 1,
+    "explanation": "Duart përballojnë më mirë rrezatimin."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-094",
+    "question": "Për projeksionin lateral të patelës, cila manovër e pozicionit redukton hapsirën artikulare femuro-patellare:",
+    "answers": [
+      "duke shtrirë drejt këmbën",
+      "duke superpozuar kondilet tibiale",
+      "duke superpozuar kondilet femorale",
+      "duke fleksuar gjurin më shumë se 10 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Në lateralin e patelës gjuri fleksohet 5–10°; fleksioni më i madh se 10° e tërheq patelën në brazdën femorale dhe ngushton hapësirën patelofemorale."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-095",
+    "question": "Në cilën pjesë të gjurit duhet të hyjë rrezja qendrore, për projeksionin PA axial (metoda Holmblad):",
+    "answers": [
+      "antrior",
+      "posterior",
+      "kondili lateral",
+      "kondili medial"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja hyn posteriorisht (PA)."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-096",
+    "question": "Cila nga projeksionet e mëposhtme të gjurit tregon më së miri fosën femorale interkondylare:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim medial)",
+      "projeksioni PA axial (metoda Camp-Coventry)"
+    ],
+    "correct": 3,
+    "explanation": "Camp-Coventry tregon fossa interkondilare."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-097",
+    "question": "Cili projeksion i gjurit, duhet të përdoret për të demostruar patellën plotësisht të superpozuar në femur:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 0,
+    "explanation": "AP tregon patellën mbi femur."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-098",
+    "question": "Cili projeksion i gjurit, duhet të përdoret për të demostruar patelën në profil:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP oblik (rrotullim lateral)",
+      "projeksioni AP oblik (rrotullim medial)"
+    ],
+    "correct": 1,
+    "explanation": "Lateral tregon patellën në profil."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-099",
+    "question": "Për një pacient pronë, në një tavolinë radiografike me gjurin e centruar në qendër dhe me gjurin e fleksuar derisa pjesa e poshtme e këmbës të formojë një kënd 40 gradë me tavolinën, si duhet të drejtohet rrezja qendore për të treguar fosen femorale intercondylare:",
+    "answers": [
+      "3 në 5 gradë kaudalisht",
+      "3 në 5 gradë cefalik",
+      "40 gradë kaudalisht",
+      "40 gradë cefalik"
+    ],
+    "correct": 2,
+    "explanation": "Për fossa interkondilare (Camp-Coventry) me këmbën në 40°, rrezja kaudale 40° është pingule mbi tibinë."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-100",
+    "question": "Për cilin projeksion të gjurit pacienti duhet të jetë pronë në tavolinë, me gjurin e fleksuar derisa kemba ta formojë një kënd 40 gradë me tavolinën. Dhe rrezja qëndrore të drejtohet perpendikularisht me axin e gjatë të këmbës, duke hyrë nga ana e pasme e",
+    "answers": [
+      "projeksioni tangencial (Metoda Settegast)",
+      "projeksioni PA oblik (rrotullim medial)",
+      "projeksioni PA axial (metoda Holmblad)",
+      "Projkesioni PA axial (metoda Camp-Coventry)"
+    ],
+    "correct": 3,
+    "explanation": "PA axial (Camp-Coventry)."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-101",
+    "question": "Si duhet të drejtohet rrezja qendrore, për projeksionin bilateral AP me peshë të gjurit:",
+    "answers": [
+      "perpendikularisht",
+      "3 në 5 gradë kaudad",
+      "3 në 5 gradë cefalik",
+      "10 gradë cefalik"
+    ],
+    "correct": 1,
+    "explanation": "Bilateral me peshë: 5° kaudal."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-102",
+    "question": "Cili projeksion i gjurit mund të realizohet me pacientin në këmbë, me gjurin e prekur të flektuar dhe me sipërfaqen e tij anteriore në kontakt me receptorin e imazhit vertikalisht dhe me një rreze qendrore që hyn horizontalisht, duke hyrë në sipërfaqen posteriore të gjurit:",
+    "answers": [
+      "projeksioni tangencial (Metoda Settegast)",
+      "projeksioni AP, duke mbajtur peshë",
+      "projeksioni PA axial (metoda Holmblad)",
+      "projeksioni PA axial (metoda Camp-Coventry)"
+    ],
+    "correct": 2,
+    "explanation": "Metoda Holmblad kryhet në këmbë: pacienti mbështetet përpara me gjurin e flektuar dhe këmbën e shëndoshë prapa."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-103",
+    "question": "Cili faktor pozicionimi vendos shkallën e këndit, që rrezja qendrore duhet të marë për projeksionin tangencial (metoda Settegast), për të treguar patellën:",
+    "answers": [
+      "pjesa e mprehtë",
+      "shkalla e fleksionit të gjurit",
+      "distanca objekt-imazh",
+      "distanca burim-receptor imazhi"
+    ],
+    "correct": 1,
+    "explanation": "Këndi varet nga shkalla e fleksionit."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-104",
+    "question": "Si duhet të drejtohet rrezja qendrore, për projeksionin AP të femurit:",
+    "answers": [
+      "perpendikularisht",
+      "3 në 5 gradë kaudad",
+      "3 në 5 gradë cefalik",
+      "15 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "AP e femurit: rreze pingule."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-105",
+    "question": "Cila manovër pozicionimi duhet të performohet, për të vendosur qafën femorale në profil për projeksionin AP të femurit:",
+    "answers": [
+      "flexim i gjymtyrëve të poshtëm",
+      "rrotullo gjymtyrët e poshtëm 10 në 15 gradë lateralisht",
+      "rrotullo gjymtyrët e poshtëm 10 në 15 gradë medialisht",
+      "ngri anën e paprekur të pelvisit me 10 në 15 gradë"
+    ],
+    "correct": 2,
+    "explanation": "Rrotullim medial 10-15° vendos qafën në profil."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-106",
+    "question": "Cila manovër e pozicionimit duhet të performohet, për të parandaluar që qafa femorale të shfaqet e shkurtuar në projeksionin AP të femurit:",
+    "answers": [
+      "këndo rrezen qëndrore 10 në 15 gradë kaudad",
+      "këndo rrezen qëndrore 10 në 15 gradë cefalik",
+      "rotullo gjymtyrët e poshtme 10 në 15 gradë lateralisht",
+      "rrotullo gjymtyrët e poshtme 10 në 15 gradë medialisht"
+    ],
+    "correct": 3,
+    "explanation": "Për të shmangur shkurtimin e qafës femurale, këmbët rrotullohen 10–15° medialisht."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-107",
+    "question": "Për projeksionin AP të femurit tek një i rritur, çfarë duhet të bëhet që të sigurohet që të dy artikulacionet e femurit tregohen:",
+    "answers": [
+      "Rrotullo gjymtyrët e poshtëm me 15 gradë lateralisht",
+      "Rrit distancën burim- kasetë",
+      "Përdor një drejtues për ta ndarë kasetën në gjysëm",
+      "Performo një eskpozim të dytë me një kasetë tjetër"
+    ],
+    "correct": 2,
+    "explanation": "Ndan kasetën në gjysmë për të dyja artikulacionet."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-108",
+    "question": "Për cilin nga projeksionet, gjymtyrët e poshtme duhet të rrotullohen medialisht me 10-15 gradë:",
+    "answers": [
+      "Projeksioni AP i femurit",
+      "Projeksioni lateral i femurit",
+      "Projeksioni AP medil i këmbës",
+      "Projeksioni AP oblik i gjurit"
+    ],
+    "correct": 0,
+    "explanation": "AP femur: rrotullim medial 10-15°."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-109",
+    "question": "Për cilën nga projeksionet, duhet të rrotullohet pelvisi me 10 në 15 gradë nga laterali i vërtetë:",
+    "answers": [
+      "projeksioni AP i këmbës",
+      "projeksioni AP i femurit",
+      "projeksioni lateral i këmbës",
+      "projeksioni lateral i femurit"
+    ],
+    "correct": 3,
+    "explanation": "Lateral i femurit: pelvisi 10-15° rrotullim."
+  },
+  {
+    "id": "img-06-radiologjia-ekstremiteteve-110",
+    "question": "Për projeksionin lateral të femurit, si duhet të pozicionohet pelvisi në mënyrë që të demostrohet vetëm artikulacioni i gjurit me boshtin distal femoral:",
+    "answers": [
+      "Lateral i vërtetë",
+      "Nga supin, pjesa e paprekur e ngritur me 15 gradë",
+      "Nga laterali i vërtetë, i rrotulluar anteriorisht me 10 në 15 gradë",
+      "Nga laterali i vërtetë, i rrotulluar posteriorisht me 10 në 15 gradë"
+    ],
+    "correct": 3,
+    "explanation": "Për femurin lateral që tregon gjurin, pelvisi rrotullohet posteriorisht 10–15°."
+  }
+]

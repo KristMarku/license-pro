@@ -1,0 +1,114 @@
+.home{
+
+    display:flex;
+
+    gap:40px;
+
+    padding:88px 40px 40px;
+
+    min-height:100vh;
+
+    background:var(--page-bg);
+
+    color:var(--ink);
+
+}
+
+.homeBrand {
+    position: fixed;
+    top: 23px;
+    left: 28px;
+    z-index: 20;
+    color: var(--ink);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1.1px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.homeBrand span { color: var(--accent); }
+
+.home .fieldSwitch {
+    position: fixed;
+    top: 17px;
+    right: 156px;
+    z-index: 20;
+}
+
+@media(max-width:768px){
+
+.home{
+
+    position:relative;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:70px 20px 20px;
+
+}
+
+.home{ color-scheme:inherit; }
+
+.homeBrand { display:none; }
+.home .fieldSwitch {
+    position:absolute;
+    top:14px;
+    right:16px;
+    padding:6px 9px;
+    font-size:11px;
+}
+.appShell:has(.home) .themeToggle {
+    top:14px;
+    left:16px;
+    right:auto;
+    min-height:32px;
+    padding:0 10px;
+    font-size:0;
+}
+.appShell:has(.home) .themeToggle span { font-size:17px; }
+
+.navigation{
+
+    width:100%;
+
+}
+
+.navList,
+.navButton{
+
+    width:100%;
+
+}
+
+.infoPanel{
+
+    width:100%;
+
+    padding:24px;
+
+    box-sizing:border-box;
+
+}
+
+.randomButton,
+.startButton,
+.examButton{
+
+    width:100%;
+
+    margin-top:24px;
+
+}
+
+.atRoot .infoPanel,
+.atRoot .backButton,
+.isQuizActive .navigation{
+
+    display:none;
+
+}
+
+}

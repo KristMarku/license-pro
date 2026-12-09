@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-001",
+    "question": "Cila është ndarja e parë për sistemin digjestiv:",
+    "answers": [
+      "Goja",
+      "Stomaku",
+      "Intestinet e vogla",
+      "Gjendrat salivare"
+    ],
+    "correct": 0,
+    "explanation": "Goja është ndarja e parë e sistemit digjestiv."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-002",
+    "question": "Cila nga gjendrat salivare është më e madhja:",
+    "answers": [
+      "Parotid",
+      "Sublinguale",
+      "Submandibulare",
+      "Gjendra Von Ebner"
+    ],
+    "correct": 0,
+    "explanation": "Parotisi është gjendra salivare më e madhe."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-003",
+    "question": "Për sialografin, në cilën strukturë injektohet lënda e kontrastit:",
+    "answers": [
+      "Vena",
+      "Artierie",
+      "Muskuj",
+      "Duktusi salivar"
+    ],
+    "correct": 3,
+    "explanation": "Në sialografi kontrasti injektohet në duktusin salivar."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-004",
+    "question": "Cili projeksion sialografik e drejton rrezen qendrore përgjatë rrënjëve mandibulare:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni tangencial",
+      "projeksioni verticosubmental",
+      "projeksioni axial (metoda intraorale)"
+    ],
+    "correct": 3,
+    "explanation": "Në projeksionin axial intraoral rrezja kalon përgjatë rrënjëve mandibulare."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-005",
+    "question": "Cili projeksion sialografik tregon një glandul parotide të superpozuar nga një rrënjë mandibulare:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni tangencial",
+      "projeksioni verticosubmental",
+      "projeksioni axial (metoda intraorale)"
+    ],
+    "correct": 1,
+    "explanation": "Në projeksionin tangencial parotida mbivendoset nga rrënja mandibulare."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-006",
+    "question": "Cili nga dy projeksionet sialografike tregon më së miri gladulat parotide:",
+    "answers": [
+      "axial dhe lateral",
+      "axial dhe verticocubmental",
+      "tangencial dhe lateral",
+      "tangencial dhe verticosubmental"
+    ],
+    "correct": 2,
+    "explanation": "Parotidet shihen më mirë në tangencial dhe lateral."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-007",
+    "question": "Cili projeksion sialografik tregon një zonë të pambuluar të zonës sublinguale:",
+    "answers": [
+      "projeksioni lateral",
+      "projeksioni tangencial",
+      "projeksioni verticosubmental",
+      "projeksioni axial (metoda intraorale)"
+    ],
+    "correct": 3,
+    "explanation": "Në projeksionin axial intraoral shihet zona sublinguale e paambuluar."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-008",
+    "question": "Për radiografinë e një AP vertikal të abdomenit të një adulti me konstrukt mesatar, përse duhet të rritet lehtësisht kaseta mbi nivelin e centrimit për radiografinë supin:",
+    "answers": [
+      "Për të përfshirë fshikzën",
+      "Për të përfshirë diafragmën",
+      "Për të vizualizuar gurët në tëmth",
+      "Për të vizualizuar gurët në renë"
+    ],
+    "correct": 1,
+    "explanation": "Kaseta ngrihet pak për të përfshirë diafragmën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-009",
+    "question": "Për radiografinë e abdomenit, kur duhet të ndalohet frymëmarja dhe çfarë efekti do të ketë ajo tek pacienti:",
+    "answers": [
+      "Në ekspirimin e plotë: ngrin diafragmën",
+      "Në ekspirimin e plotë: ul diafragmën",
+      "Në inspirimin e plotë: ngrin diafragmën",
+      "Në inspirimin e plotë: ul diafragmën"
+    ],
+    "correct": 0,
+    "explanation": "Ekspirimi i plotë ngre diafragmën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-010",
+    "question": "Përse është e deshirueshme përfshirja e diafragmës, në radiografinë vertikale të abdomenit:",
+    "answers": [
+      "për të treguar ajrin e lirë në abdomen",
+      "për të treguar nivelin e fluidit në torax",
+      "për të treguar nivelin e fluidit në abdomen",
+      "për të treguar kalkulat në kolecistë dhe renë"
+    ],
+    "correct": 0,
+    "explanation": "Diafragma përfshihet për të treguar ajrin e lirë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-011",
+    "question": "Cili nga udhëzimet e mëposhtëm nuk është i nevojshëm të ndiqet, kur vendoset për përdorimin e mbrojtësve të gonadeve për radiografinë abdominale:",
+    "answers": [
+      "pacienti ka një potencial të arsyeshëm produktiviteti",
+      "gonadet shtrihen 5 cm nga rrezja primare",
+      "qëllimi i performimit të ekzaminimit nuk kompromentohet",
+      "leja për të përdorur mbrojtësat e gonadeve garantohet nga pacienti"
+    ],
+    "correct": 3,
+    "explanation": "Leja e pacientit nuk është kriter detyrues për mbrojtësit e gonadeve."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-012",
+    "question": "Cili projeksion duhet të përdoret për të demostruar ajrin e lirë brenda në kavitetin abdominal, kur pacienti është i paaftë të qëndrojë drejt për një radiografi abdomeni:",
+    "answers": [
+      "projeksioni AP me pacientin supin",
+      "projeksioni lateral, pozicioni dekubitus dorsal",
+      "projeksioni AP, pozicioni decubitus lateral i majtë",
+      "projeksioni AP, pozicioni dekubitus lateral i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Decubitus lateral i majtë tregon ajrin e lirë kur nuk qëndron në këmbë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-013",
+    "question": "Cili projeksion nuk tregon nivelin e ajrit të lirë brenda në abdomen:",
+    "answers": [
+      "projeksioni Ap me pacientin supin",
+      "projeksioni Ap me pacientin në këmbë",
+      "projeksioni lateral, pozicioni dekubitus dorsal",
+      "projeksioni Ap, pozicioni dekubitus lateral i majtë"
+    ],
+    "correct": 0,
+    "explanation": "AP supin nuk tregon nivelin e ajrit të lirë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-014",
+    "question": "Cili është disavantazhi më i madh i projeksionit PA të abdomenit, nga projeksioni AP i abdomenit:",
+    "answers": [
+      "Projeksioni PA redukton dozën e ekspozimit në gonade",
+      "Projeksioni PA zmadhon kolecistën për një vizualizim me të mirë",
+      "Projeksioni PA tregon rami pubis nën fshikezen e urinës",
+      "projeksioni PA redukton distancën objekt-receptor imazhi të reneve"
+    ],
+    "correct": 2,
+    "explanation": "Disavantazh i PA: zmadhim i organeve anterioare (kolecista)."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-015",
+    "question": "Cili pozicion radiograf i abdomenit kërkon që pacienti të jetë supin dhe që rrezja qendrore të jetë e drejtuar në anën laterale të pacientit, duke hyrë lehtësisht anteriorisht planit midsagital:",
+    "answers": [
+      "Dekubitus dorsal",
+      "Dekubitus ventral",
+      "Dekubitus lateral i majtë",
+      "Dekubitus lateral i djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Decubitus dorsal: pacienti supin me rreze horizontale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-016",
+    "question": "Cili është ekzaminimi radiografik i vetëm, ku ekspozimi në lëkurën e radiologut arrin limitin e tij përpara se të arrihet limiti i të gjithë trupit:",
+    "answers": [
+      "Fluoroskopi",
+      "Mamografi",
+      "Radiografia mobile",
+      "Radiografia kirurgjike"
+    ],
+    "correct": 0,
+    "explanation": "Në fluoroskopi ekspozimi në lëkurë arrin limitin para limitit të trupit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-017",
+    "question": "Cili pozicion radiografik i abdomenit kërkon që pacienti të vendoset në pozicionin recumbent lateral në anën e majtë të tij apo të saj, me kasetë të vendosur nën pacientin dhe e centruar në abdomen në nivel të crista iliaca dhe që rrezja qendrore të drejtohet që të hyje në anën e djathtë të pacientit lehtësisht anteriorisht planit midsagital:",
+    "answers": [
+      "lateral i majtë",
+      "lateral i djathtë",
+      "dekubitus lateral i majtë",
+      "dekubitus lateral i djathte"
+    ],
+    "correct": 2,
+    "explanation": "Decubitus lateral i majtë me rreze horizontale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-018",
+    "question": "Projeksioni lateral me pacientin të vendosur në pozicionin dekubitus dorsal, projeksioni lateral i majtë dhe pozicioni dekubitus lateral i majtë i abdomenit, kërkon që:",
+    "answers": [
+      "rrezja qendrore duhet të hyjë në anën e majtë të pacientit",
+      "pacienti duhet ta ndalojë frymëmarrjen pas ekspirimit",
+      "pacienti duhet ta ndalojë frymëmarjen pas inspirimit",
+      "rrezja qendrore duhet të hyjë në anën antriore të abdomenit"
+    ],
+    "correct": 1,
+    "explanation": "Në decubitus lateral mbahet fryma pas ekspirimit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-019",
+    "question": "Për projeksionin lateral me pacientin e vendosur në pozicionin dekubitus dorsal, ku duhet të hyjë rrezja qendrore tek pacienti:",
+    "answers": [
+      "5 cm anteriorisht planit midsacoronal në nivel të crista iliaca",
+      "5 cm anteriorisht planit midcoronal dhe 5 cm mbi nivel të crista iliaca",
+      "5 cm posteriorisht planit midcoronal në nivel të crista iliaca",
+      "5 cm posteriorsht planit midcoronal dhe 5 cm mbi nivel të crista iliaca"
+    ],
+    "correct": 1,
+    "explanation": "Rrezja hyn 5 cm anteriorisht planit midcoronal, 5 cm mbi cristë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-020",
+    "question": "Për projeksionin lateral me pacientin e vendosur në pozicionin dekubitus dorsal, cila procedurë duhet të performohet për t'u siguruar që i gjithë abdomeni të përfshihet në radiografi:",
+    "answers": [
+      "Përdor jastek si suport për të ngritur pacientin",
+      "Centro kasetën në nivel të procesit ksifoid",
+      "Centro kasetën në sipërfaqen anteriore të abdomenit",
+      "Drejto rrezen qendrore me rreth 5 cm nën crista iliaca"
+    ],
+    "correct": 0,
+    "explanation": "Në lateralin me dekubitus dorsal pacienti ngrihet me jastëk, që të përfshihet i gjithë abdomeni."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-021",
+    "question": "Cila strukturë duhet të ekzaminohet, për të parë nëse pacienti është rrotulluar për një projeksion lateral të abdomenit:",
+    "answers": [
+      "pelvisi dhe vertebrat lumbare",
+      "pelvisi dhe vertebrat torakale",
+      "diafragma dhe vertebrat lumbare",
+      "diafragama dhe vertebrat torakale"
+    ],
+    "correct": 0,
+    "explanation": "Rrotullimi shihet te pelvisi dhe vertebrat lumbare."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-022",
+    "question": "Cila procedurë duhet të kryhet për një projeksion radiografik PA pasues, kur projeksioni primar PA tregon hijen e kolecistës të superpozuar nga një brinjë:",
+    "answers": [
+      "realizo ekspozimin pas një inspirimi të plotë",
+      "përdor jastëk radiolucent për të ngritur pacientin",
+      "drejto rrezen qendrore kaudalisht me 10-15 gradë",
+      "vendos pacientin në pozicionin Trendelenburg"
+    ],
+    "correct": 2,
+    "explanation": "Kënd kaudal 10-15° largon brinjën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-023",
+    "question": "Cila procedurë ndan në menyrë më efektive, hijen e kolecistës nga vertebra:",
+    "answers": [
+      "realizo ekspozimin pas një inspirimi të thellë",
+      "rrotullo pacientin në një pozicion oblik",
+      "vendose pacientin në pozicionin Trendelenburg",
+      "pozicionoje pacientin për një projeksion dekubitus dorsal"
+    ],
+    "correct": 1,
+    "explanation": "Rrotullimi në oblik ndan kolecistën nga vertebra."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-024",
+    "question": "Cili projeksion demostron më mirë stratifikimin e gurëve të kolecistës:",
+    "answers": [
+      "projeksioni AP me pacientin supin",
+      "projeksioni PA me pacientin pronë",
+      "projeksioni AP, pozicioni dekubitus lateral i djathtë",
+      "projeksioni PA oblik (pozicioni RAO) me pacientin recumbent"
+    ],
+    "correct": 2,
+    "explanation": "Decubitus lateral djathtas tregon stratifikimin e gurëve."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-025",
+    "question": "Cili projeksion tregon më mirë kolecistën, që është e lokalizuar në fossa iliaca:",
+    "answers": [
+      "vendosja e pacientit në pozicionin pronë",
+      "vendosja e pacientit në pozicionin supin",
+      "vendosja e pacientit në pozicionin vertikal (në këmbë)",
+      "realizimi i ekspozimit pas një inspirimi të plotë"
+    ],
+    "correct": 2,
+    "explanation": "Kolecista në fossa iliaca shihet më mirë në këmbë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-026",
+    "question": "Cili projeksion e vendos kolecistën më pranë kasetës:",
+    "answers": [
+      "projeksioni PA",
+      "projeksioni AP",
+      "projeksioni PA oblik (pozicioni LAO) me pacientin me qëndrim në këmbë",
+      "Projeksioni AP oblik (pozicioni LPO) me pacientin shtrirë"
+    ],
+    "correct": 0,
+    "explanation": "PA e vendos kolecistën më pranë kasetës."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-027",
+    "question": "Cili projeksion prodhon një zvogëlim të imazhit të kolecistës:",
+    "answers": [
+      "projeksioni lateral i djathtë",
+      "projeksioni PA me pacientin pronë",
+      "projeksioni PA me pacientin në qëndrim në këmbë",
+      "projeksioni PA oblik (pozicioni LAO) me pacientin me qëndrim në këmbë"
+    ],
+    "correct": 1,
+    "explanation": "Në PA me pacientin pronë kolecista është afër kasetës dhe imazhi zvogëlohet."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-028",
+    "question": "Cili nga projeksionet e mëposhtme nuk e rrit ndarjen midis hijes së kolecistës nga vertebra:",
+    "answers": [
+      "projeksioni lateral i djathtë",
+      "projeksioni PA me pacientin pronë",
+      "projeksioni PA oblik (pozicioni LAO) me pacientin në qëndrim në këmbë",
+      "Projeksioni PA oblik (pozicioni LAO) me pacientin shtrirë"
+    ],
+    "correct": 1,
+    "explanation": "PA pronë nuk rrit ndarjen nga vertebra."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-029",
+    "question": "Cili është një disavantazh i përdorimit të pozicionit dekubitus lateral të djathtë, për demostrimin e kolecistës:",
+    "answers": [
+      "Pozicioni jep mundesinë e ndarjes së kolecistës nga hepari",
+      "Pozicioni jep mundesinë që stomaku të siguroje një densitet homogjenoz të sfondit",
+      "Pozicioni jep mundesinë që kolecista të drejtohet në drejtim të anës së majtë të abdomenit",
+      "Pozicioni jep mundesinë që kolecista të drejtohet në drejtim të anës së djathtë të abdomenit"
+    ],
+    "correct": 3,
+    "explanation": "Në dekubitus lateral të djathtë kolecista drejtohet kah ana e djathtë e abdomenit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-030",
+    "question": "Cili nga dy projeksionet vizualizon më mirë stratifikimin e gureve në kolecistë:",
+    "answers": [
+      "AP supin dhe projeksioni PA pronë",
+      "AP supin dhe projeksioni PA me pacientin në këmbë",
+      "Projeksioni AP (dekubitus lateral i djathtë) dhe projeksioni pronë",
+      "projeksioni AP (dekubitus lateral i djathtë) dhe projeksioni PA me pacientin në këmbë"
+    ],
+    "correct": 2,
+    "explanation": "Stratifikimi: decubitus lateral djathtas dhe pronë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-031",
+    "question": "Cila kurbature është e lokalizuar në kufirin e djathtë të stomakut:",
+    "answers": [
+      "e vogla (lesser)",
+      "e madhja ( major)",
+      "inferior",
+      "superior"
+    ],
+    "correct": 0,
+    "explanation": "Kurbatura e vogël ndodhet djathtas."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-032",
+    "question": "Cila zonë është në pjesën me superiore të stomakut:",
+    "answers": [
+      "Koka",
+      "Trupi",
+      "Fundus",
+      "Pylori"
+    ],
+    "correct": 2,
+    "explanation": "Fundusi është pjesa më superiore."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-033",
+    "question": "Cila zonë është në pjesën me inferiore të stomakut:",
+    "answers": [
+      "Trupi",
+      "Cardias",
+      "Fundus",
+      "Pylori"
+    ],
+    "correct": 3,
+    "explanation": "Pylori është pjesa më inferiore."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-034",
+    "question": "Ezofagu distal në cilën zonë hedh përmbajtien e tij:",
+    "answers": [
+      "Duodenium",
+      "Canali pilorik",
+      "Bulbi duodenal",
+      "Antrumi Cardiak"
+    ],
+    "correct": 3,
+    "explanation": "Ezofagu derdhet në kardia."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-035",
+    "question": "Cila hapje është e lokalizuar midis stomakut dhe zorrëve të holla:",
+    "answers": [
+      "Orifici cardiac",
+      "Orifici pyloric",
+      "Orifici ileocekal",
+      "Ampula Vatër"
+    ],
+    "correct": 1,
+    "explanation": "Orifici pilorik është mes stomakut dhe zorrës së hollë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-036",
+    "question": "Cila hapje është në fundin distal të zorrëve të holla:",
+    "answers": [
+      "Anus",
+      "Orifici cardiac",
+      "Orifici pyloric",
+      "Orifici ileiocekal"
+    ],
+    "correct": 3,
+    "explanation": "Orifici ileocekal është në fund të zorrës së hollë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-037",
+    "question": "Cila strukturë është pjesa proksimale e zorrës së hollë:",
+    "answers": [
+      "Ileum",
+      "pyloris",
+      "jejenum",
+      "duodenium"
+    ],
+    "correct": 3,
+    "explanation": "Duodeni është pjesa proksimale e zorrës së hollë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-038",
+    "question": "Cila strukturë është pjesa distale e zorrëve të holla:",
+    "answers": [
+      "Ileum",
+      "pyloris",
+      "jejenum",
+      "duodenium"
+    ],
+    "correct": 0,
+    "explanation": "Ileumi është pjesa distale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-039",
+    "question": "Në cilin regjion abdominal e ka origjinën zorra e trashë:",
+    "answers": [
+      "iliaku i majtë",
+      "iliaku i djathtë",
+      "lumbari i majtë",
+      "lumbari i djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Zorra e trashë fillon në regjionin iliak të djathtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-040",
+    "question": "Cila strukture është pjesa proximale e zorrëve të trasha:",
+    "answers": [
+      "ileumi",
+      "cekumi",
+      "rectumi",
+      "sigmoidi"
+    ],
+    "correct": 1,
+    "explanation": "Cekumi është pjesa proksimale e zorrës së trashë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-041",
+    "question": "Cila pjesë e zorrëve të trasha, lokalizohet midis pjesës asendente dhe desendente të tyre:",
+    "answers": [
+      "cekum",
+      "rektum",
+      "sigmoid",
+      "transvers colon"
+    ],
+    "correct": 3,
+    "explanation": "Kolon transvers lidh asendentin me desendentin."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-042",
+    "question": "Cila strukturë lokalizohet midis kolonit asendente dhe transverse:",
+    "answers": [
+      "sigmoid",
+      "fleksura kolike e majtë",
+      "fleksura kolike e djathtë",
+      "kolon desendente"
+    ],
+    "correct": 2,
+    "explanation": "Flexura kolike e djathtë (hepatike) ndodhet midis kolonit ngjitës (asendent) dhe atij tërthor (transvers), poshtë mëlçisë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-043",
+    "question": "Ku lokalizohet fleksura kolike e majtë në zorrët e trasha:",
+    "answers": [
+      "midis cekumit dhe kolon asendente",
+      "midis kolon asendente dhe kolon transvers",
+      "midis kolon transvers dhe kolon desendente",
+      "midis kolon desendente dhe sigmoidit"
+    ],
+    "correct": 2,
+    "explanation": "Flexura kolike e majtë (splenike) ndodhet midis kolonit tërthor dhe atij zbritës (desendent), nën shpretkë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-044",
+    "question": "Cila strukturë është pjesa xhep e zorrëve të trasha, nën junksionin midis ileumit dhe kolonit:",
+    "answers": [
+      "cecum",
+      "rectum",
+      "sigmoid",
+      "apendix veriformis"
+    ],
+    "correct": 0,
+    "explanation": "Cekumi është xhepi poshtë junksionit ileocekal."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-045",
+    "question": "Ku lokalizohet sigma në zorrët trasha:",
+    "answers": [
+      "midis cekumit dhe kolon asendente",
+      "midis kolon asendente dhe kolon transvers",
+      "midis kolon transvers dhe kolon desendente",
+      "midis kolon desendente dhe rektumit"
+    ],
+    "correct": 3,
+    "explanation": "Sigma ndodhet midis desendentit dhe rektumit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-046",
+    "question": "Me përafërsi, sa kohë i duhet një vakti me barium për të arritur valvulën iliocekale:",
+    "answers": [
+      "30 min në 1 orë",
+      "2 në 3 orë",
+      "4 në 5 orë",
+      "24 orë"
+    ],
+    "correct": 1,
+    "explanation": "Barium arrin valvulën ileocekale në 2-3 orë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-047",
+    "question": "Me përafersi, sa kohë i duhet një vakti me barium të arrijë rektumin:",
+    "answers": [
+      "2 në 3 orë",
+      "4 në 5 orë",
+      "6 në 8 orë",
+      "24 orë"
+    ],
+    "correct": 3,
+    "explanation": "Barium arrin rektumin në rreth 24 orë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-048",
+    "question": "Cili nga dy modalitetet e marrjes së imazhit janë më shpesh të përdorura në ekzaminimin e kanalit ushqyes pas ndërfutjes së produktit të bariumit:",
+    "answers": [
+      "Fluoroskopia dhe sonografia",
+      "Fluoroskopia dhe radiografia",
+      "CT dhe sonografia",
+      "CT dhe radiografia"
+    ],
+    "correct": 1,
+    "explanation": "Fluoroskopia dhe radiografia përdoren më shpesh."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-049",
+    "question": "Cili tip i lëndës së kontrastit përdoret më shpesh, për ekzaminimin e traktit të sipërm TGI:",
+    "answers": [
+      "Një vaj, përbërje viskoze",
+      "Një suspension i sulfatit të bariumut",
+      "Përbërje jojonike injektuese",
+      "Një solucion i tretshëm në ujë, solucion jodi"
+    ],
+    "correct": 1,
+    "explanation": "Sulfati i bariumit përdoret më shpesh."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-050",
+    "question": "Për të treguar më mirë fuksionin e gëlltitjes, në cilin pozicion duhet të qëndrojë pacienti për të filluar fazën fluoroskopike me kontrast unik të ekzaminimit të ezogagut:",
+    "answers": [
+      "vertikal",
+      "decubitus lateral i majtë",
+      "LAO recumbent",
+      "RPO recumbent"
+    ],
+    "correct": 0,
+    "explanation": "Ezofagu fillon vertikal për gëlltitjen."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-051",
+    "question": "Cila nga dy pozicionet recumbent oblike, mund të përdoret për të treguar më mirë një imazh pa pengesa midis vertebrave dhe zemrës të një ezofagu të mbushur me barium:",
+    "answers": [
+      "oblik anterior i majtë dhe oblik posterior i majtë",
+      "oblik anterior i majtë dhe oblik posterior i djathtë",
+      "oblik anterior i djathtë dhe oblik posterior i majtë",
+      "oblik anterior i djathtë dhe oblik posterior i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Ezofagu i mbushur me barium pa mbivendosje midis vertebrave dhe zemrës tregohet në RAO dhe LPO."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-052",
+    "question": "Cila nga pikat e mëposhtme është një avantazh i ekzaminimit me kontrast të dyfishtë të traktit të sipërm digjestiv, krahas ekzaminimit me kontrast njëfish të tij:",
+    "answers": [
+      "Pacienti mund ta tolerojë me mirë procedurën",
+      "Reduktohet rrezatimi ndaj pacientit",
+      "Lezione të vogla në linjën mukozale tregohen më mirë",
+      "Ekzaminimi mund të performohet me pacientin në këmbë, sesa shtrirë"
+    ],
+    "correct": 2,
+    "explanation": "Kontrasti i dyfishtë tregon lezione të vogla mukozale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-053",
+    "question": "Cili përshkrim i referohet ekzaminimit bifazik TGI:",
+    "answers": [
+      "Një studim me kontrast njëfish të të gjithë kanalit alimentar",
+      "Një studim me kontrast njëfish të traktit të sipërm TGI",
+      "Një studim me kontrast dyfish të traktit të sipërm TGI",
+      "Një kombinim i kontrastit njëfish me atë dyfish të traktit të sipërm TGI"
+    ],
+    "correct": 3,
+    "explanation": "Bifazik: kombinim kontrasti njëfish dhe dyfish."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-054",
+    "question": "Për projeksionin PA si pjesë e ekzaminimit e sipërm TGI, përse duhet që pulmonet e poshtme të përfshihen në një kasetë me 35 x 43 cm:",
+    "answers": [
+      "për të treguar Pneumotoraxin",
+      "për të treguar një hernie hiatale të mundshme",
+      "për të treguar nivelet e likidit në toraks",
+      "për të treguar bulzat e gazit në fundusin e stomakut"
+    ],
+    "correct": 1,
+    "explanation": "Pulmonet e poshtme përfshihen për hernie hiatale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-055",
+    "question": "Për ekzaminimin e TGI-së sipërme me kontrast dyfish, cili projeksion prodhon imazhin me të mirë të bules duodenale të mbushur me gaz dhe kanalit pyloric:",
+    "answers": [
+      "Projeksioni oblik posterior i majtë me pacientin vertikalisht (në këmbë)",
+      "Projeksioni oblik posterior i majtë me pacientin recumbent (shtrirë)",
+      "Projeksioni oblik anterior i djathtë me pacientin vertikalisht (në këmbë)",
+      "Projeksioni oblik anterior i djathtë me pacientin recumbent (shtrirë)"
+    ],
+    "correct": 3,
+    "explanation": "RAO recumbent tregon bulbin duodenal me gaz."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-056",
+    "question": "Për ekzaminimin e TGI-së sipërme me kontrast njëfish me pacientin recumbent, cili projeksion prodhon imazhin më të mirë të një kanali pyloric dhe bulbe duodenale të mbushur me barium, në një pacient i cili ka një konstruksion të tipit stenik:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral i majtë",
+      "projeksioni LPO (oblik AP i majtë)",
+      "projeksioni RAO (oblik PA i djathtë)"
+    ],
+    "correct": 3,
+    "explanation": "RAO tregon kanalin pilorik me barium (stenozë)."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-057",
+    "question": "Për ekzaminimin e TGI-së së sipërme me pacientin shtrirë, cili projeksion stimulon më mirë peristaltiken gastrike për të treguar më mirë kanalin pylorik dhe bulbin duodenal:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral i majtë",
+      "projeksioni AP oblik i majtë (LPO)",
+      "projeksioni PA oblik i djathtë (RAO)"
+    ],
+    "correct": 3,
+    "explanation": "RAO stimulon peristaltikën pilorike."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-058",
+    "question": "Cila procedurë e frymëmarrjes duhet të performohet nga pacienti, kur realizohen radiografitë e TGI-së së sipërme:",
+    "answers": [
+      "e ngadaltë, frymëmarrje e thellë",
+      "e shpejtë, frymëmarrje ngulcuese",
+      "ekspiracion i ndërprerë",
+      "inspiracion i ndërprerë"
+    ],
+    "correct": 2,
+    "explanation": "Në radiografitë e TGI të sipërme fryma ndërpritet në ekspiracion, që stomaku të mos shtypet nga diafragma."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-059",
+    "question": "Cila procedurë projeksioni tregon më mirë fundusin e mbushur me gaz, për ekzaminimin e TGI-së së sipërme, në ekzaminimin me kontrast të dyfishtë për pacientin shtrirë:",
+    "answers": [
+      "projeksini lateral i majtë",
+      "projeksioni AP, pozicioni decubitus lateral i majtë",
+      "projeksioni AP oblik i majtë (LPO)",
+      "projeksioni PA oblik i djathtë (RAO)"
+    ],
+    "correct": 2,
+    "explanation": "LPO tregon fundusin me gaz."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-060",
+    "question": "Për ekzaminimin UGI me pacientin shtrirë, cili projeksion tregon më mirë hapsirën e djathtë retrogastrike:",
+    "answers": [
+      "projeksini lateral i djathtë",
+      "projeksioni AP, pozicioni decubitus lateral i majtë",
+      "projeksioni AP oblik i majtë (LPO)",
+      "projeksioni PA oblik i djathtë (RAO)"
+    ],
+    "correct": 0,
+    "explanation": "Projeksioni lateral i djathtë tregon hapësirën retrogastrike."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-061",
+    "question": "Për projeksionin AP me pacientin supin (si pjesë e ekzaminimit të TGI-së sipërme), cila procedurë duhet të kryhet për të treguar më mirë hernimin diafragmatik (hernia hiatale):",
+    "answers": [
+      "Këndimi i rrezes qendrore 30 në 35 gradë caudalisht",
+      "Vendos pacientin dhe shtratin në një pozicion të plotë Trendelenburg",
+      "Instrukto pacientin të nderpresë frymëmarrjen pas një inspirimi të plotë",
+      "Vendos jastek radiotrasperent nën torax për të ngritur shpatullat"
+    ],
+    "correct": 1,
+    "explanation": "Trendelenburg tregon hernien hiatale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-062",
+    "question": "Në cilin nivel të pacientit duhet të drejtohet rrezja qendrore, për projeksionin oblik anterior të djathe si pjesë të ekzaminimit TGI të sipërm:",
+    "answers": [
+      "T9 - T10",
+      "T11 - T12",
+      "L1 - L2",
+      "L3 - L4"
+    ],
+    "correct": 2,
+    "explanation": "RAO centrohet te L1-L2."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-063",
+    "question": "Cili ekzaminim i kanalit ushqyes kërkon që një seri radiografish, të bëhen në intervale specifike të kohës pas injektimit të kontrastit:",
+    "answers": [
+      "Seria e TGI-së së sipërme",
+      "Klizma e bariumit",
+      "Ezofagografia",
+      "Seria e zorrëve të vogla"
+    ],
+    "correct": 3,
+    "explanation": "Seria e zorrëve të hollëa kërkon radiografi në intervale kohore."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-064",
+    "question": "Për një seri të zorrëve të holla të një pacienti me hypomodalitet, cila procedurë duhet të performohet për të përshpejtuar peristaltikes:",
+    "answers": [
+      "Rrotullo pacientin me 360 gradë",
+      "Instrukto pacientin të pije një gotë me uje të ftohtë",
+      "Instrukto pacientin të performojë manovrën e Valsaves",
+      "Vendose pacientin në një pozicion të plotë Trendelenburg"
+    ],
+    "correct": 1,
+    "explanation": "Uji i ftohtë përshpejton peristaltikën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-065",
+    "question": "Cila strukturë, zakonisht indikon në kompletimin e ekzaminimit, kur vizualizohet në radiografi si pjesë e një serie të zorrëve të holla:",
+    "answers": [
+      "ileum",
+      "cekum",
+      "jejenim",
+      "duodenum"
+    ],
+    "correct": 1,
+    "explanation": "Cekumi tregon kompletimin e serisë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-066",
+    "question": "Cila është sekuenca e duhur për të mbushur me barium zorrët e trasha, gjatë performimit të irigografisë:",
+    "answers": [
+      "rectum, sigmoid, kolon asendente, kolon transverse dhe kolon desendente",
+      "rectum sigmoid, kolon desendente, kolon transverse dhe kolon asendente",
+      "sigmoid, rectum, kolon asendente, kolon transverse dhe kolon desendente",
+      "sigmoid, rectum, kolon desendente, kolon transverse dhe kolon asendente"
+    ],
+    "correct": 1,
+    "explanation": "Mbushja e zorrës së trashë bëhet sipas rrugës së klizmës: rectum, sigmoid, kolon zbritës, transvers, ngjitës."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-067",
+    "question": "Cila procedurë duhet të përdoret gjatë irigografisë, për të relaksuar zorrët e trasha dhe t'i mundesojë pacientit për të mbajtur më mirë suspensionin e sulfatit të bariumit:",
+    "answers": [
+      "instrukto pacientin të performojë manovren Valsava",
+      "rrit sasinë e bariumit 24 inch sipër rectumit",
+      "administro suspension të sulfatit të bariumit të ftohtë",
+      "administro suspension të sulfat të bariumi të ngrohtë"
+    ],
+    "correct": 2,
+    "explanation": "Bariumi i ftohtë relakson zorrën e trashë dhe pacienti e mban më mirë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-068",
+    "question": "Përpara se një klizmë të futet gjatë irirgografisë, përse duhet që një sasi e vogël e sulfatit të bariumit e miksuar, të lejohet që të derdhet në një enë boshe:",
+    "answers": [
+      "për të lubrifikuar klizmën",
+      "për të hequr ajrin nga tubi",
+      "për të vendosur nëse mikstura është shumë e ngrohtë apo shumë e ftohtë",
+      "për të siguruar që përberja e miksturës është e përshtatshme"
+    ],
+    "correct": 1,
+    "explanation": "Një sasi e vogël lihet të derdhet për të hequr ajrin nga tubi para futjes."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-069",
+    "question": "Cila procedurë duhet të përfundohet, kur ndërfutet maja e klizmës për irigografi:",
+    "answers": [
+      "lubrifiko majën me xhelatinë vajguri",
+      "vendose pacientin në pozicionin Trendelenburg",
+      "insuflo mbajtjen e majës ajër-mbushëse përpara inserimit",
+      "sigurohu që maja të inserohet jo me shumë se 8.9 - 10 cm"
+    ],
+    "correct": 0,
+    "explanation": "Maja e klizmës lubrifikohet me xhelatinë vajguri para inserimit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-070",
+    "question": "Për projeksionin PA gjatë irigografisë , cili është avantazhi i vendosjes së tavolinës së rrezeve-X dhe të pacientit, në një pozicion të lehtë Trendelenburg:",
+    "answers": [
+      "për të treguar valvulën iliocekale",
+      "për të mundesuar që më shumë ajer të injektohet në colon",
+      "për të ndihmuar ndarjen e mbivendosjes së palave distale të zorrëve të holla",
+      "për të lëvizur colon transvers më lart në abdomen"
+    ],
+    "correct": 2,
+    "explanation": "Trendelenburg ndan mbivendosjen e ansave të zorrës së hollë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-071",
+    "question": "Cilat strukturë e zorrëve të mëdha, është në interesin primar të projeksionit AP axial ose PA axial, gjatë irigografisë:",
+    "answers": [
+      "sigmoidi dhe rektumi",
+      "cekumi dhe valvula iliocekale",
+      "flexura kolike e majtë dhe e djathe",
+      "kolona asendente dhe desendente"
+    ],
+    "correct": 0,
+    "explanation": "Në AP axial / PA axial interesi primar është sigmoidi dhe rektumi, që hapen pa mbivendosje."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-072",
+    "question": "Në cilin nivel vertebral, gjendet zakonisht kufiri superior i reneve:",
+    "answers": [
+      "T10",
+      "T12",
+      "L2",
+      "L4"
+    ],
+    "correct": 1,
+    "explanation": "Kufiri superior i veshkave është rreth T12."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-073",
+    "question": "Si është emri i aperturës, në kufirin medial të reneve:",
+    "answers": [
+      "hilium",
+      "baza",
+      "apexi",
+      "pole"
+    ],
+    "correct": 0,
+    "explanation": "Hiluimi është hapja në kufirin medial të veshkave."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-074",
+    "question": "Ekzaminim ekskretor i përdorur për të treguar traktin e sipërm urniar, është:",
+    "answers": [
+      "cistouretrografia",
+      "urografia retrograde",
+      "urografia intravenoze",
+      "cistografia retrogradë"
+    ],
+    "correct": 2,
+    "explanation": "Urografia intravenoze tregon traktin e sipërm urinar."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-075",
+    "question": "Cili ekzaminim ka aftësinë të prodhojë një imazh radiografik, që tregon indin renal kortikal të veshur mirë nga lënda e kontrastit:",
+    "answers": [
+      "cistouretrografia",
+      "urografia retrograde",
+      "urografia intravenoze",
+      "cistografia retrogradë"
+    ],
+    "correct": 2,
+    "explanation": "Urografia intravenoze jep nefrogramë me kontrast të korteksit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-076",
+    "question": "Cili projeksion tregon më së miri lëvizshmërinë e reneve:",
+    "answers": [
+      "projeksioni AP me pacientin supin",
+      "projeksioni AP me pacientin vertikal",
+      "projeksioni lateral me pacientin rekumbent lateral",
+      "projeksioni lateral me pacientin supin (pozicioni dorsal decubitus)"
+    ],
+    "correct": 1,
+    "explanation": "AP në këmbë tregon lëvizshmërinë e veshkave."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-077",
+    "question": "Në urografinë intravenoze, cili është qëllimi i aplikimit të kompresionit mbi fundin distal të të dy uretereve:",
+    "answers": [
+      "për të treguar refluksin uretral",
+      "për të treguar mobilitetin e reneve",
+      "për të vonuar rrëshqitjen e opacitetit të urinës brenda fshikzes",
+      "për të vonuar rrëshqitjen e opacitetit të urinës nga fshikza"
+    ],
+    "correct": 2,
+    "explanation": "Kompresioni vonon rrëshqitjen e kontrastit në vezikë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-078",
+    "question": "Cila nga alternativat e mëposhtme nuk është një arsye, për të përftuar një shkrepje radiografike me pacientin rekumbent, për urografinë ekskretore:",
+    "answers": [
+      "për të rritur faktorët ekspozues",
+      "për të treguar calukulat urinare",
+      "për të stabilituar lokalizimin e veshkave",
+      "për të treguar mobilitetin e veshkave"
+    ],
+    "correct": 0,
+    "explanation": "Rritja e faktorëve ekspozues nuk është arsye për shkrepje recumbent."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-079",
+    "question": "Për urografinë ekskretore, ç'duhet të bëjë një pacient adult përpara se të shkojë në tavolinën e ekzaminimit:",
+    "answers": [
+      "boshatisjen e fshikzës",
+      "heqjen e bizhuterive",
+      "të pije 12 gota ujë përnjëherësh",
+      "të pije 12 gota ujë me gaz"
+    ],
+    "correct": 0,
+    "explanation": "Pacienti boshatis fshikëzën para ekzaminimit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-080",
+    "question": "Cili është qëllimi i përftimit të një radiografie me projeksion AP të reneve, 30 sekonda pas injektimit të bolusit të lëndës së kontrastit në urografinë ekskretore:",
+    "answers": [
+      "për të treguar refluksin ureteral",
+      "për të treguar kortexin renal të opacifikuar",
+      "për të treguar arterien renale të opacifikuar",
+      "për të treguar mobilitetin e reneve"
+    ],
+    "correct": 1,
+    "explanation": "30 sek pas bolusit: kortex renal i opacifikuar."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-081",
+    "question": "Cili është qëllimi i vendosjes së pacientit në 15-20 gradë në tavolinën radiografike dhe pozicionin Trendelenburg, për projeksionin AP gjatë urografisë ekskretore:",
+    "answers": [
+      "për të treguar ureteret distal",
+      "për të treguar corteksin renal të opacifikuar",
+      "për të treguar bazën e fshikzes",
+      "për të treguar mobilitetin e reneve"
+    ],
+    "correct": 0,
+    "explanation": "Trendelenburg tregon ureteret distale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-082",
+    "question": "Me sa gradë duhet të rrotullohet pacienti për projeksionin oblik posterior (AP), gjatë urografisë ekskretore:",
+    "answers": [
+      "15",
+      "30",
+      "45",
+      "60"
+    ],
+    "correct": 1,
+    "explanation": "Oblik posterior: rrotullim 30°."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-083",
+    "question": "Për urografinë intravenoze të një femije, çfarë duhet t'i jepet pacientit kur radiografia direkte tregon një sasi ekskretore të gazit intestinal që i mbivendoset reneve:",
+    "answers": [
+      "një laksativ",
+      "një klizmë pastruese",
+      "ujë të ftohtë",
+      "karbonat"
+    ],
+    "correct": 0,
+    "explanation": "Gazi intestinal heqet me laksativ/përgatitje."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-084",
+    "question": "Cili ekzaminim kërkon që pacienti të vendoset në tavolinën speciale radiografike, për ekzaminimin urografik:",
+    "answers": [
+      "cistouretrografia",
+      "urografia retrograde",
+      "urografia intravenoze",
+      "cystografia retrogradë"
+    ],
+    "correct": 1,
+    "explanation": "Urografia retrograde kërkon tavolinë speciale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-085",
+    "question": "Cilat struktura renale nuk tregohen, gjatë ekzaminimit të urografisë retrograde:",
+    "answers": [
+      "ureteret",
+      "nefronet",
+      "kalicet e vogla",
+      "kalicet e medha"
+    ],
+    "correct": 1,
+    "explanation": "Urografia retrograde nuk tregon nefronet."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-086",
+    "question": "Në lidhje me projeksionin AP, cili projeksion preferohet të përfshihet më shumë në radiografi, për urografinë retrograde:",
+    "answers": [
+      "projeksioni PA",
+      "projeksioni PA oblik",
+      "projeksioni AP oblik",
+      "projeksioni AP, pozicioni dekubitus lateral"
+    ],
+    "correct": 2,
+    "explanation": "Në urografinë retrograde preferohet AP oblik, që të tregohen ureteret."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-087",
+    "question": "Cili është qëllimi i vendosjes së tavolinës 10-15 gradë Trendelenburg, për urografinë retrograde:",
+    "answers": [
+      "për të treguar ureteret",
+      "për të treguar lëvizshmërinë e reneve",
+      "për të prodhuar një efekt nefrograme të reneve",
+      "për të ndaluar lëndën e kontrastit të dalë nga renet"
+    ],
+    "correct": 3,
+    "explanation": "Trendelenburgu mban kontrastin në rene, duke ndaluar daljen e tij."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-088",
+    "question": "Cili është qëllimi i ngritjes së kokës së tavolinës me 35-40 gradë, për urografinë retrogradë:",
+    "answers": [
+      "për të treguar ureteret",
+      "për të treguar lëvizshmerinë e reneve",
+      "për të prodhuar një efekt nefrograme të reneve",
+      "për të ndaluar lëndën e kontrastit të dalë nga renet"
+    ],
+    "correct": 0,
+    "explanation": "Ngritja e kokës 35–40° e shpien kontrastin poshtë, duke treguar ureteret."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-089",
+    "question": "Cila gjendje do të tregohet më mirë gjatë cistografisë:",
+    "answers": [
+      "cisti renal",
+      "kalkuli renal",
+      "refluksi uretëral",
+      "hidronefrosis"
+    ],
+    "correct": 2,
+    "explanation": "Cistografia tregon refluksin ureteral."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-090",
+    "question": "Për projeksionin AP axial të fshikezës, me sa gradë dhe në çfarë drejtimi duhet të drejtohet rrezja qendrore:",
+    "answers": [
+      "15 gradë kaudal",
+      "15 gradë cefalik",
+      "25 gradë kaudal",
+      "25 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "AP axial fshikëz: 15° kaudal."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-091",
+    "question": "Për cistografinë retrograde, cili projeksion duhet të performohet për të treguar murin anterior dhe posterior të fshikzës:",
+    "answers": [
+      "projeksioni AP vertikal",
+      "projeksioni AP rekumbent",
+      "projeksioni lateral direkt",
+      "projeksioni AP, pozicioni dekubitus lateral"
+    ],
+    "correct": 2,
+    "explanation": "Në cistografinë retrograde murin e përparmë dhe të pasmë të fshikëzës e tregon projeksioni lateral."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-092",
+    "question": "Për cistouretrografinë për një pacient mashkull adult, në çfarë niveli tek pacienti duhet të centrohet kaseta:",
+    "answers": [
+      "vertebra T12",
+      "vertebra L3",
+      "vertebra L5",
+      "simfiza pubike"
+    ],
+    "correct": 3,
+    "explanation": "Kaseta centrohet në simfizën pubike."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-093",
+    "question": "Për cistouretrografinë për një pacient mashkull adult, cila nga pikat e mëposhtme duhet të përdoret për të përftuar një radiografi, kur pacienti është duke urinuar:",
+    "answers": [
+      "projeksioni PA rekumbent",
+      "projeksioni dekubitus dorsal",
+      "projeksioni dekubitus lateral",
+      "projeksioni rekumbent AP oblik"
+    ],
+    "correct": 3,
+    "explanation": "Gjatë urinimit: AP oblik rekumbent."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-094",
+    "question": "Cilat struktura janë pjesë e sistemit reproduktiv femëror:",
+    "answers": [
+      "ovaret, uretra dhe tubat fallopian",
+      "ovaret, testet dhe duktuset deferente",
+      "epididimus, uterusi dhe tubi fallopian",
+      "epididimus, testet dhe duktusi deferent"
+    ],
+    "correct": 0,
+    "explanation": "Sistemi riprodhues femëror: ovaret dhe tubat."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-095",
+    "question": "Cila pjesë e uterusit, është më superiorisht:",
+    "answers": [
+      "trupi",
+      "cerviksi",
+      "fundusi",
+      "istmus"
+    ],
+    "correct": 2,
+    "explanation": "Fundusi është pjesa më superiore e uterusit."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-096",
+    "question": "Cila strukturë transporton qelizat femërore reproduktive, nga një gonade në uterus:",
+    "answers": [
+      "uretra",
+      "tubi uterinë",
+      "duktusi deferent",
+      "duktusi ejakulator"
+    ],
+    "correct": 1,
+    "explanation": "Tubi uterin transporton vezën në uterus."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-097",
+    "question": "Cila strukturë prodhon qeliza riprodhuese femërore:",
+    "answers": [
+      "ovaret",
+      "uterus",
+      "tesikul",
+      "epididimus"
+    ],
+    "correct": 0,
+    "explanation": "Ovaret prodhojnë qelizat riprodhuese femërore."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-098",
+    "question": "Cila strukturë prodhon spermatozoma:",
+    "answers": [
+      "ovaret",
+      "testikuli",
+      "prostata",
+      "epididimus"
+    ],
+    "correct": 1,
+    "explanation": "Testikuli prodhon spermatozoidet."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-099",
+    "question": "Cila strukturë transporton qelizat riprodhuese mashkullore, nga një gonade në ureter:",
+    "answers": [
+      "tubi uterin",
+      "tubi fallopian",
+      "duktusi deferent",
+      "duktusi ejakulator"
+    ],
+    "correct": 2,
+    "explanation": "Duktusi deferent transporton spermën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-100",
+    "question": "Cila strukturë është e ngjitur në cdo gonad mashkullor:",
+    "answers": [
+      "uretra",
+      "prostata",
+      "epididimusi",
+      "duktusi ejakulator"
+    ],
+    "correct": 2,
+    "explanation": "Epididimi është ngjitur me testikulin."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-101",
+    "question": "Cili ekzaminim mund të performohet në një paciente shtatzënë:",
+    "answers": [
+      "fetografia",
+      "prostatografia",
+      "pneumografia pelvike",
+      "histerosalpinografia"
+    ],
+    "correct": 0,
+    "explanation": "Fetografia (radiografia e fetusit) është e vetmja nga këto që lidhet me shtatzëninë; prostatografia është për burrat, kurse pneumografia pelvike dhe histerosalpingografia kundërindikohen në shtatzëni."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-102",
+    "question": "Cili ekzaminim mund të performohet në një paciente joshtatzënë:",
+    "answers": [
+      "fetografia",
+      "pelvimetri",
+      "placentografia",
+      "histerosalpingografia dhe pelvimetri"
+    ],
+    "correct": 3,
+    "explanation": "Histerosalpingografia dhe pelvimetria te jo shtatzënat."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-103",
+    "question": "Cili ekzaminim ndërfut një lëndë kontrasti, përmes një kanjule uterine:",
+    "answers": [
+      "fetografia",
+      "pelvimetri",
+      "palncetografia",
+      "histerosalpingografia"
+    ],
+    "correct": 3,
+    "explanation": "HSG fut kontrast përmes kanulës uterine."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-104",
+    "question": "Cili ekzaminim përcakton diametrat pelvik:",
+    "answers": [
+      "fetografia",
+      "pelvimetri",
+      "palncetografia",
+      "histerosalpingografia"
+    ],
+    "correct": 1,
+    "explanation": "Pelvimetria përcakton diametrat pelvikë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-105",
+    "question": "Cili ekzaminim përcakton funksionimin e tubave uterine:",
+    "answers": [
+      "fetografia",
+      "pelvimetri",
+      "palncetografia",
+      "histerosalpingografia"
+    ],
+    "correct": 3,
+    "explanation": "HSG vlerëson funksionin tubar."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-106",
+    "question": "Cili tip i lëndës së kontrastit, preferohet për histerosalpingografinë:",
+    "answers": [
+      "vaji viskoz",
+      "i tretshem në uje",
+      "sulfat bariumi",
+      "asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Kontrast i tretshëm në ujë preferohet."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-107",
+    "question": "Kur duhet të performohet një ekzaminim histerosalpinografik:",
+    "answers": [
+      "pas trimestrit të parë",
+      "gjatë trimestrit të parë",
+      "10 ditë pas fillimit të menstruacioneve",
+      "10 ditë përpara fillimit të menstruacioneve"
+    ],
+    "correct": 2,
+    "explanation": "HSG kryhet 10 ditë pas fillimit të menstruacioneve."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-108",
+    "question": "Cili projeksion preferohet për prostatografinë:",
+    "answers": [
+      "AP axial",
+      "PA axial",
+      "lateral",
+      "AP oblik (pozicioni RPO)"
+    ],
+    "correct": 3,
+    "explanation": "Prostatografia: AP oblik."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-109",
+    "question": "Cilat vaza nisin menjëhere, si pasoje e ndarjes së arteries:",
+    "answers": [
+      "venat",
+      "venulat",
+      "arteriolat",
+      "kapilaret"
+    ],
+    "correct": 2,
+    "explanation": "Pas arteries vijnë arteriolat."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-110",
+    "question": "Në cilën pjesë të trupit lokalizohet vena bazilare:",
+    "answers": [
+      "kokë",
+      "abdomen",
+      "gjymtyrët e poshtëm",
+      "gjymtyrët e sipërm"
+    ],
+    "correct": 3,
+    "explanation": "Vena bazilare ndodhet në gjymtyrët e sipërme."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-111",
+    "question": "Cila dhome e zemrës merr gjak të paoksigjenuar:",
+    "answers": [
+      "atriumi i majtë",
+      "ventrikuli i majtë",
+      "atriumi i djathtë",
+      "ventrikuli i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Atriumi i djathtë merr gjak të paoksigjenuar nga venat kava."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-112",
+    "question": "Cili organ i trupit filtron gjakun dhe prodhon urinën, si një produkt i një materiali të humbur:",
+    "answers": [
+      "hepar",
+      "lien",
+      "ren",
+      "pankreas"
+    ],
+    "correct": 2,
+    "explanation": "Veshka filtron gjakun dhe prodhon urinën."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-113",
+    "question": "Cila dhome e zemres merr gjak nga vena pulmonare:",
+    "answers": [
+      "atriumi i majtë",
+      "ventrikuli i majtë",
+      "atriumi i djathtë",
+      "ventrikuli i djathtë"
+    ],
+    "correct": 0,
+    "explanation": "Atriumi i majtë merr gjak nga venat pulmonare."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-114",
+    "question": "Cili është qëllimi i septave në zemër:",
+    "answers": [
+      "për të ndare atrian nga ventrikuli",
+      "për të siguruar hapjen në atria",
+      "për të formuar valvulen atrioventrikulare",
+      "për të ndare zemrën në gjysmën e majtë dhe të djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Septat ndajnë zemrën në gjysmën e majtë dhe të djathtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-115",
+    "question": "Cili dukt ekskretor urinar e con urinën nga fshikeza jashtë trupit:",
+    "answers": [
+      "ureteri",
+      "uretra",
+      "arteriola eferente",
+      "arteriola aferente"
+    ],
+    "correct": 1,
+    "explanation": "Uretra e çon urinën jashtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-116",
+    "question": "Si quhet sistemi i rrjedhjes së gjakut, nga ventrikuli i djathtë në atriumin e djathtë:",
+    "answers": [
+      "i thelle",
+      "sistemik",
+      "superficial",
+      "pulmonary"
+    ],
+    "correct": 3,
+    "explanation": "Gjaku nga ventrikuli i djathtë përmes arterieve pulmonare drejt mushkërive formon qarkullimin pulmonar (të vogël)."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-117",
+    "question": "Cilat arterie janë dy deget e para nga aorta ascendente:",
+    "answers": [
+      "coronare",
+      "vertebrale",
+      "subclacian",
+      "carotidi comun"
+    ],
+    "correct": 0,
+    "explanation": "Arteriet koronare janë degët e para të aortës ascendente."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-118",
+    "question": "Nëpërmjet cilës valvul kalon gjaku, kur del nga qarkullimi sistemik i zemrës:",
+    "answers": [
+      "aortike",
+      "mitrale",
+      "bikuspidale",
+      "trikuspidale"
+    ],
+    "correct": 0,
+    "explanation": "Gjaku del nga zemra majtas përmes valvulës aortale."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-119",
+    "question": "Cila nga alternativat e mëposhtme është një disavantazh i lëndës së kontrastit jojonik, krahasuar me kontrastin jonik të përqendrimit të pakët jodinik:",
+    "answers": [
+      "rrit viskozitetin",
+      "rrit efektet e aspektit kardiovaskular",
+      "rrit kerkesat e faktorit ekspozues",
+      "ul kontrastin radiografik të vazave të opacifikuara"
+    ],
+    "correct": 0,
+    "explanation": "Kontrasti jonik me përqendrim të ulët ka viskozitet më të ulët."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-120",
+    "question": "Përse nuk ndodh ekspozimi në të dy planet në të njëjtën kohë, gjatë marrjes së imazhit simultan biplanar:",
+    "answers": [
+      "do të mbingarkohet tubi i rr-X",
+      "rrezatimi shpërndarës do të mjegullojë imazhin",
+      "kerkohen dy injektime me lëndë kontrasti",
+      "gjeneratoret e rrezeve X nuk mund të sikronizohen për ekspozime multiple"
+    ],
+    "correct": 1,
+    "explanation": "Ekspozimi simultan do të shkaktonte rrezatim shpërndarës."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-121",
+    "question": "Cila angiogramë kërkon përdorimin e filterit, për të përftuar një densitet më uniform midis strukturave vertebrale dhe pulmoneve:",
+    "answers": [
+      "AP celiak axis",
+      "AP pulmonare",
+      "Pulmonare laterale",
+      "AP superiorë mesë ntërike"
+    ],
+    "correct": 1,
+    "explanation": "Filtri përdoret për angiogramën AP pulmonare."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-122",
+    "question": "Në cilin nivel të pacientit duhet të drejtohet kaseta dhe rrezja qendrore për aortogramen abdominale:",
+    "answers": [
+      "T6",
+      "T10",
+      "L2",
+      "Crista iliace"
+    ],
+    "correct": 2,
+    "explanation": "Aortograma abdominale centrohet te L2."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-123",
+    "question": "Në cilin nivel të pacientit duhet të drejtohet kaseta dhe rrezja qëndrore për aortogramen celiake:",
+    "answers": [
+      "T6",
+      "T10",
+      "L2",
+      "S1"
+    ],
+    "correct": 1,
+    "explanation": "Aortograma celiake centrohet te T10."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-124",
+    "question": "Cila zonë e pacientit duhet të përgatitet për injektimin e lëndës së kontrastit, për venografinë cefalike:",
+    "answers": [
+      "kofsha",
+      "kyçi i këmbës",
+      "kyçi i dorës",
+      "krahu i sipërm"
+    ],
+    "correct": 2,
+    "explanation": "Kyçi i dorës përgatitet për venografi cefalike."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-125",
+    "question": "Cila zonë e trupit të pacientit duhet të përgatitet për injektimin e lëndës së kontrastit, për demostrimin e vena cava superior:",
+    "answers": [
+      "kofsha",
+      "nyja e këmbës",
+      "dora",
+      "krahu i sipërm"
+    ],
+    "correct": 3,
+    "explanation": "Krahu i sipërm për v. cava superior."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-126",
+    "question": "Cila zonë e trupit të pacientit është një zonë e preferuar për inserimin e kateterit përmes lëkurës, për arteriografinë e carotides interne:",
+    "answers": [
+      "qafa",
+      "kofsha",
+      "abdomeni",
+      "krahu i sipërm"
+    ],
+    "correct": 1,
+    "explanation": "Kofsha (arteria femorale) përdoret për arteriografi karotide."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-127",
+    "question": "Përse një radiografi duhet të bëhet përpara mbërritjes së lëndës së kontrastit, për angiografinë cerebrale:",
+    "answers": [
+      "që të sherbejë si një maskë substracioni",
+      "që të sigurohet që kolimimi është i saktë",
+      "për të kontrolluar pozicionimin e saktë të pacientit",
+      "për të verifikuar që janë përdorur faktorët e ekspozimit në mënyrë korrekte"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia para kontrastit shërben si maskë subtraksioni."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-128",
+    "question": "Cila fazë e rrjedhjes së gjakut duhet të ketë ekpozimin më të shumtë me filma, gjatë angiografisë cerebrale:",
+    "answers": [
+      "venosi",
+      "arteriali",
+      "capilari",
+      "parenkimali"
+    ],
+    "correct": 1,
+    "explanation": "Faza arteriale ka ekspozimin më të shumtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-129",
+    "question": "Cila linjë pozicioni e kafkës duhet të jetë perpendikular me planin horizontal, për projeksionin AP bazë gjatë arteriografisë cerebrale:",
+    "answers": [
+      "orbitomeatal",
+      "glabelomeatal",
+      "acantiomeatal",
+      "infraorbitomeatal"
+    ],
+    "correct": 0,
+    "explanation": "Linja orbitomeatale pingule me planin horizontal."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-130",
+    "question": "Në cilin konstrukt të trupit, stomaku është horizontalisht dhe i vendosur lart në abdomen:",
+    "answers": [
+      "stenik",
+      "astenik",
+      "hipostenik",
+      "hiperstenik"
+    ],
+    "correct": 3,
+    "explanation": "Konstrukti hiperstenik ka stomak horizontal e të lartë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-131",
+    "question": "Me sa gradë dhe në cilin drejtim duhet që rrezja qendrore të drejtohet, për projeksionin PA axial gjatë irigografisë:",
+    "answers": [
+      "20 në 25 gradë caudal",
+      "20 në 25 gradë cefalik",
+      "30 në 40 gradë caudal",
+      "30 në 40 gradë cefalik"
+    ],
+    "correct": 0,
+    "explanation": "Në PA axial të irigografisë rrezja kaudale 20–25° e zgjeron rektosigmoidin."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-132",
+    "question": "Cila strukturë e zorrëve të trasha është e interesit primar, për projeksionin PA oblik të djathtë (pozicioni RAO), gjatë ekzaminimit të irigografisë:",
+    "answers": [
+      "kanali anal",
+      "fleksura kolike e majtë",
+      "fleksura kolike e djathtë",
+      "kolon desendente"
+    ],
+    "correct": 2,
+    "explanation": "RAO: fleksura kolike e djathtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-133",
+    "question": "Cila nga dy projeksionet oblike mund të performohet, për të treguar më mirë fleksuren kolike të majtë gjatë irigografisë:",
+    "answers": [
+      "projeksioni PA oblik i majtë (pozicioni LAO) dhe projeksioni AP oblik i majtë (pozicioni LPO)",
+      "projeksioni PA oblik i majtë (pozicioni LAO) dhe projeksioni AP oblik i djathtë (pozicioni RPO)",
+      "projeksioni PA oblik i djathtë (pozicioni RAO) dhe projeksioni AP oblik i majtë (pozicioni LPO)",
+      "projeksioni PA oblik i djathtë (pozicioni RAO) dhe projeksioni AP oblik i djathtë (pozicioni RPO)"
+    ],
+    "correct": 2,
+    "explanation": "RAO dhe LPO tregojnë fleksuren e majtë."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-134",
+    "question": "Cila strukturë e zorrës së trashë tregohet më mirë, nëse pacienti rrotullohet me 45 gradë nga një pozicion supin për të larguar anën e djathtë të abdomenit nga tavolina e rrezeve-X, gjatë irigografisë:",
+    "answers": [
+      "ileum",
+      "cekum",
+      "fleksura kolike e majtë",
+      "fleksura kolike e djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Fleksura kolike e djathtë shihet me rrotullim 45°."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-135",
+    "question": "Për pozicionin decubitus lateral të djathtë si pjesë e një irigografie, cili projeksion duhet të bëhet për të siguruar që kolon asendente tregohet në imazh:",
+    "answers": [
+      "centro kasetën në cresten iliace",
+      "ngri pacientin me një suport radiotrasparent",
+      "vendos pacientin dhe tavolinën në një pozicion të plotë Trendelenburg",
+      "realizo ekspozimin pas ndërprerjes së frymëmarrjes nga ana e pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Decubitus djathtas: ngritja me suport radiotrasparent."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-136",
+    "question": "Cili projeksion i irigografisë, kërkon një kasetë 24 x 30 cm që të vendoset për së gjeri dhe të centrohet në nivel anterio-superior te spina iliaka anterior superior:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP, pozicioni decubitus lateral i majtë",
+      "projeksioni AP oblik i majtë (pozicioni LPO)"
+    ],
+    "correct": 0,
+    "explanation": "AP: kaseta 24×30 horizontalisht."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-137",
+    "question": "Cili projeksion në irigografi nuk kërkon që fleksura kolike të përfshihet në imazh:",
+    "answers": [
+      "projeksioni AP",
+      "projeksioni lateral",
+      "projeksioni AP, pozicioni decubitus lateral i majtë",
+      "projeksioni PA i djathtë (pozicioni RAO)"
+    ],
+    "correct": 1,
+    "explanation": "Në projeksionin lateral studiohet rektumi dhe sigmoidi, ndaj fleksurat kolike nuk duhet të përfshihen."
+  },
+  {
+    "id": "img-07-radiologjia-abdomen-tretes-urinar-138",
+    "question": "Cila strukturë renale filtron gjakun:",
+    "answers": [
+      "glomeruli",
+      "kalicet majore",
+      "arteriolat eferente",
+      "arteriolat aferente"
+    ],
+    "correct": 0,
+    "explanation": "Glomeruli filtron gjakun."
+  }
+]
