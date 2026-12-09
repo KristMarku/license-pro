@@ -1,37 +1,57 @@
 import "../styles/Quiz.css";
 import { useState } from "react";
+import { supabase } from "../lib/supabaseClient";
 
 function Quiz({ quiz, exitQuiz }) {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [answers, setAnswers] = useState({});
   const [isFinished, setIsFinished] = useState(false);
   const [showExitConfirmation, setShowExitConfirmation] = useState(false);
+  const [isSubmittingAnswer, setIsSubmittingAnswer] = useState(false);
+  const [answerError, setAnswerError] = useState("");
 
   const question = quiz.questions[currentQuestion];
   const selectedAnswer = answers[currentQuestion];
   const isAnswered = selectedAnswer !== undefined;
 
-  function selectAnswer(answerIndex) {
-    if (isAnswered) return;
+  async function selectAnswer(answerIndex) {
+    if (isAnswered || isSubmittingAnswer) return;
 
-    setAnswers((previousAnswers) => ({
-      ...previousAnswers,
-      [currentQuestion]: answerIndex,
-    }));
+    setIsSubmittingAnswer(true);
+    setAnswerError("");
+
+    try {
+      const { data, error } = await supabase.rpc("submit_quiz_answer", {
+        requested_question: question.id,
+        submitted_index: answerIndex,
+      });
+
+      if (error) throw error;
+
+      const result = Array.isArray(data) ? data[0] : data;
+      if (!result) throw new Error("Nuk u mor përgjigje nga serveri.");
+
+      setAnswers((previousAnswers) => ({
+        ...previousAnswers,
+        [currentQuestion]: { ...result, selectedIndex: answerIndex },
+      }));
+    } catch (error) {
+      setAnswerError(error.message || "Përgjigjja nuk u ruajt. Provo përsëri.");
+    } finally {
+      setIsSubmittingAnswer(false);
+    }
   }
 
   function getAnswerClass(index) {
     if (!isAnswered) return "answerButton";
-
-    if (index === question.correct) return "correct";
-    if (index === selectedAnswer) return "incorrect";
-
+    if (index === selectedAnswer.correct_index) return "correct";
+    if (index === selectedAnswer.selectedIndex) return "incorrect";
     return "answerButton";
   }
 
   function calculateScore() {
     return quiz.questions.reduce((total, currentQuestion, index) => {
-      return total + (answers[index] === currentQuestion.correct ? 1 : 0);
+      return total + (answers[index]?.is_correct ? 1 : 0);
     }, 0);
   }
 
@@ -115,15 +135,18 @@ function Quiz({ quiz, exitQuiz }) {
           key={index}
           className={getAnswerClass(index)}
           onClick={() => selectAnswer(index)}
-          disabled={isAnswered}
+          disabled={isAnswered || isSubmittingAnswer}
         >
           {answer}
         </button>
       ))}
 
+      {isSubmittingAnswer && <p className="answerStatus">Duke kontrolluar përgjigjen…</p>}
+      {answerError && <p className="quizMessage">{answerError}</p>}
+
       {isAnswered && (
         <p className="explanation">
-          <strong>Explanation:</strong> {question.explanation}
+          <strong>Explanation:</strong> {selectedAnswer.explanation}
         </p>
       )}
 

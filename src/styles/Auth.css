@@ -1,0 +1,48 @@
+.authOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(13, 18, 32, .56);
+}
+
+.authDialog {
+  position: relative;
+  width: min(100%, 420px);
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.authClose {
+  position: absolute;
+  top: 13px;
+  right: 15px;
+  border: 0;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.authEyebrow { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: 1.6px; }
+.authDialog h2 { margin: 8px 0; color: var(--ink); }
+.authDescription { margin-bottom: 20px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.authTabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 18px; padding: 4px; border-radius: 10px; background: var(--page-bg); }
+.authTabs button { padding: 9px; border: 0; border-radius: 7px; color: var(--muted); background: transparent; cursor: pointer; font: inherit; font-size: 13px; }
+.authTabs button[aria-selected="true"] { color: var(--ink); background: var(--surface); box-shadow: 0 1px 5px rgba(25, 30, 50, .1); }
+.authDialog form { display: grid; gap: 8px; }
+.authDialog label { margin-top: 6px; color: var(--ink); font-size: 12px; font-weight: 650; }
+.authDialog input { width: 100%; box-sizing: border-box; padding: 11px 12px; border: 1px solid var(--border); border-radius: 9px; color: var(--ink); background: var(--surface-raised); font: inherit; font-size: 14px; }
+.authSubmit { margin-top: 10px; padding: 12px; border: 0; border-radius: 9px; color: white; background: var(--accent-hover); cursor: pointer; font: inherit; font-weight: 650; }
+.authSubmit:disabled { cursor: wait; opacity: .65; }
+.authMessage { color: #247245; font-size: 12px; line-height: 1.45; }
+
+@media (max-width: 480px) {
+  .authDialog { padding: 27px 22px; }
+}

@@ -92,6 +92,25 @@ body { background: var(--page-bg); color: var(--ink); }
 
 .themeToggle span { color: var(--accent); font-size: 16px; }
 
+.appStatus {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.appStatus button {
+  padding: 9px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--surface);
+  cursor: pointer;
+}
+
 #root {
   background: var(--page-bg);
   color: var(--ink);
