@@ -1,3 +1,4 @@
+import AuthDialog from "../components/AuthDialog";
 import "../styles/FieldPicker.css";
 
 const fields = [
@@ -7,16 +8,7 @@ const fields = [
   { id: "imazheri", title: "Imazheri", subtitle: "Radiologji dhe teknika të imazherisë", icon: "◉", tone: "violet" },
 ];
 
-function AccountActions({ user, isAdmin, onOpenAuth, onSignOut, onOpenAdmin }) {
-  if (!user) {
-    return (
-      <div className="accountActions">
-        <button className="accountAction" type="button" onClick={() => onOpenAuth("signin")}>Hyr</button>
-        <button className="accountAction accountAction--primary" type="button" onClick={() => onOpenAuth("signup")}>Regjistrohu</button>
-      </div>
-    );
-  }
-
+function AccountActions({ isAdmin, onSignOut, onOpenAdmin }) {
   return (
     <div className="accountActions">
       {isAdmin && <button className="accountAction" type="button" onClick={onOpenAdmin}>Admin</button>}
@@ -25,31 +17,20 @@ function AccountActions({ user, isAdmin, onOpenAuth, onSignOut, onOpenAdmin }) {
   );
 }
 
-function FieldPicker({
-  onSelectField,
-  onSelectTrialField,
-  user,
-  isAdmin,
-  onOpenAuth,
-  onSignOut,
-  onOpenAdmin,
-  showTrials,
-  onOpenTrials,
-  onCloseTrials,
-}) {
-  const guestTrials = !user && showTrials;
-
+function FieldPicker({ onSelectField, onSelectTrialField, user, isAdmin, onSignOut, onOpenAdmin }) {
   return (
     <main className="fieldPicker">
       <header className="fieldHeader">
         <a className="brandMark" href="#home" aria-label="Mentora, faqja kryesore">mentora<span>.</span></a>
-        <div className="fieldHeaderActions">
-          {user && <span className="accountEmail">{user.email}</span>}
-          <AccountActions user={user} isAdmin={isAdmin} onOpenAuth={onOpenAuth} onSignOut={onSignOut} onOpenAdmin={onOpenAdmin} />
-        </div>
+        {user && (
+          <div className="fieldHeaderActions">
+            <span className="accountEmail">{user.email}</span>
+            <AccountActions isAdmin={isAdmin} onSignOut={onSignOut} onOpenAdmin={onOpenAdmin} />
+          </div>
+        )}
       </header>
 
-      <section className={`fieldContent ${!user ? "fieldContent--guest" : ""}`} aria-labelledby="field-title">
+      <section className={`fieldContent ${user ? "" : "fieldContent--guest"}`} aria-labelledby="field-title">
         {user ? (
           <>
             <div className="welcomeTag"><span className="welcomeDot" /> HAPËSIRA JOTE E MËSIMIT</div>
@@ -57,7 +38,7 @@ function FieldPicker({
             <p className="fieldIntro">Zgjidh fushën e studimit për të vazhduar me kapitullin falas dhe kuizet e tua.</p>
             <div className="mobileAccountActions">
               <span className="accountEmail">{user.email}</span>
-              <AccountActions user={user} isAdmin={isAdmin} onOpenAuth={onOpenAuth} onSignOut={onSignOut} onOpenAdmin={onOpenAdmin} />
+              <AccountActions isAdmin={isAdmin} onSignOut={onSignOut} onOpenAdmin={onOpenAdmin} />
             </div>
             <div className="fieldGrid">
               {fields.map((field, index) => (
@@ -71,30 +52,23 @@ function FieldPicker({
             </div>
             <p className="fieldFootnote"><span aria-hidden="true">✦</span> Kapitulli i parë në secilën fushë është falas.</p>
           </>
-        ) : guestTrials ? (
+        ) : (
           <>
-            <div className="welcomeTag"><span className="welcomeDot" /> KUIZE FALAS PËR VIZITORË</div>
-            <h1 id="field-title">Zgjidh kuizin provë</h1>
-            <p className="fieldIntro">Çdo kuiz provë ka 50 pyetje nga tema e parë e fushës.</p>
-            <button className="trialBackButton" type="button" onClick={onCloseTrials}>← Kthehu</button>
-            <div className="fieldGrid trialFieldGrid">
+            <h1 id="field-title">Përgatitu për provimin e licencës</h1>
+            <p className="fieldIntro">Hyr ose regjistrohu për kapitullin falas në secilën fushë, ose provo kuizet falas si vizitor.</p>
+            <AuthDialog initialMode="signin" />
+            <div className="trialSectionHeading">
+              <h2>Kuize provë falas</h2>
+              <p>Zgjidh fushën për të nisur kuizin me 50 pyetje.</p>
+            </div>
+            <div className="trialFieldGrid">
               {fields.map((field) => (
-                <button className={`fieldCard fieldCard--${field.tone} trialFieldCard`} key={field.id} onClick={() => onSelectTrialField(field.id)} type="button">
-                  <span className="fieldCardTitle">{field.title}</span>
-                  <span className="trialCardLabel">Nis kuizin provë <span aria-hidden="true">↗</span></span>
+                <button className={`trialLaunchButton trialLaunchButton--${field.tone}`} key={field.id} onClick={() => onSelectTrialField(field.id)} type="button">
+                  <span>{field.title} – Trial</span>
+                  <span className="trialLaunchArrow" aria-hidden="true">↗</span>
                 </button>
               ))}
             </div>
-          </>
-        ) : (
-          <>
-            <div className="welcomeTag"><span className="welcomeDot" /> PËRGATITU PËR PROVIMIN E LICENCËS</div>
-            <h1 id="field-title">Mirë se vjen në Mentora</h1>
-            <p className="fieldIntro">Hyr ose krijo llogari për kapitujt falas. Mund të provosh edhe kuizet falas si vizitor.</p>
-            <div className="mobileAccountActions guestAccountActions">
-              <AccountActions user={null} onOpenAuth={onOpenAuth} />
-            </div>
-            <button className="guestTrialButton" type="button" onClick={onOpenTrials}>Kuize provë falas <span aria-hidden="true">→</span></button>
           </>
         )}
       </section>

@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import Home from "./pages/Home";
 import FieldPicker from "./pages/FieldPicker";
-import AuthDialog from "./components/AuthDialog";
 import AdminPanel from "./components/AdminPanel";
 import { loadFieldStructure } from "./data/fieldStructures";
 import { supabase } from "./lib/supabaseClient";
@@ -9,13 +8,10 @@ import { supabase } from "./lib/supabaseClient";
 function App() {
   const [selectedField, setSelectedField] = useState(null);
   const [initialNodeType, setInitialNodeType] = useState(null);
-  const [showTrials, setShowTrials] = useState(false);
   const [structure, setStructure] = useState(null);
   const [structureError, setStructureError] = useState("");
   const [session, setSession] = useState(null);
   const [isAuthReady, setIsAuthReady] = useState(false);
-  const [isAuthOpen, setIsAuthOpen] = useState(false);
-  const [authMode, setAuthMode] = useState("signin");
   const [isAdminOpen, setIsAdminOpen] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
   const [accessFields, setAccessFields] = useState([]);
@@ -93,20 +89,13 @@ function App() {
     setSelectedField(null);
   }
 
-  function openAuth(mode = "signin") {
-    setAuthMode(mode);
-    setIsAuthOpen(true);
-  }
-
   function openField(fieldId) {
     setInitialNodeType(null);
-    setShowTrials(false);
     setSelectedField(fieldId);
   }
 
   function openTrial(fieldId) {
     setInitialNodeType("trial");
-    setShowTrials(false);
     setSelectedField(fieldId);
   }
 
@@ -115,12 +104,11 @@ function App() {
       <button
         className="themeToggle"
         type="button"
-        aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+        aria-label={`Aktivizo modalitetin ${theme === "light" ? "e errët" : "e çelët"}`}
         aria-pressed={theme === "dark"}
         onClick={() => setTheme((current) => current === "light" ? "dark" : "light")}
       >
         <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
-        {theme === "light" ? "Dark mode" : "Light mode"}
       </button>
 
       {!isAuthReady ? (
@@ -132,8 +120,8 @@ function App() {
           initialNodeType={initialNodeType}
           user={user}
           hasFullAccess={hasFullAccess}
-          onNeedAuth={() => openAuth("signin")}
-          onChangeField={() => { setSelectedField(null); setInitialNodeType(null); setShowTrials(false); }}
+          onNeedAuth={() => { setSelectedField(null); setInitialNodeType(null); }}
+          onChangeField={() => { setSelectedField(null); setInitialNodeType(null); }}
         />
       ) : selectedField && structureError ? (
         <main className="appStatus"><p>{structureError}</p><button onClick={() => setSelectedField(null)}>Kthehu te fushat</button></main>
@@ -145,16 +133,11 @@ function App() {
           onSelectTrialField={openTrial}
           user={user}
           isAdmin={isAdmin}
-          onOpenAuth={openAuth}
           onSignOut={signOut}
           onOpenAdmin={() => setIsAdminOpen(true)}
-          showTrials={showTrials}
-          onOpenTrials={() => setShowTrials(true)}
-          onCloseTrials={() => setShowTrials(false)}
         />
       )}
 
-      {isAuthOpen && <AuthDialog initialMode={authMode} onClose={() => setIsAuthOpen(false)} />}
       {isAdminOpen && isAdmin && <AdminPanel onClose={() => setIsAdminOpen(false)} />}
     </div>
   );

@@ -34,8 +34,8 @@
   --page-bg: #f7f8fc;
   --surface: #ffffff;
   --surface-raised: #ffffff;
-  --ink: #1d2440;
-  --muted: #737b93;
+  --ink: #1f2937;
+  --muted: #6b6375;
   --border: #e5e8f0;
   --accent: #7665df;
   --accent-hover: #6555ca;
@@ -74,23 +74,25 @@ body { background: var(--page-bg); color: var(--ink); }
   top: 17px;
   right: 22px;
   z-index: 20;
-  min-height: 38px;
-  padding: 0 13px;
+  width: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 0;
   border: 1px solid var(--border);
   border-radius: 10px;
   color: var(--ink);
   background: var(--surface);
   box-shadow: 0 3px 12px rgba(35, 42, 76, .08);
   cursor: pointer;
-  font: 600 12px/1 var(--sans);
+  font-size: 0;
   transition: background-color .2s ease, color .2s ease, border-color .2s ease;
 }
 
-.themeToggle span { color: var(--accent); font-size: 16px; }
+.themeToggle span { color: var(--accent); font-size: 20px; }
 
 .appStatus {
   min-height: 100svh;
