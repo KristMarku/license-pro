@@ -7,10 +7,11 @@ const fields = [
   { id: "imazheri", title: "Imazheri", tone: "violet" },
 ];
 
-export default function LandingPage({ onSelectField }) {
+export default function LandingPage({ onSelectField, onSignIn }) {
   return (
     <main className="landingPage">
       <a className="landingBrand" href="#home" aria-label="Mentora, faqja kryesore">mentora<span>.</span></a>
+      <button className="landingSignInButton" type="button" onClick={onSignIn}>Sign in</button>
       <section className="landingContent" aria-labelledby="landing-title">
         <h1 id="landing-title">Zgjidh fushën e studimit</h1>
         <div className="landingFields">

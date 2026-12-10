@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import Home from "./pages/Home";
 import LandingPage from "./pages/LandingPage";
-import AdminPanel from "./components/AdminPanel";
+import AdminUsersPanel from "./components/AdminUsersPanel";
+import SignInModal from "./components/SignInModal";
 import { loadFieldStructure } from "./data/fieldStructures";
 import { supabase } from "./lib/supabaseClient";
 
@@ -12,8 +13,9 @@ function App() {
   const [structureError, setStructureError] = useState("");
   const [session, setSession] = useState(null);
   const [isAuthReady, setIsAuthReady] = useState(false);
-  const [isAdminOpen, setIsAdminOpen] = useState(false);
+  const [isSignInOpen, setIsSignInOpen] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
+  const [isAdminReady, setIsAdminReady] = useState(false);
   const [accessFields, setAccessFields] = useState([]);
   const [theme, setTheme] = useState(
     () => window.localStorage.getItem("mentora-theme") ?? "light",
@@ -28,9 +30,11 @@ function App() {
       }
     });
 
-    const { data: authListener } = supabase.auth.onAuthStateChange((_event, nextSession) => {
+    const { data: authListener } = supabase.auth.onAuthStateChange((event, nextSession) => {
       setSession(nextSession);
       setIsAuthReady(true);
+      setIsAdminReady(!nextSession?.user);
+      if (event === "SIGNED_IN") setIsSignInOpen(false);
     });
 
     return () => {
@@ -65,17 +69,22 @@ function App() {
     if (!user) {
       setIsAdmin(false);
       setAccessFields([]);
+      setIsAdminReady(true);
       return undefined;
     }
 
     let isCurrent = true;
+    setIsAdminReady(false);
     Promise.all([
       supabase.from("profiles").select("is_admin").eq("id", user.id).maybeSingle(),
-      supabase.from("user_field_access").select("field_id").eq("user_id", user.id),
+      supabase.from("user_field_access").select("field_id, expires_at").eq("user_id", user.id),
     ]).then(([profileResult, accessResult]) => {
       if (!isCurrent) return;
       setIsAdmin(Boolean(profileResult.data?.is_admin));
-      setAccessFields((accessResult.data ?? []).map((item) => item.field_id));
+      setAccessFields((accessResult.data ?? [])
+        .filter((item) => !item.expires_at || new Date(item.expires_at).getTime() > Date.now())
+        .map((item) => item.field_id));
+      setIsAdminReady(true);
     });
 
     return () => { isCurrent = false; };
@@ -106,8 +115,10 @@ function App() {
         <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
       </button>
 
-      {!isAuthReady ? (
+      {!isAuthReady || (user && !isAdminReady) ? (
         <main className="appStatus">Mentora</main>
+      ) : user && isAdmin ? (
+        <AdminUsersPanel onClose={signOut} isPage />
       ) : selectedField && structure ? (
         <Home
           key={`${selectedField}:${user?.id ?? "guest"}:${initialNodeType ?? "field"}`}
@@ -122,10 +133,10 @@ function App() {
       ) : selectedField ? (
         <main className="appStatus">Duke ngarkuar fushën…</main>
       ) : (
-        <LandingPage onSelectField={openField} />
+        <LandingPage onSelectField={openField} onSignIn={() => setIsSignInOpen(true)} />
       )}
 
-      {isAdminOpen && isAdmin && <AdminPanel onClose={() => setIsAdminOpen(false)} />}
+      {isSignInOpen && <SignInModal onClose={() => setIsSignInOpen(false)} />}
     </div>
   );
 }

@@ -25,6 +25,17 @@
 .authSubmit:disabled { cursor: wait; opacity: .65; }
 .authMessage { color: #247245; font-size: 12px; line-height: 1.45; }
 
+.signInOverlay { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 20px; background: rgba(18, 22, 38, .48); backdrop-filter: blur(4px); }
+.signInModal { position: relative; width: min(100%, 390px); box-sizing: border-box; padding: 30px; border: 1px solid var(--border); border-radius: 18px; color: var(--ink); background: var(--surface); box-shadow: 0 22px 70px rgba(14, 18, 38, .25); }
+.signInModal h2 { margin: 0 0 22px; color: var(--ink); font-size: 24px; }
+.signInModal form { display: grid; gap: 9px; }
+.signInModal label { margin-top: 5px; color: var(--ink); font-size: 13px; font-weight: 650; }
+.signInModal input { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid var(--border); border-radius: 9px; color: var(--ink); background: var(--surface-raised); font: inherit; }
+.signInModal .authSubmit { margin-top: 12px; }
+.signInClose { position: absolute; top: 12px; right: 13px; width: 32px; height: 32px; border: 0; border-radius: 8px; color: var(--muted); background: transparent; cursor: pointer; font-size: 24px; line-height: 1; }
+.signInClose:hover { color: var(--ink); background: var(--page-bg); }
+.signInError { margin: 5px 0 0; color: #b42318; font-size: 13px; }
+
 @media (min-width: 621px) {
   .authDialog { width: min(100%, 360px); margin-top: 10px; padding: 16px 19px; border-radius: 14px; }
   .authDialog h2 { margin: 5px 0; font-size: 20px; }
