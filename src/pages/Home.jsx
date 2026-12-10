@@ -7,7 +7,7 @@ import generateQuiz from "../utils/generateQuiz";
 
 import "../styles/Home.css";
 
-function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField }) {
+function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, onSignOut }) {
   const initialNode = initialNodeType
     ? structure.children?.find((item) => item.type === initialNodeType) ?? structure
     : structure;
@@ -113,6 +113,7 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField }
       <a className="homeBrand" href="#home" aria-label="Mentora, faqja kryesore">
         mentora<span>.</span>
       </a>
+      {user && <button className="homeLogoutButton" onClick={onSignOut} type="button">Log out</button>}
       <button className="fieldSwitch" onClick={onChangeField} type="button">← Ndrysho fushën</button>
       <Navigation
         currentNode={currentNode}

@@ -8,7 +8,10 @@
 
     min-height:100vh;
 
-    background:var(--page-bg);
+    background:
+        radial-gradient(ellipse at 10% 8%, rgba(153, 137, 245, .13), transparent 38%),
+        radial-gradient(ellipse at 88% 82%, rgba(118, 186, 224, .11), transparent 36%),
+        linear-gradient(135deg, var(--page-bg), var(--surface));
 
     color:var(--ink);
 
@@ -47,10 +50,34 @@
 
 .home .fieldSwitch:hover { transform: translateY(-1px); border-color: var(--accent); box-shadow: var(--shadow); }
 
+.homeLogoutButton {
+    position: fixed;
+    top: 17px;
+    right: 76px;
+    z-index: 20;
+    min-height: 40px;
+    padding: 0 13px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--ink);
+    background: var(--surface);
+    box-shadow: 0 3px 12px rgba(35, 42, 76, .08);
+    cursor: pointer;
+    font: 650 12px/1 ui-rounded, "Nunito", "Trebuchet MS", var(--sans);
+}
+
+.appShell[data-theme="dark"] .home {
+    background:
+        radial-gradient(ellipse at 10% 8%, rgba(119, 100, 224, .17), transparent 40%),
+        radial-gradient(ellipse at 88% 82%, rgba(61, 126, 166, .13), transparent 38%),
+        linear-gradient(135deg, var(--page-bg), var(--surface));
+}
+
 @media (min-width: 769px) {
     .home { position: relative; }
     .homeBrand { position: absolute; }
-    .home .fieldSwitch { position: absolute; right: 76px; }
+    .home .fieldSwitch { position: absolute; right: 162px; }
+    .homeLogoutButton { position: absolute; right: 76px; }
     .appShell:has(.home) .themeToggle { position: absolute; }
 }
 
@@ -71,6 +98,7 @@
 .home{ color-scheme:inherit; }
 
 .homeBrand { display:none; }
+.homeLogoutButton { position:absolute; top:14px; left:64px; right:auto; min-height:32px; padding:0 10px; border-radius:9px; font-size:11px; }
 .home .fieldSwitch {
     position:absolute;
     top:14px;

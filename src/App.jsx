@@ -16,6 +16,7 @@ function App() {
   const [isSignInOpen, setIsSignInOpen] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
   const [isAdminReady, setIsAdminReady] = useState(false);
+  const [username, setUsername] = useState("");
   const [accessFields, setAccessFields] = useState([]);
   const [theme, setTheme] = useState(
     () => window.localStorage.getItem("mentora-theme") ?? "light",
@@ -68,6 +69,7 @@ function App() {
     const user = session?.user;
     if (!user) {
       setIsAdmin(false);
+      setUsername("");
       setAccessFields([]);
       setIsAdminReady(true);
       return undefined;
@@ -76,11 +78,12 @@ function App() {
     let isCurrent = true;
     setIsAdminReady(false);
     Promise.all([
-      supabase.from("profiles").select("is_admin").eq("id", user.id).maybeSingle(),
+      supabase.from("profiles").select("is_admin, username").eq("id", user.id).maybeSingle(),
       supabase.from("user_field_access").select("field_id, expires_at").eq("user_id", user.id),
     ]).then(([profileResult, accessResult]) => {
       if (!isCurrent) return;
       setIsAdmin(Boolean(profileResult.data?.is_admin));
+      setUsername(profileResult.data?.username || user.user_metadata?.username || user.email?.split("@")[0] || "Përdorues");
       setAccessFields((accessResult.data ?? [])
         .filter((item) => !item.expires_at || new Date(item.expires_at).getTime() > Date.now())
         .map((item) => item.field_id));
@@ -126,6 +129,7 @@ function App() {
           initialNodeType={initialNodeType}
           user={user}
           hasFullAccess={hasFullAccess}
+          onSignOut={signOut}
           onChangeField={() => { setSelectedField(null); setInitialNodeType(null); }}
         />
       ) : selectedField && structureError ? (
@@ -133,7 +137,13 @@ function App() {
       ) : selectedField ? (
         <main className="appStatus">Duke ngarkuar fushën…</main>
       ) : (
-        <LandingPage onSelectField={openField} onSignIn={() => setIsSignInOpen(true)} />
+        <LandingPage
+          onSelectField={openField}
+          onSignIn={() => setIsSignInOpen(true)}
+          isAuthenticated={Boolean(user)}
+          username={username}
+          onSignOut={signOut}
+        />
       )}
 
       {isSignInOpen && <SignInModal onClose={() => setIsSignInOpen(false)} />}

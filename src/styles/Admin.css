@@ -34,6 +34,8 @@
 .adminUserControls .adminRevokeButton { color:#9d2838; }
 .adminUserControls .adminDeleteButton { border-color:#e4a7ad; color:#a21f32; background:#fff5f6; }
 .appShell[data-theme="dark"] .adminUserControls .adminDeleteButton { border-color:#75424a; color:#ffb7bf; background:#39272d; }
+.adminManagedUser .adminUserControls > input,
+.adminManagedUser .adminUserControls > button:not(.adminDeleteButton) { display:none; }
 .adminRoleBadge { align-self:center; padding:7px 10px; border-radius:20px; color:var(--accent); background:var(--accent-soft); font-size:11px; font-weight:700; }
 .adminTableWrap { overflow-x:auto; border:1px solid var(--border); border-radius:10px; }
 .adminUserTable { width:100%; border-collapse:collapse; color:var(--ink); font-size:12px; text-align:left; }
