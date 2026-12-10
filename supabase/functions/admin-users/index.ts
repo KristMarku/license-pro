@@ -52,7 +52,9 @@ Deno.serve(async (request) => {
 
   try {
     const body = await request.json();
-    const expiry = parseExpiry(body.expiresOn);
+    const expiry = body.action === "create_user" || body.action === "set_access"
+      ? parseExpiry(body.expiresOn)
+      : null;
     const { data: fields, error: fieldsError } = await adminClient.from("fields").select("id");
     if (fieldsError) throw fieldsError;
     if (!fields?.length) throw new Error("Nuk u gjet asnjë fushë studimi.");
@@ -61,7 +63,7 @@ Deno.serve(async (request) => {
       const username = String(body.username ?? "").trim().toLowerCase();
       const password = String(body.password ?? "");
       if (!/^[a-z0-9._-]{3,32}$/.test(username)) throw new Error("Username duhet të ketë 3–32 shkronja, numra, pikë, vijë ose underscore.");
-      if (password.length < 8) throw new Error("Fjalëkalimi duhet të ketë të paktën 8 karaktere.");
+      if (password.length < 8) throw new Error("Kodi i hyrjes duhet të ketë të paktën 8 karaktere.");
       const { data: existing } = await adminClient.from("profiles").select("id").eq("username", username).maybeSingle();
       if (existing) throw new Error("Ky username është përdorur. Zgjidh një tjetër.");
       const internalEmail = `${username}@users.license-pro.invalid`;

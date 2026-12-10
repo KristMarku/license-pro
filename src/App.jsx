@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Home from "./pages/Home";
 import LandingPage from "./pages/LandingPage";
 import AdminUsersPanel from "./components/AdminUsersPanel";
@@ -21,20 +21,27 @@ function App() {
   const [theme, setTheme] = useState(
     () => window.localStorage.getItem("mentora-theme") ?? "light",
   );
+  const authUserId = useRef(null);
 
   useEffect(() => {
     let isMounted = true;
     supabase.auth.getSession().then(({ data }) => {
       if (isMounted) {
+        authUserId.current = data.session?.user?.id ?? null;
         setSession(data.session);
         setIsAuthReady(true);
+        setIsAdminReady(!data.session?.user);
       }
     });
 
     const { data: authListener } = supabase.auth.onAuthStateChange((event, nextSession) => {
+      const nextUserId = nextSession?.user?.id ?? null;
+      const userChanged = authUserId.current !== nextUserId;
+      authUserId.current = nextUserId;
       setSession(nextSession);
       setIsAuthReady(true);
-      setIsAdminReady(!nextSession?.user);
+      if (!nextSession?.user) setIsAdminReady(true);
+      else if (userChanged) setIsAdminReady(false);
       if (event === "SIGNED_IN") setIsSignInOpen(false);
     });
 
@@ -91,6 +98,24 @@ function App() {
     });
 
     return () => { isCurrent = false; };
+  }, [session?.user?.id]);
+
+  useEffect(() => {
+    const user = session?.user;
+    if (!user) return undefined;
+
+    const heartbeat = () => {
+      supabase.rpc("heartbeat_presence").then(({ error }) => {
+        if (error) console.warn("Presence heartbeat failed:", error.message);
+      });
+    };
+    heartbeat();
+    const interval = window.setInterval(heartbeat, 30_000);
+    window.addEventListener("focus", heartbeat);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener("focus", heartbeat);
+    };
   }, [session?.user?.id]);
 
   const user = session?.user ?? null;

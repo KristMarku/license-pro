@@ -17,16 +17,35 @@ function todayDate() {
   return localDate(new Date());
 }
 
+function generateAccessCode() {
+  const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789";
+  const characters = [];
+  while (characters.length < 8) {
+    const randomValues = new Uint8Array(16);
+    crypto.getRandomValues(randomValues);
+    for (const value of randomValues) {
+      const limit = Math.floor(256 / alphabet.length) * alphabet.length;
+      if (value < limit) characters.push(alphabet[value % alphabet.length]);
+      if (characters.length === 8) break;
+    }
+  }
+  return characters.join("");
+}
+
 export default function AdminUsersPanel({ onClose, isPage = false }) {
   const [activeTab, setActiveTab] = useState("control");
+  const [userSearch, setUserSearch] = useState("");
+  const [userFilter, setUserFilter] = useState("all");
   const [users, setUsers] = useState([]);
   const [fields, setFields] = useState([]);
   const [grants, setGrants] = useState([]);
+  const [presence, setPresence] = useState([]);
   const [newUsername, setNewUsername] = useState("");
   const [newPassword, setNewPassword] = useState("");
   const [newExpiry, setNewExpiry] = useState("");
   const [expiryByUser, setExpiryByUser] = useState({});
   const [credentials, setCredentials] = useState(null);
+  const [deletedUsername, setDeletedUsername] = useState("");
   const [message, setMessage] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
   const [isLoading, setIsLoading] = useState(true);
@@ -47,7 +66,30 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     setIsLoading(false);
   }
 
+  async function loadPresence() {
+    const { data, error } = await supabase.from("user_presence").select("user_id, last_seen");
+    if (error) {
+      const missingPresenceTable = error.code === "42P01"
+        || error.code === "PGRST205"
+        || error.message?.includes("Could not find the table 'public.user_presence'");
+      if (missingPresenceTable) {
+        setPresence([]);
+        return;
+      }
+      setErrorMessage(errorText(error));
+      return;
+    }
+    setPresence(data ?? []);
+  }
+
   useEffect(() => { loadUsers(); }, []);
+
+  useEffect(() => {
+    if (activeTab !== "online") return undefined;
+    loadPresence();
+    const interval = window.setInterval(loadPresence, 20_000);
+    return () => window.clearInterval(interval);
+  }, [activeTab]);
 
   async function callAdmin(action, payload = {}) {
     const { data, error } = await supabase.functions.invoke("admin-users", {
@@ -77,6 +119,12 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     } catch (error) {
       setErrorMessage(errorText(error));
     }
+  }
+
+  function handleGenerateCode() {
+    setNewPassword(generateAccessCode());
+    setMessage("");
+    setErrorMessage("");
   }
 
   async function updateUserAccess(userId) {
@@ -122,7 +170,8 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     setErrorMessage("");
     try {
       await callAdmin("delete_user", { userId: account.id });
-      setMessage(`Përdoruesi ${account.username} u fshi.`);
+      setDeletedUsername(account.username);
+      setActiveTab("control");
       await loadUsers();
     } catch (error) {
       setErrorMessage(errorText(error));
@@ -135,6 +184,32 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     await navigator.clipboard.writeText(`Username: ${credentials.username}\nFjalëkalimi: ${credentials.password}`);
     setMessage("Kredencialet u kopjuan.");
   }
+
+  const now = Date.now();
+  const managedUsers = users.map((account) => {
+    const userGrants = grants.filter((grant) => grant.user_id === account.id);
+    const hasAllFields = fields.length > 0 && fields.every((field) => userGrants.some((grant) => grant.field_id === field.id));
+    const expiration = userGrants.find((grant) => grant.expires_at)?.expires_at ?? null;
+    const expiryTime = expiration ? new Date(expiration).getTime() : null;
+    const hasActiveAccess = userGrants.some((grant) => !grant.expires_at || new Date(grant.expires_at).getTime() > now);
+    const isExpired = Boolean(hasAllFields && expiryTime !== null && expiryTime <= now);
+    const isExpiringSoon = Boolean(hasAllFields && expiryTime !== null && expiryTime > now && expiryTime <= now + 7 * 24 * 60 * 60 * 1000);
+    const status = account.is_admin ? "Administrator" : !hasAllFields ? "Akses i kufizuar" : isExpired ? "Aksesi ka skaduar" : isExpiringSoon ? "Skadon së shpejti" : "Aktiv";
+    return { ...account, hasAllFields, hasActiveAccess, expiration, isExpired, isExpiringSoon, status };
+  });
+  const visibleUsers = managedUsers.filter((account) => {
+    const matchesSearch = (account.username ?? "").toLocaleLowerCase().includes(userSearch.trim().toLocaleLowerCase());
+    const matchesFilter = userFilter === "all"
+      || (userFilter === "active" && account.hasActiveAccess)
+      || (userFilter === "expiring" && account.isExpiringSoon)
+      || (userFilter === "expired" && account.isExpired);
+    return matchesSearch && matchesFilter;
+  });
+  const presenceByUser = new Map(presence.map((entry) => [entry.user_id, entry.last_seen]));
+  const onlineUsers = users.filter((account) => {
+    const lastSeen = presenceByUser.get(account.id);
+    return !account.is_admin && lastSeen && new Date(lastSeen).getTime() >= Date.now() - 90_000;
+  });
 
   return (
     <div className={`adminOverlay ${isPage ? "adminOverlay--page" : ""}`} onMouseDown={(event) => !isPage && event.target === event.currentTarget && onClose()}>
@@ -149,12 +224,13 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
           <button type="button" role="tab" aria-selected={activeTab === "add"} onClick={() => setActiveTab("add")}>Shto përdorues</button>
           <button type="button" role="tab" aria-selected={activeTab === "control"} onClick={() => setActiveTab("control")}>Kontrollo përdoruesit</button>
           <button type="button" role="tab" aria-selected={activeTab === "all"} onClick={() => setActiveTab("all")}>Tabela e përdoruesve</button>
+          <button type="button" role="tab" aria-selected={activeTab === "online"} onClick={() => setActiveTab("online")}>Online ({onlineUsers.length})</button>
         </div>
 
         {activeTab === "add" && <>
         <form className="adminCreateForm" onSubmit={createUser}>
           <label>Username<input type="text" required minLength={3} maxLength={32} pattern="[a-zA-Z0-9._-]+" value={newUsername} onChange={(event) => setNewUsername(event.target.value)} placeholder="username" /></label>
-          <label>Fjalëkalimi<input type="password" required minLength={8} value={newPassword} onChange={(event) => setNewPassword(event.target.value)} autoComplete="new-password" /></label>
+          <label>Kodi i hyrjes<div className="adminCodeGroup"><input type="text" readOnly required minLength={8} maxLength={8} pattern="[A-Za-z0-9]{8}" value={newPassword} placeholder="Gjenero kodin" /><button className="adminGenerateCodeButton" type="button" onClick={handleGenerateCode}>Gjenero</button></div></label>
           <label>Akses deri më<input type="date" required min={todayDate()} value={newExpiry} onChange={(event) => setNewExpiry(event.target.value)} /></label>
           <button type="submit" disabled={!newExpiry || newPassword.length < 8}>Krijo llogarinë</button>
         </form>
@@ -173,37 +249,41 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
 
         {activeTab === "control" && <>
         <h3 className="adminListTitle">Përdoruesit ekzistues</h3>
+        <div className="adminUserFilters">
+          <input type="search" value={userSearch} onChange={(event) => setUserSearch(event.target.value)} placeholder="Kërko username…" aria-label="Kërko sipas username-it" />
+          <div className="adminFilterChips" role="group" aria-label="Filtro përdoruesit">
+            <button type="button" className={userFilter === "all" ? "isSelected" : ""} onClick={() => setUserFilter("all")}>Të gjithë</button>
+            <button type="button" className={userFilter === "active" ? "isSelected" : ""} onClick={() => setUserFilter("active")}>Aktivë</button>
+            <button type="button" className={userFilter === "expiring" ? "isSelected" : ""} onClick={() => setUserFilter("expiring")}>Skadojnë së shpejti</button>
+            <button type="button" className={userFilter === "expired" ? "isSelected" : ""} onClick={() => setUserFilter("expired")}>Të skaduar</button>
+          </div>
+        </div>
         {isLoading ? <p>Duke ngarkuar përdoruesit…</p> : (
           <div className="adminUsers">
-            {users.map((account) => {
-              const userGrants = grants.filter((grant) => grant.user_id === account.id);
-              const hasAllFields = fields.length > 0 && fields.every((field) => userGrants.some((grant) => grant.field_id === field.id));
-              const expiration = userGrants.find((grant) => grant.expires_at)?.expires_at;
-              const expired = expiration && new Date(expiration).getTime() < Date.now();
-              const status = account.is_admin ? "Administrator" : !hasAllFields ? "Akses i kufizuar" : expired ? "Aksesi ka skaduar" : expiration ? `Akses deri më ${localDate(expiration)}` : "Akses pa afat";
-
+            {visibleUsers.map((account) => {
               return (
                 <article className="adminUser adminManagedUser" key={account.id}>
                   <div className="adminUserInfo">
                     <strong>{account.username || "Username mungon"}</strong>
-                    <span>{status}</span>
+                    <span>{account.status}</span>
+                    {!account.is_admin && <span>{account.expiration ? `Akses deri më ${localDate(account.expiration)}` : account.hasAllFields ? "Akses pa afat" : "Pa akses në të gjitha fushat"}</span>}
                   </div>
                   {account.is_admin ? <span className="adminRoleBadge">Admin</span> : <div className="adminUserControls">
                     <input
                       aria-label={`Data e përfundimit të aksesit për ${account.username}`}
                       type="date"
                       min={todayDate()}
-                      value={expiryByUser[account.id] ?? localDate(expiration)}
+                      value={expiryByUser[account.id] ?? localDate(account.expiration)}
                       onChange={(event) => setExpiryByUser((previous) => ({ ...previous, [account.id]: event.target.value }))}
                     />
                     <button type="button" disabled={busyUserId === account.id} onClick={() => updateUserAccess(account.id)}>Ruaj aksesin</button>
-                    {hasAllFields && <button className="adminRevokeButton" type="button" disabled={busyUserId === account.id} onClick={() => revokeUserAccess(account.id)}>Hiq aksesin</button>}
+                    {account.hasAllFields && <button className="adminRevokeButton" type="button" disabled={busyUserId === account.id} onClick={() => revokeUserAccess(account.id)}>Hiq aksesin</button>}
                     <button className="adminDeleteButton" type="button" disabled={busyUserId === account.id} onClick={() => deleteUser(account)}>Fshi përdoruesin</button>
                   </div>}
                 </article>
               );
             })}
-            {users.length === 0 && <p>Nuk ka ende përdorues.</p>}
+            {visibleUsers.length === 0 && <p>Nuk u gjet asnjë përdorues që përputhet me kërkimin dhe filtrin.</p>}
           </div>
         )}
         </>}
@@ -227,7 +307,33 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
             </div>
           )}
         </>}
+
+        {activeTab === "online" && <>
+          <h3 className="adminListTitle">Perdorues online</h3>
+          <p className="adminDescription">Shfaqen perdoruesit me aktivitet ne 90 sekondat e fundit. Lista rifreskohet automatikisht.</p>
+          {isLoading ? <p>Duke ngarkuar perdoruesit...</p> : (() => {
+            return <>
+              <p className={`adminOnlineCount ${onlineUsers.length === 0 ? "isEmpty" : ""}`}>{onlineUsers.length} users online</p>
+              {onlineUsers.length > 0 && <div className="adminUsers">
+                {onlineUsers.map((account) => <article className="adminUser" key={account.id}>
+                  <div className="adminUserInfo"><strong>{account.username || "Username mungon"}</strong><span className="adminOnlineLabel">Online tani</span></div>
+                  <span>{new Intl.DateTimeFormat("sq-AL", { hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(new Date(presenceByUser.get(account.id)))}</span>
+                </article>)}
+              </div>}
+            </>;
+          })()}
+        </>}
       </section>
+      {deletedUsername && (
+        <div className="adminDeleteSuccessOverlay">
+          <section className="adminDeleteSuccess" role="alertdialog" aria-modal="true" aria-labelledby="deletedUserTitle">
+            <div className="adminDeleteSuccessIcon" aria-hidden="true">✓</div>
+            <h2 id="deletedUserTitle">Përdoruesi u fshi</h2>
+            <p>Llogaria <strong>{deletedUsername}</strong> u fshi me sukses.</p>
+            <button type="button" onClick={() => setDeletedUsername("")}>Kthehu te kontrolli</button>
+          </section>
+        </div>
+      )}
     </div>
   );
 }
