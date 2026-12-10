@@ -4,7 +4,7 @@
 
     gap:40px;
 
-    padding:88px 40px 40px;
+    padding:84px 40px 40px;
 
     min-height:100vh;
 
@@ -34,6 +34,24 @@
     top: 17px;
     right: 156px;
     z-index: 20;
+    padding: 10px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--accent);
+    background: var(--surface);
+    box-shadow: 0 4px 14px rgba(35, 42, 76, .07);
+    cursor: pointer;
+    font: 650 13px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans);
+    transition: border-color .18s, box-shadow .18s, transform .18s;
+}
+
+.home .fieldSwitch:hover { transform: translateY(-1px); border-color: var(--accent); box-shadow: var(--shadow); }
+
+@media (min-width: 769px) {
+    .home { position: relative; }
+    .homeBrand { position: absolute; }
+    .home .fieldSwitch { position: absolute; right: 76px; }
+    .appShell:has(.home) .themeToggle { position: absolute; }
 }
 
 @media(max-width:768px){
@@ -57,7 +75,8 @@
     position:absolute;
     top:14px;
     right:16px;
-    padding:6px 9px;
+    padding:8px 11px;
+    border-radius:9px;
     font-size:11px;
 }
 .appShell:has(.home) .themeToggle {

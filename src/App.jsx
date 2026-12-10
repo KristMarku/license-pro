@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Home from "./pages/Home";
-import FieldPicker from "./pages/FieldPicker";
+import LandingPage from "./pages/LandingPage";
 import AdminPanel from "./components/AdminPanel";
 import { loadFieldStructure } from "./data/fieldStructures";
 import { supabase } from "./lib/supabaseClient";
@@ -53,7 +53,7 @@ function App() {
     let isCurrent = true;
     setStructure(null);
     setStructureError("");
-    loadFieldStructure(selectedField, { includeTrial: !session?.user })
+    loadFieldStructure(selectedField, { includeTrial: true })
       .then((fieldStructure) => isCurrent && setStructure(fieldStructure))
       .catch((error) => isCurrent && setStructureError(error.message || "Fusha nuk u ngarkua."));
 
@@ -94,11 +94,6 @@ function App() {
     setSelectedField(fieldId);
   }
 
-  function openTrial(fieldId) {
-    setInitialNodeType("trial");
-    setSelectedField(fieldId);
-  }
-
   return (
     <div className="appShell" data-theme={theme}>
       <button
@@ -120,7 +115,6 @@ function App() {
           initialNodeType={initialNodeType}
           user={user}
           hasFullAccess={hasFullAccess}
-          onNeedAuth={() => { setSelectedField(null); setInitialNodeType(null); }}
           onChangeField={() => { setSelectedField(null); setInitialNodeType(null); }}
         />
       ) : selectedField && structureError ? (
@@ -128,14 +122,7 @@ function App() {
       ) : selectedField ? (
         <main className="appStatus">Duke ngarkuar fushën…</main>
       ) : (
-        <FieldPicker
-          onSelectField={openField}
-          onSelectTrialField={openTrial}
-          user={user}
-          isAdmin={isAdmin}
-          onSignOut={signOut}
-          onOpenAdmin={() => setIsAdminOpen(true)}
-        />
+        <LandingPage onSelectField={openField} />
       )}
 
       {isAdminOpen && isAdmin && <AdminPanel onClose={() => setIsAdminOpen(false)} />}

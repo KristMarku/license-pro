@@ -101,6 +101,13 @@ as $$
       and (
         q.is_trial
         or (
+          t.sort_order = (
+            select min(first_topic.sort_order)
+            from public.topics first_topic
+            where first_topic.field_id = q.field_id
+          )
+        )
+        or (
           (select auth.uid()) is not null
           and (
             private.is_admin()
@@ -184,20 +191,23 @@ begin
     raise exception 'Unknown quiz mode';
   end if;
 
-  if requested_mode = 'chapter' and (
-    (select auth.uid()) is null
-    or not exists (
+  if requested_mode = 'chapter' and not exists (
       select 1 from public.topics t
       where t.id = requested_topic and t.field_id = requested_field
         and (
-          t.is_free
-          or private.is_admin()
-          or exists (
-            select 1 from public.user_field_access a
-            where a.user_id = (select auth.uid()) and a.field_id = requested_field
+          (t.sort_order = (
+            select min(first_topic.sort_order)
+            from public.topics first_topic
+            where first_topic.field_id = requested_field
+          ))
+          or (
+            (select auth.uid()) is not null
+            and (t.is_free or private.is_admin() or exists (
+              select 1 from public.user_field_access a
+              where a.user_id = (select auth.uid()) and a.field_id = requested_field
+            ))
           )
         )
-    )
   ) then
     raise exception 'You do not have access to this chapter';
   end if;
@@ -224,8 +234,9 @@ begin
           where a.user_id = (select auth.uid()) and a.field_id = requested_field
         )))
       )
-    order by case when requested_mode = 'chapter' then q.sort_order end,
-             case when requested_mode <> 'chapter' then random() end
+    order by case when requested_mode in ('chapter', 'trial') then q.sort_order end,
+             case when requested_mode = 'exam' then random() end,
+             q.id
     limit case when requested_mode in ('trial', 'exam') then 50 end;
 end;
 $$;

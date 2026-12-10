@@ -7,7 +7,7 @@ import generateQuiz from "../utils/generateQuiz";
 
 import "../styles/Home.css";
 
-function Home({ structure, initialNodeType, user, hasFullAccess, onNeedAuth, onChangeField }) {
+function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField }) {
   const initialNode = initialNodeType
     ? structure.children?.find((item) => item.type === initialNodeType) ?? structure
     : structure;
@@ -41,9 +41,8 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onNeedAuth, onC
   function handleClick(item) {
     setDirection("forward");
 
-    if (item.type === "lesson" && !user) {
-      setQuizMessage("Regjistrohu ose hyr për të hapur kapitullin falas.");
-      onNeedAuth();
+    if (item.type === "lesson" && !user && !item.isFree) {
+      setQuizMessage("Vetëm tema e parë është e hapur për vizitorët.");
       return;
     }
 
@@ -66,11 +65,6 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onNeedAuth, onC
 
   async function startQuiz(shuffleLesson = false) {
     if (currentNode.type === "exam" && !hasFullAccess) {
-      if (!user) {
-        setQuizMessage("Hyr ose regjistrohu për të vazhduar me provimin e plotë.");
-        onNeedAuth();
-        return;
-      }
       setQuizMessage("Provimi i plotë kërkon akses të plotë në këtë fushë.");
       return;
     }

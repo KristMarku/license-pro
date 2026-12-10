@@ -25,6 +25,17 @@
 .authSubmit:disabled { cursor: wait; opacity: .65; }
 .authMessage { color: #247245; font-size: 12px; line-height: 1.45; }
 
+@media (min-width: 621px) {
+  .authDialog { width: min(100%, 360px); margin-top: 10px; padding: 16px 19px; border-radius: 14px; }
+  .authDialog h2 { margin: 5px 0; font-size: 20px; }
+  .authDescription { margin-bottom: 10px; font-size: 12px; }
+  .authTabs { margin-bottom: 10px; }
+  .authDialog form { gap: 5px; }
+  .authDialog label { margin-top: 3px; font-size: 11px; }
+  .authDialog input { padding: 8px 10px; font-size: 13px; }
+  .authSubmit { margin-top: 6px; padding: 9px; }
+}
+
 @media (max-width: 620px) {
   .authDialog { width:100%; margin-top:18px; padding:0; border:0; background:transparent; box-shadow:none; }
   .authQuickActions { display:grid; grid-template-columns:1fr 1fr; gap:8px; }

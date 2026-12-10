@@ -39,13 +39,13 @@ export async function loadFieldStructure(fieldId, { includeTrial = true } = {}) 
         title: "Temat",
         type: "folder",
         description: "Zgjidh një temë për të praktikuar pyetjet e saj.",
-        children: topics.map((topic) => ({
+        children: topics.map((topic, index) => ({
           id: topic.id,
           title: topic.title,
           type: "lesson",
           fieldId,
           topicId: topic.id,
-          isFree: topic.is_free,
+          isFree: index === 0,
           sortOrder: topic.sort_order,
           description: topic.is_free
             ? "Kapitull falas për përdoruesit e regjistruar."

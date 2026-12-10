@@ -30,10 +30,12 @@ function Navigation({ currentNode, history, handleClick, goBack, direction, isAu
             duration: 0.25,
           }}
         >
-          {currentNode.children?.map((item) => {
+          {[...(currentNode.children ?? [])]
+            .sort((left, right) => ({ trial: 0, folder: 1, exam: 2 }[left.type] ?? 3) - ({ trial: 0, folder: 1, exam: 2 }[right.type] ?? 3))
+            .map((item) => {
             const isLocked =
               (item.type === "exam" && !hasFullAccess) ||
-              (item.type === "lesson" && (!isAuthenticated || (!item.isFree && !hasFullAccess)));
+              (item.type === "lesson" && (!item.isFree && (!isAuthenticated || !hasFullAccess)));
 
             return (
             <button
@@ -41,13 +43,18 @@ function Navigation({ currentNode, history, handleClick, goBack, direction, isAu
               className={`navButton ${item.type === "lesson" ? "topicButton" : ""} ${isLocked ? "lockedButton" : ""}`}
               onClick={() => handleClick(item)}
             >
-              <span>{item.title}</span>
+              <span>{item.type === "exam" ? "Kuizi Final" : item.type === "trial" ? "Kuizi Trial · 50 pyetje" : item.title}</span>
               {isLocked && <span className="lockMark" aria-label="Kërkon akses">🔒</span>}
             </button>
             );
           })}
         </motion.div>
       </AnimatePresence>
+      {currentNode.type === "root" && (
+        <button className="homePackageButton" type="button">
+          KËRKO PAKETËN E PLOTË
+        </button>
+      )}
     </div>
   );
 }
