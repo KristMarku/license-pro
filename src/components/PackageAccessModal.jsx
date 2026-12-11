@@ -15,7 +15,7 @@ export default function PackageAccessModal({ fieldTitle, topicCount, onClose }) 
           <strong>3.000 lek&#235;</strong>
           <span>(30 mij&#235; lek&#235; t&#235; vjetra)</span>
         </div>
-        <a className="packageModalCta" href="https://ig.me/m/mentora.edu.al.2" target="_blank" rel="noreferrer">
+        <a className="packageModalCta" href="https://ig.me/m/mentora.edu.al.2">
           Dua t&#235; blej paket&#235;n e plot&#235;
         </a>
         <button className="packageModalClose" type="button" onClick={onClose}>Mbyll</button>

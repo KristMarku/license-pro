@@ -46,7 +46,7 @@ export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, 
             </button>
           ))}
         </div>
-        <a className="landingPackageButton" href="https://ig.me/m/mentora.edu.al.2" target="_blank" rel="noreferrer">
+        <a className="landingPackageButton" href="https://ig.me/m/mentora.edu.al.2">
           KËRKO PAKETËN E PLOTË
         </a>
       </section>
