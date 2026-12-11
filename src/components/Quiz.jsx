@@ -6,13 +6,15 @@ function Quiz({ quiz, exitQuiz }) {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [answers, setAnswers] = useState({});
   const [isFinished, setIsFinished] = useState(false);
-  const [showExitConfirmation, setShowExitConfirmation] = useState(false);
+  const [showStopSummary, setShowStopSummary] = useState(false);
   const [isSubmittingAnswer, setIsSubmittingAnswer] = useState(false);
   const [answerError, setAnswerError] = useState("");
 
   const question = quiz.questions[currentQuestion];
   const selectedAnswer = answers[currentQuestion];
   const isAnswered = selectedAnswer !== undefined;
+  const answeredCount = Object.keys(answers).length;
+  const correctCount = Object.values(answers).filter((answer) => answer.is_correct).length;
 
   async function selectAnswer(answerIndex) {
     if (isAnswered || isSubmittingAnswer) return;
@@ -29,14 +31,14 @@ function Quiz({ quiz, exitQuiz }) {
       if (error) throw error;
 
       const result = Array.isArray(data) ? data[0] : data;
-      if (!result) throw new Error("Nuk u mor përgjigje nga serveri.");
+      if (!result) throw new Error("Nuk u mor p\u00ebrgjigje nga serveri.");
 
       setAnswers((previousAnswers) => ({
         ...previousAnswers,
         [currentQuestion]: { ...result, selectedIndex: answerIndex },
       }));
     } catch (error) {
-      setAnswerError(error.message || "Përgjigjja nuk u ruajt. Provo përsëri.");
+      setAnswerError(error.message || "P\u00ebrgjigjja nuk u ruajt. Provo p\u00ebrs\u00ebri.");
     } finally {
       setIsSubmittingAnswer(false);
     }
@@ -55,37 +57,25 @@ function Quiz({ quiz, exitQuiz }) {
     }, 0);
   }
 
-  function finishQuiz() {
-    setIsFinished(true);
-  }
-
-  function confirmExitQuiz() {
-    exitQuiz();
-  }
-
-  function renderExitConfirmation() {
-    if (!showExitConfirmation) return null;
+  function renderStopSummary() {
+    if (!showStopSummary) return null;
 
     return (
       <div className="modalOverlay" role="presentation">
-        <div
-          className="exitModal"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="exitQuizTitle"
-        >
-          <h2 id="exitQuizTitle">Quit quiz?</h2>
-          <p>Your current progress will be lost.</p>
-
-          <div className="modalActions">
-            <button onClick={() => setShowExitConfirmation(false)}>
-              Cancel
-            </button>
-            <button className="quitButton" onClick={confirmExitQuiz}>
-              Yes, quit
-            </button>
+        <section className="exitModal stopQuizModal" role="dialog" aria-modal="true" aria-labelledby="stopQuizTitle">
+          <h2 id="stopQuizTitle">P&#235;rmbledhje e kuizit</h2>
+          {answeredCount === 0 ? (
+            <p>Nuk ke dh&#235;n&#235; ende p&#235;rgjigje.</p>
+          ) : (
+            <p className="stopQuizScore">P&#235;rgjigje t&#235; sakta: <strong>{correctCount}</strong> nga <strong>{answeredCount}</strong> t&#235; p&#235;rgjigjura.</p>
+          )}
+          <p className="stopQuizProgress">Ke p&#235;rgjigjur {answeredCount} nga {quiz.questions.length} pyetje.</p>
+          <p className="stopQuizSaveNote">Progresi nuk ruhet pasi del nga kuizi.</p>
+          <div className="modalActions stopQuizActions">
+            <button type="button" onClick={() => setShowStopSummary(false)}>Vazhdo kuizin</button>
+            <button className="quitButton" type="button" onClick={exitQuiz}>Ndalo dhe kthehu</button>
           </div>
-        </div>
+        </section>
       </div>
     );
   }
@@ -96,18 +86,8 @@ function Quiz({ quiz, exitQuiz }) {
     return (
       <div className="infoPanel">
         <h1>Quiz Finished</h1>
-        <h2>
-          Your score: {score} / {quiz.questions.length}
-        </h2>
-
-        <button
-          className="exitQuizButton"
-          onClick={() => setShowExitConfirmation(true)}
-        >
-          Exit Quiz
-        </button>
-
-        {renderExitConfirmation()}
+        <h2>Your score: {score} / {quiz.questions.length}</h2>
+        <button className="exitQuizButton" type="button" onClick={exitQuiz}>Kthehu te temat</button>
       </div>
     );
   }
@@ -116,9 +96,12 @@ function Quiz({ quiz, exitQuiz }) {
     <div className="infoPanel">
       <h1 className="quizTitle">{quiz.title}</h1>
 
-      <p>
-        Question {currentQuestion + 1} of {quiz.questions.length}
-      </p>
+      <div className="quizTopBar">
+        <div className="quizProgressInfo">
+          <p>Pyetja {currentQuestion + 1} nga {quiz.questions.length}</p>
+          <span>{answeredCount} t&#235; p&#235;rgjigjura</span>
+        </div>
+      </div>
 
       <h2>{question.question}</h2>
 
@@ -141,7 +124,7 @@ function Quiz({ quiz, exitQuiz }) {
         </button>
       ))}
 
-      {isSubmittingAnswer && <p className="answerStatus">Duke kontrolluar përgjigjen…</p>}
+      {isSubmittingAnswer && <p className="answerStatus">Duke kontrolluar p&#235;rgjigjen...</p>}
       {answerError && <p className="quizMessage">{answerError}</p>}
 
       {isAnswered && (
@@ -159,22 +142,14 @@ function Quiz({ quiz, exitQuiz }) {
         </button>
 
         {currentQuestion === quiz.questions.length - 1 ? (
-          <button onClick={finishQuiz}>Finish Quiz</button>
+          <button onClick={() => setIsFinished(true)}>Finish Quiz</button>
         ) : (
-          <button onClick={() => setCurrentQuestion(currentQuestion + 1)}>
-            Next
-          </button>
+          <button onClick={() => setCurrentQuestion(currentQuestion + 1)}>Next</button>
         )}
+        <button className="stopQuizButton" type="button" onClick={() => setShowStopSummary(true)}>Ndalo kuizin</button>
       </div>
 
-      <button
-        className="exitQuizButton"
-        onClick={() => setShowExitConfirmation(true)}
-      >
-        Exit Quiz
-      </button>
-
-      {renderExitConfirmation()}
+      {renderStopSummary()}
     </div>
   );
 }

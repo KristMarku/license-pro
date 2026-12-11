@@ -134,3 +134,44 @@
     line-height: 1.35;
   }
 }
+
+.quizTopBar { margin: 0 0 18px; padding: 8px 0; }
+.quizProgressInfo p { margin: 0; color: var(--ink); font-size: 14px; font-weight: 700; }
+.quizProgressInfo span { color: var(--muted); font-size: 12px; }
+.stopQuizButton {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--surface-raised);
+  cursor: pointer;
+  font: 650 13px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans);
+}
+.stopQuizButton:hover { border-color: var(--accent); color: var(--accent); }
+.stopQuizModal h2 { margin: 0 0 16px; color: var(--ink); }
+.stopQuizScore { margin: 0 0 10px; color: var(--ink); }
+.stopQuizProgress { margin: 0; color: var(--muted); }
+.stopQuizActions { flex-wrap: wrap; }
+.stopQuizActions .quitButton { border-color: var(--accent); background: var(--accent); color: #fff; }
+@media (max-width: 768px) {
+  .stopQuizButton { padding: 8px 10px; font-size: 12px; }
+  .stopQuizActions { display: grid; grid-template-columns: 1fr; }
+}
+.stopQuizSaveNote { margin: 9px 0 0; color: var(--muted); font-size: 12px; }
+
+
+.quizNavigation { align-items: center; flex-wrap: wrap; }
+.quizNavigation .stopQuizButton {
+  margin-left: auto;
+  padding: 10px 16px;
+  border-color: var(--accent-hover);
+  color: #fff;
+  background: var(--accent-hover);
+  font: inherit;
+}
+.quizNavigation .stopQuizButton:hover {
+  border-color: var(--accent);
+  color: #fff;
+  background: var(--accent);
+}
