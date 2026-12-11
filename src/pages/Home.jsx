@@ -206,7 +206,7 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
       ) : (
         <Quiz quiz={quiz} exitQuiz={exitQuiz} />
       )}
-      {isPackageModalOpen && <PackageAccessModal fieldTitle={structure.title} topicCount={topicNodes.length} onClose={() => setIsPackageModalOpen(false)} />}
+      {isPackageModalOpen && <PackageAccessModal topicCount={topicNodes.length} onClose={() => setIsPackageModalOpen(false)} />}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import "../styles/PackageAccessModal.css";
 
-export default function PackageAccessModal({ fieldTitle, topicCount, onClose }) {
+export default function PackageAccessModal({ topicCount, onClose }) {
   return (
     <div className="packageModalOverlay" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
       <section className="packageModal" role="dialog" aria-modal="true" aria-labelledby="packageModalTitle">
