@@ -127,7 +127,7 @@ function Quiz({ quiz, exitQuiz, user }) {
             <p className="examResultEyebrow">SIMULIMI P&#235;RFUNDOI</p>
             <h1>{scorePoints} / 100 pik&#235;</h1>
             <p>{correctCount} nga 50 p&#235;rgjigje t&#235; sakta</p>
-            <h2>{didPass ? "Urime! Keep it up!" : "Pa problem, ushtro dhe do ja dal&#235;sh."}</h2>
+            <h2>{didPass ? "Urime! Keep it up!" : "Pa problem, ushtro dhe do t’ia dalësh."}</h2>
           </section>
           {saveError && <p className="quizMessage" role="alert">{saveError}</p>}
           <div className="examResultActions">

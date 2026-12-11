@@ -33,7 +33,7 @@ as $$
 declare
   current_user_id uuid := auth.uid();
   answer_item jsonb;
-  question_id text;
+  v_question_id text;
   selected_index integer;
   expected_index integer;
   choice_count integer;
@@ -73,7 +73,7 @@ begin
   for answer_item in
     select item.value from jsonb_array_elements(submitted_answers) as item(value)
   loop
-    question_id := answer_item ->> 'question_id';
+    v_question_id := answer_item ->> 'question_id';
     if coalesce(answer_item ->> 'selected_index', '') !~ '^[0-9]+$' then
       raise exception 'Invalid answer selection';
     end if;
@@ -83,7 +83,7 @@ begin
       into expected_index, choice_count
     from public.questions q
     join public.question_keys k on k.question_id = q.id
-    where q.id = question_id and q.field_id = requested_field;
+    where q.id = v_question_id and q.field_id = requested_field;
 
     if not found or expected_index is null then
       raise exception 'Question is not part of this field or has no answer key';

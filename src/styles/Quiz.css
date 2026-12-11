@@ -195,3 +195,21 @@
   .examResultSummary { padding: 25px 15px; }
   .examResultActions { display: grid; grid-template-columns: 1fr; }
 }
+@media (max-width: 380px) {
+  .quizNavigation { flex-wrap: nowrap; gap: 6px; }
+  .quizNavigation > button:not(.stopQuizButton) {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 5px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .quizNavigation > .stopQuizButton {
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-left: 0;
+    padding: 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+}

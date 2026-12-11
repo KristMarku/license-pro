@@ -178,6 +178,7 @@ function App() {
           onSelectField={openField}
           onSignIn={() => setIsSignInOpen(true)}
           isAuthenticated={Boolean(user)}
+          hasActivePackage={accessFields.length > 0}
           username={username}
           onSignOut={signOut}
           onOpenResults={() => setIsResultsDashboardOpen(true)}

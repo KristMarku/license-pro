@@ -8,7 +8,7 @@ const fields = [
   { id: "imazheri", title: "Teknik Imazherie", tone: "violet" },
 ];
 
-export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, username, onSignOut, onOpenResults, theme, onToggleTheme }) {
+export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, hasActivePackage, username, onSignOut, onOpenResults, theme, onToggleTheme }) {
   return (
     <main className="landingPage">
       <header className="landingHeader">
@@ -26,7 +26,7 @@ export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, 
           {isAuthenticated ? (
             <UserMenu username={username} onOpenResults={onOpenResults} onSignOut={onSignOut} />
           ) : (
-            <button className="landingSignInButton" type="button" onClick={onSignIn}>Sign in</button>
+            <button className="landingSignInButton" type="button" onClick={onSignIn}>Hyr</button>
           )}
         </div>
       </header>
@@ -44,9 +44,9 @@ export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, 
             </button>
           ))}
         </div>
-        <a className="landingPackageButton" href="https://ig.me/m/mentora.edu.al.2">
+        {!hasActivePackage && <a className="landingPackageButton" href="https://ig.me/m/mentora.edu.al.2">
           KËRKO PAKETËN E PLOTË
-        </a>
+        </a>}
       </section>
     </main>
   );
