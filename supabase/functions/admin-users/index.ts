@@ -59,6 +59,11 @@ Deno.serve(async (request) => {
     if (fieldsError) throw fieldsError;
     if (!fields?.length) throw new Error("Nuk u gjet asnjë fushë studimi.");
 
+    const fieldId = String(body.fieldId ?? "");
+    if ((body.action === "create_user" || body.action === "set_access") && !fields.some((field) => field.id === fieldId)) {
+      throw new Error("Zgjidh nje pakete te vlefshme.");
+    }
+
     if (body.action === "create_user") {
       const username = String(body.username ?? "").trim().toLowerCase();
       const password = String(body.password ?? "");
@@ -81,29 +86,51 @@ Deno.serve(async (request) => {
       }
 
       const { error: grantError } = await adminClient.from("user_field_access").upsert(
-        fields.map((field) => ({ user_id: created.user.id, field_id: field.id, expires_at: expiry, granted_by: user.id })),
+        [{ user_id: created.user.id, field_id: fieldId, expires_at: expiry, granted_by: user.id }],
         { onConflict: "user_id,field_id" },
       );
       if (grantError) {
         await adminClient.auth.admin.deleteUser(created.user.id);
         throw grantError;
       }
-      return Response.json({ username, password, expiresAt: expiry }, { headers });
+      return Response.json({ username, password, fieldId, expiresAt: expiry }, { headers });
     }
 
     if (body.action === "set_access") {
       if (!body.userId) throw new Error("Përdoruesi nuk u specifikua.");
       const { error } = await adminClient.from("user_field_access").upsert(
-        fields.map((field) => ({ user_id: body.userId, field_id: field.id, expires_at: expiry, granted_by: user.id })),
+        [{ user_id: body.userId, field_id: fieldId, expires_at: expiry, granted_by: user.id }],
         { onConflict: "user_id,field_id" },
       );
       if (error) throw error;
+      const { error: otherAccessError } = await adminClient.from("user_field_access")
+        .delete()
+        .eq("user_id", body.userId)
+        .neq("field_id", fieldId);
+      if (otherAccessError) throw otherAccessError;
       return Response.json({ ok: true }, { headers });
     }
 
     if (body.action === "revoke_access") {
       if (!body.userId) throw new Error("Përdoruesi nuk u specifikua.");
       const { error } = await adminClient.from("user_field_access").delete().eq("user_id", body.userId);
+      if (error) throw error;
+      return Response.json({ ok: true }, { headers });
+    }
+
+    if (body.action === "reset_password") {
+      const targetUserId = String(body.userId ?? "");
+      const password = String(body.password ?? "");
+      if (!targetUserId) throw new Error("Përdoruesi nuk u specifikua.");
+      if (!/^[A-Za-z0-9]{8}$/.test(password)) throw new Error("Fjalëkalimi i ri duhet të ketë 8 karaktere.");
+      const { data: targetProfile, error: targetError } = await adminClient.from("profiles")
+        .select("is_admin")
+        .eq("id", targetUserId)
+        .maybeSingle();
+      if (targetError) throw targetError;
+      if (!targetProfile) throw new Error("Përdoruesi nuk u gjet.");
+      if (targetProfile.is_admin) throw new Error("Fjalëkalimi i llogarisë admin nuk mund të ndryshohet këtu.");
+      const { error } = await adminClient.auth.admin.updateUserById(targetUserId, { password });
       if (error) throw error;
       return Response.json({ ok: true }, { headers });
     }

@@ -27,6 +27,18 @@
   box-shadow: 0 6px 14px rgba(2, 132, 199, 0.25);
 }
 
+.appShell[data-theme="dark"] .answerButton:hover,
+.appShell[data-theme="dark"] .randomButton:hover,
+.appShell[data-theme="dark"] .startButton:hover,
+.appShell[data-theme="dark"] .examButton:hover,
+.appShell[data-theme="dark"] .shuffleButton:hover,
+.appShell[data-theme="dark"] .navButton:hover,
+.appShell[data-theme="dark"] .backButton:not(:disabled):hover {
+  border-color:#c2baff;
+  background:#e8e5ff;
+  color:#3f348f;
+}
+
 .correct {
   background-color: #4caf50;
   color: white;

@@ -19,7 +19,7 @@ function App() {
   const [username, setUsername] = useState("");
   const [accessFields, setAccessFields] = useState([]);
   const [theme, setTheme] = useState(
-    () => window.localStorage.getItem("mentora-theme") ?? "light",
+    () => window.localStorage.getItem("mentora-theme") ?? "dark",
   );
   const authUserId = useRef(null);
 
@@ -133,6 +133,7 @@ function App() {
 
   return (
     <div className="appShell" data-theme={theme}>
+      {(selectedField || (user && isAdmin)) && (
       <button
         className="themeToggle"
         type="button"
@@ -142,6 +143,7 @@ function App() {
       >
         <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
       </button>
+      )}
 
       {!isAuthReady || (user && !isAdminReady) ? (
         <main className="appStatus">Mentora</main>
@@ -153,8 +155,12 @@ function App() {
           structure={structure}
           initialNodeType={initialNodeType}
           user={user}
+          username={username}
           hasFullAccess={hasFullAccess}
+          onSignIn={() => setIsSignInOpen(true)}
           onSignOut={signOut}
+          theme={theme}
+          onToggleTheme={() => setTheme((current) => current === "light" ? "dark" : "light")}
           onChangeField={() => { setSelectedField(null); setInitialNodeType(null); }}
         />
       ) : selectedField && structureError ? (
@@ -168,6 +174,8 @@ function App() {
           isAuthenticated={Boolean(user)}
           username={username}
           onSignOut={signOut}
+          theme={theme}
+          onToggleTheme={() => setTheme((current) => current === "light" ? "dark" : "light")}
         />
       )}
 

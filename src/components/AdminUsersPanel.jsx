@@ -35,16 +35,17 @@ function generateAccessCode() {
 export default function AdminUsersPanel({ onClose, isPage = false }) {
   const [activeTab, setActiveTab] = useState("control");
   const [userSearch, setUserSearch] = useState("");
-  const [userFilter, setUserFilter] = useState("all");
+  const [listFilter, setListFilter] = useState("all");
   const [users, setUsers] = useState([]);
   const [fields, setFields] = useState([]);
   const [grants, setGrants] = useState([]);
   const [presence, setPresence] = useState([]);
   const [newUsername, setNewUsername] = useState("");
   const [newPassword, setNewPassword] = useState("");
+  const [newFieldId, setNewFieldId] = useState("");
   const [newExpiry, setNewExpiry] = useState("");
-  const [expiryByUser, setExpiryByUser] = useState({});
   const [credentials, setCredentials] = useState(null);
+  const [resetCredentials, setResetCredentials] = useState(null);
   const [deletedUsername, setDeletedUsername] = useState("");
   const [message, setMessage] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
@@ -110,10 +111,11 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     setErrorMessage("");
     setCredentials(null);
     try {
-      const result = await callAdmin("create_user", { username: newUsername, password: newPassword, expiresOn: newExpiry });
+      const result = await callAdmin("create_user", { username: newUsername, password: newPassword, fieldId: newFieldId, expiresOn: newExpiry });
       setCredentials(result);
       setNewUsername("");
       setNewPassword("");
+      setNewFieldId("");
       setMessage("Llogaria u krijua dhe aksesi u aktivizua.");
       await loadUsers();
     } catch (error) {
@@ -125,41 +127,6 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     setNewPassword(generateAccessCode());
     setMessage("");
     setErrorMessage("");
-  }
-
-  async function updateUserAccess(userId) {
-    const expiresOn = expiryByUser[userId] ?? "";
-    if (!expiresOn) {
-      setErrorMessage("Zgjidh datën deri kur do të zgjasë aksesi.");
-      return;
-    }
-    setBusyUserId(userId);
-    setMessage("");
-    setErrorMessage("");
-    try {
-      await callAdmin("set_access", { userId, expiresOn });
-      setMessage("Aksesi u përditësua.");
-      await loadUsers();
-    } catch (error) {
-      setErrorMessage(errorText(error));
-    } finally {
-      setBusyUserId(null);
-    }
-  }
-
-  async function revokeUserAccess(userId) {
-    setBusyUserId(userId);
-    setMessage("");
-    setErrorMessage("");
-    try {
-      await callAdmin("revoke_access", { userId });
-      setMessage("Aksesi i plotë u hoq.");
-      await loadUsers();
-    } catch (error) {
-      setErrorMessage(errorText(error));
-    } finally {
-      setBusyUserId(null);
-    }
   }
 
   async function deleteUser(account) {
@@ -180,31 +147,56 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
     }
   }
 
-  async function copyCredentials() {
-    await navigator.clipboard.writeText(`Username: ${credentials.username}\nFjalëkalimi: ${credentials.password}`);
+  async function copyCredentials(value = credentials) {
+    await navigator.clipboard.writeText(`Username: ${value.username}\nFjalëkalimi: ${value.password}`);
     setMessage("Kredencialet u kopjuan.");
+  }
+
+  async function resetUserPassword(account) {
+    const confirmed = window.confirm(`Te gjenerohet nje fjalekalim i ri per "${account.username}"? Fjalekalimi aktual nuk do te funksionoje me.`);
+    if (!confirmed) return;
+    const password = generateAccessCode();
+    setBusyUserId(account.id);
+    setMessage("");
+    setErrorMessage("");
+    setResetCredentials(null);
+    try {
+      await callAdmin("reset_password", { userId: account.id, password });
+      setResetCredentials({ username: account.username, password });
+      setMessage("Fjalekalimi i ri u krijua. Kopjoja perdoruesit.");
+    } catch (error) {
+      setErrorMessage(errorText(error));
+    } finally {
+      setBusyUserId(null);
+    }
   }
 
   const now = Date.now();
   const managedUsers = users.map((account) => {
     const userGrants = grants.filter((grant) => grant.user_id === account.id);
-    const hasAllFields = fields.length > 0 && fields.every((field) => userGrants.some((grant) => grant.field_id === field.id));
-    const expiration = userGrants.find((grant) => grant.expires_at)?.expires_at ?? null;
+    const singleGrant = userGrants.length === 1 ? userGrants[0] : null;
+    const assignedField = fields.find((field) => field.id === singleGrant?.field_id);
+    const assignedFieldTitles = userGrants.map((grant) => fields.find((field) => field.id === grant.field_id)?.title).filter(Boolean);
+    const packageSummary = assignedFieldTitles.length > 1 ? `Disa paketa: ${assignedFieldTitles.join(", ")}` : assignedFieldTitles[0] ?? "";
+    const expiration = singleGrant?.expires_at ?? null;
     const expiryTime = expiration ? new Date(expiration).getTime() : null;
     const hasActiveAccess = userGrants.some((grant) => !grant.expires_at || new Date(grant.expires_at).getTime() > now);
-    const isExpired = Boolean(hasAllFields && expiryTime !== null && expiryTime <= now);
-    const isExpiringSoon = Boolean(hasAllFields && expiryTime !== null && expiryTime > now && expiryTime <= now + 7 * 24 * 60 * 60 * 1000);
-    const status = account.is_admin ? "Administrator" : !hasAllFields ? "Akses i kufizuar" : isExpired ? "Aksesi ka skaduar" : isExpiringSoon ? "Skadon së shpejti" : "Aktiv";
-    return { ...account, hasAllFields, hasActiveAccess, expiration, isExpired, isExpiringSoon, status };
+    const isExpired = Boolean(userGrants.length > 0 && !hasActiveAccess);
+    const isExpiringSoon = Boolean(hasActiveAccess && expiryTime !== null && expiryTime > now && expiryTime <= now + 7 * 24 * 60 * 60 * 1000);
+    const status = account.is_admin ? "Administrator" : userGrants.length > 1 ? "Ka disa paketa - kontrollo" : !userGrants.length ? "Pa pakete" : isExpired ? "Aksesi ka skaduar" : isExpiringSoon ? "Skadon se shpejti" : "Aktiv";
+    return { ...account, fieldId: singleGrant?.field_id ?? "", packageTitle: assignedField?.title ?? "", packageSummary, hasAccess: userGrants.length > 0, hasActiveAccess, expiration, isExpired, isExpiringSoon, status };
   });
   const visibleUsers = managedUsers.filter((account) => {
     const matchesSearch = (account.username ?? "").toLocaleLowerCase().includes(userSearch.trim().toLocaleLowerCase());
-    const matchesFilter = userFilter === "all"
-      || (userFilter === "active" && account.hasActiveAccess)
-      || (userFilter === "expiring" && account.isExpiringSoon)
-      || (userFilter === "expired" && account.isExpired);
+    const matchesFilter = listFilter === "all"
+      || (listFilter === "active" && account.hasActiveAccess)
+      || (listFilter === "expiring" && account.isExpiringSoon)
+      || (listFilter === "expired" && account.isExpired)
+      || grants.some((grant) => grant.user_id === account.id && grant.field_id === listFilter);
     return matchesSearch && matchesFilter;
   });
+  const studyFieldOrder = ["infermieri", "mami", "imazheri", "teknik-laboratori"];
+  const orderedStudyFields = [...fields].sort((first, second) => studyFieldOrder.indexOf(first.id) - studyFieldOrder.indexOf(second.id));
   const presenceByUser = new Map(presence.map((entry) => [entry.user_id, entry.last_seen]));
   const onlineUsers = users.filter((account) => {
     const lastSeen = presenceByUser.get(account.id);
@@ -218,7 +210,7 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
           <div><p className="adminEyebrow">MENTORA · ADMIN</p><h2 id="adminTitle">Kontrollo përdoruesit</h2></div>
           <button className="adminClose" type="button" onClick={onClose} aria-label={isPage ? "Dil nga llogaria" : "Mbyll"}>{isPage ? "Dil" : "×"}</button>
         </header>
-        <p className="adminDescription">Krijo llogari për përdoruesit dhe cakto datën e fundit të aksesit në të gjitha fushat.</p>
+        <p className="adminDescription">Krijo llogari, zgjidh paketën e blerë dhe cakto datën e fundit të aksesit.</p>
 
         <div className="adminTabs" role="tablist" aria-label="Menaxhimi i përdoruesve">
           <button type="button" role="tab" aria-selected={activeTab === "add"} onClick={() => setActiveTab("add")}>Shto përdorues</button>
@@ -230,9 +222,10 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
         {activeTab === "add" && <>
         <form className="adminCreateForm" onSubmit={createUser}>
           <label>Username<input type="text" required minLength={3} maxLength={32} pattern="[a-zA-Z0-9._-]+" value={newUsername} onChange={(event) => setNewUsername(event.target.value)} placeholder="username" /></label>
+          <label>Paketa e blerë<select required value={newFieldId} onChange={(event) => setNewFieldId(event.target.value)}><option value="">Zgjidh paketën</option>{fields.map((field) => <option key={field.id} value={field.id}>{field.title}</option>)}</select></label>
           <label>Kodi i hyrjes<div className="adminCodeGroup"><input type="text" readOnly required minLength={8} maxLength={8} pattern="[A-Za-z0-9]{8}" value={newPassword} placeholder="Gjenero kodin" /><button className="adminGenerateCodeButton" type="button" onClick={handleGenerateCode}>Gjenero</button></div></label>
           <label>Akses deri më<input type="date" required min={todayDate()} value={newExpiry} onChange={(event) => setNewExpiry(event.target.value)} /></label>
-          <button type="submit" disabled={!newExpiry || newPassword.length < 8}>Krijo llogarinë</button>
+          <button type="submit" disabled={!newFieldId || !newExpiry || newPassword.length < 8}>Krijo llogarinë</button>
         </form>
 
         {credentials && (
@@ -246,16 +239,26 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
         </>}
         {message && <p className="adminMessage" role="status">{message}</p>}
         {errorMessage && <p className="quizMessage" role="alert">{errorMessage}</p>}
+        {activeTab === "control" && resetCredentials && <div className="adminCredentials" role="status">
+          <strong>Kredencialet e reja per perdoruesin</strong>
+          <span>Username: {resetCredentials.username}</span>
+          <span>Fjalekalimi i ri: {resetCredentials.password}</span>
+          <div className="adminCredentialActions">
+            <button type="button" onClick={() => copyCredentials(resetCredentials)}>Kopjo kredencialet</button>
+            <button type="button" className="adminCredentialClose" onClick={() => setResetCredentials(null)}>Mbyll</button>
+          </div>
+        </div>}
 
         {activeTab === "control" && <>
         <h3 className="adminListTitle">Përdoruesit ekzistues</h3>
         <div className="adminUserFilters">
           <input type="search" value={userSearch} onChange={(event) => setUserSearch(event.target.value)} placeholder="Kërko username…" aria-label="Kërko sipas username-it" />
           <div className="adminFilterChips" role="group" aria-label="Filtro përdoruesit">
-            <button type="button" className={userFilter === "all" ? "isSelected" : ""} onClick={() => setUserFilter("all")}>Të gjithë</button>
-            <button type="button" className={userFilter === "active" ? "isSelected" : ""} onClick={() => setUserFilter("active")}>Aktivë</button>
-            <button type="button" className={userFilter === "expiring" ? "isSelected" : ""} onClick={() => setUserFilter("expiring")}>Skadojnë së shpejti</button>
-            <button type="button" className={userFilter === "expired" ? "isSelected" : ""} onClick={() => setUserFilter("expired")}>Të skaduar</button>
+            <button type="button" className={listFilter === "all" ? "isSelected" : ""} onClick={() => setListFilter("all")}>Të gjithë</button>
+            {orderedStudyFields.map((field) => <button type="button" key={field.id} className={listFilter === field.id ? "isSelected" : ""} onClick={() => setListFilter(field.id)}>{field.id === "teknik-laboratori" ? "Tek Lab" : field.title}</button>)}
+            <button type="button" className={listFilter === "active" ? "isSelected" : ""} onClick={() => setListFilter("active")}>Aktivë</button>
+            <button type="button" className={listFilter === "expiring" ? "isSelected" : ""} onClick={() => setListFilter("expiring")}>Skadojnë së shpejti</button>
+            <button type="button" className={listFilter === "expired" ? "isSelected" : ""} onClick={() => setListFilter("expired")}>Të skaduar</button>
           </div>
         </div>
         {isLoading ? <p>Duke ngarkuar përdoruesit…</p> : (
@@ -266,18 +269,10 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
                   <div className="adminUserInfo">
                     <strong>{account.username || "Username mungon"}</strong>
                     <span>{account.status}</span>
-                    {!account.is_admin && <span>{account.expiration ? `Akses deri më ${localDate(account.expiration)}` : account.hasAllFields ? "Akses pa afat" : "Pa akses në të gjitha fushat"}</span>}
+                    {!account.is_admin && <span>{account.packageSummary ? `${account.packageSummary}${account.expiration ? ` - akses deri ${localDate(account.expiration)}` : ""}` : "Pa pakete te caktuar"}</span>}
                   </div>
                   {account.is_admin ? <span className="adminRoleBadge">Admin</span> : <div className="adminUserControls">
-                    <input
-                      aria-label={`Data e përfundimit të aksesit për ${account.username}`}
-                      type="date"
-                      min={todayDate()}
-                      value={expiryByUser[account.id] ?? localDate(account.expiration)}
-                      onChange={(event) => setExpiryByUser((previous) => ({ ...previous, [account.id]: event.target.value }))}
-                    />
-                    <button type="button" disabled={busyUserId === account.id} onClick={() => updateUserAccess(account.id)}>Ruaj aksesin</button>
-                    {account.hasAllFields && <button className="adminRevokeButton" type="button" disabled={busyUserId === account.id} onClick={() => revokeUserAccess(account.id)}>Hiq aksesin</button>}
+                    <button type="button" disabled={busyUserId === account.id} onClick={() => resetUserPassword(account)}>Gjenero fjalëkalim të ri</button>
                     <button className="adminDeleteButton" type="button" disabled={busyUserId === account.id} onClick={() => deleteUser(account)}>Fshi përdoruesin</button>
                   </div>}
                 </article>
@@ -296,10 +291,10 @@ export default function AdminUsersPanel({ onClose, isPage = false }) {
                 <thead><tr><th>Username</th><th>Aksesi</th><th>Roli</th><th>Krijuar më</th></tr></thead>
                 <tbody>{users.map((account) => {
                   const userGrants = grants.filter((grant) => grant.user_id === account.id);
-                  const hasAllFields = fields.length > 0 && fields.every((field) => userGrants.some((grant) => grant.field_id === field.id));
-                  const expiration = userGrants.find((grant) => grant.expires_at)?.expires_at;
+                  const packageTitle = userGrants.length === 1 ? fields.find((field) => field.id === userGrants[0].field_id)?.title : null;
+                  const expiration = userGrants.length === 1 ? userGrants[0].expires_at : null;
                   const expired = expiration && new Date(expiration).getTime() < Date.now();
-                  const status = account.is_admin ? "Administrator" : !hasAllFields ? "Akses i kufizuar" : expired ? "Skaduar" : expiration ? `Deri më ${localDate(expiration)}` : "Pa afat";
+                  const status = account.is_admin ? "Administrator" : userGrants.length > 1 ? "Disa paketa - rishiko" : !userGrants.length ? "Pa pakete" : `${packageTitle}${expired ? " - skaduar" : expiration ? ` - deri me ${localDate(expiration)}` : " - pa afat"}`;
                   return <tr key={account.id}><td>{account.username || "—"}</td><td>{status}</td><td>{account.is_admin ? "Admin" : "Përdorues"}</td><td>{localDate(account.created_at)}</td></tr>;
                 })}</tbody>
               </table>

@@ -3,11 +3,12 @@ import { useEffect, useState } from "react";
 import Navigation from "../components/Navigation";
 import InfoPanel from "../components/InfoPanel";
 import Quiz from "../components/Quiz";
+import PackageAccessModal from "../components/PackageAccessModal";
 import generateQuiz from "../utils/generateQuiz";
 
 import "../styles/Home.css";
 
-function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, onSignOut }) {
+function Home({ structure, initialNodeType, user, username, hasFullAccess, onChangeField, onSignIn, onSignOut, theme, onToggleTheme }) {
   const initialNode = initialNodeType
     ? structure.children?.find((item) => item.type === initialNodeType) ?? structure
     : structure;
@@ -16,7 +17,14 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
   const [direction, setDirection] = useState("forward");
   const [quiz, setQuiz] = useState(null);
   const [quizMessage, setQuizMessage] = useState("");
+  const [isPackageModalOpen, setIsPackageModalOpen] = useState(false);
   const [isLoadingQuiz, setIsLoadingQuiz] = useState(false);
+  const trialNode = structure.children?.find((item) => item.type === "trial");
+  const examNode = structure.children?.find((item) => item.type === "exam");
+  const topicFolder = structure.children?.find((item) => item.type === "folder");
+  const topicNodes = topicFolder?.children ?? [];
+  const freeTopic = topicNodes.find((item) => item.isFree) ?? topicNodes[0];
+  const otherTopics = topicNodes.filter((item) => item.id !== freeTopic?.id);
 
   useEffect(() => {
     if (initialNodeType !== "trial") return undefined;
@@ -41,8 +49,8 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
   function handleClick(item) {
     setDirection("forward");
 
-    if (item.type === "lesson" && !user && !item.isFree) {
-      setQuizMessage("Vetëm tema e parë është e hapur për vizitorët.");
+    if (item.type === "lesson" && !item.isFree && !hasFullAccess) {
+      setIsPackageModalOpen(true);
       return;
     }
 
@@ -63,14 +71,14 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
     setHistory(history.slice(0, -1));
   }
 
-  async function startQuiz(shuffleLesson = false) {
-    if (currentNode.type === "exam" && !hasFullAccess) {
-      setQuizMessage("Provimi i plotë kërkon akses të plotë në këtë fushë.");
+  async function startQuizFor(node, shuffleLesson = false) {
+    if (node.type === "exam" && !hasFullAccess) {
+      setIsPackageModalOpen(true);
       return;
     }
 
-    if (currentNode.type === "lesson" && !currentNode.isFree && !hasFullAccess) {
-      setQuizMessage("Ky kapitull kërkon akses të plotë në këtë fushë.");
+    if (node.type === "lesson" && !node.isFree && !hasFullAccess) {
+      setIsPackageModalOpen(true);
       return;
     }
 
@@ -78,7 +86,7 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
     setQuizMessage("");
 
     try {
-      const generatedQuiz = await generateQuiz(currentNode, structure, shuffleLesson);
+      const generatedQuiz = await generateQuiz(node, structure, shuffleLesson);
 
       if (generatedQuiz === null) {
         setQuizMessage("This topic has no questions yet.");
@@ -93,6 +101,10 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
     }
   }
 
+  function startQuiz(shuffleLesson = false) {
+    return startQuizFor(currentNode, shuffleLesson);
+  }
+
   function exitQuiz() {
     setQuiz(null);
     setQuizMessage("");
@@ -104,9 +116,11 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
     }
   }
 
+  const isFieldLanding = currentNode.type === "root";
+
   return (
     <div
-      className={`home ${currentNode.type === "root" ? "atRoot" : ""} ${
+      className={`home ${currentNode.type === "root" ? "atRoot fieldLandingHome" : ""} ${
         quiz !== null ? "isQuizActive" : ""
       }`}
     >
@@ -114,8 +128,22 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
         mentora<span>.</span>
       </a>
       {user && <button className="homeLogoutButton" onClick={onSignOut} type="button">Log out</button>}
-      <button className="fieldSwitch" onClick={onChangeField} type="button">← Ndrysho fushën</button>
-      <Navigation
+      <button className="fieldSwitch" onClick={onChangeField} type="button">← Kthehu pas</button>
+      {isFieldLanding && <header className="fieldStudyHeader">
+        {quiz === null ? <button className="fieldStudyBack" type="button" onClick={onChangeField}>← Kthehu</button> : <span className="fieldStudyHeaderSpacer" />}
+        <a className="fieldStudyBrand" href="#home" aria-label="Mentora, faqja kryesore">mentora<span>.</span></a>
+        <div className="fieldStudyActions">
+          <button
+            className="fieldStudyThemeToggle"
+            type="button"
+            aria-label={`Aktivizo modalitetin ${theme === "light" ? "e errët" : "e çelët"}`}
+            aria-pressed={theme === "dark"}
+            onClick={onToggleTheme}
+          ><span aria-hidden="true">{theme === "light" ? "\u263E" : "\u2600"}</span></button>
+          {user ? <><span className="fieldStudyUsername">{username}</span><button type="button" onClick={onSignOut}>Dil</button></> : <button type="button" onClick={onSignIn}>Hyr</button>}
+        </div>
+      </header>}
+      {!isFieldLanding && <Navigation
         currentNode={currentNode}
         history={history}
         handleClick={handleClick}
@@ -123,10 +151,53 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
         direction={direction}
         isAuthenticated={Boolean(user)}
         hasFullAccess={hasFullAccess}
-      />
+      />}
 
       {quiz === null ? (
-        <InfoPanel
+        isFieldLanding ? <main className={`fieldStudyContent ${hasFullAccess ? "fieldStudyContent--fullAccess" : ""}`}>
+          <h1>{structure.title}</h1>
+          {!hasFullAccess && <p className="fieldStudySubtitle">Provoje falas para se ta blesh</p>}
+          {quizMessage && <p className="quizMessage" role="status">{quizMessage}</p>}
+
+          <section className="fieldStudySection" aria-labelledby="field-exam-title">
+            <h2 id="field-exam-title">{hasFullAccess ? <>Provo veten p&#235;r provimin e licenc&#235;s</> : <>Testo veten si n&#235; provimin e shtetit</>}</h2>
+            <div className={`fieldStudyCards ${!user && trialNode ? "" : "fieldStudyCards--single"}`}>
+              {!user && trialNode && <button className="fieldStudyCard fieldStudyCard--free" type="button" disabled={isLoadingQuiz} onClick={() => startQuizFor(trialNode)}>
+                <strong>Provimi falas</strong>
+                <span className="fieldStudyCardDetail">50 pyetje</span>
+                <span className="fieldStudyFreeBadge">FALAS</span>
+              </button>}
+              {examNode && <button className={`fieldStudyCard ${hasFullAccess ? "fieldStudyCard--free" : "fieldStudyCard--locked"}`} type="button" disabled={isLoadingQuiz} onClick={() => hasFullAccess ? startQuizFor(examNode) : setIsPackageModalOpen(true)}>
+                {hasFullAccess ? <>
+                  <strong className="fieldStudySimulationTitle">Simulimi i provimit t&#235; licenc&#235;s</strong>
+                  <span className="fieldStudyCardDetail">50 pyetje nga t&#235; gjitha temat</span>
+                  <span className="fieldStudyFreeBadge">NIS SIMULIMIN</span>
+                </> : <>
+                  <span className="fieldStudyLock" aria-hidden="true">&#128274;</span>
+                  <strong className="fieldStudyInfinity">&#8734;</strong>
+                  <span className="fieldStudyCardDetail">Provime pa limit</span>
+                  <span className="fieldStudyPaidLabel">Me pages&#235;</span>
+                </>}
+              </button>}
+            </div>
+          </section>
+
+          <section className="fieldStudySection fieldStudyTopics" aria-labelledby="field-topics-title">
+            <h2 id="field-topics-title">Pyetjet e Fondit sipas temave</h2>
+            <div className="fieldStudyCards">
+              {(hasFullAccess ? topicNodes : freeTopic ? [freeTopic] : []).map((topic) => <button className="fieldStudyCard fieldStudyCard--free" key={topic.id} type="button" disabled={isLoadingQuiz} onClick={() => startQuizFor(topic)}>
+                <strong>{topic.title}</strong>
+                {hasFullAccess ? <span className="fieldStudyTopicArrow" aria-hidden="true">&#8250;</span> : <span className="fieldStudyFreeBadge">FALAS</span>}
+              </button>)}
+              {!hasFullAccess && otherTopics.length > 0 && <button className="fieldStudyCard fieldStudyCard--locked" type="button" onClick={() => setIsPackageModalOpen(true)}>
+                <span className="fieldStudyLock" aria-hidden="true">&#128274;</span>
+                <strong className="fieldStudyInfinity">+{otherTopics.length}</strong>
+                <span className="fieldStudyCardDetail">tema të tjera</span>
+                <span className="fieldStudyPaidLabel">♙ Me pagesë</span>
+              </button>}
+            </div>
+          </section>
+        </main> : <InfoPanel
           currentNode={currentNode}
           onStartQuiz={startQuiz}
           quizMessage={quizMessage}
@@ -135,6 +206,7 @@ function Home({ structure, initialNodeType, user, hasFullAccess, onChangeField, 
       ) : (
         <Quiz quiz={quiz} exitQuiz={exitQuiz} />
       )}
+      {isPackageModalOpen && <PackageAccessModal fieldTitle={structure.title} topicCount={topicNodes.length} onClose={() => setIsPackageModalOpen(false)} />}
     </div>
   );
 }
