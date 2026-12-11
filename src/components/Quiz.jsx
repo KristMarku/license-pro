@@ -2,19 +2,24 @@ import "../styles/Quiz.css";
 import { useState } from "react";
 import { supabase } from "../lib/supabaseClient";
 
-function Quiz({ quiz, exitQuiz }) {
+function Quiz({ quiz, exitQuiz, user }) {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [answers, setAnswers] = useState({});
   const [isFinished, setIsFinished] = useState(false);
   const [showStopSummary, setShowStopSummary] = useState(false);
   const [isSubmittingAnswer, setIsSubmittingAnswer] = useState(false);
+  const [isSavingResult, setIsSavingResult] = useState(false);
   const [answerError, setAnswerError] = useState("");
+  const [saveError, setSaveError] = useState("");
 
   const question = quiz.questions[currentQuestion];
   const selectedAnswer = answers[currentQuestion];
   const isAnswered = selectedAnswer !== undefined;
   const answeredCount = Object.keys(answers).length;
   const correctCount = Object.values(answers).filter((answer) => answer.is_correct).length;
+  const isExamSimulation = quiz.type === "exam" && quiz.questions.length === 50;
+  const scorePoints = correctCount * 2;
+  const didPass = scorePoints >= 51;
 
   async function selectAnswer(answerIndex) {
     if (isAnswered || isSubmittingAnswer) return;
@@ -57,6 +62,40 @@ function Quiz({ quiz, exitQuiz }) {
     }, 0);
   }
 
+  function finishQuiz() {
+    if (isExamSimulation && answeredCount !== quiz.questions.length) {
+      setAnswerError(`P\u00ebrgjigju t\u00eb gjitha ${quiz.questions.length} pyetjet p\u00ebr t\u00eb p\u00ebrfunduar simulimin.`);
+      return;
+    }
+    setAnswerError("");
+    setIsFinished(true);
+  }
+
+  async function saveExamResult() {
+    if (!user || !isExamSimulation || answeredCount !== 50 || isSavingResult) return;
+
+    setIsSavingResult(true);
+    setSaveError("");
+
+    try {
+      const submittedAnswers = quiz.questions.map((item, index) => ({
+        question_id: item.id,
+        selected_index: answers[index].selectedIndex,
+      }));
+      const { error } = await supabase.rpc("save_exam_quiz_attempt", {
+        requested_field: quiz.fieldId,
+        submitted_answers: submittedAnswers,
+      });
+
+      if (error) throw error;
+      exitQuiz();
+    } catch (error) {
+      setSaveError(error.message || "Rezultati nuk u ruajt. Provo p\u00ebrs\u00ebri.");
+    } finally {
+      setIsSavingResult(false);
+    }
+  }
+
   function renderStopSummary() {
     if (!showStopSummary) return null;
 
@@ -81,8 +120,27 @@ function Quiz({ quiz, exitQuiz }) {
   }
 
   if (isFinished) {
-    const score = calculateScore();
+    if (isExamSimulation) {
+      return (
+        <div className="infoPanel examResultPanel">
+          <section className={`examResultSummary ${didPass ? "examResultSummary--passed" : "examResultSummary--retry"}`}>
+            <p className="examResultEyebrow">SIMULIMI P&#235;RFUNDOI</p>
+            <h1>{scorePoints} / 100 pik&#235;</h1>
+            <p>{correctCount} nga 50 p&#235;rgjigje t&#235; sakta</p>
+            <h2>{didPass ? "Urime! Keep it up!" : "Pa problem, ushtro dhe do ja dal&#235;sh."}</h2>
+          </section>
+          {saveError && <p className="quizMessage" role="alert">{saveError}</p>}
+          <div className="examResultActions">
+            <button className="saveExamResultButton" type="button" onClick={saveExamResult} disabled={!user || isSavingResult}>
+              {isSavingResult ? "Duke ruajtur..." : "Ruaj rezultatin dhe kthehu"}
+            </button>
+            <button className="discardExamResultButton" type="button" onClick={exitQuiz}>Kthehu pa ruajtur</button>
+          </div>
+        </div>
+      );
+    }
 
+    const score = calculateScore();
     return (
       <div className="infoPanel">
         <h1>Quiz Finished</h1>
@@ -95,60 +153,35 @@ function Quiz({ quiz, exitQuiz }) {
   return (
     <div className="infoPanel">
       <h1 className="quizTitle">{quiz.title}</h1>
-
       <div className="quizTopBar">
         <div className="quizProgressInfo">
           <p>Pyetja {currentQuestion + 1} nga {quiz.questions.length}</p>
           <span>{answeredCount} t&#235; p&#235;rgjigjura</span>
         </div>
       </div>
-
       <h2>{question.question}</h2>
 
       {question.image && (
-        <img
-          className="questionImage"
-          src={question.image}
-          alt={question.imageAlt || "Question illustration"}
-        />
+        <img className="questionImage" src={question.image} alt={question.imageAlt || "Question illustration"} />
       )}
-
       {question.answers.map((answer, index) => (
-        <button
-          key={index}
-          className={getAnswerClass(index)}
-          onClick={() => selectAnswer(index)}
-          disabled={isAnswered || isSubmittingAnswer}
-        >
+        <button key={index} className={getAnswerClass(index)} onClick={() => selectAnswer(index)} disabled={isAnswered || isSubmittingAnswer}>
           {answer}
         </button>
       ))}
-
       {isSubmittingAnswer && <p className="answerStatus">Duke kontrolluar p&#235;rgjigjen...</p>}
-      {answerError && <p className="quizMessage">{answerError}</p>}
-
-      {isAnswered && (
-        <p className="explanation">
-          <strong>Explanation:</strong> {selectedAnswer.explanation}
-        </p>
-      )}
+      {answerError && <p className="quizMessage" role="alert">{answerError}</p>}
+      {isAnswered && <p className="explanation"><strong>Explanation:</strong> {selectedAnswer.explanation}</p>}
 
       <div className="quizNavigation">
-        <button
-          onClick={() => setCurrentQuestion(currentQuestion - 1)}
-          disabled={currentQuestion === 0}
-        >
-          Previous
-        </button>
-
+        <button onClick={() => setCurrentQuestion(currentQuestion - 1)} disabled={currentQuestion === 0}>Previous</button>
         {currentQuestion === quiz.questions.length - 1 ? (
-          <button onClick={() => setIsFinished(true)}>Finish Quiz</button>
+          <button onClick={finishQuiz}>Finish Quiz</button>
         ) : (
           <button onClick={() => setCurrentQuestion(currentQuestion + 1)}>Next</button>
         )}
         <button className="stopQuizButton" type="button" onClick={() => setShowStopSummary(true)}>Ndalo kuizin</button>
       </div>
-
       {renderStopSummary()}
     </div>
   );

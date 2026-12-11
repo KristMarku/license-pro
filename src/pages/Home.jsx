@@ -4,11 +4,12 @@ import Navigation from "../components/Navigation";
 import InfoPanel from "../components/InfoPanel";
 import Quiz from "../components/Quiz";
 import PackageAccessModal from "../components/PackageAccessModal";
+import UserMenu from "../components/UserMenu";
 import generateQuiz from "../utils/generateQuiz";
 
 import "../styles/Home.css";
 
-function Home({ structure, initialNodeType, user, username, hasFullAccess, onChangeField, onSignIn, onSignOut, theme, onToggleTheme }) {
+function Home({ structure, initialNodeType, user, username, hasFullAccess, onChangeField, onSignIn, onSignOut, onOpenResults, theme, onToggleTheme }) {
   const initialNode = initialNodeType
     ? structure.children?.find((item) => item.type === initialNodeType) ?? structure
     : structure;
@@ -140,7 +141,7 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
             aria-pressed={theme === "dark"}
             onClick={onToggleTheme}
           ><span aria-hidden="true">{theme === "light" ? "\u263E" : "\u2600"}</span></button>
-          {user ? <><span className="fieldStudyUsername">{username}</span><button type="button" onClick={onSignOut}>Dil</button></> : <button type="button" onClick={onSignIn}>Hyr</button>}
+          {user ? (quiz === null ? <UserMenu username={username} onOpenResults={onOpenResults} onSignOut={onSignOut} /> : <span className="fieldStudyUsername">{username}</span>) : <button type="button" onClick={onSignIn}>Hyr</button>}
         </div>
       </header>}
       {!isFieldLanding && <Navigation
@@ -204,7 +205,7 @@ function Home({ structure, initialNodeType, user, username, hasFullAccess, onCha
           isLoadingQuiz={isLoadingQuiz}
         />
       ) : (
-        <Quiz quiz={quiz} exitQuiz={exitQuiz} />
+        <Quiz quiz={quiz} exitQuiz={exitQuiz} user={user} />
       )}
       {isPackageModalOpen && <PackageAccessModal topicCount={topicNodes.length} onClose={() => setIsPackageModalOpen(false)} />}
     </div>

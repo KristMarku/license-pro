@@ -1,4 +1,5 @@
 import "../styles/LandingPage.css";
+import UserMenu from "../components/UserMenu";
 
 const fields = [
   { id: "infermieri", title: "Infermieri", tone: "blue" },
@@ -7,7 +8,7 @@ const fields = [
   { id: "imazheri", title: "Teknik Imazherie", tone: "violet" },
 ];
 
-export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, username, onSignOut, theme, onToggleTheme }) {
+export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, username, onSignOut, onOpenResults, theme, onToggleTheme }) {
   return (
     <main className="landingPage">
       <header className="landingHeader">
@@ -23,10 +24,7 @@ export default function LandingPage({ onSelectField, onSignIn, isAuthenticated, 
             <span aria-hidden="true">{theme === "light" ? "\u263E" : "\u2600"}</span>
           </button>
           {isAuthenticated ? (
-            <div className="landingUserControls">
-              <span className="landingUsername">{username}</span>
-              <button className="landingSignInButton landingLogoutButton" type="button" onClick={onSignOut}>Log out</button>
-            </div>
+            <UserMenu username={username} onOpenResults={onOpenResults} onSignOut={onSignOut} />
           ) : (
             <button className="landingSignInButton" type="button" onClick={onSignIn}>Sign in</button>
           )}

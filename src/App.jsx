@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import LandingPage from "./pages/LandingPage";
 import AdminUsersPanel from "./components/AdminUsersPanel";
 import SignInModal from "./components/SignInModal";
+import ResultsDashboard from "./pages/ResultsDashboard";
 import { loadFieldStructure } from "./data/fieldStructures";
 import { supabase } from "./lib/supabaseClient";
 
@@ -14,6 +15,7 @@ function App() {
   const [session, setSession] = useState(null);
   const [isAuthReady, setIsAuthReady] = useState(false);
   const [isSignInOpen, setIsSignInOpen] = useState(false);
+  const [isResultsDashboardOpen, setIsResultsDashboardOpen] = useState(false);
   const [isAdmin, setIsAdmin] = useState(false);
   const [isAdminReady, setIsAdminReady] = useState(false);
   const [username, setUsername] = useState("");
@@ -122,6 +124,7 @@ function App() {
   const hasFullAccess = Boolean(isAdmin || accessFields.includes(selectedField));
 
   async function signOut() {
+    setIsResultsDashboardOpen(false);
     await supabase.auth.signOut();
     setSelectedField(null);
   }
@@ -133,7 +136,7 @@ function App() {
 
   return (
     <div className="appShell" data-theme={theme}>
-      {(selectedField || (user && isAdmin)) && (
+      {(selectedField || isResultsDashboardOpen || (user && isAdmin)) && (
       <button
         className="themeToggle"
         type="button"
@@ -149,6 +152,8 @@ function App() {
         <main className="appStatus">Mentora</main>
       ) : user && isAdmin ? (
         <AdminUsersPanel onClose={signOut} isPage />
+      ) : isResultsDashboardOpen ? (
+        <ResultsDashboard onBack={() => setIsResultsDashboardOpen(false)} />
       ) : selectedField && structure ? (
         <Home
           key={`${selectedField}:${user?.id ?? "guest"}:${initialNodeType ?? "field"}`}
@@ -159,6 +164,7 @@ function App() {
           hasFullAccess={hasFullAccess}
           onSignIn={() => setIsSignInOpen(true)}
           onSignOut={signOut}
+          onOpenResults={() => setIsResultsDashboardOpen(true)}
           theme={theme}
           onToggleTheme={() => setTheme((current) => current === "light" ? "dark" : "light")}
           onChangeField={() => { setSelectedField(null); setInitialNodeType(null); }}
@@ -174,6 +180,7 @@ function App() {
           isAuthenticated={Boolean(user)}
           username={username}
           onSignOut={signOut}
+          onOpenResults={() => setIsResultsDashboardOpen(true)}
           theme={theme}
           onToggleTheme={() => setTheme((current) => current === "light" ? "dark" : "light")}
         />

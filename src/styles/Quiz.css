@@ -175,3 +175,23 @@
   color: #fff;
   background: var(--accent);
 }
+.examResultPanel { width: min(100%, 760px); margin: 0 auto; box-sizing: border-box; }
+.examResultSummary { padding: 30px 18px; border-radius: 18px; background: var(--surface-raised); text-align: center; }
+.examResultEyebrow { margin: 0 0 8px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: 1.4px; }
+.examResultSummary h1 { margin: 0; color: var(--ink); font-size: clamp(42px, 8vw, 64px); line-height: 1.1; }
+.examResultSummary > p:not(.examResultEyebrow) { margin: 8px 0 0; color: var(--muted); }
+.examResultSummary h2 { margin: 20px 0 0; color: var(--ink); font-size: clamp(20px, 3vw, 27px); }
+.examResultSummary--passed { border: 2px solid #27a879; background: rgba(39, 168, 121, .08); }
+.examResultSummary--passed h1,
+.examResultSummary--passed h2 { color: #16855e; }
+.examResultSummary--retry { border: 1px solid var(--border); }
+.examResultActions { margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.examResultActions button { min-height: 46px; padding: 0 18px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; font: 650 14px/1.2 ui-rounded, "Nunito", "Trebuchet MS", var(--sans); }
+.saveExamResultButton { border-color: var(--accent-hover) !important; color: #fff; background: var(--accent-hover); }
+.saveExamResultButton:disabled { opacity: .6; cursor: wait; }
+.discardExamResultButton { color: var(--ink); background: var(--surface-raised); }
+@media (max-width: 620px) {
+  .examResultPanel { padding: 20px; }
+  .examResultSummary { padding: 25px 15px; }
+  .examResultActions { display: grid; grid-template-columns: 1fr; }
+}

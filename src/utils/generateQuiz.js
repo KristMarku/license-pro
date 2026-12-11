@@ -41,6 +41,7 @@ export default async function generateQuiz(currentNode, rootNode, shuffleLesson 
 
   return {
     title: currentNode.title,
+    type: currentNode.type,
     fieldId: currentNode.fieldId ?? rootNode.id,
     questions: currentNode.type === "lesson" && shuffleLesson
       ? shuffleQuestions(questions)
