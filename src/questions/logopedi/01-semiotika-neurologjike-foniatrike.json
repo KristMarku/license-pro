@@ -1,0 +1,688 @@
+[
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-001",
+    "question": "Halucinacionet janë çrregullime të:",
+    "answers": [
+      "Mendimit",
+      "Percepsioneve",
+      "Humorit",
+      "Sjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Halucinacioni është çrregullim i perceptimit (percepsionit): personi percepton diçka që nuk ekziston. Mendimi prek deluzionet, humori prek depresionin/maninë."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-002",
+    "question": "Halucinacioni është:",
+    "answers": [
+      "Keqinterpretim i stimujve të jashtëm",
+      "Perceptim sensor pa ngacmues te jashtëm",
+      "Objektet reale nuk perceptohen si duhet",
+      "Nuk dëgjon kur i flet"
+    ],
+    "correct": 1,
+    "explanation": "Halucinacion = perceptim sensor PA stimul real të jashtëm. Keqinterpretimi i një stimuli real është iluzion, jo halucinacion."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-003",
+    "question": "Halucinacioni auditiv është perceptimi i rremë i:",
+    "answers": [
+      "Lëvizjeve",
+      "Sjelljeve",
+      "Tingujve zërave zhurmave",
+      "Objekteve"
+    ],
+    "correct": 2,
+    "explanation": "Auditiv = i dëgjimit, prandaj perceptim i rremë i tingujve, zërave dhe zhurmave (p.sh. zëra që komentojnë ose urdhërojnë)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-004",
+    "question": "Halucinacioni viziv është perceptimi i rremë i:",
+    "answers": [
+      "Zhurmave",
+      "Goditjeve",
+      "I figurave sendeve objekteve",
+      "Sjelljeve bizare"
+    ],
+    "correct": 2,
+    "explanation": "Viziv = i të parit, prandaj perceptim i rremë i figurave, sendeve dhe objekteve që nuk janë aty."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-005",
+    "question": "Halucinacioni olfaktiv është perceptimi i remë i:",
+    "answers": [
+      "Xhurmave",
+      "Mendimit",
+      "Sjelljeve",
+      "Nuhatjes"
+    ],
+    "correct": 3,
+    "explanation": "Olfaktiv = i nuhatjes: personi ndjen erëra që nuk ekzistojnë (p.sh. aura olfaktive në epilepsinë e lobit temporal)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-006",
+    "question": "Iluzionet janë:",
+    "answers": [
+      "Perceptime të reme",
+      "Fantazi",
+      "Perceptime të gabuara",
+      "Pardoksalitet"
+    ],
+    "correct": 2,
+    "explanation": "Iluzioni është perceptim i gabuar (i deformuar) i një objekti REAL, p.sh. një hije shihet si njeri. Perceptimi i rremë pa objekt është halucinacion."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-007",
+    "question": "Psikoza është:",
+    "answers": [
+      "Azhitim psikomotor",
+      "Paaftësia për të dalluar realitetin nga fantazia",
+      "Gjendje me humor të lartë",
+      "Çrregullim gjumi"
+    ],
+    "correct": 1,
+    "explanation": "Psikoza karakterizohet nga humbja e kontaktit me realitetin: pacienti nuk dallon realitetin nga fantazia (halucinacione, deluzione)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-008",
+    "question": "Logore është:",
+    "answers": [
+      "Inkoherenca e të folurit",
+      "Shtimi i sasisë së të folurit shpejtësisë të të folurit",
+      "Paradoksalitet",
+      "Mungesë të foluri"
+    ],
+    "correct": 1,
+    "explanation": "Logorea = shtim i sasisë dhe i shpejtësisë së të folurit (i folur i tepërt, i pandalshëm), tipike në mani."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-009",
+    "question": "Mutizmi është:",
+    "answers": [
+      "Ngadalësim i të folurit",
+      "I folur me shenja",
+      "Frenim i tëfolurit",
+      "I folur paradoksal"
+    ],
+    "correct": 2,
+    "explanation": "Mutizmi është frenim/mungesë e të folurit pa dëmtim të organeve të të folurit, p.sh. në katatoni ose mutizëm selektiv."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-010",
+    "question": "Solilokia është:",
+    "answers": [
+      "Çrregullim mendimi",
+      "I folur me vete",
+      "Çrregullim sjelleje",
+      "Neologjizëm"
+    ],
+    "correct": 1,
+    "explanation": "Solilokia (nga lat. solus + loqui) = të folurit me vete, i shpeshtë në skizofreni kur pacienti u përgjigjet zërave."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-011",
+    "question": "Neologjizmat janë:",
+    "answers": [
+      "Inkoherencë",
+      "I folur i ngadaltë",
+      "Fjalë të reja tëkrijuara nga të sëmurët",
+      "I folur i shpejtuar"
+    ],
+    "correct": 2,
+    "explanation": "Neologjizmat janë fjalë të reja, të shpikura nga i sëmuri, me kuptim vetëm për të; tipike në skizofreni."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-012",
+    "question": "Tangencialiteti është:",
+    "answers": [
+      "Sallata e fjalëve",
+      "Inkoherencë",
+      "Përgjigje anash",
+      "Viskozitet në mendim"
+    ],
+    "correct": 2,
+    "explanation": "Tangencialiteti: pacienti i përgjigjet pyetjes \"anash\", largohet nga tema dhe nuk kthehet te përgjigjja e kërkuar."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-013",
+    "question": "Të menduarit paradoksal është:",
+    "answers": [
+      "Shpeshtësi e të menduarit",
+      "Të menduar bizar pa kuptim",
+      "Tangensialitet",
+      "Viskozitet mendimi"
+    ],
+    "correct": 1,
+    "explanation": "Të menduarit paradoksal është mendim bizar, i palogjikshëm, pa kuptim të qartë për bashkëbiseduesin."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-014",
+    "question": "Deluzionet janë çrregullime të:",
+    "answers": [
+      "Percepsioneve",
+      "Mendimit",
+      "Humorit",
+      "Sjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Deluzionet (idetë delirante) janë çrregullime të përmbajtjes së mendimit, jo të perceptimit."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-015",
+    "question": "Deluzioni është:",
+    "answers": [
+      "Të menduarit bosh pa kuptim",
+      "Besim i gabuar konkluzion i pasaktë",
+      "Bindje që bazohet mbi fakte reale",
+      "Argument shkencor"
+    ],
+    "correct": 1,
+    "explanation": "Deluzioni është bindje e gabuar, e palëkundur, që nuk korrigjohet me argumente dhe nuk përputhet me kulturën e personit."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-016",
+    "question": "Deluzioni bizar është:",
+    "answers": [
+      "Dëmtimi i skemës së trupit",
+      "Fakt real",
+      "Argument shkencor",
+      "Bindje absurde e paarsyeshme"
+    ],
+    "correct": 3,
+    "explanation": "Deluzioni bizar është bindje absurde dhe krejtësisht e pamundur (p.sh. \"më kanë hequr organet pa lënë shenjë\")."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-017",
+    "question": "Deluzioni i persekutimit është bindja e gabuar se:",
+    "answers": [
+      "Po e tradhëtojnë",
+      "Se është i sëmurë me SIDA",
+      "Po e ndjekin, mashtrojnë, sulmojnë",
+      "Ka prejardhje fisnikësh"
+    ],
+    "correct": 2,
+    "explanation": "Persekutim = ndjekje: pacienti beson se po e ndjekin, mashtrojnë, spiunojnë ose duan ta dëmtojnë."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-018",
+    "question": "Deluzioni i madhështisë është bindja e gabuar se:",
+    "answers": [
+      "E përndjekin",
+      "Është i zgjuar i bukur i pasur",
+      "Është nën ndikimin e forcave të mbinatyrshme",
+      "Është i varfër dhe fajtor"
+    ],
+    "correct": 1,
+    "explanation": "Deluzioni i madhështisë: bindje e gabuar për vlerë, fuqi, pasuri ose talent të jashtëzakonshëm; tipik në mani."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-019",
+    "question": "Deluzionet e referencës lidhen me bindjen se:",
+    "answers": [
+      "Vjen nga prejardheje e lartë",
+      "Ka ndjesinë e përndjekjes",
+      "Është infektuar nga viruse të ralla",
+      "TV i dërgon mesazhe dhe ngado i vijnë sinjale"
+    ],
+    "correct": 3,
+    "explanation": "Referencë = gjithçka \"i referohet\" atij: beson se TV, radioja ose njerëzit i dërgojnë mesazhe të veçanta vetëm për të."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-020",
+    "question": "Deluzionet e veteakuzimit është bindja e gabuar se:",
+    "answers": [
+      "Është mashtruar dhe tradhëtuar",
+      "Se ka bërë faje të rënda dhe duhet ndëshkuar",
+      "Organet e trupit janë të deformuar",
+      "Fytyra ështështrembëruar"
+    ],
+    "correct": 1,
+    "explanation": "Vetakuzimi: pacienti beson se ka bërë faje të rënda dhe meriton ndëshkim; tipik në depresionin e rëndë psikotik."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-021",
+    "question": "Obsesionet janë:",
+    "answers": [
+      "Persistomi patologjik i një mendimi impulsi përfytyrimi",
+      "Bindje të gabuara",
+      "Perceptimi i remë i tingujve zhurmave",
+      "Vështirësi në përqëndrim"
+    ],
+    "correct": 0,
+    "explanation": "Obsesioni është mendim, impuls ose përfytyrim që përsëritet në mënyrë patologjike, i padëshiruar, që personi e njeh si të vetin dhe s'mund ta largojë."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-022",
+    "question": "Fobitë janë:",
+    "answers": [
+      "Mendime bizare",
+      "Frikëra patologjike të egzagjeruara me objekt real",
+      "Mendime të imponuara nga jashtë",
+      "Përfytyrime"
+    ],
+    "correct": 1,
+    "explanation": "Fobia është frikë patologjike e ekzagjeruar ndaj një objekti ose situate reale (kafshë, lartësi, hapësira të mbyllura), me shmangie."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-023",
+    "question": "Paramimia është:",
+    "answers": [
+      "Bizaritet",
+      "Dëshpërim",
+      "Nivel i lartë humori",
+      "Mospërputhje e emocionit me reagimin"
+    ],
+    "correct": 3,
+    "explanation": "Paramimia është mospërputhje mes emocionit të përjetuar dhe shprehjes së tij (p.sh. qesh kur tregon diçka të trishtë)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-024",
+    "question": "Amnezitë janë çrregullime të:",
+    "answers": [
+      "Motorikës",
+      "Kujtesës",
+      "Të folurit",
+      "Lëvizjeve të vullnetshme"
+    ],
+    "correct": 1,
+    "explanation": "Amnezia është humbje e kujtesës (anterograde ose retrograde), pra çrregullim i memories."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-025",
+    "question": "Katatonia është çrregullim i:",
+    "answers": [
+      "Mendimit",
+      "Humorit",
+      "Sjelljes",
+      "Pamjes"
+    ],
+    "correct": 2,
+    "explanation": "Katatonia është çrregullim i sjelljes psikomotore: stupor, fleksibilitet dylli, negativizëm, qëndrime të ngurta."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-026",
+    "question": "Koeficienti i inteligjences (IQ) 40 pikë është prapambetje mendore:",
+    "answers": [
+      "E rëndë",
+      "E moderuar",
+      "E lehtë",
+      "Shumë e thellë"
+    ],
+    "correct": 1,
+    "explanation": "Klasifikimi sipas IQ: 50–70 e lehtë, 35–49 e moderuar, 20–34 e rëndë, <20 shumë e thellë. IQ 40 = e moderuar."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-027",
+    "question": "Disforia është humor:",
+    "answers": [
+      "I lartë",
+      "I irrituar",
+      "Depresiv",
+      "I shqetësuar"
+    ],
+    "correct": 1,
+    "explanation": "Disforia është humor i pakëndshëm, i irrituar, me pakënaqësi e tension; nuk është thjesht humor depresiv."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-028",
+    "question": "Euforia është gjendje humori:",
+    "answers": [
+      "E lartë",
+      "Shumë e lartë",
+      "E irritushme",
+      "Ekspansiv"
+    ],
+    "correct": 0,
+    "explanation": "Euforia është humor i lartë me ndjesi mirëqenieje; gjendjet ekspansive dhe shumë të larta janë hipomani/mani."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-029",
+    "question": "Humori depresiv është:",
+    "answers": [
+      "Humor disforik",
+      "Humor i paqëndrushëm",
+      "Mërzitje dhe dëshpërim",
+      "Humor i irritushëm"
+    ],
+    "correct": 2,
+    "explanation": "Humori depresiv = trishtim, mërzitje dhe dëshpërim i vazhdueshëm, me humbje interesi."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-030",
+    "question": "Negativizmi është çrregullim i :",
+    "answers": [
+      "Mendimit",
+      "Sjelljes",
+      "Humorit",
+      "I percepsioneve"
+    ],
+    "correct": 1,
+    "explanation": "Negativizmi është çrregullim i sjelljes: pacienti reziston ose bën të kundërtën e asaj që i kërkohet (tipik në katatoni)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-031",
+    "question": "Agresiviteti është:",
+    "answers": [
+      "Humor i irrituar",
+      "Shtim i veprimtarisë psikomotore",
+      "Refuzim mjekimi",
+      "Psikozë"
+    ],
+    "correct": 1,
+    "explanation": "Agresiviteti shprehet me shtim të veprimtarisë psikomotore të drejtuar kundër të tjerëve ose sendeve; është çrregullim i sjelljes."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-032",
+    "question": "Mutizmi është:",
+    "answers": [
+      "Kalimtar por mund të jetë dhe i shtrirë në kohë",
+      "Pasojë e një situate me ngarkesë të lartë emocionale",
+      "Selektiv ose Konjitiv",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Mutizmi mund të jetë kalimtar ose i zgjatur, shpesh pasojë e një ngarkese të fortë emocionale, dhe mund të jetë selektiv ose konjitiv – të gjitha vlejnë."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-033",
+    "question": "Terapia e trajtimit të mutizmit në rehabilitimin logopedik realizohet me:",
+    "answers": [
+      "Realizohet me ushtrime për zhvillimin e përgjithshëm të fëmijës",
+      "Realizohet me ushtrime për atutomatizim të tingujve",
+      "Realizohet me ushtrime për ekukimin e dëgjimit",
+      "Varet gjithmonë nga shkaku i mutizmit"
+    ],
+    "correct": 3,
+    "explanation": "Trajtimi logopedik i mutizmit përshtatet sipas shkakut (emocional, neurologjik, auditiv, psikiatrik), ndaj s'ka një skemë të vetme ushtrimesh."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-034",
+    "question": "Cila nga të mëposhtmet nuk është fazë në ushtrimet e shqiptimit:",
+    "answers": [
+      "Faza I - vendosja e tingullit në fjalët bazë",
+      "Faza II - automatizimi i tingujve",
+      "Faza III - diferencimi i tingujve",
+      "Faza IV - realizimi i një teksti me shkrim"
+    ],
+    "correct": 3,
+    "explanation": "Fazat e ushtrimeve të shqiptimit janë: vendosja e tingullit, automatizimi dhe diferencimi i tij. Realizimi i një teksti me shkrim nuk është fazë shqiptimi."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-035",
+    "question": "Disfazia paraqitet si:",
+    "answers": [
+      "Vështirësi në memorien e diferncuar",
+      "Çrregullime në orientim",
+      "Vonesë psiko-motore e lehtë",
+      "Çrregullim në përdorimin e koncepteve",
+      "Të gjitha"
+    ],
+    "correct": 4,
+    "explanation": "Disfazia (çrregullim specifik i gjuhës) shoqërohet me vështirësi në memorie, orientim, vonesë të lehtë psikomotore dhe në përdorimin e koncepteve."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-036",
+    "question": "Komunikimi i përmirësuar dhe alternativ (KPA) është:",
+    "answers": [
+      "Të gjitha",
+      "Komunikimi me gjestikulacion",
+      "Sisteme të zhvendosjes së fjalës",
+      "Nuk është një gjuhë"
+    ],
+    "correct": 0,
+    "explanation": "KPA përfshin gjestet, shenjat, figurat dhe sistemet që zëvendësojnë ose plotësojnë fjalën; nuk është një gjuhë më vete."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-037",
+    "question": "Semiotika ka të bëjë:",
+    "answers": [
+      "Me prodhimin e vetë tingullit",
+      "Me raportet reciproke të fonemave në fjali",
+      "Me nivelin semantik",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Semiotika studion shenjat dhe kuptimin e tyre, pra lidhet me nivelin semantik; prodhimi i tingullit i përket fonetikës."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-038",
+    "question": "Cilat janë organet që marrin pjesë në të nxënët dhe të realizuarit e gjuhës:",
+    "answers": [
+      "Truri",
+      "Dëgjimi",
+      "Strukturat anatomike dhe mekanizmat fiziologjike të aparatit të të folurit",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Gjuha mësohet dhe realizohet falë trurit, dëgjimit dhe strukturave anatomike e fiziologjike të aparatit të të folurit së bashku."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-039",
+    "question": "Bilanci në vonesën e thjeshtë të gjuhës përfshin:",
+    "answers": [
+      "Bilanc gjuhësor",
+      "Bilanc shkollor",
+      "Bilanc auditiv",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Vlerësimi i vonesës së thjeshtë të gjuhës përfshin bilancin gjuhësor, shkollor dhe auditiv (për të përjashtuar hipoakuzinë)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-040",
+    "question": "Nuk është funksion i Observimit:",
+    "answers": [
+      "Funksioni i vëzhgimit",
+      "Funksioni kërkues",
+      "Funksion informues",
+      "Funksion përshkrues"
+    ],
+    "correct": 0,
+    "explanation": "Observimi ka funksion kërkues, informues dhe përshkrues; \"funksioni i vëzhgimit\" nuk është funksion më vete, është vetë mjeti."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-041",
+    "question": "Observimi dhe vëzhgimi ndryshojnë nga njëri-tjetri:",
+    "answers": [
+      "Nga përmbajtja",
+      "Nga forma",
+      "Nga qëllimi",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Observimi është vëzhgim i organizuar me qëllim të caktuar; vëzhgimi i thjeshtë mund të jetë spontan. Dallimi kryesor është qëllimi."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-042",
+    "question": "Belbëzimishfaqet më shpesh në moshën:",
+    "answers": [
+      "3 ose 5 vjeç",
+      "3 deri 5 vjeç",
+      "3 dhe 5 vjeç",
+      "Asnjera"
+    ],
+    "correct": 1,
+    "explanation": "Belbëzimi zhvillimor shfaqet më shpesh në periudhën 3–5 vjeç, kur gjuha zgjerohet me shpejtësi."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-043",
+    "question": "Karakteristikë e fëmijëve 2-3 vjeç është:",
+    "answers": [
+      "Përdor fjali me 2 fjalë",
+      "Shpreh nevojat e tij me fjalë",
+      "Flet për vete duke thënë dhe emrin e tij",
+      "Përdor fjali me 2 fjalë shpreh nevojat e tij me fjalë dhe flet për vete duke thënë dhe emrin e tij",
+      "Asnjëra"
+    ],
+    "correct": 3,
+    "explanation": "Në 2–3 vjeç fëmija bën fjali me 2 fjalë, shpreh nevojat me fjalë dhe flet për veten me emrin e tij – të treja njëkohësisht."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-044",
+    "question": "Zhvillimi i gjuhës tek fëmija varet nga:",
+    "answers": [
+      "Mardhëniet e fëmijës me ambientin",
+      "Vetëm funksioni i trurit",
+      "Vetëm me organizimin e ligjeve linguistike",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Zhvillimi i gjuhës varet nga ndërveprimi i fëmijës me mjedisin; opsionet me \"vetëm\" e ngushtojnë një proces shumëfaktorial."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-045",
+    "question": "Mosdëgjimi shoqërohet me prapambetje mendore kur:",
+    "answers": [
+      "Komunikimi verbal shoqërohet vetëm me çrregullim të sjelljes",
+      "Preket sistemi nervor qëndror",
+      "Komunikimi verbal shoqërohet vetëm me çrregullim të sjelljes dhe me prekje të sistemit nervor qëndror",
+      "Dëmtimi i llapës së veshit"
+    ],
+    "correct": 1,
+    "explanation": "Hipoakuzia shoqërohet me prapambetje mendore kur shkaku prek sistemin nervor qendror (p.sh. infeksione kongjenitale, hipoksi)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-046",
+    "question": "Karakteristikë e fëmijëvë 4-5 vjeç është:",
+    "answers": [
+      "Përdor fjali të përbëra",
+      "Tregon një histori pa ndihmën e figurës",
+      "Ndjek kronologjinë e një ngjarjeje",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Në 4–5 vjeç fëmija përdor fjali të përbëra, tregon histori pa figura dhe ndjek kronologjinë e ngjarjes."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-047",
+    "question": "Anamneza patologjike e sëmundjes prezente ka të bëje me:",
+    "answers": [
+      "Të dhënat e sëmundjeve të kaluara gjatë jetës",
+      "Të dhënat nga ekzaminimi i organeve të frymemarrjes",
+      "Të dhënat nga sëmundja për të cilën po ankohet",
+      "Të dhëna lidhur me sëmundje tëdëgjimit"
+    ],
+    "correct": 2,
+    "explanation": "Anamneza e sëmundjes prezente përshkruan ankesën aktuale: si filloi, si evoluoi dhe çfarë e shoqëron."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-048",
+    "question": "Hypoacusia është:",
+    "answers": [
+      "Rënia e aftësisë së të folurit",
+      "Rënia e aftësisë së dëgjimit",
+      "Sëmundje e veshëve",
+      "Sëmundje e aparatit të frymëmarrjes"
+    ],
+    "correct": 1,
+    "explanation": "Hipoakuzia = ulje e aftësisë së dëgjimit (hypo = më pak, akusis = dëgjim)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-049",
+    "question": "Deglutinimi është:",
+    "answers": [
+      "Akti i përtypjes",
+      "Akti i gëlltitjes",
+      "Procesi i tretjes",
+      "Procesi i mbylljes së gojës"
+    ],
+    "correct": 1,
+    "explanation": "Deglutinimi është akti i gëlltitjes, me fazat orale, faringeale dhe ezofageale."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-050",
+    "question": "Laringsi ekzaminohet me anë të:",
+    "answers": [
+      "Laringoskopisë direkte",
+      "Laringoscopisë indirekte",
+      "Fibrolaringoscopit",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Laringu ekzaminohet me laringoskopi indirekte (pasqyrë), direkte dhe me fibrolaringoskop."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-051",
+    "question": "Hypoacusia unilaterale trajtohet me:",
+    "answers": [
+      "Me medikamnte",
+      "Me aparat dëgjimi",
+      "Me Implant cochlear",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Hipoakuzia e njëanshme trajtohet zakonisht me aparat dëgjimi; implanti koklear rezervohet për surditet të thellë."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-052",
+    "question": "Nervi facial ka degë:",
+    "answers": [
+      "Motorike",
+      "Sensitive",
+      "Mikse",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Nervi facial është nerv miks: motor për muskujt mimikë, sensitiv (shija 2/3 e përparme e gjuhës) dhe parasimpatik (lotim, pështymë)."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-053",
+    "question": "Çrregullimi i artikulimit me natyrë funksionale klasifikohet me termin:",
+    "answers": [
+      "Dizartria",
+      "Disglosia",
+      "Dislalia",
+      "Afonia"
+    ],
+    "correct": 2,
+    "explanation": "Dislalia = çrregullim funksional i artikulimit pa dëmtim organik. Dizartria është neurologjike, disglosia nga dëmtim anatomik i organeve."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-054",
+    "question": "VIMS është:",
+    "answers": [
+      "Vëllimi respirator në minutën e parë",
+      "Vëllimi inspirator maksimal në sekondën e parë",
+      "Vëllimi ekspirator maksimal i sekondës së parë",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "VEMS (FEV1) = vëllimi ekspirator maksimal në sekondën e parë, matet në spirometri."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-055",
+    "question": "Dëmtimet neuro-sensoriale të dëgjimit trajtohen me:",
+    "answers": [
+      "Medikamente",
+      "Aparat dëgjimi apo implant koklear",
+      "Me kirurgji të veshit të mesëm",
+      "Me kirurgji të nervit akustik"
+    ],
+    "correct": 1,
+    "explanation": "Hipoakuzia neurosensoriale (koklea/nervi) nuk kurohet kirurgjikalisht; rehabilitohet me aparat dëgjimi ose implant koklear."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-056",
+    "question": "Në pacientët me dhimbje në gëlltitje dhimbje në regjionin kartilagos krikoide pa stridor me njëhistori të mundshme tëtrupit të huaj dhe me një përgjigje negative nga laringoscopia indirekte duhet:",
+    "answers": [
+      "T'i japim pacientit të kaloje ujë",
+      "T'i japim bukë të thekur",
+      "Të bëjme manovrën e Heimlich",
+      "Të bëjmë Laryngoscopinë direkte"
+    ],
+    "correct": 3,
+    "explanation": "Dyshim për trup të huaj me laringoskopi indirekte negative kërkon laringoskopi direkte; ujë/bukë mund ta futin më thellë, Heimlich është për asfiksi akute."
+  },
+  {
+    "id": "logopedi-semiotika-neurologjike-foniatrike-057",
+    "question": "Autizmi është nje çrregullim pervaziv i zhvillimit që prek vetëm:",
+    "answers": [
+      "Gjuhën dhe komunikimin",
+      "Sjelljen dhe emocionet",
+      "Gjuhën komunikimin sjelljen dhe emocionet",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Autizmi prek gjuhën, komunikimin, sjelljen dhe emocionet (ndërveprimin social); nuk kufizohet te një fushë e vetme."
+  }
+]

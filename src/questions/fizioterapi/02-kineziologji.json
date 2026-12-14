@@ -1,0 +1,590 @@
+[
+  {
+    "id": "fizioterapi-kineziologji-001",
+    "question": "Muskujt që sheshojnë lordozën lumbare janë:",
+    "answers": [
+      "muskuli iliak dhe psoas",
+      "muskuj ekstensor të shpines",
+      "muskujt abdominal",
+      "muskujt flektorë lateral të belit"
+    ],
+    "correct": 2,
+    "explanation": "Muskujt abdominalë, duke e kthyer legenin në retroversion, sheshojnë lordozën lumbare."
+  },
+  {
+    "id": "fizioterapi-kineziologji-002",
+    "question": "Muskujt rrotullues të shpinës gjatë kontraktimit të tyre bazohen:",
+    "answers": [
+      "në parimin e çikrikut",
+      "në parimin e levës",
+      "në parimin e rrotës",
+      "në parimin e Arkimedit"
+    ],
+    "correct": 0,
+    "explanation": "Muskujt rrotullues të shpinës veprojnë sipas parimit të çikrikut, duke mbështjellë rrotullimin rreth boshtit vertikal."
+  },
+  {
+    "id": "fizioterapi-kineziologji-003",
+    "question": "Tensioni i muskujve skeletikë kontrollohet nga motoneuronet:",
+    "answers": [
+      "alfa",
+      "beta",
+      "gama",
+      "delta"
+    ],
+    "correct": 2,
+    "explanation": "Motoneuronet gama rregullojnë ndjeshmërinë e fuseve muskulare dhe kështu tonusin e muskujve skeletorë."
+  },
+  {
+    "id": "fizioterapi-kineziologji-004",
+    "question": "Muskujt agoniste janë muskujt",
+    "answers": [
+      "që pengojnë levizjen",
+      "që fiksojnë levizjen",
+      "që kryejnë levizjen",
+      "që ndihmojnë levizjen"
+    ],
+    "correct": 2,
+    "explanation": "Agonistët janë muskujt që kryejnë lëvizjen; antagonistët i kundërvihen, sinergjistët e ndihmojnë."
+  },
+  {
+    "id": "fizioterapi-kineziologji-005",
+    "question": "Abuksioni është lëvizje që:",
+    "answers": [
+      "largon segmentin nga boshti i simetrisë",
+      "afron segmentin me boshtin e simetrisë së trupit",
+      "rrotullon segmentin rreth boshtit të simetrisë",
+      "përkul segmentin rreth boshtit të simetrisë"
+    ],
+    "correct": 0,
+    "explanation": "Abduksioni e largon segmentin nga boshti i simetrisë së trupit."
+  },
+  {
+    "id": "fizioterapi-kineziologji-006",
+    "question": "Kompleksi artikular i supit përbehët nga:",
+    "answers": [
+      "3 artikulacione",
+      "4 artikulacione",
+      "5 artikulacione",
+      "6 artikulacione"
+    ],
+    "correct": 2,
+    "explanation": "Kompleksi i supit ka 5 artikulacione: skapulo-humeral, subdeltoid, skapulo-torakal, akromio-klavikular dhe sterno-klavikular."
+  },
+  {
+    "id": "fizioterapi-kineziologji-007",
+    "question": "Stabiliteti supit sigurohet nga:",
+    "answers": [
+      "muskujt e shpinës",
+      "nga periartikular",
+      "nga presioni atmosferik",
+      "nga menisqet"
+    ],
+    "correct": 1,
+    "explanation": "Stabiliteti i supit sigurohet nga strukturat periartikulare: kapsula, ligamentet, labrumi dhe manshetja rotatore."
+  },
+  {
+    "id": "fizioterapi-kineziologji-008",
+    "question": "Artikulacioni skapulo-humeral eshte artikulacion i tipit:",
+    "answers": [
+      "selar",
+      "cilindrik",
+      "enartroze",
+      "ellipsoid"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni skapulo-humeral është enartrozë (sferik), me lëvizje në tre plane."
+  },
+  {
+    "id": "fizioterapi-kineziologji-009",
+    "question": "Ekstensioni i parakrahut mbi krahun kryhet nga:",
+    "answers": [
+      "muskuli koroko-brakial",
+      "muskuli biceps brachial",
+      "muskuli brakial",
+      "muskuli triceps brakial"
+    ],
+    "correct": 3,
+    "explanation": "Ekstensioni i parakrahut bëhet nga tricepsi brakial; biceps dhe brachialis janë fleksorë."
+  },
+  {
+    "id": "fizioterapi-kineziologji-010",
+    "question": "Kockat karpale janë të vendosura në",
+    "answers": [
+      "2 rreshta",
+      "3 rreshta",
+      "4 rreshta",
+      "5 rreshta"
+    ],
+    "correct": 0,
+    "explanation": "Kockat karpale janë vendosur në 2 rreshta (proksimal dhe distal), me nga 4 kocka secili."
+  },
+  {
+    "id": "fizioterapi-kineziologji-011",
+    "question": "Tuneli karpal ndodhet",
+    "answers": [
+      "tek bryli",
+      "tek parakrahu",
+      "tek kyçi i dores",
+      "tek supi"
+    ],
+    "correct": 2,
+    "explanation": "Tuneli karpal ndodhet në kyçin e dorës, poshtë ligamentit transvers të karpit."
+  },
+  {
+    "id": "fizioterapi-kineziologji-012",
+    "question": "Shtylla kurrizore në norëm paraqet",
+    "answers": [
+      "2 kifoza",
+      "2 hiperkifoza",
+      "3 kifoza",
+      "3 hiperkifoza"
+    ],
+    "correct": 0,
+    "explanation": "Shtylla normale ka 2 kifoza (torakale dhe sakrale) dhe 2 lordoza (cervikale dhe lumbare)."
+  },
+  {
+    "id": "fizioterapi-kineziologji-013",
+    "question": "Artikulacioni kokso-femoral:",
+    "answers": [
+      "është artikulacion shumë stabel",
+      "është artikulacion shumë pak stable",
+      "është artikulacion i palevizshem",
+      "është artikulacion gjysëm i levizshem"
+    ],
+    "correct": 0,
+    "explanation": "Kofsha është artikulacion shumë i qëndrueshëm falë acetabulit të thellë, labrumit, ligamenteve të forta dhe muskujve."
+  },
+  {
+    "id": "fizioterapi-kineziologji-014",
+    "question": "Hernia diskale është me e shpeshtë në regjonin",
+    "answers": [
+      "sakral",
+      "koksigeal",
+      "dorsal",
+      "lombar"
+    ],
+    "correct": 3,
+    "explanation": "Hernia diskale është më e shpeshtë në nivelin lumbar (L4–L5, L5–S1), ku ngarkesa është maksimale."
+  },
+  {
+    "id": "fizioterapi-kineziologji-015",
+    "question": "Frymëmarja tek femrat është:",
+    "answers": [
+      "abdominale",
+      "torakale",
+      "torako-abdominale",
+      "cervikale"
+    ],
+    "correct": 1,
+    "explanation": "Frymëmarrja te femrat është kryesisht torakale, te meshkujt abdominale."
+  },
+  {
+    "id": "fizioterapi-kineziologji-016",
+    "question": "Disku intervertebral tek nje person 20 vjeç përbehët nga:",
+    "answers": [
+      "20% uje",
+      "40% uje",
+      "60% uje",
+      "80% uje"
+    ],
+    "correct": 3,
+    "explanation": "Te i riu bërthama pulpoze e diskut përmban rreth 80% ujë; me moshën kjo përqindje ulet."
+  },
+  {
+    "id": "fizioterapi-kineziologji-017",
+    "question": "Disku intervertebral është më i fryre:",
+    "answers": [
+      "në mëngjes",
+      "në dreke",
+      "mbasdite",
+      "në darkë"
+    ],
+    "correct": 0,
+    "explanation": "Disku është më i fryrë në mëngjes, pas pushimit horizontal; gjatë ditës humbet ujë nga ngarkesa."
+  },
+  {
+    "id": "fizioterapi-kineziologji-018",
+    "question": "Muskujt që thellojnë lordozën lumbare janë:",
+    "answers": [
+      "muskujt gluteal",
+      "muskujt kuadrat lumbar",
+      "muskujt ekstensore te shpines",
+      "muskujt abdominal"
+    ],
+    "correct": 2,
+    "explanation": "Ekstensorët e shpinës e tërheqin kolonën lumbare prapa dhe e thellojnë lordozën."
+  },
+  {
+    "id": "fizioterapi-kineziologji-019",
+    "question": "Muskujt pelvi trokanterik janë muskuj",
+    "answers": [
+      "muskuj ekstrarrotullues të artikulacionit kokso-femoral",
+      "muskuj intrarrotullues të artikulacionit kokso-femoral",
+      "muskuj abduktor të artikulacionit kokso-femoral",
+      "muskuj aduktor të artikulacionit kokso-femoral"
+    ],
+    "correct": 0,
+    "explanation": "Muskujt pelvi-trokanterikë (piriformis, obturatorë, gemelë, quadratus femoris) janë rrotullues të jashtëm të kofshës."
+  },
+  {
+    "id": "fizioterapi-kineziologji-020",
+    "question": "Presioni atmosferik ndikon tek artikulacioni kokso-femoral:",
+    "answers": [
+      "në uljen e stabilitetit",
+      "në rritjen e stabilitetit",
+      "në rrotullimin e kokes femorale",
+      "në rritjen e presionit intrartikular"
+    ],
+    "correct": 1,
+    "explanation": "Presioni atmosferik, falë vakumit intra-artikular, e mban kokën femorale në acetabul dhe rrit stabilitetin."
+  },
+  {
+    "id": "fizioterapi-kineziologji-021",
+    "question": "Normalisht legeni i njeriut është",
+    "answers": [
+      "fleksion",
+      "ekstension",
+      "anteroversion",
+      "retroversion"
+    ],
+    "correct": 2,
+    "explanation": "Normalisht legeni është në anteversion të lehtë, që lidhet me lordozën lumbare fiziologjike."
+  },
+  {
+    "id": "fizioterapi-kineziologji-022",
+    "question": "Legeni përbehët nga",
+    "answers": [
+      "3 kocka",
+      "4 kocka",
+      "5 kocka",
+      "6 kocka"
+    ],
+    "correct": 1,
+    "explanation": "Legeni përbëhet nga 4 kocka: dy kockat koksale, sakrumi dhe koksiksi."
+  },
+  {
+    "id": "fizioterapi-kineziologji-023",
+    "question": "Në grupin e muskujve stabilizues të artikulacionit kokso-femoral futen:",
+    "answers": [
+      "muskujt pelvi-trokanterik",
+      "muskuj iskio-krural",
+      "muskuj femoral",
+      "muskuj tibiale"
+    ],
+    "correct": 0,
+    "explanation": "Muskujt pelvi-trokanterikë janë stabilizues të thellë të kokës femorale në acetabul."
+  },
+  {
+    "id": "fizioterapi-kineziologji-024",
+    "question": "Artikulacioni i gjurit falë prezences së patelës funksionon si një:",
+    "answers": [
+      "lev e llojit të parë",
+      "lev llojit të dytë",
+      "si një çikrik",
+      "si një rrotë"
+    ],
+    "correct": 2,
+    "explanation": "Patella funksionon si çikrik (rrotull), duke ndryshuar drejtimin e forcës së kuadricepsit dhe duke rritur krahun e levës."
+  },
+  {
+    "id": "fizioterapi-kineziologji-025",
+    "question": "Sheshimi i lordozës lombare bëhet:",
+    "answers": [
+      "duke kontaktuar muskujt inklinues të shpinës",
+      "duke kontraktuar muskulin ileopsoas",
+      "duke kontraktuar ekstensoret e shpinës",
+      "duke kontraktuar muskujt abdominal"
+    ],
+    "correct": 3,
+    "explanation": "Muskujt abdominalë ngrenë pjesën e përparme të legenit (retroversion) dhe e sheshojnë lordozën lumbare."
+  },
+  {
+    "id": "fizioterapi-kineziologji-026",
+    "question": "Neurotrazmetitori i plakes neuro-muskulare është:",
+    "answers": [
+      "adrenalina",
+      "noradrenalina",
+      "serotonina",
+      "acetilkolina"
+    ],
+    "correct": 3,
+    "explanation": "Neurotransmetuesi i pllakës neuromuskulare është acetilkolina."
+  },
+  {
+    "id": "fizioterapi-kineziologji-027",
+    "question": "Abduksioni i krahut kryhet:",
+    "answers": [
+      "në plan frontal",
+      "në plan sagital",
+      "në plan hotizontal",
+      "në plan perpendicular"
+    ],
+    "correct": 0,
+    "explanation": "Abduksioni i krahut bëhet në planin frontal."
+  },
+  {
+    "id": "fizioterapi-kineziologji-028",
+    "question": "Hiperkifoza torakale është:",
+    "answers": [
+      "përkulje fiziologjike e shtyllës kurrizore",
+      "përkulje patologjike e shtyllës kurrizore",
+      "përkulje laterale e shtyllës kurrizore",
+      "prezente vetem në adoleshence"
+    ],
+    "correct": 1,
+    "explanation": "Hiperkifoza torakale është rritje patologjike e kurbës fiziologjike torakale."
+  },
+  {
+    "id": "fizioterapi-kineziologji-029",
+    "question": "Kendi diafizar i inklinimit të femurit formohet midis:",
+    "answers": [
+      "diafizës femorale dhe asaj tibiale",
+      "diafizës femorale dhe qafës femorale",
+      "qafës femorale dhe kockave të legenit",
+      "diafizes femorale dhe kockave të legenit"
+    ],
+    "correct": 1,
+    "explanation": "Këndi cerviko-diafizar (i inklinimit, ~125–130°) formohet mes qafës dhe diafizës së femurit."
+  },
+  {
+    "id": "fizioterapi-kineziologji-030",
+    "question": "Këndi i deklinimit femoral formohet midis:",
+    "answers": [
+      "qafës së femurit dhe planit horizontal",
+      "qafës së femurit dhe planit sagital",
+      "qafës së femurit dhe frontal",
+      "diafizës së femurit dhe planit frontal"
+    ],
+    "correct": 2,
+    "explanation": "Këndi i deklinimit (anteversionit) formohet mes boshtit të qafës femorale dhe planit frontal."
+  },
+  {
+    "id": "fizioterapi-kineziologji-031",
+    "question": "Pozicioni këmbë mbi këmbë është:",
+    "answers": [
+      "pozicion jo stable për artikulacionin skapulo-humoral",
+      "pozicion stable për artikulacionin skapulo-humoral",
+      "pozicion stable për artikulacionin kokso-femoral",
+      "pozicion jo stable për artikulacionin kokso-femoral"
+    ],
+    "correct": 3,
+    "explanation": "Kur rri këmbë mbi këmbë, kofsha është në fleksion-adduksion, pozicion jo i qëndrueshëm që favorizon luksacionin posterior."
+  },
+  {
+    "id": "fizioterapi-kineziologji-032",
+    "question": "Disku intervertebral ushqehet:",
+    "answers": [
+      "vetem me proteina",
+      "vetem me aminoacide",
+      "vetem me polisakaride",
+      "me difuzion"
+    ],
+    "correct": 3,
+    "explanation": "Disku intervertebral është avaskular dhe ushqehet me difuzion nga pllakat vertebrale."
+  },
+  {
+    "id": "fizioterapi-kineziologji-033",
+    "question": "Mbajtja e stilolapsit në dorë realizohet nëpermjet një prezë:",
+    "answers": [
+      "pincore",
+      "interdigjitale",
+      "me opozicion suterminal të gishtave",
+      "palmare"
+    ],
+    "correct": 2,
+    "explanation": "Stilolapsi mbahet me opozicion subterminal të gishtave (kapje tridigjitale)."
+  },
+  {
+    "id": "fizioterapi-kineziologji-034",
+    "question": "Mbajtja e shishes realizohet nëpërmjet një preze:",
+    "answers": [
+      "palmare të plotë",
+      "interdigitale",
+      "subtermodigitale",
+      "e vogel"
+    ],
+    "correct": 0,
+    "explanation": "Shishja mbahet me kapje palmare të plotë, ku e gjithë pëllëmba përshtatet rreth objektit."
+  },
+  {
+    "id": "fizioterapi-kineziologji-035",
+    "question": "Kineziologjia:",
+    "answers": [
+      "është terapi e lëvizjes së tokë",
+      "është terapi e lëvizjes së ujë",
+      "studion lëvizjet e trupit të njeriut",
+      "studion strukturën e trupit të njeriut"
+    ],
+    "correct": 2,
+    "explanation": "Kineziologjia studion lëvizjet e trupit të njeriut dhe mekanizmat e tyre."
+  },
+  {
+    "id": "fizioterapi-kineziologji-036",
+    "question": "Muskujt antigravitar qe forcohet te paret tek femija jane:",
+    "answers": [
+      "muskujt flektore te qafes",
+      "muskujt ekstensore te qafes",
+      "muskujt flektore te shpines",
+      "muskujt ekstensore te shpines"
+    ],
+    "correct": 1,
+    "explanation": "Kontrolli i kokës zhvillohet i pari, ndaj ekstensorët e qafës janë muskujt e parë antigravitacionalë që forcohen."
+  },
+  {
+    "id": "fizioterapi-kineziologji-037",
+    "question": "Muskujt e gishtit të madh te dorës janë muskuj të:",
+    "answers": [
+      "eminencës hypotenare",
+      "eminencës tenare",
+      "eminencës mediale",
+      "eminencës laterale"
+    ],
+    "correct": 1,
+    "explanation": "Muskujt e gishtit të madh formojnë eminencën tenare."
+  },
+  {
+    "id": "fizioterapi-kineziologji-038",
+    "question": "Arkitektra nomale e shputës së këmbës te njeriu përmban:",
+    "answers": [
+      "1 hark",
+      "2 harqe",
+      "3 harqe",
+      "4 harqe"
+    ],
+    "correct": 2,
+    "explanation": "Shputa normale ka 3 harqe: medial gjatësor, lateral gjatësor dhe tërthor."
+  },
+  {
+    "id": "fizioterapi-kineziologji-039",
+    "question": "Muskuli triceps sural:",
+    "answers": [
+      "sheshon harkun medial të këmbës",
+      "thellon harkun medial të këmbës",
+      "sheshon harkun lateral të këmbës",
+      "thellon harkun lateral të këmbës"
+    ],
+    "correct": 1,
+    "explanation": "Tricepsi sural, kur shputa mbështetet, ngre thembrën dhe tendos fashën plantare, duke e thelluar harkun medial."
+  },
+  {
+    "id": "fizioterapi-kineziologji-040",
+    "question": "Njeriu ecen në majë të gishtave falë kontaktimit të muskulit:",
+    "answers": [
+      "tibial anterior",
+      "tibial posterior",
+      "triceps sural",
+      "triceps femoral"
+    ],
+    "correct": 2,
+    "explanation": "Qëndrimi në majë të gishtave realizohet nga tricepsi sural (gastroknemius + soleus)."
+  },
+  {
+    "id": "fizioterapi-kineziologji-041",
+    "question": "Muskujt aduktorë ndodhen:",
+    "answers": [
+      "në pjesën mediale të kofshës",
+      "në pjesën laterale të kofshës",
+      "në pjesën anteriore të kofshës",
+      "në pjesën posteriore të kofshës"
+    ],
+    "correct": 0,
+    "explanation": "Muskujt adduktorë ndodhen në pjesën mediale të kofshës."
+  },
+  {
+    "id": "fizioterapi-kineziologji-042",
+    "question": "Muskujt gluteal janë muskuj:",
+    "answers": [
+      "antigravitar dhe ekstensor të artikulacionit kokso-femoral",
+      "ekstensor dhe flektor të artikulacioni kokso-femoral",
+      "flektor dhe intrarrotullues të artikulacioni kokso-femoral",
+      "aduktor dhe intrarrotullues të artikulacioni sakro-iliak"
+    ],
+    "correct": 0,
+    "explanation": "Muskujt gluteal janë ekstensorë të kofshës dhe antigravitacionalë që mbajnë trupin drejt."
+  },
+  {
+    "id": "fizioterapi-kineziologji-043",
+    "question": "Kocka kalkaneale:",
+    "answers": [
+      "bën pjesë në kockat karpale",
+      "bën pjesë në kockat tarsale",
+      "bën pjesë në kockat metakarpale",
+      "bën pjesë në kockat metatarsale"
+    ],
+    "correct": 1,
+    "explanation": "Kalkaneusi është kockë tarsale (thembra)."
+  },
+  {
+    "id": "fizioterapi-kineziologji-044",
+    "question": "Ecja e njeriut ka:",
+    "answers": [
+      "2 faza",
+      "4 faza",
+      "6 faza",
+      "8 faza"
+    ],
+    "correct": 0,
+    "explanation": "Ecja ka dy faza kryesore: faza e mbështetjes dhe faza e lëkundjes."
+  },
+  {
+    "id": "fizioterapi-kineziologji-045",
+    "question": "Shputa e këmbës kur merr kontakt me terenin:",
+    "answers": [
+      "përshtat formën",
+      "e ndryshon formën në mënyrë permanente",
+      "pëson riorientim kockor",
+      "pëson riorentim muskular"
+    ],
+    "correct": 0,
+    "explanation": "Shputa përshtatet me formën e terenit falë elasticitetit të harqeve."
+  },
+  {
+    "id": "fizioterapi-kineziologji-046",
+    "question": "Shtylla kurrizore në pjesën lombo-sakrale:",
+    "answers": [
+      "është shumë delikate",
+      "është shumë e fortë",
+      "paraqet kifozë",
+      "paraqet lordozë"
+    ],
+    "correct": 3,
+    "explanation": "Pjesa lumbo-sakrale paraqet lordozë fiziologjike."
+  },
+  {
+    "id": "fizioterapi-kineziologji-047",
+    "question": "Përkulja e parë që formon shtylla kurrizore e njeriut gjatë zhvllimit intrauterin është:",
+    "answers": [
+      "kifoza",
+      "lordoza",
+      "hiperkifoza",
+      "hiperlordoza"
+    ],
+    "correct": 0,
+    "explanation": "Kurba e parë intrauterine është kifoza e përgjithshme; lordozat zhvillohen pas lindjes."
+  },
+  {
+    "id": "fizioterapi-kineziologji-048",
+    "question": "Gjuri është artikulacion me:",
+    "answers": [
+      "me një gradë lirie",
+      "me dy gradë lirie",
+      "me tre gradë lirie",
+      "me kater gradë lirie"
+    ],
+    "correct": 1,
+    "explanation": "Gjuri ka 2 gradë lirie: fleksion-ekstension dhe rrotullim (kur është i përkulur)."
+  },
+  {
+    "id": "fizioterapi-kineziologji-049",
+    "question": "Muskujt e minencës hypotenare janë muskuj:",
+    "answers": [
+      "motor të gishtit të madh",
+      "motor të gishtit të vogël",
+      "motor të gishtit të dytë",
+      "motor të gishtit të tretë"
+    ],
+    "correct": 1,
+    "explanation": "Muskujt e eminencës hipotenare lëvizin gishtin e vogël."
+  }
+]

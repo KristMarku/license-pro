@@ -1,0 +1,701 @@
+[
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-001",
+    "question": "Koniotomia është ndërhyrje në:",
+    "answers": [
+      "Ligamentin kriko-tiroid",
+      "Unazen e I-III te trakesë",
+      "Unazen e II-III te trakesë",
+      "Unazen e III-IV te trakesë"
+    ],
+    "correct": 0,
+    "explanation": "Koniotomia (krikotiroidotomia) bëhet duke prerë ligamentin (membranën) krikotiroid, mes kërcit tiroid dhe krikoid – rruga më e shpejtë në asfiksi urgjente. Prerjet në unazat e trakesë janë trakeotomi."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-002",
+    "question": "Trupi i huaj në rrugët e poshtme të frymëmarrjes lokalizohet më shpesh në:",
+    "answers": [
+      "Larings",
+      "Trache",
+      "Bronku primar i majtë",
+      "Bronku primar i djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Bronku kryesor i djathtë është më i gjerë, më i shkurtër dhe më vertikal, prandaj trupat e huaj aspirohen më shpesh aty."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-003",
+    "question": "Shkenca e logopedisë merret me:",
+    "answers": [
+      "Rehabilitimin e fëmijës ose të rriturve me çrregullime gjuhësore",
+      "Përmirësimin e aftësisë komunikuese",
+      "Diagnostikimin e çrregullimeve në zhvillimin fizik të fëmijës",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Logopedia merret me vlerësimin dhe rehabilitimin e çrregullimeve të gjuhës, të folurit dhe komunikimit te fëmijët dhe të rriturit. Zhvillimi fizik i fëmijës nuk është fusha e saj."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-004",
+    "question": "Komunikimi shfaq këto funksione:",
+    "answers": [
+      "Kupton por nuk shprehet me të folurin gojorë",
+      "Kupton por shprehet me gjeste figura ose modele",
+      "Perceptues ose Shprehës",
+      "Perceptues dhe Shprehës"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi ka dy funksione që veprojnë së bashku: perceptues (marrja/kuptimi i mesazhit) dhe shprehës (prodhimi i mesazhit)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-005",
+    "question": "Çfarë është komunikimi në shkencën e logopedisë:",
+    "answers": [
+      "Përdorimi i gjuhës orale ose të shkruar për të transmetuar njohuri",
+      "Është formë e intelektit të gjuhës humane",
+      "Ndjek linja direkte ose indirekte të përçimit të informacioni",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi përfshin përdorimin e gjuhës orale/të shkruar, është shprehje e intelektit njerëzor dhe ndjek linja direkte ose indirekte të transmetimit."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-006",
+    "question": "Fonetika ndryshon nga Fonologjia sepse:",
+    "answers": [
+      "Fonetika merret me një fonemë individualisht",
+      "Fonetika merret me disa fonema njëkohësisht",
+      "Foneitka merret me një fonemë në raport me fonemat e tjera",
+      "Fonetika merret me të gjitha fonemat"
+    ],
+    "correct": 0,
+    "explanation": "Fonetika studion tingullin (fonemën) më vete, si prodhohet dhe perceptohet; fonologjia e studion fonemën në raport me fonemat e tjera brenda sistemit."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-007",
+    "question": "Si shpalosen kanalet e komunikimit në shkencën e logopedisë:",
+    "answers": [
+      "Mesazhet i këmbejmë nëpërmjet kanaleve të dëgjimit",
+      "Kodimi është akti i prodhimit të mesazheve në të folur",
+      "Dekodimi është akt i marrjes dhe i interpretimit të mesazheve",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Kanali i komunikimit përfshin këmbimin e mesazheve (kryesisht përmes dëgjimit), kodimin (prodhimi i mesazhit) dhe dekodimin (marrja dhe interpretimi)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-008",
+    "question": "Në sa lloje kontekstesh paraqitet komunikimi:",
+    "answers": [
+      "Kulturor dhe kohor",
+      "Fizik dhe social-psikologjik",
+      "Kulturor dhe fizik",
+      "Fizik social-psikologjik kulturor dhe kohor"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi ndodh gjithmonë brenda katër konteksteve: fizik, social-psikologjik, kulturor dhe kohor."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-009",
+    "question": "Cili bën pjesë në stadet e komunikimit:",
+    "answers": [
+      "Stadi I - 0-10 muajsh",
+      "Stadi II - 10-12 muajsh",
+      "Stadi III - 18-24 muajsh",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Stadi i parë i zhvillimit të komunikimit është periudha paraverbale 0–10 muaj (vokalizime, llokoçitje, kontakt me sy). Intervalet e tjera nuk përputhen me ndarjen e stadeve."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-010",
+    "question": "Mund te flasim për mungesë të komunikimit kur:",
+    "answers": [
+      "Fëmija shpreh preferencat dhe nevojat e tij duke shkëput mardhëniet me mjedisin e jashtëm",
+      "Kur vihet në pikëpyetje zhvillimi i vetë fëmijës",
+      "Çdo fëmijë disponon forma të reduktuara të komunikimi",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Mungesa e komunikimit duket kur fëmija i shpreh nevojat duke shkëputur lidhjen me mjedisin, pra pa ndërveprim me tjetrin."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-011",
+    "question": "Cilat janë funksionet e gjuhës:",
+    "answers": [
+      "Funksioni afektiv",
+      "Funksioni konjitiv",
+      "Funksioni social",
+      "Funksioni afektiv dhe konjitiv"
+    ],
+    "correct": 3,
+    "explanation": "Gjuha ka funksion afektiv (shprehja e emocioneve) dhe konjitiv (mjet i të menduarit dhe njohjes) – dy funksionet bazë të cilave u referohet pyetja."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-012",
+    "question": "Cilat janë format e çrregullimeve gjuhësore:",
+    "answers": [
+      "Çrregullime shqisore",
+      "Çrregullime psikomotore",
+      "Çrregullime të sistemit vestibular",
+      "Asnjëra"
+    ],
+    "correct": 3,
+    "explanation": "Çrregullimet shqisore, psikomotore dhe vestibulare nuk janë forma të çrregullimeve gjuhësore, por gjendje të tjera që mund t'i shoqërojnë."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-013",
+    "question": "Nga ndryshon vonesa e të folurit nga çrregullimi gjuhësor:",
+    "answers": [
+      "Vonesa e të folurit është vështirësi në shqiptim që zgjat ne periudhat 3-4 vjeç",
+      "Çrregullimi gjuhësor ka të bëjë me çregullim të zhvillimit motor dhe shoqërohet me çrregullime të motorikës buco-faciale",
+      "Vonesa e të folurit është vështirësi në shqiptim që zgjat në periudhat 3-4 vjeç dhe çrregullimi gjuhësor ka të bëjë me çrregullim të zhvillimit motor dhe shoqërohet me çrregullime të motorikës buco-faciale",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Vonesa e të folurit është vështirësi shqiptimi që vazhdon në 3–4 vjeç; çrregullimi gjuhësor lidhet me zhvillimin motor dhe motorikën buko-faciale. Të dyja pohimet e bëjnë dallimin."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-014",
+    "question": "Vonesa e thjështë e gjuhës ka lidhje me:",
+    "answers": [
+      "Me çrregullime të personalitetit",
+      "Me çrregullime dëgjimore",
+      "Me një strukturë semantike e gramatikore të kufizuar",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Vonesa e thjeshtë e gjuhës është gjuhë e kufizuar në semantikë e gramatikë, pa shkak dëgjimor apo psikiatrik."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-015",
+    "question": "Disfazia nuk shkakton tek individi:",
+    "answers": [
+      "Isuficensë në perceptimin auditivo - verbal",
+      "Shtrembërime shqiptimi",
+      "Shtrembërime gramatikore dhe semantike",
+      "Shtrembërime të posturës"
+    ],
+    "correct": 3,
+    "explanation": "Disfazia prek perceptimin auditivo-verbal, shqiptimin, gramatikën dhe semantikën; postura nuk ka lidhje me gjuhën."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-016",
+    "question": "Cilat janë vështirësitë e hasura nga personat me paralizë cerebrale (IMC) që mund të influencojnë në të folur dhe komunikim:",
+    "answers": [
+      "Vështirësi në të folur + Vështirësi për të treguar me gisht",
+      "Vështirësi për të treguar me gisht + Paaftësi për të dalluar stimujt",
+      "Vështirësi për të kuptuar mjedisin e jashtëm",
+      "Paaftësi për të dalluar stimujt"
+    ],
+    "correct": 0,
+    "explanation": "Në paralizën cerebrale dëmtimi motor shkakton vështirësi në të folur (dizartri) dhe në treguarin me gisht, që pengon edhe komunikimin alternativ."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-017",
+    "question": "Sipas kritereve të DSM-IV një person diagnostikohet si \" autik \" pikërisht se paraqet një shtrembërim cilësor të komunikimit në të paktën në një nga elementët e mëposhtëm:",
+    "answers": [
+      "Vështirësi për të hyrë ose vazhduar një bashkëbisedim me një tjetër + përsëritës të të folurit",
+      "Belbëzim",
+      "Jargë pa pushim të cilat mund të pengojnë të folurin",
+      "Përdorim stereotipi dhe përsëritës të të folurit + Belbëzim"
+    ],
+    "correct": 0,
+    "explanation": "DSM-IV kërkon dëmtim cilësor të komunikimit: vështirësi për të nisur ose mbajtur bisedë dhe përdorim stereotip/përsëritës të gjuhës. Belbëzimi nuk është kriter i autizmit."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-018",
+    "question": "Ekolalia është një veçanti e të folurit e cila vihet re tek disa fëmijë autik. Bëhet fjalë për:",
+    "answers": [
+      "Përsëritje të fjalëve ose fjalive të dëgjuara menjëherë ose pas një farë kohe",
+      "Zhargon e folur e pakuptueshme karakteristikë e fëmijës autik",
+      "Mënyrë të foluri me një zë monokordë (pa intonacion në mënyrë mekanike)",
+      "Vështirësi të perceptimit sensorial të tingujve (fjalët perceptohen si jehonë)"
+    ],
+    "correct": 0,
+    "explanation": "Ekolalia është përsëritja e fjalëve ose fjalive të dëgjuara, menjëherë (e menjëhershme) ose më vonë (e vonuar)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-019",
+    "question": "Logopedisti është një profesionist i fushës së komunikimit dhe të folurit Cilat janë 6 aktivitetet që pasojnë njera-tjetrën që ai i realizon me një fëmijë me vështirësi në komunikim:",
+    "answers": [
+      "1° Vlerësim 2° Interpretim 3° Vëzhgim 4° Planifikim i aktiviteteteve 5° Zbatimi i programit terapeutik 6° Rivlerësim",
+      "1° Vlerësim 2° Vëzhgim 3° Interpretim 4° Planifikim i aktiviteteve 5° Zbatimi i programit terapeutik 6° Rivlerësim",
+      "1 ° Vëzhgim 2° Vlerësim 3° Interpretim 4° Planifikim i aktiviteteve 5° Zbatim i programit terapeutik 6° Rivlerësim",
+      "1° Interpretim 2° Vëzhgim 3° Vlerësim 4° Planifikim i aktiviteteve 5° Zbatim i programit terapeutik 6° Rivlerësim"
+    ],
+    "correct": 2,
+    "explanation": "Rendi logjik: fillimisht vëzhgim, pastaj vlerësim, interpretim i të dhënave, planifikim, zbatim i terapisë dhe në fund rivlerësim."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-020",
+    "question": "Cilat sfera duhet të përfshijë vlerësimi i logopedit:",
+    "answers": [
+      "Autonomia+Motriciteti",
+      "Komunikimi",
+      "Leximi",
+      "Shoqërizimi+Komunikimi+Leximi"
+    ],
+    "correct": 3,
+    "explanation": "Vlerësimi logopedik duhet të përfshijë shoqërizimin, komunikimin dhe leximin, pra fëmijën në tërësi dhe jo një sferë të vetme."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-021",
+    "question": "Logopedisti duhet t'u lejojë fëmijëve që paraqesin vështirësi në lexim të zhvillojnë strategji leximi efikase dhe pikërisht:",
+    "answers": [
+      "Të ndërgjegjësohen që fjalët formohen me rrokje dhe fonema",
+      "Të bashkojnë fjalën e shkruar figurën dhe fjalën e gjuhës së folur",
+      "Të analizojnë dhe manipulojnë përbërësit e fjalës",
+      "Të organizojnë klasifikojnë krahasojnë informacionet",
+      "Të gjitha"
+    ],
+    "correct": 4,
+    "explanation": "Strategjitë efikase të leximit përfshijnë ndërgjegjësimin fonologjik, lidhjen fjalë–figurë–fjalë e folur, analizën e fjalës dhe organizimin e informacionit."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-022",
+    "question": "Strategjia e profesionistëve dhe prindërve për të pasuruar fjalorin tek fëmijët në vështirësi synon:",
+    "answers": [
+      "Të tregojë sa më shpesh tregime përalla+Të kopjojë çdo ditë fjalët që përdorim në një fletë",
+      "Të zhvillojë lojën simbolike dhe të verbalizojë atë që bëjmë+Të tregojë sa më shpesh tregime përralla",
+      "Të kopjojë çdo ditë fjalët që përdorim në një fletë",
+      "Ta bëjmë fëmijën që të përsërisë në mënyrë sistematike fjalët që shqiptojmë"
+    ],
+    "correct": 1,
+    "explanation": "Fjalori pasurohet me lojë simbolike, duke verbalizuar veprimet dhe duke treguar shpesh përralla – në kontekst kuptimplotë, jo me kopjim apo përsëritje mekanike."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-023",
+    "question": "Puna e logopedistit me një fëmijë polihandikap përfshin:",
+    "answers": [
+      "Zhvillimin e gjuhës së shenjave",
+      "Të mësuarin e shkrimit dhe leximit",
+      "Përmirësimin e gëlltitjes dhe ushqyerjes",
+      "Të mësuarit e shkrimit braj"
+    ],
+    "correct": 2,
+    "explanation": "Te fëmija polihandikap prioritet logopedik janë funksionet oro-motore: gëlltitja dhe ushqyerja e sigurt, bazë edhe për të folurin."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-024",
+    "question": "Cilat janë strategjitë ose qëndrimet e logopedistit që favorizojnë zhvillimin e të folurit tek fëmijët që paraqesin një vonesë mendore:",
+    "answers": [
+      "Të korrigjojë në mënyrë sistematike fëmijët duke kërkuar që ata të përsërisin në mënyrë korrekte fjalët e propozuara",
+      "Të evitojë përdorimin e suporteve të tilla si figurat të cilat e bëjnë fëmijën dembel dhe nuk e motivojnë që të flasë Të favorizojë shkëmbimet orale",
+      "Ti japi vlerë verbalizimit Të përdorë një gjuhë të thjështë dhe të propozojë modele korrekte",
+      "Të përdorë suporte të ndryshme (objekte figura simbole) për të favorizuar komunikimin dhe t'i japi vlerë verbalizimit"
+    ],
+    "correct": 3,
+    "explanation": "Te vonesa mendore komunikimi favorizohet me mbështetje konkrete (objekte, figura, simbole) dhe duke vlerësuar çdo përpjekje verbale, jo me korrigjim sistematik."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-025",
+    "question": "Çfarë këshillash mund ti japë një logopedist prindërve për të zhvilluar një komunikim të hershëm me fëmijën e tyre trizomik:",
+    "answers": [
+      "T'i japin fëmijës objekte konkrete ose figura por të evitojnë të folurën (e folura është tepër komplekse për një bebe trizomike)",
+      "Të shumfishojnë situatat në të cilat prindërit dhe fëmijët alternojnë rolet (vokalizim i fëmijës pastaj i prindërve…) dhe kjo i lejon fëmijës kënaqësinë e të folurit dhe komunikimit duke luajtur me të",
+      "T'i lejojnë fëmijës të zbulojë kënaqësinë e të folurit dhe të komunikimit duke luajtur me të",
+      "Të pushojnë fëmijën me qëllim që të përtërijë forcat të evitojnë stimulimin e tepërt dhe ta lënë sa më shpesh të jetë e mundur me një arush ose një objekt që atij i pëlqen shumë"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmija me trizomi 21 rekomandohen situata me role që alternohen (fëmija vokalizon – prindi përgjigjet), që i japin kënaqësinë e komunikimit përmes lojës."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-026",
+    "question": "\"Komunikimi alternativ\":",
+    "answers": [
+      "Është një komunikim që alternon midis punës së logopedistit dhe punës së mësuesit (bashkëpunim)",
+      "Është zhvillimi i mjeteve të tjera përveç atij të gjuhës së folur për personat që kanë vështirësi në të folur si dhe një komunikim \"plotësues\" në masën që propozon suporte të ndryshme për të rritur kompetencat në komunikim",
+      "Është vendimi për t'u përqëndruar vetëm në gjuhën e folur sesa të zhvillojë mënyra të tjera komunikimi (me gjeste fjalë të shkruara…)",
+      "Është një komunikim \"plotësues\" në masën që propozon suporte të ndryshme për të rritur kompetencat në komunikim"
+    ],
+    "correct": 1,
+    "explanation": "Komunikimi alternativ zhvillon mjete të tjera përveç të folurit (gjeste, figura, piktograme) dhe është plotësues kur shton mbështetje për komunikimin."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-027",
+    "question": "Një \"piktogram \":",
+    "answers": [
+      "Është një përfytyrim grafik një vizatim i stilizuar që ka funksionin e një shenje",
+      "Është një njësi matëse e gabimeve fonologjike për fëmijët në moshë fare të vogël",
+      "Është një pikëpamje e ndryshme mbi çështjet e lidhura me zhvillimin e të folurit",
+      "Është një fjalë e shkruar në braj për fëmijët e verbër"
+    ],
+    "correct": 0,
+    "explanation": "Piktogrami është vizatim i stilizuar që funksionon si shenjë për një objekt, veprim ose ide."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-028",
+    "question": "Një \" tabelë komunikimi \":",
+    "answers": [
+      "Është një seri piktogramash të mbledhura në një faqe sipas një tematike që shërben si suport komunikimi dhe është suport për gjuhën e folur që propozon përfytyrime grafike të cilat lejojnë të shprehin një ide një nevojë…",
+      "Është një suport për gjuhën e folur që propozon përfytyrime grafike të cilat lejojnë të shprehin një ide një nevojë…",
+      "Është një tabllo e realizuar nga një artist që paraqet vështirësi të komunikimit gojor ose me shkrim",
+      "Është një pikturë që paraqet suportet e ndryshme të komunikimit (telefon internet ipad…) që i gjejmë në epokën e sotme"
+    ],
+    "correct": 0,
+    "explanation": "Tabela e komunikimit është grup piktogramash të organizuara sipas temës në një faqe, që i lejon personit të shprehë ide e nevoja."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-029",
+    "question": "Cfarë kuptimi ka për një profesionist të gjuhës: \"Fëmija nuk luan për të mësuar por ai mëson duke luajtur Fëmija nuk flet për të mësuar por ai mëson duke folur… \":",
+    "answers": [
+      "Fëmija nuk mëson të flasë duke luajtur por në sajë të përpjekjeve konstante të prindërve dhe profesionistëve që e rrethojnë atë",
+      "E folura është diçka ekstremisht serioze nuk bëhet fjalë të luash për të mësuar",
+      "Të mësuarit e gjuhës mund të bëhet nëpërmjet lojës",
+      "Fëmija që nuk flet nuk mund të mësojë"
+    ],
+    "correct": 2,
+    "explanation": "Fjalia nënkupton se loja dhe të folurit janë vetë rruga e të mësuarit: gjuha mësohet natyrshëm përmes lojës."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-030",
+    "question": "Të komunikosh do të thotë:",
+    "answers": [
+      "Të përdorësh gjuhën e nënës",
+      "Të japësh një informacion për të tjerët",
+      "Të pyesim dikë për diçka",
+      "Të dish të flasësh"
+    ],
+    "correct": 1,
+    "explanation": "Të komunikosh do të thotë të transmetosh një informacion te tjetri; gjuha amtare ose aftësia për të folur janë vetëm mjete."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-031",
+    "question": "Në ç'moshë fëmija e bën të tijën gjuhën:",
+    "answers": [
+      "12 muajsh",
+      "3 vjeç",
+      "6 vjeç",
+      "8 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Rreth moshës 3 vjeç fëmija e ka përvetësuar bazën e gjuhës (fjalor, fjali, gramatikë elementare) dhe e përdor si mjet të vetin."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-032",
+    "question": "Etapa paragjuhësore mbulon moshën:",
+    "answers": [
+      "0-5 muaj",
+      "0-18 muaj",
+      "2-3 vjeç",
+      "Mbi 6 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Etapa paragjuhësore zgjat nga lindja deri afërsisht 12–18 muaj, para se fjalët e para të përdoren në mënyrë sistematike."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-033",
+    "question": "Logopedistët janë specialistë:",
+    "answers": [
+      "Klinik",
+      "Biologjik",
+      "Social",
+      "Para-Klinik"
+    ],
+    "correct": 3,
+    "explanation": "Logopedi është profesionist paramjekësor (para-klinik): vlerëson dhe rehabiliton në bashkëpunim me mjekun, pa vendosur diagnozë mjekësore."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-034",
+    "question": "Disfazia është:",
+    "answers": [
+      "Vështirësi në të kuptuar",
+      "Çrregullim i shprehjes verbale",
+      "Belbëzim",
+      "Mutizëm"
+    ],
+    "correct": 1,
+    "explanation": "Disfazia është çrregullim specifik i zhvillimit të gjuhës, kryesisht i shprehjes verbale (strukturim fjalish, gramatikë, fjalor)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-035",
+    "question": "Vonesa e lehtë e gjuhës është:",
+    "answers": [
+      "Gërmëzimi",
+      "Surdomutizëm",
+      "Mutizëm selektiv",
+      "Vonesa e fjalës së pare"
+    ],
+    "correct": 3,
+    "explanation": "Vonesa e lehtë e gjuhës shfaqet kryesisht me vonesë të fjalës së parë, pa patologji tjetër shoqëruese."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-036",
+    "question": "Vonesa e gjuhës është:",
+    "answers": [
+      "Belbëzim",
+      "Paaftësia për të vargëzuar tingujt në fjalë",
+      "Mutizëm selektiv",
+      "Defekt i dëgjimit"
+    ],
+    "correct": 1,
+    "explanation": "Vonesa e gjuhës (e të folurit) është vështirësi për të vargëzuar tingujt në fjalë, ndërkohë që tingujt e veçuar mund të prodhohen."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-037",
+    "question": "Dislalia është:",
+    "answers": [
+      "Vonesë në fjalën e parë",
+      "Defekt në shqiptimin e tingullit",
+      "Surdomutizëm",
+      "Paaftësia për të vargëzuar tingujt në fjalë"
+    ],
+    "correct": 1,
+    "explanation": "Dislalia është defekt në shqiptimin e një ose disa tingujve (zëvendësim, shtrembërim, mungesë), me origjinë funksionale."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-038",
+    "question": "Cila nga çrregullimet gjuhësore është prezent në prapambetjen mendore të moderuar:",
+    "answers": [
+      "Vonesa e fjalës së parë",
+      "Logorea",
+      "Disfazia",
+      "Belbëzimi"
+    ],
+    "correct": 0,
+    "explanation": "Në prapambetjen mendore të moderuar tipike është vonesa e madhe e fjalës së parë dhe e gjithë zhvillimit gjuhësor."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-039",
+    "question": "Cili organ është quajtur “gjenerator i zërit”:",
+    "answers": [
+      "Truri",
+      "Laringu",
+      "Mushkëritë",
+      "Diafragma"
+    ],
+    "correct": 1,
+    "explanation": "Laringu, me kordat vokale, është \"gjeneratori i zërit\": dridhja e kordave prodhon tingullin; mushkëritë japin rrymën e ajrit."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-040",
+    "question": "Trajtimi më i rëndësishëm i otiteve externe difuze është:",
+    "answers": [
+      "Pika me efekt anti-stafilokoksik",
+      "Antibiotikë sistemike",
+      "Pastrimi i mire i kanalit",
+      "Përdorimi i kompresave të ngrohta"
+    ],
+    "correct": 2,
+    "explanation": "Në otitin ekstern difuz hapi kryesor është pastrimi i mirë i kanalit, që pikat lokale të arrijnë lëkurën e infektuar."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-041",
+    "question": "Antibiotiku më i zgjedhur tek fëmijët nën 5 vjeç që vuajnë me Otitis Media Akuta është:",
+    "answers": [
+      "Ampicilina",
+      "Eritromicina",
+      "Tetraciklina",
+      "Gentamicina"
+    ],
+    "correct": 0,
+    "explanation": "Për otitin medial akut te fëmijët zgjedhja e parë janë aminopenicilinat (ampicilinë/amoksicilinë). Tetraciklina kundërindikohet <8 vjeç, gentamicina është ototoksike."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-042",
+    "question": "Çarja traumatike e membranës timpanike e shoqëruar me ulje të dëgjimit dhe marrje mendsh mund të jetë:",
+    "answers": [
+      "Dislokimi i incusit",
+      "Subluksacion i bazës së stapesit",
+      "Labirintit bakterial",
+      "Morbus Menier"
+    ],
+    "correct": 1,
+    "explanation": "Perforimi traumatik me ulje dëgjimi dhe marramendje sugjeron dëmtim të veshit të brendshëm, si subluksacion i bazës së stapesit (fistulë perilimfatike)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-043",
+    "question": "Sinuziti maksilar akut shoqërohet shpesh me dhimbje në këtë dhëmb:",
+    "answers": [
+      "Kaninin",
+      "Premolarin e parë",
+      "Molarin e parë",
+      "Molarin e tretë"
+    ],
+    "correct": 2,
+    "explanation": "Rrënjët e molarit të parë të sipërm janë shumë afër dyshemesë së sinusit maksilar, prandaj sinuziti jep shpesh dhimbje aty."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-044",
+    "question": "Bllokimi i hundës i shoqëruar me lotim dhe rrjedhje të ujshme të hundës në mungesë të alergjisë mund të jetë:",
+    "answers": [
+      "Riniti bakterial",
+      "Riniti viral",
+      "Etmoiditi",
+      "Dakrocistoriniti"
+    ],
+    "correct": 1,
+    "explanation": "Bllokim hunde me sekrecion të ujshëm dhe lotim pa alergji është tipik për rinitin viral (ftohja e zakonshme); sekrecioni bakterial është purulent."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-045",
+    "question": "Shenja e parë klinike e një tumori të lokalizuar në kordat vokale është:",
+    "answers": [
+      "Vështiresia në frymëmarrje",
+      "Ngjirja e zërit",
+      "Zmadhimi i gjendrave limfatike",
+      "Hemorragjia"
+    ],
+    "correct": 1,
+    "explanation": "Tumori i kordave vokale jep herët ngjirje zëri, sepse edhe një lezion i vogël pengon dridhjen e kordës."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-046",
+    "question": "Cili nga përkufizimet rreth abcesit peritonsillar është i vërtetë :",
+    "answers": [
+      "Tenton të jetë i dyanshëm",
+      "Antibiograma është zakonisht negative",
+      "Edema e uvules është e pazakontë",
+      "Drenimi duhet të kryhet pas 72 orësh që përdor antibiotikë",
+      "Penicilina është antibiotiku i zgjedhur"
+    ],
+    "correct": 4,
+    "explanation": "Abscesi peritonsilar shkaktohet kryesisht nga streptokoku, ndaj penicilina është antibiotiku i zgjedhur. Zakonisht është njëanësh, me uvulë të edemuar, dhe drenohet sapo diagnostikohet."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-047",
+    "question": "Ne trajtimin e nje fëmije me epiglotit duhet shmangur përveç:",
+    "answers": [
+      "Antibiogramë e epiglotit",
+      "Të pergatitemi për një trakeotomi të menjëhershme",
+      "Fëmija të rrijë shtrirë",
+      "Të behen rreze X ne rruget e frymemarrjes",
+      "Të palpohet laringsi nga jashtë"
+    ],
+    "correct": 1,
+    "explanation": "Te epiglotiti çdo manipulim (shtrirje, palpim, ekzaminim, grafi, kampionim) mund të shkaktojë bllokim total. Përgatitja për intubim/trakeotomi të menjëhershme është e vetmja masë e domosdoshme."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-048",
+    "question": "Vendi me i shpeshtë i vendosjes se nodujve vokale (nodujt e kengetareve) ne larings është:",
+    "answers": [
+      "Komisura anteriore",
+      "1/3 anteriore e kordes vokale te vertete",
+      "Bashkimi mes 1/3 anteriore dhe 1/3 mesme te kordes vokale",
+      "1/3 e mesme e kordes se vertete vokale"
+    ],
+    "correct": 2,
+    "explanation": "Nodulet vokale formohen në bashkimin e 1/3 së përparme me 1/3 e mesme të kordës vokale, ku dridhja dhe fërkimi janë maksimale."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-049",
+    "question": "Çrregullimi i artikulimit me natyrë funksionale klasifikohet me termin:",
+    "answers": [
+      "Dizartria",
+      "Disglosia",
+      "Dislalia",
+      "Afonia"
+    ],
+    "correct": 2,
+    "explanation": "Dislalia = çrregullim funksional i artikulimit; dizartria ka shkak neurologjik, disglosia shkak anatomik."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-050",
+    "question": "Në pacientët me dhimbje në gëlltitje dhimbje në regjionin e kartilagos krikoide pa stridor me një histori të mundshme të trupit te huaj me një pergjigje negative nga laringoscopia indirekte duhet:",
+    "answers": [
+      "T'i japim pacientit te kaloje uje",
+      "T'i japim bukë të thekur",
+      "Të bejme manovren e Heimlich",
+      "Të bejme Laryngoscopine direkte"
+    ],
+    "correct": 3,
+    "explanation": "Me dyshim për trup të huaj dhe laringoskopi indirekte negative duhet laringoskopi direkte; ujë/bukë mund ta shtyjnë, Heimlich bëhet vetëm në asfiksi."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-051",
+    "question": "Folikuliti i hundes është infeksion :",
+    "answers": [
+      "Streptokoksik",
+      "Pneumokoksik",
+      "Stafilokoksik",
+      "Viral"
+    ],
+    "correct": 2,
+    "explanation": "Folikuliti i vestibulit nazal është infeksion i folikulit të qimes nga Staphylococcus aureus."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-052",
+    "question": "Trajtimi i hematomës së septumit nazal ka si proçedure kryesore:",
+    "answers": [
+      "Kauterizimin e konkave",
+      "Tamponadën anteriore",
+      "Antibiotikoterapinë",
+      "Drenimin kirurgjikal"
+    ],
+    "correct": 3,
+    "explanation": "Hematoma e septumit duhet drenuar kirurgjikalisht urgjentisht, përndryshe çon në abscess dhe nekrozë të kërcit (hundë \"shalë\")."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-053",
+    "question": "Otiti ekstern nuk ka:",
+    "answers": [
+      "Dhimbje në prekjen e tragusit",
+      "Edemë të kanalit të jashtëm të dëgjimit",
+      "Perforacion të membranës Tympanike në pars flaksida",
+      "Sekrecione në kanalin e jashtëm të dëgjimit"
+    ],
+    "correct": 2,
+    "explanation": "Otiti ekstern jep dhimbje në tragus, edemë dhe sekrecion të kanalit; perforacioni i membranës timpanike në pars flaccida lidhet me patologjinë e veshit të mesëm (kolesteatomë)."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-054",
+    "question": "Sipas CIF (Klasifikimi ndërkombëtar i funksionimit i handikapit dhe i shëndetit) çfarë e krijon \"handikapin\":",
+    "answers": [
+      "Është ashpërsia e dëmtimit fizik shqisor ose mendor (psh nëse personi është i dëmtuar rëndë në nivel të komunikimit mund të pohojmë se ai është \" handikap \") që krijon dhe përcakton \"",
+      "Niveli intelektual është faktori i vetëm i cili lejon të përcaktojmë një person si \" handikap \" Në fakt një person që ka një inteligjencë normale edhe pse mund të ketë çrregullime të tjera nuk mund të konsiderohet si \"handikap \"",
+      "\"Handikapi\" përcaktohet nga paaftësia e personit për të kryer këtë apo atë veprim Kështu psh një person i verbër është detyrimisht \" handikap \" sepse është i paaftë të lexojë një tekst në një gazetë ose një titër në televizor",
+      "Defiçenca e personit (për shembull një IMC) paaftësia e tij (për shembull vështirësitë e tij për t'u shprehur verbalisht) si dhe shikimi social (dmth mënyra sesi e konsideron shoqëria) krijon atë që e quajmë \"handikap\""
+    ],
+    "correct": 3,
+    "explanation": "Sipas CIF, handikapi lind nga ndërveprimi i deficitit, paaftësisë dhe mënyrës si e sheh shoqëria personin – nuk varet vetëm nga dëmtimi."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-055",
+    "question": "Logopedisti i kushton një vëmendje të veçantë vështirësive që ndesh fëmija në shkollimin e tij dhe pikërisht:",
+    "answers": [
+      "Çrregullimeve të gjuhës së folur dhe të shkruar (disfazi disleksi disortografi) çrregullime të zhvillimit motor (disgrafia ose dispraksia) si dhe çrregullime logjiko-matematike",
+      "Çrregullime të zhvillimit psikomotor (ekuilibri koordinimi - ndarja e lëvizjeve lateraliteti)",
+      "Çrregullime të zhvillimit motor të tilla si disgrafia ose dispraksia",
+      "Çrregullime logjiko-matematike"
+    ],
+    "correct": 0,
+    "explanation": "Logopedi ndjek gjuhën e folur e të shkruar (disfazi, disleksi, disortografi), çrregullimet motore (disgrafi, dispraksi) dhe ato logjiko-matematike."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-056",
+    "question": "Një fëmijë që paraqet një vonesë mendore të moderuar dhe nuk flet është i integruar në shkollën e fshatit të tij Ai është i ulur në fund të klasës por duke mos përfituar asnjë mbështetje shkollore ose logopedie nuk merr pjesë aspak në aktivitetet që organizon mësuesja Në të shumtën e kohës ai është izoluar sepse fëmijët e tjerë kanë tendencë ta përjashtojnë Në këtë rast ne mund të flasim për integrim:",
+    "answers": [
+      "Fizik",
+      "Social",
+      "Funksional",
+      "Fizik social dhe funksional"
+    ],
+    "correct": 0,
+    "explanation": "Fëmija është fizikisht në klasë, por pa marrëdhënie me shokët (s'ka integrim social) dhe pa pjesëmarrje në aktivitete (s'ka integrim funksional): integrim vetëm fizik."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-057",
+    "question": "Kur një person i rritur i drejtohet një fëmije që ka vështirësi në të folur ai përdor një \" langage modulé \" që karakterizohet nga:",
+    "answers": [
+      "Një artikulim më i kontrolluar + Një i folur më i ngadaltë",
+      "Një i folur më i ngadaltë + Fjali më të gjata",
+      "Një fjalor shumë i varfër + Fjali më të gjata",
+      "Fjali më të gjata"
+    ],
+    "correct": 0,
+    "explanation": "Gjuha e moduluar karakterizohet nga artikulim më i kontrolluar dhe ritëm më i ngadaltë, me fjali të shkurtra e të thjeshta."
+  },
+  {
+    "id": "logopedi-neurolinguistika-rehabilitim-folurit-058",
+    "question": "Klasifiko objektivat nga më i madhi (1) tek më preçizët (3):",
+    "answers": [
+      "Objektiva të ndërmjetëm objektiva specifikë objektiva të përgjithshëm",
+      "Objektiva të përgjithshëm objektiva specifikë objektiva të ndërmjetëm",
+      "Objektiva të përgjithshëm objektiva të ndërmjetëm objektiva",
+      "Objektiva globalë objektiva të përgjithshëm objektiva specifikë"
+    ],
+    "correct": 3,
+    "explanation": "Nga më i gjeri te më i sakti: objektiva globalë → të përgjithshëm → specifikë."
+  }
+]

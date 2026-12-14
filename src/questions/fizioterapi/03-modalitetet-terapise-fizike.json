@@ -1,0 +1,590 @@
+[
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-001",
+    "question": "Terapia me rreze ultraviolet përdoret në pacientët me:",
+    "answers": [
+      "tendinit të muskulit biceps në fazën akute",
+      "ne traumat e freskëta",
+      "ne linfedemat e komplikuara",
+      "ne patologjitë degjenerative në fazën kronike"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet UV kanë efekt biostimulues dhe trofik, ndaj përdoren në patologjitë degjenerative në fazë kronike; në fazë akute dhe trauma të freskëta shmangen."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-002",
+    "question": "Pas një aksidenti në shtëpi një fëmijë ka pësuar një traum kontuzive në rregonin gluteal. Çfare modaliteti duhet të përdoret menjeherë pas traumës:",
+    "answers": [
+      "termoterapi endogjene",
+      "terapi me ultratinguj",
+      "krioterapi",
+      "markoniterapi"
+    ],
+    "correct": 2,
+    "explanation": "Pas traumës kontuzive aplikohet menjëherë krioterapia: shkakton vazokonstriksion, ul hematomën, edemën dhe dhimbjen. Nxehtësia e shton gjakderdhjen."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-003",
+    "question": "Cila frequence e ultratingujve është më penetruese në inde:",
+    "answers": [
+      "1 MHz",
+      "2 MHz",
+      "3 MHz",
+      "4 MHz"
+    ],
+    "correct": 0,
+    "explanation": "Sa më e ulët frekuenca e ultratingujve, aq më thellë depërtojnë: 1 MHz arrin inde të thella, 3 MHz mbetet sipërfaqësor."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-004",
+    "question": "Manjeto terapia është:",
+    "answers": [
+      "elektroterapi e kombinuar",
+      "elektroterapi direkte",
+      "elektroterapi indirekte",
+      "elektroterapi me fushë të gjerë"
+    ],
+    "correct": 2,
+    "explanation": "Magnetoterapia vepron me fushë magnetike që indukton rryma në inde pa kontakt elektrik direkt, pra është elektroterapi indirekte."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-005",
+    "question": "Terapi me mikrovale quhet ndryshe:",
+    "answers": [
+      "markoniterapi",
+      "terapi ne furë të nxehtë",
+      "tekarterapi",
+      "radarterapi"
+    ],
+    "correct": 3,
+    "explanation": "Terapia me mikrovalë quhet edhe radarterapi, sepse përdor valë elektromagnetike si ato të radarit."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-006",
+    "question": "Modalitetet e terapisë fizike:",
+    "answers": [
+      "janë pjesë e kineziterapisë",
+      "janë pjesë e hidrokineziterapisë",
+      "janë terapi hyrëse në rehabilitim",
+      "janë terapi zëvëndësuese të kineziterapise"
+    ],
+    "correct": 2,
+    "explanation": "Modalitetet fizike (nxehtësi, rrymë, ultratinguj) përgatitin indet (ulin dhimbjen e spazmën), prandaj janë terapi hyrëse para kinezioterapisë."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-007",
+    "question": "Elektrostimulimi është terapi fizike që përdoret për të stimuluar:",
+    "answers": [
+      "muskulin e inervuar dhe nervat periferike",
+      "muskulin e denervuar dhe nervat periferike",
+      "muskulin e inervuar dhe muskulin e denervuar",
+      "nervat periferike dhe palcën e kurrizit"
+    ],
+    "correct": 2,
+    "explanation": "Elektrostimulimi përdoret si për muskulin e inervuar (forcim) ashtu edhe për muskulin e denervuar (ruajtje e trofikës)."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-008",
+    "question": "T.E.N.S është terapi antalgjike që e ul dhimbjen nëpërmjet:",
+    "answers": [
+      "stimulimit të prodhimit të dopamines",
+      "nëpërmjet sistemit të kontrollit te portës në palcën e kurrizit",
+      "nëpërmjet bllokimit të impulsive në fibrat nervore me kaliber të madh",
+      "nëpërmjet shtimit të impulsive në fibrat nervore me kaliber të vogel"
+    ],
+    "correct": 1,
+    "explanation": "TENS stimulon fibrat me kalibër të madh, të cilat \"mbyllin portën\" në brirët e pasmë të palcës dhe bllokojnë kalimin e dhimbjes."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-009",
+    "question": "Lazerterapia në rehabilitim nuk aplikohet:",
+    "answers": [
+      "me kontakt direkt",
+      "me skanim",
+      "në herpës simpleks",
+      "direkt në sy"
+    ],
+    "correct": 3,
+    "explanation": "Lazeri nuk drejtohet kurrë direkt në sy, sepse rrezja koherente dëmton retinën; gjatë seancës përdoren syze mbrojtëse."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-010",
+    "question": "Sipas parimit të Arkimedit trupi i zhytur në një teren ujor",
+    "answers": [
+      "peshon më shumë",
+      "peshon më pak",
+      "nuk i ndryshon pesha",
+      "pëson deformime të formës"
+    ],
+    "correct": 1,
+    "explanation": "Sipas Arkimedit, ujë ushtron një forcë shtytëse lart, prandaj trupi i zhytur peshon më pak – parimi i hidrokinezioterapisë."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-011",
+    "question": "Në tendinitin e kalçifikuar modaliteti i tepapise fizike më efikas është:",
+    "answers": [
+      "krioterapia",
+      "ultratigujt",
+      "lazerterapia",
+      "T.E.N.S"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt, me efekt mekanik e kavitacional, ndihmojnë shpërbërjen e kalcifikimeve në tendinitin kalcifikues."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-012",
+    "question": "Presoterapia është terapi:",
+    "answers": [
+      "kundër dhimbjes",
+      "kundër linfedemes",
+      "kundër kalçifikimeve",
+      "kundër hemoragjise"
+    ],
+    "correct": 1,
+    "explanation": "Presoterapia ushtron presion të shkallëzuar mbi gjymtyrën dhe nxit drenazhin limfatik e venoz, ndaj trajtohet limfedema."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-013",
+    "question": "Hidrokinezi terapia gjen kunderindikacion absolute në:",
+    "answers": [
+      "hemiplegji",
+      "paraplegji",
+      "spondiloartroze",
+      "në dermatitin purulent"
+    ],
+    "correct": 3,
+    "explanation": "Infeksionet e lëkurës (dermatiti purulent) kundërindikojnë hidrokinezioterapinë për rrezik përhapjeje e kontaminimi të ujit."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-014",
+    "question": "Thellesia e penetrimit të termoterapise me kontakt direkt është:",
+    "answers": [
+      "1 cm",
+      "3 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "correct": 0,
+    "explanation": "Nxehtësia me kontakt direkt (përcjellje) depërton sipërfaqësisht, rreth 1 cm."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-015",
+    "question": "Përpara fillimit të seances së rehabilitimit me një pacient me hemiplegji rekomandohet:",
+    "answers": [
+      "banjë me ujë të ngrohtë",
+      "banjë me parafinë",
+      "banjë me ujë të ftohtë",
+      "banjë me hidromasazh"
+    ],
+    "correct": 0,
+    "explanation": "Banja e ngrohtë relakson muskujt dhe ul përkohësisht spasticitetin, duke e përgatitur pacientin hemiplegjik për ushtrimet."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-016",
+    "question": "Terapia me rreze utraviolete indikohet në:",
+    "answers": [
+      "pelagra",
+      "lupusin eritematoz",
+      "sarkoidoze",
+      "akne"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet UV kanë efekt antibakterial dhe keratolitik, ndaj indikohen në akne; lupusi, pelagra dhe sarkoidoza janë fotosensibile."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-017",
+    "question": "Terapia me rreze utraviolete kunderindikohet në:",
+    "answers": [
+      "mundesën e vitamines D",
+      "sinuzit",
+      "psoriazis",
+      "hipertiroidizem"
+    ],
+    "correct": 3,
+    "explanation": "Hipertiroidizmi kundërindikon UV, sepse ato rrisin metabolizmin; mungesa e vitaminës D dhe psoriaza janë indikacione."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-018",
+    "question": "Doza eritematoze minimale mat:",
+    "answers": [
+      "nxirjen e lëkurës",
+      "sensibilitetin e lëkurës",
+      "nivelin e djegjes së lëkurës",
+      "thellësinë e penetrimit të rrezeve ultraviolet."
+    ],
+    "correct": 1,
+    "explanation": "Doza eritematoze minimale është doza më e vogël UV që jep skuqje dhe tregon ndjeshmërinë individuale të lëkurës."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-019",
+    "question": "Ultratingujt në rehabilitim përveç efektit antalgjik i përdorim dhe për efektin:",
+    "answers": [
+      "nxirës të lëkurës",
+      "termik",
+      "masazhues",
+      "stimulim të nervave"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt kanë efekt termik (ngrohje e indeve të thella), krahas efektit mekanik e antalgjik."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-020",
+    "question": "Akulli në qoftë se vendoset direkt në lëkure jep:",
+    "answers": [
+      "vazodilatacion",
+      "rritje të permeabilitetit kapilar",
+      "zbehje të lëkurës",
+      "djegje"
+    ],
+    "correct": 3,
+    "explanation": "Akulli i vendosur direkt në lëkurë, pa mbrojtje, mund të shkaktojë djegie nga i ftohti."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-021",
+    "question": "Modaliteti me efikas i përdorimit të lazerit në fizioterapi është:",
+    "answers": [
+      "me kontakt direkt me lekurën",
+      "20 cm larg trupit",
+      "50 cm larg trupit",
+      "me oshilim"
+    ],
+    "correct": 0,
+    "explanation": "Lazeri jep efektin maksimal me kontakt direkt me lëkurën, pa humbje energjie nga reflektimi dhe shpërndarja."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-022",
+    "question": "Në shtatzani mund të përdoren vetëm këto modalitete:",
+    "answers": [
+      "laser dhe jonoforeze",
+      "T.E.N.S dhe presoterapi",
+      "manjetoterapi dhe mikrovale",
+      "diatermi dhe lazer"
+    ],
+    "correct": 1,
+    "explanation": "Në shtatzëni mund të përdoren vetëm TENS (larg barkut dhe mesit) dhe presoterapia; lazeri, mikrovalët, diatermia dhe magnetoterapia shmangen."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-023",
+    "question": "Terapia me ultratinguj gjen indikacion në",
+    "answers": [
+      "tumore",
+      "osteoporoze",
+      "linfedemen me fibroze",
+      "në bursit të kalçifikuar"
+    ],
+    "correct": 3,
+    "explanation": "Ultratingujt indikohen në bursitin kalcifikues; tumoret janë kundërindikacion."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-024",
+    "question": "T.E.N.S është shkutimi i fjalës:",
+    "answers": [
+      "stimuli nervor elektrik transkutan",
+      "stimuli nervor elektrik me energji",
+      "terapi e nervave siperfaqësor",
+      "terapi e nën sipërfaqshme"
+    ],
+    "correct": 0,
+    "explanation": "TENS = Transcutaneous Electrical Nerve Stimulation: stimulim elektrik transkutan i nervave."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-025",
+    "question": "Llampat me rreze ultraviolet bëjnë pjesë në:",
+    "answers": [
+      "termo terapinë me kunduksion",
+      "termoterapinë me konveksion",
+      "termoterapinë me skanim",
+      "termoterapinë me rrezatim"
+    ],
+    "correct": 3,
+    "explanation": "Llambat UV (si ato infra të kuqe) veprojnë përmes rrezatimit elektromagnetik."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-026",
+    "question": "Banjot kontraste gjejnë indikacion:",
+    "answers": [
+      "në distrofine muskuale",
+      "në infarktin e miokardit",
+      "në vaskulopatite periferike",
+      "artritin rheumatoid"
+    ],
+    "correct": 2,
+    "explanation": "Banjat me kontrast (ngrohtë–ftohtë) shkaktojnë vazodilatacion e vazokonstriksion të alternuar, si \"gjimnastikë\" e enëve në vaskulopatitë periferike."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-027",
+    "question": "Jonoforeza është modalitet terapeutik që realizon:",
+    "answers": [
+      "përshpejtimin e medikamenteve me anë të fushës manjetike",
+      "përshpejtimin e medikamenteve me anë të rrymës elektrike të alternative",
+      "përshpejtimin medikamenteve me anë të vibrimeve akustike",
+      "përshpejtimin e medikamenteve me anë të rrymës elektrike të vazhduar"
+    ],
+    "correct": 3,
+    "explanation": "Jonoforeza fut barin e jonizuar në inde përmes lëkurës duke përdorur rrymë të vazhduar (galvanike)."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-028",
+    "question": "Lazerterapi nuk gjen kunderidikacion absolute në:",
+    "answers": [
+      "në tre muaj e parë të shtatzanise",
+      "në karcinomën mamare",
+      "në zonën hemoragjike",
+      "në plagët e shtratit"
+    ],
+    "correct": 3,
+    "explanation": "Lazeri nxit shërimin e plagëve, ndaj përdoret në plagët e shtratit; shtatzënia, kanceri dhe zonat hemorragjike janë kundërindikacione."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-029",
+    "question": "Tufa e rrezeve lazer ka keto karakteristika:",
+    "answers": [
+      "njëngjyrëshe, paralele, koherente",
+      "njëngjyrëshe, paralele, jokoherente",
+      "shumë ngjyrëshe paralele, koherente",
+      "shumë ngjyrëshe paralele, jokoherente"
+    ],
+    "correct": 0,
+    "explanation": "Rrezja lazer është monokromatike (një ngjyrë), paralele (kolimuar) dhe koherente (valë në fazë)."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-030",
+    "question": "Drita Lazer nuk perdoret në:",
+    "answers": [
+      "kirurgji",
+      "dermatologji",
+      "fizioterapi",
+      "gjinekologji"
+    ],
+    "correct": 3,
+    "explanation": "Lazeri ka zbatim të gjerë në kirurgji, dermatologji dhe fizioterapi, që janë fushat ku përmendet rëndom si mjet terapeutik."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-031",
+    "question": "Aparatet e lazerterapise që përdoren në rehabilitim përdorin si mjet aktiv:",
+    "answers": [
+      "argonin",
+      "dioksid karbonin",
+      "kriptonin",
+      "rubinin"
+    ],
+    "correct": 1,
+    "explanation": "Lazerët me dioksid karboni (CO₂) janë ndër më të përdorurit në rehabilitim (lazer me fuqi të lartë)."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-032",
+    "question": "Ultratingujt janë vibrime akustike të pa perceptueshme nga veshi i njeriut me frekuence:",
+    "answers": [
+      "nën 16.000 Hz",
+      "mbi 16000 Hz",
+      "nën 26000 Hz",
+      "mbi 26000 Hz"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt janë vibracione akustike mbi pragun e dëgjimit njerëzor, që është rreth 16 000 Hz."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-033",
+    "question": "Efektet e terapisë me ultratinguj në rehabilitim mund t`i përmbedhin në:",
+    "answers": [
+      "mekanik, infiamator, termik, kavitar",
+      "termik, kavitar, shkrirës, antiedematoz",
+      "mekanik, termik, kimik, kavitar",
+      "antiedematoz, kimik, termik, mekanik"
+    ],
+    "correct": 2,
+    "explanation": "Efektet e ultratingujve janë: mekanik (mikromasazh), termik, kimik dhe kavitacional."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-034",
+    "question": "Modaliteti më i përdorur dhe efikas i terapisë me ultratinguj është:",
+    "answers": [
+      "me kontakt direkt",
+      "me lëvizje rrotulluese të kokës",
+      "me lëvizje perpendikulare",
+      "me lëvizje gjatesore të kokës"
+    ],
+    "correct": 1,
+    "explanation": "Koka e ultratingujve lëvizet me lëvizje të vogla rrotulluese, që energjia të shpërndahet njëtrajtshëm dhe të mos krijohen pika nxehtësie."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-035",
+    "question": "Terapia me ultratinguj kunderindikohet në:",
+    "answers": [
+      "çrregullime të sensibilitetit",
+      "kalçifikime",
+      "tendinite",
+      "borsite"
+    ],
+    "correct": 0,
+    "explanation": "Te çrregullimet e ndjeshmërisë pacienti nuk e ndien mbinxehjen, ndaj rritet rreziku për djegie."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-036",
+    "question": "Sonoforeza është terapi përshpejtimi medikamentesh me anë të:",
+    "answers": [
+      "rrymës elektrike",
+      "mikrovaleve",
+      "ultratingujve",
+      "lazerit"
+    ],
+    "correct": 2,
+    "explanation": "Sonoforeza fut barin në inde përmes lëkurës me ndihmën e ultratingujve."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-037",
+    "question": "Infiamacioni karakterizohet nga këto shenja:",
+    "answers": [
+      "dolor, kalor, tumor, rubor, funksioneza",
+      "dolor, rubor, kalor, tumor, nekroza",
+      "kalor, tumor, dolor, hiperplazia, nekroza",
+      "hiperplazia, nekroza, dolor, funksioneza"
+    ],
+    "correct": 0,
+    "explanation": "Shenjat klasike të inflamacionit: dolor, calor, tumor, rubor dhe functio laesa."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-038",
+    "question": "Terapia antalgjike me korente interferenciale gjen indikacion të gjerë:",
+    "answers": [
+      "në dhimbjen sipërfaqsore",
+      "në dhimbjen e fantazëm",
+      "në dhimbjen e thellë",
+      "në dhimbjen e mprehtë"
+    ],
+    "correct": 2,
+    "explanation": "Rrymat interferenciale krijojnë frekuencë të ulët efektive në thellësi, ndaj janë të përshtatshme për dhimbjen e thellë."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-039",
+    "question": "Në dhimbjen e artikulacionit tempo-mandibular modalitet terapeutike që përdoren janë:",
+    "answers": [
+      "mikrovalët, lazeri, ultratingujt",
+      "TENS, radarterapi, korente interferenciale",
+      "presoterapi, radarterapi, korente interferenciale",
+      "ultratingujt, TENS, lazer"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja e ATM trajtohet me ultratinguj, TENS dhe lazer, që janë të sigurta afër fytyrës; mikrovalët/radarterapia shmangen pranë syve."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-040",
+    "question": "Trigger point janë pika:",
+    "answers": [
+      "të padhimbshme të trupit",
+      "të agopunturës",
+      "shumë të dhimbshme",
+      "ku vendosen elektrodat e TENS"
+    ],
+    "correct": 2,
+    "explanation": "Trigger point-et janë pika shumë të dhimbshme në brezat muskulorë të tensionuar, që japin dhimbje të reflektuar."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-041",
+    "question": "Rrymat diadinamike janë:",
+    "answers": [
+      "rryma galvanike",
+      "rryma alternative retangolare",
+      "rryma sinusoidale me frekuence të ulët",
+      "rryma të kombinuara"
+    ],
+    "correct": 2,
+    "explanation": "Rrymat diadinamike (Bernard) janë rryma sinusoidale me frekuencë të ulët (50–100 Hz), të drejtuara në një kah."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-042",
+    "question": "Efektet fiziologjike të rrymave diadinamike nuk lidhen me:",
+    "answers": [
+      "shtimin e vazokonstriksionit",
+      "shtimin e vazodilatacionit",
+      "rritjen e permeabilitetit të membranës qelizore",
+      "rritjen e ngacmueshmerisë së fibrave nervore me kalibër të madh"
+    ],
+    "correct": 0,
+    "explanation": "Rrymat diadinamike shkaktojnë vazodilatacion, rritje të përshkueshmërisë së membranës dhe stimulim të fibrave të mëdha; jo vazokonstriksion."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-043",
+    "question": "Rrymat diadinamike nuk kunderindikohen:",
+    "answers": [
+      "në hemoragji",
+      "frakturat e pakonsoliduara",
+      "shtatzani",
+      "gonartrozë"
+    ],
+    "correct": 3,
+    "explanation": "Gonartroza është indikacion për rrymat diadinamike (efekt antalgjik); hemorragjia, frakturat e pakonsoliduara dhe shtatzënia janë kundërindikacione."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-044",
+    "question": "Reobaza është:",
+    "answers": [
+      "zona e muskulit ku intensiteti është maksimal",
+      "intensiteti minimal i impulsit i aftë të shkaktoj kontraktim muskular.",
+      "intensiteti maksimal i impulsit i aftë të shkaktoj kontraktim muskular",
+      "pjesë e placës neuromotore"
+    ],
+    "correct": 1,
+    "explanation": "Reobaza është intensiteti minimal i rrymës (me kohë të gjatë) që shkakton kontraksion muskulor."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-045",
+    "question": "Elektrodat më komode në përdorim gjatë elektroterapisë janë:",
+    "answers": [
+      "plastike",
+      "metalike",
+      "sfungjerore",
+      "autoaderente"
+    ],
+    "correct": 3,
+    "explanation": "Elektrodat vetëngjitëse janë më komode: ngjiten lehtë, mbeten në vend dhe nuk kërkojnë fiksim."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-046",
+    "question": "Manjeto terapia indikohet:",
+    "answers": [
+      "osteoporoze",
+      "hemiplegji",
+      "paraplegji",
+      "hypotoni"
+    ],
+    "correct": 0,
+    "explanation": "Magnetoterapia nxit osteogjenezën dhe përdoret në osteoporozë dhe frakturat me konsolidim të vonuar."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-047",
+    "question": "Llampat ultraviolet nuk japin:",
+    "answers": [
+      "djersitje",
+      "vazodilatacion",
+      "vazokustruksion",
+      "ulje të dhimbjes"
+    ],
+    "correct": 2,
+    "explanation": "Llambat UV shkaktojnë vazodilatacion, djersitje dhe efekt analgjezik; jo vazokonstriksion."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-048",
+    "question": "Terapia fizike:",
+    "answers": [
+      "ka vetëm efekt plaçeb",
+      "nuk perdoret vitet e fundit ne rehabilitim",
+      "përdoret gjerësisht në rehabilitim",
+      "përdoret gjithmone e kombinuar me terapinë medikamentoze"
+    ],
+    "correct": 2,
+    "explanation": "Terapia fizike (modalitetet fizike) përdoret gjerësisht në rehabilitim, e kombinuar zakonisht me kinezioterapinë."
+  },
+  {
+    "id": "fizioterapi-modalitetet-terapise-fizike-049",
+    "question": "Krioterapia përdoret në:",
+    "answers": [
+      "morth",
+      "në tendinit",
+      "anestezine e lëkurës",
+      "plagët e hapura"
+    ],
+    "correct": 1,
+    "explanation": "Krioterapia përdoret në tendinitin akut për të ulur inflamacionin, edemën dhe dhimbjen."
+  }
+]

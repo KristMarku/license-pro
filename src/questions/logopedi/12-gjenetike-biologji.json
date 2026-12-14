@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "logopedi-gjenetike-biologji-001",
+    "question": "Sëmundja kromozomike që karakterizohet nga labiopalatoskiza prapambetje mendore dhe fizike:",
+    "answers": [
+      "Sindroma Down",
+      "Sindroma Turnër",
+      "Sindroma Patau",
+      "Sindroma Klinëfelter"
+    ],
+    "correct": 2,
+    "explanation": "Sindroma Patau (trizomia 13) karakterizohet nga buzë/qiellzë e çarë, polidaktili, mikroftalmi dhe prapambetje e rëndë mendore e fizike."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-002",
+    "question": "Në grupin e gjakut AB:",
+    "answers": [
+      "A është dominante ndaj B",
+      "B është reçesive ndaj A",
+      "B dhe A janë kodominante",
+      "Gjysma e qelizave shfaqin antigjenin A dhe gjysma tjetër antigjenin B"
+    ],
+    "correct": 2,
+    "explanation": "Alelet IA dhe IB janë kodominante: të dy antigjenet shprehen njëkohësisht në çdo eritrocit."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-003",
+    "question": "Një gjenotip XO shfaqet në:",
+    "answers": [
+      "Sindromën Patau",
+      "Trizominë 21",
+      "Sindromën Klinëfelter",
+      "Sindromën Turnër"
+    ],
+    "correct": 3,
+    "explanation": "Kariotipi 45,XO është karakteristik për sindromën Turner (monozomi X)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-004",
+    "question": "Ato lindin si rrjedhojë e dy thyerjeve në krahët e kromozomit dhe kthimin e fragmentit 180 gradë në vetvete:",
+    "answers": [
+      "Izokromozomet",
+      "Translokacionët",
+      "Delecionët Intersticiale",
+      "Inversionët"
+    ],
+    "correct": 3,
+    "explanation": "Inversioni lind nga dy thyerje në kromozom dhe rrotullimi 180° i fragmentit para ribashkimit."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-005",
+    "question": "Cilat nga Sindromat e mëposhtme është sindromë gjenetike që rrjedh nga delecionet:",
+    "answers": [
+      "S. Down",
+      "S. Chri-du-cat",
+      "S. Patau",
+      "S. Edwards"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma Cri-du-chat vjen nga delecioni i krahut të shkurtër të kromozomit 5 (5p-); të tjerat janë trizomi."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-006",
+    "question": "Individët me këtë sëmundje shfaqin anoreksi infeksione pulmonare dhe nivel të lartë kripe në djersë:",
+    "answers": [
+      "Neurofibromatoza",
+      "Hiperkolesterolemia",
+      "Spina bifida",
+      "Fibroza Cistike"
+    ],
+    "correct": 3,
+    "explanation": "Fibroza cistike (mutacion CFTR) jep sekrecione të trasha, infeksione pulmonare, keqthithje dhe djersë me kripë të lartë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-007",
+    "question": "Cila nga sëmundjet e mëposhtme tejçohet në mënyre reçesive e lidhur me X?",
+    "answers": [
+      "Akondroplazia",
+      "Albinizmi Okular",
+      "Hemofilia B",
+      "Raketizmi rezistent ndaj vitaminës D"
+    ],
+    "correct": 2,
+    "explanation": "Hemofilia B (mungesa e faktorit IX) trashëgohet në mënyrë recesive e lidhur me X."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-008",
+    "question": "Një pacient/e paraqet pilozitet të pakësuar hipoganadizm inteligjencë normale gjinekomasti (zmadhim gjiri) Dyshojmë për Sindromën:",
+    "answers": [
+      "Klinëfelter",
+      "Edwards",
+      "Down",
+      "Turnër"
+    ],
+    "correct": 0,
+    "explanation": "Hipogonadizmi, gjinekomastia, qimëzimi i pakët dhe inteligjenca normale janë tipike për Klinefelter (47,XXY)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-009",
+    "question": "Në një qelizë me një numër 2n+1 kromozomesh kemi të bëjmë me:",
+    "answers": [
+      "Aneuploidi",
+      "Monozomi",
+      "Triploidi",
+      "Trizomi"
+    ],
+    "correct": 3,
+    "explanation": "2n+1 do të thotë një kromozom shtesë në një çift: trizomi (një formë specifike aneuploidie)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-010",
+    "question": "Cila prej zgjedhjeve të mëposhtme tregon që kemi të bëjmë me një trashëgimi autosomike recesive?",
+    "answers": [
+      "Sëmundja prek më shumë meshkujt sesa femrat",
+      "Tipari zakonisht shfaqet në pasardhësit e prindërve të prekur",
+      "Tejçimi horizontal i tipareve në gjeneratat familjare",
+      "Tejçimi vertikal i tipareve në gjeneratat familjare"
+    ],
+    "correct": 2,
+    "explanation": "Trashëgimia autosomike recesive shfaqet \"horizontalisht\": prek vëllezër e motra, ndërsa prindërit janë bartës të shëndoshë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-011",
+    "question": "Sindroma Down ka:",
+    "answers": [
+      "Defiçiencë imunitare",
+      "Mekanizmi gjenetik në mbi 90% të rasteve është mosshkëputja e kromozomeve në mejozë",
+      "Facies lunata",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma Down ka deficit imunitar, në >90% vjen nga mosndarja mejotike dhe ka fytyrë tipike të rrumbullakët e të sheshtë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-012",
+    "question": "Në qoftë se një çift ka një fëmijë me sëmundjen e Fibrozës Sistike shansi për të pasur një fëmijë tjetër të prekur nga kjo sëmundje është:",
+    "answers": [
+      "10%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "correct": 1,
+    "explanation": "Fibroza cistike është autosomike recesive; dy prindër bartës kanë 25% shans për çdo fëmijë të prekur."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-013",
+    "question": "Në mitozë qelizat me 16 kromozome prodhojnë qeliza bija ku secila ka:",
+    "answers": [
+      "32 kromozome",
+      "8 kromozome",
+      "16 kromozome",
+      "16 çifte kz"
+    ],
+    "correct": 2,
+    "explanation": "Mitoza ruan numrin e kromozomeve: qeliza me 16 jep qeliza bija me 16."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-014",
+    "question": "Në mejozë qelizat me 32 kromozome prodhojnë qeliza bija ku secila ka:",
+    "answers": [
+      "32 kromozome",
+      "8 kromozome",
+      "16 kromozome",
+      "4 çifte kz"
+    ],
+    "correct": 2,
+    "explanation": "Mejoza e përgjysmon numrin e kromozomeve: nga 32 në 16 në secilën qelizë bijë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-015",
+    "question": "Në qoftë se një çift ka një fëmijë me sëmundjen e hiperkolesterolemisë familjare e cila është autozomike dominante shansi për të pasur një fëmije tjetër të prekur nga kjo sëmundje është:",
+    "answers": [
+      "10%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "correct": 2,
+    "explanation": "Në trashëgiminë autosomike dominante, kur njëri prind është i prekur (heterozigot), çdo fëmijë ka 50% rrezik."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-016",
+    "question": "Me çfarë mutacioni kemi të bëjmë më poshtë:ATGCATTCA----- Sekuenca e ADN-së normale ATGCATCCA----- Sekuenca e ADN-së mutante",
+    "answers": [
+      "Frameshift",
+      "Zëvendësim i guaninës me citozinën",
+      "Transversion",
+      "Tranzicion"
+    ],
+    "correct": 3,
+    "explanation": "Ndryshimi T → C është zëvendësim i një pirimidine me një pirimidinë tjetër, pra tranzicion."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-017",
+    "question": "Cila nga alternativat është e vërtetë në një individ heterozigot për antigjenin A dhe B:",
+    "answers": [
+      "Gjenotipi AO",
+      "A është recesive ndaj B",
+      "Prania e antitrupave A dhe B",
+      "Nuk ka asnjë nga antitrupat A dhe B"
+    ],
+    "correct": 3,
+    "explanation": "Individi AB ka antigjenet A dhe B në eritrocite, ndaj nuk prodhon antitrupa anti-A as anti-B."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-018",
+    "question": "Hiperkolesterolemia familjare është:",
+    "answers": [
+      "Sëmundje autozomale recesive",
+      "Shfaqet më shpesh nga lidhja martesore Aa x Aa",
+      "Është e pa-pajtueshme me jetën",
+      "Asnjëra"
+    ],
+    "correct": 3,
+    "explanation": "Hiperkolesterolemia familjare është autosomike dominante, shfaqet kryesisht te heterozigotët dhe është e pajtueshme me jetën."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-019",
+    "question": "Çfarë tipi mutacioni ka ndodhur në sekuencën e mëposhtme: ATAGCAATTCTAG---- Sekuenca e ADN-së normale atagcaaattctag-Sekuenca e ADN-së mutante",
+    "answers": [
+      "Pa sens",
+      "Zëvendësim i bazës adeninë në pozicionin e 6-të",
+      "Neutral",
+      "Frameshift"
+    ],
+    "correct": 3,
+    "explanation": "Futja e një nukleotidi shtesë (a) ndryshon kornizën e leximit të kodoneve: mutacion frameshift."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-020",
+    "question": "Është një çrregullim i rëndë i metabolizmit të purinave që shoqërohet me efektet klinike të prapambetjes mendore dhe tendencës për vetshkatërrim:",
+    "answers": [
+      "Tay-sachs",
+      "Galaktozemia",
+      "Lesch-Nyhan",
+      "Alkaptonuria"
+    ],
+    "correct": 2,
+    "explanation": "Lesch-Nyhan (mungesa e HGPRT) është çrregullim i purinave me hiperuricemi, prapambetje mendore dhe vetëgjymtim."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-021",
+    "question": "Sëmundje autozomike recesive në të cilën enzima Fenilalaninë hidroksilaza është defektoze:",
+    "answers": [
+      "Alkaptonuria",
+      "Homosistinuria",
+      "Albinizmi",
+      "Fenilketonuria"
+    ],
+    "correct": 3,
+    "explanation": "Fenilketonuria vjen nga defekti i fenilalaninë-hidroksilazës, me akumulim të fenilalaninës."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-022",
+    "question": "Cila nga hipotezat e mëposhtme është më e sakta për sa i përket produktit të një gjeni:",
+    "answers": [
+      "Një gjen-një proteinë",
+      "Një gjen-një sheqer",
+      "Një gjen-një ADN",
+      "Një gjen-një tipar"
+    ],
+    "correct": 0,
+    "explanation": "Hipoteza e pranuar është \"një gjen – një proteinë (polipeptid)\"."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-023",
+    "question": "Sëmundje e shkaktuar nga mungesa e sintezës së enzimës Tirozinazë:",
+    "answers": [
+      "Fenilketonuria",
+      "Sistinuria",
+      "Alkaptonuria",
+      "Albinizmi"
+    ],
+    "correct": 3,
+    "explanation": "Albinizmi vjen nga mungesa e tirozinazës, enzimës që sintetizon melaninën."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-024",
+    "question": "Prania e një njolle me ngjyrë qershie në retinë qorrimi dhe humbja në rritje e të dëgjuarit janë të gjithë tregues të sëmundjes:",
+    "answers": [
+      "Feminizmi testicular",
+      "Tay-sachs",
+      "Fenilketonuria",
+      "Lesch-Nyhan"
+    ],
+    "correct": 1,
+    "explanation": "Njolla e kuqe-qershi në makulë, verbimi dhe humbja e dëgjimit janë tipike për Tay-Sachs (mungesa e heksozaminidazës A)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-025",
+    "question": "Cilat nga karakteristikat e mëposhtme i përket ADN-së por jo ARN-së?",
+    "answers": [
+      "Filamenti i saposintetizuar është antiparalel me filamentin shabllon",
+      "Filamentet e reja sintetizohen në drejtim 5'-3'",
+      "Sinteza është gjysëm-konservative",
+      "Formon struktura sekondare komplekse"
+    ],
+    "correct": 2,
+    "explanation": "Replikimi gjysmë-konservativ është veti e ADN-së: çdo molekulë e re ruan një fije të vjetër; ARN-ja nuk replikohet kështu."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-026",
+    "question": "Mejoza:",
+    "answers": [
+      "Ndodh në të gjitha qelizat që përbëjnë organizmin",
+      "Është e përbërë nga një ndarje e vetme",
+      "Ndodh vetëm në qelizat e linjës seksuale",
+      "Prodhon 4 gamete haploide si tek meshkujt ashtu edhe tek femrat"
+    ],
+    "correct": 2,
+    "explanation": "Mejoza ndodh vetëm në qelizat e linjës seksuale; ka dy ndarje dhe te femrat jep një vezë funksionale."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-027",
+    "question": "Nga sa kopje kromozomesh përbëhet kariotipi human normal?",
+    "answers": [
+      "23",
+      "24",
+      "22",
+      "20"
+    ],
+    "correct": 0,
+    "explanation": "Kariotipi njerëzor normal ka 23 çifte kromozomesh (46 kromozome)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-028",
+    "question": "Një kromozom metacentrik është një kromozom:",
+    "answers": [
+      "Pa strukturë centromerike",
+      "Me dy centromere",
+      "Me një centromer të vendosur shumë afër pjesës fundore të kromozomit",
+      "Me një centromer të vendosur në qendër të kromozomit"
+    ],
+    "correct": 3,
+    "explanation": "Kromozomi metacentrik e ka centromerin në mes, me dy krahë të barabartë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-029",
+    "question": "Molekula e ARN-së:",
+    "answers": [
+      "Nuk përmban molekula sheqeri",
+      "Përmban bazën pirimidinë timinë",
+      "Ndodhet vetëm në citoplazmën e qelizave",
+      "Ndodhet si në citoplazëm ashtu edhe në bërthamë"
+    ],
+    "correct": 3,
+    "explanation": "ARN-ja sintetizohet në bërthamë dhe funksionon kryesisht në citoplazmë, ndaj gjendet në të dyja."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-030",
+    "question": "Një kampion ADN-je dy-fijore ka një përbërje prej 20% adenine. Sa është përmbajtja në përqindje e citozinës?",
+    "answers": [
+      "20%",
+      "30%",
+      "40%",
+      "60%"
+    ],
+    "correct": 1,
+    "explanation": "A = T = 20%, ndaj A + T = 40%; mbeten 60% për G + C, pra C = 30%."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-031",
+    "question": "ADN-ja nuk mund të analizohet nga:",
+    "answers": [
+      "Eritrocitet",
+      "Nga sistemi nervor",
+      "Spermatozoidet",
+      "Flokët"
+    ],
+    "correct": 0,
+    "explanation": "Eritrocitet e pjekura nuk kanë bërthamë, ndaj nuk përmbajnë ADN për analizë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-032",
+    "question": "Specificiteti i lidhjeve të kopjeve AT dhe GC është e përcaktuar nga:",
+    "answers": [
+      "Lidhjet kovalente",
+      "Lidhjet hidrogjenore",
+      "Lidhjet disulfurike",
+      "Lidhjet glikozilike"
+    ],
+    "correct": 1,
+    "explanation": "Çiftimi specifik A–T dhe G–C përcaktohet nga lidhjet hidrogjenore mes bazave."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-033",
+    "question": "Një delecion i krahut të madh të kromozomit 15 i shoqëruar me efektet klinike të obezitetit dhe të prapambetjes mendore është karakteristike e sindromës:",
+    "answers": [
+      "Klinëfelter",
+      "Turnër",
+      "Monozomia 4p",
+      "Prader-Willi"
+    ],
+    "correct": 3,
+    "explanation": "Delecioni 15q11-q13 i kromozomit atëror jep Prader-Willi: hipotoni, hiperfagi, obezitet dhe prapambetje mendore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-034",
+    "question": "Çfarë karakteristike kanë të përbashket ADN-ja me ARN-në?",
+    "answers": [
+      "Janë të lokalizuara në bërthamë",
+      "Përmbajnë dezoksiribozën si sheqerin e tyre",
+      "Janë molekula me strukturë dy-fijore",
+      "Përmbajnë lidhje fosfodiesterike"
+    ],
+    "correct": 3,
+    "explanation": "Si ADN-ja ashtu edhe ARN-ja i lidhin nukleotidet me lidhje fosfodiesterike."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-035",
+    "question": "Çfarë lidhjesh kimike lidhin dy nukleotide të njëpasnjëshme përgjatë një filamenti të acidit nukleik?",
+    "answers": [
+      "Lidhjet fosfodiesterike",
+      "Lidhjet peptidike",
+      "Lidhjet polare",
+      "Lidhjet hidrogjenore"
+    ],
+    "correct": 0,
+    "explanation": "Nukleotidet e njëpasnjëshme lidhen me lidhje fosfodiesterike mes sheqerit të njërit dhe fosfatit të tjetrit."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-036",
+    "question": "Cili prej kalsifikimeve të mëposhtme është më i lartë se klasifkimi klasa:",
+    "answers": [
+      "Familja",
+      "Brendi",
+      "Tipi",
+      "Lloji"
+    ],
+    "correct": 2,
+    "explanation": "Tipi (filumi) është kategori më e lartë se klasa; familja, gjinia dhe lloji janë më të ulëta."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-037",
+    "question": "Proteinat formohen nga bashkimi në varg i:",
+    "answers": [
+      "Aribozomeve",
+      "Nukleotideve",
+      "Aminoacideve",
+      "Karboneve"
+    ],
+    "correct": 2,
+    "explanation": "Proteinat janë vargje aminoacidesh të lidhura me lidhje peptidike."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-038",
+    "question": "Cili prej sheqerve të mëposhtme gjendet tek ADN:",
+    "answers": [
+      "Riboza",
+      "Hekzoza",
+      "Fruktoza",
+      "Dezoksiriboza"
+    ],
+    "correct": 3,
+    "explanation": "ADN-ja përmban sheqerin dezoksiribozë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-039",
+    "question": "Cili prej sheqerve të mëposhtme gjendet tek ARN:",
+    "answers": [
+      "Riboza",
+      "Hekzoza",
+      "Fruktoza",
+      "Dezoksiriboza"
+    ],
+    "correct": 0,
+    "explanation": "ARN-ja përmban sheqerin ribozë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-040",
+    "question": "Cili nga nukleotidet nuk është i pranishëm tek molekula e ARN-së:",
+    "answers": [
+      "A",
+      "G",
+      "C",
+      "T"
+    ],
+    "correct": 3,
+    "explanation": "Timina (T) nuk gjendet në ARN; atje zëvendësohet nga uracili."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-041",
+    "question": "Cili nga nukleotidet nuk është i pranishëm tek molekula e ADN-së:",
+    "answers": [
+      "A",
+      "U",
+      "C",
+      "G"
+    ],
+    "correct": 1,
+    "explanation": "Uracili (U) nuk gjendet në ADN; aty është timina."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-042",
+    "question": "Nga cila strukturë rrjedh struktura terciare e proteinave:",
+    "answers": [
+      "Sekondare",
+      "Primare",
+      "Kuaternare",
+      "Terciare"
+    ],
+    "correct": 0,
+    "explanation": "Struktura terciare formohet nga palosja tredimensionale e strukturës sekondare (α-heliksa, β-fletë)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-043",
+    "question": "Polisakaridi Glikogjeni formohet nga bashkimi në varg i:",
+    "answers": [
+      "Fruktozës",
+      "Glukozës",
+      "Saharozës",
+      "Pentozës"
+    ],
+    "correct": 1,
+    "explanation": "Glikogjeni është polimer i degëzuar i glukozës."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-044",
+    "question": "Karbohidratet në trupin e njeriut kanë funksion:",
+    "answers": [
+      "Energjitik",
+      "Lëvizës",
+      "Riprodhues",
+      "Mitotic"
+    ],
+    "correct": 0,
+    "explanation": "Karbohidratet janë burimi kryesor i energjisë për organizmin."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-045",
+    "question": "Cili prej organeleve gjendet tek prokariotet:",
+    "answers": [
+      "Ribozomet",
+      "Mitokondritë",
+      "Kloroplastet",
+      "REP"
+    ],
+    "correct": 0,
+    "explanation": "Prokariotët kanë vetëm ribozome; mitokondritë, kloroplastet dhe RE mungojnë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-046",
+    "question": "Cili prej organevele nuk gjendet në qelizën shtazore:",
+    "answers": [
+      "Ribozomet",
+      "Mitokondritë",
+      "Kloroplastet",
+      "REP"
+    ],
+    "correct": 2,
+    "explanation": "Kloroplastet gjenden vetëm te qelizat bimore, jo te ato shtazore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-047",
+    "question": "Në një molekulë të ADN-së përcaktoni përqindjen e nukleotidit adeninë nëse dini që përqindja e nukleotidit citozinë është 22%:",
+    "answers": [
+      "22%",
+      "28%",
+      "44%",
+      "56%"
+    ],
+    "correct": 1,
+    "explanation": "C = G = 22%, ndaj C + G = 44%; A + T = 56%, pra A = 28%."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-048",
+    "question": "Shtresën lipidike të membranes qelizore e përshkruajnë plotësisht:",
+    "answers": [
+      "Kokat polare",
+      "Nukleotidet",
+      "Bishtrat polarë",
+      "Proteinat"
+    ],
+    "correct": 0,
+    "explanation": "Kokat polare (hidrofile) mbulojnë plotësisht të dyja sipërfaqet e shtresës lipidike; bishtrat hidrofobë janë nga brenda."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-049",
+    "question": "Lipidi përfaqësues i membranes qelizore është:",
+    "answers": [
+      "Nukleolipidi",
+      "Fosfolipidi",
+      "Aminolipidi",
+      "Karbolipidi"
+    ],
+    "correct": 1,
+    "explanation": "Fosfolipidet janë lipidet bazë të membranës qelizore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-050",
+    "question": "Cila pjesë e lipideve të membranes është e tretshme në ujë:",
+    "answers": [
+      "Kokat polare",
+      "Nukleotidet",
+      "Bishtrat polarë",
+      "Proteinat"
+    ],
+    "correct": 0,
+    "explanation": "Kokat polare të fosfolipideve janë hidrofile, ndaj treten në ujë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-051",
+    "question": "Acidet nukleike gjenden në:",
+    "answers": [
+      "Bërthamë",
+      "Mikondri",
+      "REP",
+      "Ap. Golxhit"
+    ],
+    "correct": 0,
+    "explanation": "Acidet nukleike gjenden kryesisht në bërthamë (ADN, ARN)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-052",
+    "question": "Tek molekula e ADN sa lidhje hidrogjenore ka midis Adeninës dhe Timinës:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2,
+    "explanation": "Adenina dhe timina lidhen me 2 lidhje hidrogjenore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-053",
+    "question": "Tek molekula e ADN sa lidhje hidrogjenore ka midis Guaninës dhe Citozinës:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 3,
+    "explanation": "Guanina dhe citozina lidhen me 3 lidhje hidrogjenore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-054",
+    "question": "Tek molekula e ADN sasia e Guaninës është e barabartë me sasinë e:",
+    "answers": [
+      "Adeninës",
+      "Citozinës",
+      "Timinës",
+      "Uracil"
+    ],
+    "correct": 1,
+    "explanation": "Sipas Chargaff, G = C, sepse çiftohen gjithmonë bashkë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-055",
+    "question": "Tek molekula e ADN sasia e Citozinës është e barabartë me sasinë e:",
+    "answers": [
+      "Adeninës",
+      "Guaninës",
+      "Timinës",
+      "Uracil"
+    ],
+    "correct": 1,
+    "explanation": "Citozina çiftohet me guaninën, ndaj C = G."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-056",
+    "question": "Tek molekula e ADN sasia e Adeninës është e barabartë me sasinë e:",
+    "answers": [
+      "Guaninës",
+      "Citozinës",
+      "Timinës",
+      "Uracil"
+    ],
+    "correct": 2,
+    "explanation": "Adenina çiftohet me timinën, ndaj A = T."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-057",
+    "question": "Tek molekula e ADN sasia e Timinës është e barabartë me sasinë e:",
+    "answers": [
+      "Adeninës",
+      "Citozinës",
+      "Guaninës",
+      "Uracil"
+    ],
+    "correct": 0,
+    "explanation": "Timina çiftohet me adeninën, ndaj T = A."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-058",
+    "question": "Në shpërhapjen e lehtësuar lënda kalon membranën qelizore më ndihmën e:",
+    "answers": [
+      "Lipide",
+      "Proteinë",
+      "ATP",
+      "Endocitozë"
+    ],
+    "correct": 1,
+    "explanation": "Në difuzionin e lehtësuar lënda kalon me ndihmën e proteinave mbartëse ose kanale, pa ATP."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-059",
+    "question": "Në një enë me përqëndrim të lëndës 3% gjendet një qelizë me përqëndrim 2%. Çfarë do të ndodh me qelizën gjatë osmosës:",
+    "answers": [
+      "Çahet",
+      "Rrudhoset",
+      "Ndahet",
+      "Paloset"
+    ],
+    "correct": 1,
+    "explanation": "Mjedisi 3% është hipertonik ndaj qelizës 2%; uji del nga qeliza dhe ajo rrudhoset (plazmolizë)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-060",
+    "question": "Procesi qelizor gjatë të cilit lëndet kalojnë përmes një membrane nga përqëndrimi më i vogël drejt përqëndrimit më të madh quhet:",
+    "answers": [
+      "Osomozë",
+      "Transport aktiv",
+      "Difuzion",
+      "Endocitozë"
+    ],
+    "correct": 1,
+    "explanation": "Kalimi kundër gradientit (nga përqendrimi i ulët në të lartë) kërkon energji: transport aktiv."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-061",
+    "question": "Procesi i kundërt me ekzocitozën është:",
+    "answers": [
+      "Fagocitoza",
+      "Osmoza",
+      "Transport pasiv",
+      "Difuzioni"
+    ],
+    "correct": 0,
+    "explanation": "Procesi i kundërt me ekzocitozën është endocitoza, si fagocitoza: lëndët futen në qelizë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-062",
+    "question": "Procesi qelizor gjatë të cilit lëndet kalojnë përmes një membrane nga përqëndrimi më i madh drejt përqëndrimit më të vogël është:",
+    "answers": [
+      "Osomozë",
+      "Transport aktiv",
+      "Difuzion",
+      "Endocitozë"
+    ],
+    "correct": 2,
+    "explanation": "Difuzioni është kalimi i lëndëve nga përqendrimi i lartë në të ulët, pa energji."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-063",
+    "question": "Cili nga transportet e mëposhtme kërkon harxhim të energjisë (ATP):",
+    "answers": [
+      "Osomozë",
+      "Transport aktiv",
+      "Difuzion",
+      "Endocitozë"
+    ],
+    "correct": 1,
+    "explanation": "Transporti aktiv kërkon ATP, sepse e lëviz lëndën kundër gradientit."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-064",
+    "question": "Njësia strukturale e paketimit të ADN gjatë formimit të kromatinës quhet:",
+    "answers": [
+      "Nukleosom",
+      "Kromosom",
+      "Diktiosom",
+      "Histonë"
+    ],
+    "correct": 0,
+    "explanation": "Nukleozomi (ADN e mbështjellë rreth 8 histoneve) është njësia bazë e paketimit të kromatinës."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-065",
+    "question": "Kromatina që është më pak e shpërdredhur quhet:",
+    "answers": [
+      "Nukleotid",
+      "Eukromatinë",
+      "Hetrokromatinë",
+      "Kromosomi"
+    ],
+    "correct": 2,
+    "explanation": "Heterokromatina është kromatina më e kondensuar (më pak e shpërdredhur) dhe pak aktive."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-066",
+    "question": "Kromozomet e të njëjtit çift quhen:",
+    "answers": [
+      "Homologe",
+      "Të njëjta",
+      "Dyfishe",
+      "Të ndara"
+    ],
+    "correct": 1,
+    "explanation": "Kromozomet e të njëjtit çift quhen homologe: kanë të njëjtat gjene, njëri nga nëna e tjetri nga babai."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-067",
+    "question": "Membrana qelizore është e përbërë nga një shtresë e dyfishtë e:",
+    "answers": [
+      "Proteinave",
+      "Enzimave",
+      "Karbohidrateve",
+      "Lipideve"
+    ],
+    "correct": 3,
+    "explanation": "Membrana qelizore përbëhet nga dyshtresë lipidike (fosfolipide) me proteina të zhytura."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-068",
+    "question": "Sa membrana ka bërthama qelizore:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Mbështjellja bërthamore ka dy membrana (të jashtme dhe të brendshme), me pore bërthamore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-069",
+    "question": "Cila nga molekulat nuk e kalon dot membranen qelizore:",
+    "answers": [
+      "ADN",
+      "ARN",
+      "Proteinë",
+      "Enzimë"
+    ],
+    "correct": 0,
+    "explanation": "ADN-ja është makromolekulë shumë e madhe që nuk mund të kalojë membranën qelizore."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-070",
+    "question": "Kur centromeri e ndan kromozomin në dy pjesë të barabarta dhe merr pamjen e gërmës \"V\" ai quhet:",
+    "answers": [
+      "Metacentrik",
+      "Akrocentrik",
+      "Telocentrik",
+      "Submetacentrik"
+    ],
+    "correct": 0,
+    "explanation": "Kromozomi metacentrik ka krahë të barabartë dhe gjatë anafazës merr formën \"V\"."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-071",
+    "question": "Kur centromeri e ndan kromozomin në dy pjesë jo të barabarta dhe merr pamjen e germes \"L\" ai quhet:",
+    "answers": [
+      "Metacentrik",
+      "Akrocentrik",
+      "Telocentrik",
+      "Submetacentrik"
+    ],
+    "correct": 3,
+    "explanation": "Kromozomi submetacentrik ka krahë pak të pabarabartë dhe merr formën \"L\"."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-072",
+    "question": "Kur centromeri e ndan kromozomin në pjesë të madhe dhe një pjesë shumë të vogël ai quhet:",
+    "answers": [
+      "Metacentrik",
+      "Akrocentrik",
+      "Telocentrik",
+      "Submetacentrik"
+    ],
+    "correct": 1,
+    "explanation": "Kromozomi akrocentrik ka një krah shumë të shkurtër dhe një të gjatë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-073",
+    "question": "Skajet e kromozomit quhen:",
+    "answers": [
+      "Centromere",
+      "Kromomere",
+      "Telomere",
+      "Histomere"
+    ],
+    "correct": 2,
+    "explanation": "Skajet e kromozomeve quhen telomere dhe mbrojnë ADN-në nga degradimi."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-074",
+    "question": "Numri i kromozomeve në një qelizë epiteliale tek njeriu është:",
+    "answers": [
+      "23",
+      "43",
+      "26",
+      "46"
+    ],
+    "correct": 3,
+    "explanation": "Qelizat somatike (si epiteli) janë diploide: 46 kromozome."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-075",
+    "question": "Numri i kromozomeve në një qelizë vezë tek njeriu është:",
+    "answers": [
+      "23",
+      "43",
+      "26",
+      "46"
+    ],
+    "correct": 0,
+    "explanation": "Veza është gametë haploide: 23 kromozome."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-076",
+    "question": "Numri i kromozomeve në një qelizë spermatozoid tek njeriu është:",
+    "answers": [
+      "22",
+      "42",
+      "23",
+      "46"
+    ],
+    "correct": 2,
+    "explanation": "Spermatozoidi është gametë haploide: 23 kromozome."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-077",
+    "question": "Numri i kromozomeve autosomike në një qelizë epiteliale tek njeriu është:",
+    "answers": [
+      "22",
+      "44",
+      "23",
+      "46"
+    ],
+    "correct": 1,
+    "explanation": "Qeliza somatike ka 44 autosome dhe 2 kromozome seksuale."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-078",
+    "question": "Numri i kromozomeve autosomike në një qelizë vezë tek njeriu është:",
+    "answers": [
+      "22",
+      "44",
+      "23",
+      "46"
+    ],
+    "correct": 0,
+    "explanation": "Veza ka 22 autosome dhe 1 kromozom seksual (X)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-079",
+    "question": "Numri i kromozomeve seksuale në një qelizë epiteliale tek njeriu është:",
+    "answers": [
+      "1",
+      "23",
+      "2",
+      "46"
+    ],
+    "correct": 2,
+    "explanation": "Qeliza somatike ka 2 kromozome seksuale (XX ose XY)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-080",
+    "question": "Numri i kromozomeve seksuale në një qelizë vezë tek njeriu është:",
+    "answers": [
+      "1",
+      "22",
+      "2",
+      "46"
+    ],
+    "correct": 0,
+    "explanation": "Veza ka 1 kromozom seksual, gjithmonë X."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-081",
+    "question": "Sinteza e ribozomeve zhvilohet në:",
+    "answers": [
+      "REP",
+      "Bërthamë",
+      "Bërthamëza",
+      "Ap. Golxhit"
+    ],
+    "correct": 2,
+    "explanation": "Nënnjësitë ribozomale montohen në bërthamëz (nukleol)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-082",
+    "question": "Sa nënnjësi përmbajnë ribozomet:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Ribozomi ka 2 nënnjësi: të madhe dhe të vogël."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-083",
+    "question": "Në bërthamëza kryhet sinteza e:",
+    "answers": [
+      "REP",
+      "Ribozomeve",
+      "Mitokondrive",
+      "Ap. Golxhit"
+    ],
+    "correct": 1,
+    "explanation": "Në bërthamëz sintetizohet ARNr dhe montohen ribozomet."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-084",
+    "question": "Fijet e boshtit mitotik orientohen nga:",
+    "answers": [
+      "Ciljet",
+      "Ribozomet",
+      "Centriolet",
+      "Lizozomet"
+    ],
+    "correct": 2,
+    "explanation": "Centriolet (në centrozomë) organizojnë fijet e boshtit mitotik."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-085",
+    "question": "Kromozomet gjenden të bashkuara me anë të:",
+    "answers": [
+      "Centromerit",
+      "Nukleotidit",
+      "Bërthamëzës",
+      "Centriolit"
+    ],
+    "correct": 0,
+    "explanation": "Kromatidet motra mbahen bashkë te centromeri."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-086",
+    "question": "Numri i kromatideve në një kromozom është:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Kromozomi i dyfishuar (në metafazë) ka 2 kromatide motra."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-087",
+    "question": "Në qelizën vezë të njeriut sa është numri i kromozomeve Y:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "23"
+    ],
+    "correct": 0,
+    "explanation": "Veza ka vetëm kromozomin X, ndaj numri i kromozomeve Y është 0."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-088",
+    "question": "Në qelizën vezë të njeriut sa është numri i kromozomeve X:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "23"
+    ],
+    "correct": 1,
+    "explanation": "Veza ka 1 kromozom X."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-089",
+    "question": "Në qelizën trupore të një femre sa është numri i kromozomeve X:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "46"
+    ],
+    "correct": 2,
+    "explanation": "Qeliza somatike e femrës ka 2 kromozome X (XX)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-090",
+    "question": "Në qelizën trupore të një mashkulli sa është numri i kromozomeve X:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "46"
+    ],
+    "correct": 1,
+    "explanation": "Qeliza somatike e mashkullit ka 1 kromozom X (XY)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-091",
+    "question": "Në qelizën trupore të një mashkulli sa është numri i kromozomeve Y:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "46"
+    ],
+    "correct": 1,
+    "explanation": "Qeliza somatike e mashkullit ka 1 kromozom Y."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-092",
+    "question": "Proteinat sintetizohen në:",
+    "answers": [
+      "Bërthamë",
+      "REP-kokrizor",
+      "REP-lëmuar",
+      "Mitokondri"
+    ],
+    "correct": 1,
+    "explanation": "Proteinat sintetizohen në ribozomet e REP-it kokrrizor (ashpër)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-093",
+    "question": "Lipidet sintetizohen në:",
+    "answers": [
+      "Bërthamë",
+      "REP-kokrizor",
+      "REP-lëmuar",
+      "Mitokondri"
+    ],
+    "correct": 2,
+    "explanation": "Lipidet sintetizohen në REP-in e lëmuar."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-094",
+    "question": "Në Ap. Golxhit proteinat:",
+    "answers": [
+      "Modifikohen",
+      "Formohen",
+      "Treten",
+      "Ndahen"
+    ],
+    "correct": 0,
+    "explanation": "Në aparatin e Golgit proteinat modifikohen (glikozilohen), sortohen dhe paketohen."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-095",
+    "question": "Enzimat që marin pjesë në fosforilimin oksidativ të elektoroneve gjatë frymëmarjes qelizore gjenden në:",
+    "answers": [
+      "Matriksin mitokondrial",
+      "Kreshtat mitokondriale",
+      "Hapësirat ndërmembranore",
+      "Lëngun bërthamor"
+    ],
+    "correct": 1,
+    "explanation": "Zinxhiri i transportit të elektroneve dhe ATP-sintaza ndodhen në kreshtat (membranën e brendshme) mitokondriale."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-096",
+    "question": "Cikli Krebsit zhvillohet në:",
+    "answers": [
+      "Matriksi mitokondrial",
+      "Kreshta mitokondriale",
+      "Hapësira ndërmembranore",
+      "Citoplazmë"
+    ],
+    "correct": 0,
+    "explanation": "Cikli i Krebsit zhvillohet në matriksin mitokondrial."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-097",
+    "question": "Etapa e glikolizës së frymëmarjes qelizore zhvillohet në:",
+    "answers": [
+      "Matriksin mitokondrial",
+      "Kreshtat mitokondriale",
+      "Hapësirat ndërmembranore",
+      "Citoplazmë"
+    ],
+    "correct": 3,
+    "explanation": "Glikoliza zhvillohet në citoplazmë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-098",
+    "question": "Cili acid formohet në fund të glikolizës:",
+    "answers": [
+      "Acidi laktik",
+      "Acidi piruvik",
+      "Acidi oksalacetik",
+      "Acidi citric"
+    ],
+    "correct": 1,
+    "explanation": "Glikoliza përfundon me formimin e dy molekulave acid piruvik."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-099",
+    "question": "Sa ATP fitohen në fund të etapës së glikolizës:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Glikoliza jep fitim neto prej 2 ATP për çdo glukozë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-100",
+    "question": "Cili është acidi që ripërtërihet gjatë ciklit të Krebsit:",
+    "answers": [
+      "Acidi laktik",
+      "Acidi piruvik",
+      "Acidi oksalacetik",
+      "Acidi citric"
+    ],
+    "correct": 2,
+    "explanation": "Acidi oksalacetik rigjenerohet në fund të ciklit të Krebsit dhe pranon acetil-CoA të radhës."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-101",
+    "question": "Cila molekulë ka si funksion transportin e elektroneve gjatë frymëmarjes qelizore:",
+    "answers": [
+      "ATP",
+      "O2",
+      "NADH2",
+      "Acetil-Co"
+    ],
+    "correct": 2,
+    "explanation": "NADH₂ transporton elektronet në zinxhirin respirator mitokondrial."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-102",
+    "question": "Flagjeli është i ndërtuar me strukturën:",
+    "answers": [
+      "8+1",
+      "9+1",
+      "8+2",
+      "9+2"
+    ],
+    "correct": 3,
+    "explanation": "Flagjeli ka strukturë aksoneme 9+2 mikrotubulash."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-103",
+    "question": "Në cilin organel formohet ATP qelizore:",
+    "answers": [
+      "Ap. Golxhi",
+      "Bërthamë",
+      "REP",
+      "Mitokondri"
+    ],
+    "correct": 3,
+    "explanation": "ATP-ja prodhohet kryesisht në mitokondri me fosforilim oksidativ."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-104",
+    "question": "Molekula e ADN-polimerazë përfaqëson një:",
+    "answers": [
+      "Acid",
+      "ADN",
+      "Nukleotid-ADN",
+      "Enzimë"
+    ],
+    "correct": 3,
+    "explanation": "ADN-polimeraza është enzimë që sintetizon fijen e re të ADN-së."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-105",
+    "question": "Në fund të frymëmarjes qelizore sa molekula ATP fitohen:",
+    "answers": [
+      "2",
+      "32",
+      "36",
+      "4"
+    ],
+    "correct": 2,
+    "explanation": "Frymëmarrja qelizore aerobe e një glukoze jep rreth 36 (36–38) ATP."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-106",
+    "question": "Sa NADH2 formohen gjatë Ciklit të Krebsit:",
+    "answers": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct": 2,
+    "explanation": "Për një glukozë (2 rrotullime të ciklit) formohen 6 NADH₂ në ciklin e Krebsit."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-107",
+    "question": "Sinteza e ARNm nga ADN kryhet në:",
+    "answers": [
+      "REP",
+      "Mitokondri",
+      "Bërthamë",
+      "Ap. Golxhi"
+    ],
+    "correct": 2,
+    "explanation": "Transkriptimi (ARNm nga ADN) bëhet në bërthamë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-108",
+    "question": "Kodoni që kodon aminoacidet e proteinës gjendet tek:",
+    "answers": [
+      "Bërthama",
+      "ARNm",
+      "ARNt",
+      "Protein"
+    ],
+    "correct": 1,
+    "explanation": "Kodonet (treshe nukleotidesh) gjenden në ARNm; ARNt mban antikodonin."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-109",
+    "question": "Tek njeriu sa është numri i kromozome në metafazën e mitozës:",
+    "answers": [
+      "23",
+      "20",
+      "46",
+      "42"
+    ],
+    "correct": 2,
+    "explanation": "Në metafazën e mitozës qeliza njerëzore ka 46 kromozome (secili me 2 kromatide)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-110",
+    "question": "Kryqëzohen dy prindër me sy të zinj. Ata kanë një fëmijë me sy blu. Sa është probabiliteti të kenë një fëmijë me sy të zinj?",
+    "answers": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "2/3"
+    ],
+    "correct": 1,
+    "explanation": "Prindërit me sy të zinj që kanë fëmijë me sy blu janë heterozigotë (Aa × Aa): 3/4 e fëmijëve kanë sy të zinj."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-111",
+    "question": "Një njeri me grupin e gjakut O si e ka gjenotipin:",
+    "answers": [
+      "IAIA",
+      "IAIO",
+      "IAIA",
+      "IOIO"
+    ],
+    "correct": 3,
+    "explanation": "Grupi O shfaqet vetëm te homozigoti recesiv IOIO."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-112",
+    "question": "Nëse një grua me grup gjaku A martohet me një burrë me grupin e gjakut B dhe kanë një vajzë me grup gjaku O si do të jetë gjenotipi i gruas:",
+    "answers": [
+      "IAIB",
+      "IBIA",
+      "IAIO",
+      "IAIA"
+    ],
+    "correct": 2,
+    "explanation": "Vajza O (IOIO) mori një IO nga secili prind, ndaj nëna me grup A është IAIO."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-113",
+    "question": "Mënyra e osifikimit ku prej disa pikash fillestare në indin embrional osifikimi përhapet në formë rrezore quhet osifikim :",
+    "answers": [
+      "Endokondrial",
+      "Perikondrial",
+      "Periostal",
+      "Endesmal"
+    ],
+    "correct": 3,
+    "explanation": "Osifikimi endesmal (intramembranoz) fillon nga pika osifikimi në mezenkimë dhe përhapet rrezatueshëm (kockat e sheshta të kafkës)."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-114",
+    "question": "Tek individët me Daltonizëm femrat mbartëse kanë gjenotipin:",
+    "answers": [
+      "XHXH",
+      "Xhxh",
+      "XHY",
+      "Xhy"
+    ],
+    "correct": 1,
+    "explanation": "Femra bartëse e daltonizmit ka një alel normal dhe një recesiv: XᴴXʰ."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-115",
+    "question": "Cilat qeliza në trupin e njeriut nuk kanë bërthamë:",
+    "answers": [
+      "Epiteliale",
+      "Nervore",
+      "Eritrocitet",
+      "Muskulore"
+    ],
+    "correct": 2,
+    "explanation": "Eritrocitet e pjekura të njeriut nuk kanë bërthamë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-116",
+    "question": "Në qarkullimin e gjakut proteina hemoglobin lidhet me:",
+    "answers": [
+      "CO2",
+      "H2O",
+      "H2",
+      "O2"
+    ],
+    "correct": 3,
+    "explanation": "Hemoglobina lidh oksigjenin (oksihemoglobinë) për ta transportuar te indet."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-117",
+    "question": "Në fund të ovogjenëzës sa qeliza vezë formohen:",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Ovogjeneza jep 1 vezë funksionale dhe trupa polarë që degjenerojnë."
+  },
+  {
+    "id": "logopedi-gjenetike-biologji-118",
+    "question": "Në qelizën trupore të një femre sa është numri i kromozomeve Y:",
+    "answers": [
+      "0",
+      "1",
+      "2",
+      "46"
+    ],
+    "correct": 0,
+    "explanation": "Femra ka kariotip XX, ndaj nuk ka kromozom Y."
+  }
+]

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-001",
+    "question": "Halucinacionet janë crregullime të:",
+    "answers": [
+      "mendimit",
+      "percepsioneve",
+      "humorit",
+      "Sjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Halucinacioni është çrregullim i perceptimit (percepsionit): personi percepton diçka që nuk ekziston. Mendimi prek deluzionet, humori prek depresionin/maninë."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-002",
+    "question": "Halucinacioni auditiv është perceptimi i rremë i:",
+    "answers": [
+      "lëvizjeve",
+      "sjelljeve",
+      "tingujve, zërave, zhurmave",
+      "objekteve"
+    ],
+    "correct": 2,
+    "explanation": "Auditiv = i dëgjimit, prandaj perceptim i rremë i tingujve, zërave dhe zhurmave (p.sh. zëra që komentojnë ose urdhërojnë)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-003",
+    "question": "Halucinacioni viziv është perceptimi i remë i:",
+    "answers": [
+      "zhurmave",
+      "goditjeve",
+      "i figurave, sendeve, objekteve",
+      "sjelljeve bizare"
+    ],
+    "correct": 2,
+    "explanation": "Viziv = i të parit, prandaj perceptim i rremë i figurave, sendeve dhe objekteve që nuk janë aty."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-004",
+    "question": "Halucinacioni olfaktiv është perceptimi i remë i:",
+    "answers": [
+      "xhurmave",
+      "mendimit",
+      "sjelljeve",
+      "nuhatjes"
+    ],
+    "correct": 3,
+    "explanation": "Olfaktiv = i nuhatjes: personi ndjen erëra që nuk ekzistojnë (p.sh. aura olfaktive në epilepsinë e lobit temporal)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-005",
+    "question": "Iluzionet janë:",
+    "answers": [
+      "perceptime të reme",
+      "fantazi",
+      "perceptime të gabuara",
+      "pardoksalitet"
+    ],
+    "correct": 2,
+    "explanation": "Iluzioni është perceptim i gabuar (i deformuar) i një objekti REAL, p.sh. një hije shihet si njeri. Perceptimi i rremë pa objekt është halucinacion."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-006",
+    "question": "Psikoza është:",
+    "answers": [
+      "azhitim psikomotor",
+      "paaftësia për të dalluar realitetin nga fantazia",
+      "gjendje me humor të lartë",
+      "cregullim gjumi"
+    ],
+    "correct": 1,
+    "explanation": "Psikoza karakterizohet nga humbja e kontaktit me realitetin: pacienti nuk dallon realitetin nga fantazia (halucinacione, deluzione)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-007",
+    "question": "Logore është:",
+    "answers": [
+      "inkoherenca e të folurit",
+      "shtimi i sasise se te folurit shpejtësisë të të folurit",
+      "paradoksalitet",
+      "mungesë të foluri"
+    ],
+    "correct": 1,
+    "explanation": "Logorea = shtim i sasisë dhe i shpejtësisë së të folurit (i folur i tepërt, i pandalshëm), tipike në mani."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-008",
+    "question": "Mutizmi është:",
+    "answers": [
+      "ngadalësim i të folurit",
+      "i folur me shenja",
+      "frenim i të folurit",
+      "i folur paradoksal"
+    ],
+    "correct": 2,
+    "explanation": "Mutizmi është frenim/mungesë e të folurit pa dëmtim të organeve të të folurit, p.sh. në katatoni ose mutizëm selektiv."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-009",
+    "question": "Solilokia është:",
+    "answers": [
+      "cregullim mendimi",
+      "i folur me vete",
+      "crregullim sjelleje",
+      "neologjizëm"
+    ],
+    "correct": 1,
+    "explanation": "Solilokia (nga lat. solus + loqui) = të folurit me vete, i shpeshtë në skizofreni kur pacienti u përgjigjet zërave."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-010",
+    "question": "Tangencialiteti është:",
+    "answers": [
+      "sallata e fjalëve",
+      "inkoherencë",
+      "përgjigje anash",
+      "viskozitet në mendim"
+    ],
+    "correct": 2,
+    "explanation": "Tangencialiteti: pacienti i përgjigjet pyetjes \"anash\", largohet nga tema dhe nuk kthehet te përgjigjja e kërkuar."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-011",
+    "question": "Të menduarit paradoksal është:",
+    "answers": [
+      "shpeshtësi e të menduarit",
+      "të menduar bizar, pa kuptim",
+      "tangensialitet",
+      "Viskozitet mendimi"
+    ],
+    "correct": 1,
+    "explanation": "Të menduarit paradoksal është mendim bizar, i palogjikshëm, pa kuptim të qartë për bashkëbiseduesin."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-012",
+    "question": "A zbuten deluzionet me anën e:",
+    "answers": [
+      "bindjes dhe argumentit",
+      "forcës fizike",
+      "halucinacionit",
+      "forcës psiqike"
+    ],
+    "correct": 0,
+    "explanation": "Deluzionet nuk korrigjohen me forcë; zbutja e tyre arrihet gradualisht brenda marrëdhënies terapeutike, me bindje e argumentim të kujdesshëm, krahas mjekimit."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-013",
+    "question": "Deluzionet janë cregullime të:",
+    "answers": [
+      "percepsioneve",
+      "mendimit",
+      "humorit",
+      "Sjelljes"
+    ],
+    "correct": 1,
+    "explanation": "Deluzionet (idetë delirante) janë çrregullime të përmbajtjes së mendimit, jo të perceptimit."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-014",
+    "question": "Deluzioni është:",
+    "answers": [
+      "të menduar bosh, pa kuptim",
+      "besim i gabuar, konkluzion i pasaktë",
+      "bindje që bazohet mbi fakte reale",
+      "argument shkencor"
+    ],
+    "correct": 1,
+    "explanation": "Deluzioni është bindje e gabuar, e palëkundur, që nuk korrigjohet me argumente dhe nuk përputhet me kulturën e personit."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-015",
+    "question": "Deluzioni bizar është:",
+    "answers": [
+      "dëmtimi i skemës së trupit",
+      "fakt real",
+      "argument shkencor",
+      "bindje absurde, e paarsyeshme"
+    ],
+    "correct": 3,
+    "explanation": "Deluzioni bizar është bindje absurde dhe krejtësisht e pamundur (p.sh. \"më kanë hequr organet pa lënë shenjë\")."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-016",
+    "question": "Deluzioni i persekutimit është bindja e gabuar se:",
+    "answers": [
+      "po e tradhëtojnë",
+      "se është i sëmure me SIDA",
+      "po e ndjekin, mashtrojnë, sulmojnë",
+      "ka prejardhje fisnikësh"
+    ],
+    "correct": 2,
+    "explanation": "Persekutim = ndjekje: pacienti beson se po e ndjekin, mashtrojnë, spiunojnë ose duan ta dëmtojnë."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-017",
+    "question": "Deluzionet e referencës lidhen me bindjen se:",
+    "answers": [
+      "vjen nga prejardheje e lartë",
+      "ka ndjesinë e përndjekjes",
+      "është infektuar nga viruse të ralla",
+      "TV i dërgon mesazhe dhe ngado i vijnë sinjale"
+    ],
+    "correct": 3,
+    "explanation": "Referencë = gjithçka \"i referohet\" atij: beson se TV, radioja ose njerëzit i dërgojnë mesazhe të veçanta vetëm për të."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-018",
+    "question": "Deluzionet e veteakuzimit është bindja e gabuar se:",
+    "answers": [
+      "është mashtruar dhe tradhëtuar",
+      "se ka bërë faje të rënda dhe duhet ndëshkuar",
+      "organet e trupit janë të deformuar",
+      "fytyra është shtrembëruar"
+    ],
+    "correct": 1,
+    "explanation": "Vetakuzimi: pacienti beson se ka bërë faje të rënda dhe meriton ndëshkim; tipik në depresionin e rëndë psikotik."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-019",
+    "question": "Obsesionet janë:",
+    "answers": [
+      "persistomi patologjik i një mendimi, impulsi, përfytyrimi",
+      "bindje të gabuar",
+      "perceptimi remë i tingujve, zhurmave",
+      "vështirësi në përqëndrim"
+    ],
+    "correct": 0,
+    "explanation": "Obsesioni është mendim, impuls ose përfytyrim që përsëritet në mënyrë patologjike, i padëshiruar, që personi e njeh si të vetin dhe s'mund ta largojë."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-020",
+    "question": "Fobia ështe:",
+    "answers": [
+      "mendim bizare",
+      "frikë patologjike e ekzagjeruar me objekt real",
+      "mendim i imponuar nga jashtë",
+      "përfytyrim"
+    ],
+    "correct": 1,
+    "explanation": "Fobia është frikë patologjike e ekzagjeruar ndaj një objekti ose situate reale, me shmangie."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-021",
+    "question": "Paramimia është:",
+    "answers": [
+      "bizaritet",
+      "dëshpërim",
+      "nivel i lartë humori",
+      "mospërputhja e emocionit me reagimin"
+    ],
+    "correct": 3,
+    "explanation": "Paramimia është mospërputhje mes emocionit të përjetuar dhe shprehjes së tij (p.sh. qesh kur tregon diçka të trishtë)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-022",
+    "question": "Amnezitë janë cregullime të:",
+    "answers": [
+      "motorikës",
+      "kujtesës",
+      "folurit",
+      "lëvizjeve të vullnetëshme"
+    ],
+    "correct": 1,
+    "explanation": "Amnezia është humbje e kujtesës (anterograde ose retrograde), pra çrregullim i memories."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-023",
+    "question": "Katatonia është crregullim i:",
+    "answers": [
+      "mendimit",
+      "humorit",
+      "sjelljes",
+      "pamjes"
+    ],
+    "correct": 2,
+    "explanation": "Katatonia është çrregullim i sjelljes psikomotore: stupor, fleksibilitet dylli, negativizëm, qëndrime të ngurta."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-024",
+    "question": "Koeficienti i inteligjences (IQ) 40 pikë është prapambetje mendore:",
+    "answers": [
+      "e rëndë",
+      "e moderuar",
+      "e lehtë",
+      "shumë e thellë"
+    ],
+    "correct": 1,
+    "explanation": "Klasifikimi sipas IQ: 50–70 e lehtë, 35–49 e moderuar, 20–34 e rëndë, <20 shumë e thellë. IQ 40 = e moderuar."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-025",
+    "question": "Disforia është humor:",
+    "answers": [
+      "i lartë",
+      "irrituar",
+      "Depresiv",
+      "i shqetësuar"
+    ],
+    "correct": 1,
+    "explanation": "Disforia është humor i pakëndshëm, i irrituar, me pakënaqësi e tension; nuk është thjesht humor depresiv."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-026",
+    "question": "Euforia është gjendje humori:",
+    "answers": [
+      "e lartë",
+      "shumë e lartë",
+      "e irritushme",
+      "Ekspansiv"
+    ],
+    "correct": 0,
+    "explanation": "Euforia është humor i lartë me ndjesi mirëqenieje; gjendjet ekspansive dhe shumë të larta janë hipomani/mani."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-027",
+    "question": "Humori depresiv është:",
+    "answers": [
+      "humor disforik",
+      "humor i paqëndrushëm",
+      "mërzitje dhe dëshpërim",
+      "humor i irritushëm"
+    ],
+    "correct": 2,
+    "explanation": "Humori depresiv = trishtim, mërzitje dhe dëshpërim i vazhdueshëm, me humbje interesi."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-028",
+    "question": "Negativizmi është crregullim i:",
+    "answers": [
+      "mendimit",
+      "sjelljes",
+      "humorit",
+      "i percepsioneve"
+    ],
+    "correct": 1,
+    "explanation": "Negativizmi është çrregullim i sjelljes: pacienti reziston ose bën të kundërtën e asaj që i kërkohet (tipik në katatoni)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-029",
+    "question": "Agresiviteti është:",
+    "answers": [
+      "humor i irrituar",
+      "shtim i veprimtarisë psikomotore",
+      "refuzim mjekimi",
+      "psikozë"
+    ],
+    "correct": 1,
+    "explanation": "Agresiviteti shprehet me shtim të veprimtarisë psikomotore të drejtuar kundër të tjerëve ose sendeve; është çrregullim i sjelljes."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-030",
+    "question": "Komunikimi verbal është:",
+    "answers": [
+      "të thuash cfarë ke ndërmend",
+      "të jesh i tërthortë",
+      "të thuash vetëm të vërtetën",
+      "të shkruash mendimin"
+    ],
+    "correct": 0,
+    "explanation": "Komunikimi verbal është shprehja me fjalë e asaj që ke ndërmend; mesazhi kalon përmes gjuhës së folur."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-031",
+    "question": "Komunikimi jo verbal është:",
+    "answers": [
+      "të thuash atë që ke ndërmend",
+      "shfaqja e jashtme e asaj që ke ndërmend",
+      "është komunikim terapeutik",
+      "Të thuash të kundërtën e asaj që mendon"
+    ],
+    "correct": 1,
+    "explanation": "Komunikimi joverbal është shfaqja e jashtme e mendimeve dhe emocioneve përmes mimikës, gjesteve, qëndrimit dhe tonit, pa fjalë."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-032",
+    "question": "Komunikimi terapeutik është:",
+    "answers": [
+      "komunikimi mes fizioterapisteve",
+      "mjek-mjek",
+      "infermier-mjek",
+      "infermier -pacient"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi terapeutik zhvillohet mes profesionistit shëndetësor dhe pacientit, me qëllim ndihmën e pacientit."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-033",
+    "question": "Komunikimi terapeutik është më i rehatshëm kur infermieri dhe pacienti janë larg njeri tjetrit:",
+    "answers": [
+      "1.5 m",
+      "45 cm",
+      "2.5 m",
+      "50 cm"
+    ],
+    "correct": 1,
+    "explanation": "Distanca personale rreth 45 cm (deri 1.2 m) është më e rehatshme për komunikimin terapeutik."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-034",
+    "question": "A është komunikimim jo terapeutikë:",
+    "answers": [
+      "pranimi",
+      "kundërshtimi",
+      "miratimi",
+      "rënia dakord"
+    ],
+    "correct": 1,
+    "explanation": "Kundërshtimi/debatimi e vë pacientin në mbrojtje dhe e pengon të shprehet, ndaj është teknikë joterapeutike."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-035",
+    "question": "Rehabilitimi psikiatrik përfshin:",
+    "answers": [
+      "institucionalizimin",
+      "trajtim me preparate",
+      "psikoterapi",
+      "trajtimin biologjik"
+    ],
+    "correct": 2,
+    "explanation": "Rehabilitimi psikiatrik mbështetet te psikoterapitë dhe ndërhyrjet psikosociale; barnat dhe trajtimi biologjik janë pjesë e mjekimit."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-036",
+    "question": "Psikoterapitë përdorin teknikat:",
+    "answers": [
+      "biologjike",
+      "psikologjike",
+      "sociale",
+      "kirurgjikale"
+    ],
+    "correct": 1,
+    "explanation": "Psikoterapitë përdorin teknika psikologjike (bisedë, teknika kognitive-sjellore, mbështetëse), jo biologjike ose kirurgjikale."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-037",
+    "question": "Psikoterapitë trajtojnë:",
+    "answers": [
+      "probleme të rënda shëndetësore",
+      "probleme të sjelljes dhe emocioneve",
+      "parandalim dhe profilaksi",
+      "probleme kozmetike"
+    ],
+    "correct": 1,
+    "explanation": "Psikoterapia trajton problemet emocionale dhe të sjelljes (ankth, depresion, konflikte, sjellje të papërshtatshme)."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-038",
+    "question": "Psikoterapia ndihmon për:",
+    "answers": [
+      "reduktimin e varfërisë",
+      "të mëson të flasësh",
+      "të mëson të punosh me profesonializëm",
+      "të mësuar mënyra të reja sjelljeje"
+    ],
+    "correct": 3,
+    "explanation": "Psikoterapia e ndihmon personin të kuptojë problemin dhe të mësojë mënyra të reja, më funksionale, sjelljeje."
+  },
+  {
+    "id": "fizioterapi-psikiatri-rehabilitim-psikiatrik-039",
+    "question": "Cfarë nuk është qëllim i rehabilitimit psikiatrik?",
+    "answers": [
+      "përmirësimi i sëmundjes mendore",
+      "punësimi",
+      "riintegrimi në komunitet",
+      "rritja e pavarësisë"
+    ],
+    "correct": 0,
+    "explanation": "Rehabilitimi psikiatrik synon funksionimin: punësim, riintegrim në komunitet dhe pavarësi. Përmirësimi i vetë sëmundjes është objektiv i mjekimit."
+  }
+]

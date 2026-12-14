@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-001",
+    "question": "Dhëmbët e qumështit zëvendësohen me dhëmbët e përhershëm rreth moshës:",
+    "answers": [
+      "3 - 4 vjeç",
+      "4 - 5 vjeç",
+      "6 - 7 vjeç",
+      "8 - 9 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët e qumështit nisin të zëvendësohen rreth 6–7 vjeç."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-002",
+    "question": "Quhet fëmijë prematur i linduri:",
+    "answers": [
+      "para 37 javësh moshë shtatzënie",
+      "para 37 javësh moshë shtatzënie dhe me peshë nën 2500 g",
+      "pas 42 javësh moshë shtatzënie",
+      "ndërmjet 37 dhe 42 javësh moshë shtatzënie"
+    ],
+    "correct": 0,
+    "explanation": "Prematur është çdo fëmijë i lindur para 37 javësh shtatzënie, pavarësisht peshës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-003",
+    "question": "Faktorët e jashtëm që ndikojnë në rritje e zhvillim janë të gjithë me përjashtim të:",
+    "answers": [
+      "kushteve social-ekonomike",
+      "klimes tropikale",
+      "sëmundjeve kronike pas lindjes",
+      "faktorëve gjenetikë"
+    ],
+    "correct": 3,
+    "explanation": "Faktorët gjenetikë janë faktorë të brendshëm, jo të jashtëm."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-004",
+    "question": "Fëmija e dyfishon peshën e lindjes në moshën:",
+    "answers": [
+      "1 vjeç",
+      "8 muaj",
+      "10 muaj",
+      "5 muaj"
+    ],
+    "correct": 3,
+    "explanation": "Foshnja e dyfishon peshën e lindjes rreth 5 muaj."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-005",
+    "question": "Vitamina D merr pjesë në:",
+    "answers": [
+      "mineralizimin e kockës",
+      "aktivitetin nervor",
+      "pjekurinë seksuale",
+      "hematopoezë"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina D rrit thithjen intestinale të kalciumit e fosforit dhe lejon mineralizimin e kockës; mungesa e saj shkakton rakit."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-006",
+    "question": "Fëmija e trefishon peshën e tij në moshën:",
+    "answers": [
+      "1.5 vjeç",
+      "2 vjeç",
+      "12 muaj",
+      "1.8 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Pesha e lindjes trefishohet rreth moshës 1 vjeç (12 muaj)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-007",
+    "question": "Për vaksinimin sipas kalendarit të vaksinimit janë të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "Eshtë i detyrueshëm për të gjithë fëmijët",
+      "Nuk këshillohet të bëhet për fëmijët e lindur para kohe",
+      "Ndihmon në krijimin e imunitetit të fëmijës",
+      "Për aplikimin e vaksinave duhen respektuar afatet kohore sipas këtij kalendari"
+    ],
+    "correct": 1,
+    "explanation": "Fëmijët prematurë vaksinohen sipas moshës kronologjike si gjithë të tjerët; prematuriteti nuk është arsye për të shtyrë kalendarin."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-008",
+    "question": "Faktorët e brendshëm që ndikojnë në rritje e zhvillim janë të gjithë me përjashtim të:",
+    "answers": [
+      "hormoneve seksuale",
+      "kushteve social-ekonomike",
+      "hormoneve te tiroides",
+      "faktorëve gjenetikë"
+    ],
+    "correct": 1,
+    "explanation": "Kushtet social-ekonomike janë faktor i jashtëm; hormonet dhe gjenetika janë faktorë të brendshëm."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-009",
+    "question": "Encefalopatia bilirubinike tek një fëmijë në term shfaqet kur vlera e bilirubinës serike arrin në:",
+    "answers": [
+      ">= 10 mg/dl",
+      ">=15 mg/dl",
+      ">=18 mg/dl",
+      ">=20 mg/dl"
+    ],
+    "correct": 3,
+    "explanation": "Te i porsalinduri në term rreziku për encefalopati bilirubinike bëhet serioz kur bilirubina serike arrin/kalon 20 mg/dl."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-010",
+    "question": "Për kulloshtrën janë të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "kulloshtra prodhohet nga gjendrat mamare ditët e para pas lindjes",
+      "përmban shumë yndyrma e sheqerna dhe pak proteina",
+      "përmban antikorpe të nënës",
+      "mbron fëmijën nga infeksionet"
+    ],
+    "correct": 1,
+    "explanation": "Kulloshtra është e pasur me proteina dhe antikorpe (IgA) dhe ka më pak yndyrë e sheqer se qumështi i pjekur."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-011",
+    "question": "Për infeksionin nga Rubeola Kongenitale janë të vërteta të gjitha me përjashtim të:",
+    "answers": [
+      "prek fetusin me rrugë transplacentare",
+      "shkakton vonesë në rritjen intrauterine dhe anemi tek bebi",
+      "nuk kemi në përdorim asnjë mënyrë parandalimi",
+      "është një nga shkaqet e prematurancës."
+    ],
+    "correct": 2,
+    "explanation": "Rubeola kongjenitale parandalohet me vaksinimin MMR të vajzave/grave para shtatzënisë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-012",
+    "question": "Infeksioni neonatal nuk ka të vërtetë:",
+    "answers": [
+      "hipotermi",
+      "hipoglicemi",
+      "hipobilirubinemi",
+      "ulje të frekuencës kardiake"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni neonatal shoqërohet shpesh me ikter (hiperbilirubinemi), jo me ulje të bilirubinës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-013",
+    "question": "Apgari është:",
+    "answers": [
+      "sëmundje ngjitëse e neonatit",
+      "sëmundje e sistemit kardiorespirator",
+      "sistem vlerësues i shenjave jetësore të neonatit",
+      "refleks arkaik"
+    ],
+    "correct": 2,
+    "explanation": "Pikët Apgar vlerësojnë gjendjen e të porsalindurit në minutën 1 dhe 5: frekuenca kardiake, frymëmarrja, tonusi, reflekset dhe ngjyra."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-014",
+    "question": "Përbëjnë kundërindikacion absolut për ushqyerjen me gji të gjitha me përjashtim të:",
+    "answers": [
+      "HIV-it te nënës",
+      "Insuficiencës kardiake e dekompesuar e nënës",
+      "TBC aktiv te nënës",
+      "përdorimit te drogave nga nëna",
+      "ragadet e gjirit të nënës"
+    ],
+    "correct": 4,
+    "explanation": "Ragadet e thithkës nuk e ndalojnë ushqyerjen me gji; trajtohen duke korrigjuar teknikën e gjidhënies."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-015",
+    "question": "Fëmija katërfishon peshën e lindjes në moshën:",
+    "answers": [
+      "1 vjeç",
+      "1.5 vjeç",
+      "2 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Pesha e lindjes katërfishohet rreth moshës 2 vjeç."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-016",
+    "question": "Proteina C reaktive është e rritur në të gjitha rastet, me përjashtim të:",
+    "answers": [
+      "meningit",
+      "sepsis",
+      "pneumoni",
+      "hipoksi nga një lindje e vështirë."
+    ],
+    "correct": 3,
+    "explanation": "CRP rritet në infeksione bakteriale (meningit, sepsis, pneumoni); hipoksia nga lindja e vështirë nuk jep rritje tipike të CRP."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-017",
+    "question": "Tetanosi neonatal ka të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "shkakton kontraktura muskulare",
+      "shkakton fraktura të kockave",
+      "shkakton sepsis",
+      "shkakton çrregullime të frymëmarrjes"
+    ],
+    "correct": 1,
+    "explanation": "Tetanozi neonatal jep kontraktura, çrregullime të frymëmarrjes dhe mund të japë sepsis, por jo fraktura kockore."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-018",
+    "question": "Për fototerapinë janë të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "vepron duke zbërthyer bilirubinën kutane",
+      "ndihmon në uljen e nivelit të bilirubinës së palidhur",
+      "nuk ekziston një vlerë e përcaktuar e nivelit të bilirubinës tek të gjithë neonatët për fillimin e fototerapisë",
+      "përdorimi i saj nuk e parandalon shfaqjen e encefalopatisë"
+    ],
+    "correct": 3,
+    "explanation": "Fototerapia, duke e mbajtur bilirubinën nën pragun toksik, parandalon encefalopatinë bilirubinike."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-019",
+    "question": "Quhet fëmijë postmatur i linduri:",
+    "answers": [
+      "me peshë nën 2500 g",
+      "përpara 37 javësh moshë shtatzënie",
+      "pas javës 42 të shtatzënisë",
+      "nga 37 në 42 javë moshë shtatzënie"
+    ],
+    "correct": 2,
+    "explanation": "Postmatur është i porsalinduri pas 42 javësh shtatzënie."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-020",
+    "question": "Fëmija i moshës 2 vjeç flet rreth:",
+    "answers": [
+      "50 fjalë",
+      "100 fjalë",
+      "300 fjalë",
+      "500 fjalë"
+    ],
+    "correct": 2,
+    "explanation": "Në 2 vjeç fëmija ka rreth 300 fjalë dhe bashkon dy fjalë në fjali."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-021",
+    "question": "Infeksioni neonatal ka të gjitha shenjat klinike të mëposhtme, me përjashtim të:",
+    "answers": [
+      "temperaturë e lartë",
+      "rash kutan (njolla të kuqe në lëkurë)",
+      "ikter",
+      "hiperglicemi"
+    ],
+    "correct": 3,
+    "explanation": "Infeksioni neonatal jep më shpesh hipoglicemi; ethet, rashi dhe ikteri janë shenja të mundshme të infeksionit."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-022",
+    "question": "Mekonium quhet:",
+    "answers": [
+      "qumështi i ditëve të para pas lindjes",
+      "një keqformim i lindur i traktit gastrointestinal",
+      "një sëmundje ngjitëse e transmetuar nga nëna",
+      "jashtëqitja e parë e bebit"
+    ],
+    "correct": 3,
+    "explanation": "Mekoniumi është jashtëqitja e parë e të porsalindurit, e gjelbër e errët dhe ngjitëse."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-023",
+    "question": "Vlerësimi i Apgarit nuk përfshin:",
+    "answers": [
+      "frekuencën kardiake",
+      "tonusin muskular",
+      "frekuencën respiratore",
+      "përgjigjen ndaj ngacmimit",
+      "reflexet primare"
+    ],
+    "correct": 4,
+    "explanation": "Apgar vlerëson frekuencën kardiake, frymëmarrjen, tonusin, reaktivitetin dhe ngjyrën; reflekset primare nuk përfshihen."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-024",
+    "question": "Shkaktojnë keqformime të lindura të gjitha, me përjashtim të:",
+    "answers": [
+      "rubeola kongenitale",
+      "toksoplazmoza kongenitale",
+      "CMV kongenital",
+      "hepatiti B kongenital"
+    ],
+    "correct": 3,
+    "explanation": "Rubeola, toksoplazma dhe CMV kongjenitale janë teratogjene; hepatiti B transmetohet zakonisht gjatë lindjes dhe nuk shkakton keqformime."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-025",
+    "question": "Mund të jenë shenja klinike të një infeksioni neonatal të gjitha, me përjashtim të:",
+    "answers": [
+      "hipotermise",
+      "hiperglicemise",
+      "hepatosplenomegalise",
+      "bombim i fontanelës",
+      "rash kutan (skuqje)"
+    ],
+    "correct": 1,
+    "explanation": "Infeksioni neonatal jep hipotermi, hepatosplenomegali, fontanelë të bombuar (meningit) e rash; çrregullimi glicemik tipik është hipoglicemia."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-026",
+    "question": "Kern ikteri shkaktohet nga:",
+    "answers": [
+      "fiksimi i bilirubinës së palidhur në bërthamat trunore",
+      "fillimi i parakohshëm i ablaktacionit",
+      "anemia nga mungesa e hekurit",
+      "ikteri nga qumështi i gjirit"
+    ],
+    "correct": 0,
+    "explanation": "Kernikterusi lind nga fiksimi i bilirubinës së palidhur, liposolubile, në bërthamat bazale dhe të trungut të trurit."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-027",
+    "question": "Ikteri tek neonati bëhet i dukshëm në lëkurë kur niveli serik i bilirubinës është:",
+    "answers": [
+      "2-4 mg/dl,",
+      "5-7 mg/dl,",
+      "8-9 mg/dl,",
+      "10 mg/dl"
+    ],
+    "correct": 1,
+    "explanation": "Te i porsalinduri ikteri bëhet i dukshëm kur bilirubina serike kalon rreth 5–7 mg/dl (te i rrituri ~2–3 mg/dl)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-028",
+    "question": "Terapia rehidruese orale është trajtim i zgjedhur për të gjithë fëmijët e dehidruar, me përjashtim:",
+    "answers": [
+      "të vjella dhe temperaturë e lartë,",
+      "koma ose shok",
+      "shigelozë",
+      "helmim ushqimor",
+      "elasticitet i ulur i lëkurës"
+    ],
+    "correct": 1,
+    "explanation": "Në komë ose shok rehidrimi duhet të jetë intravenoz, sepse fëmija nuk mund të pijë dhe nevojitet rimbushje e shpejtë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-029",
+    "question": "Favorizojnë malnutricionin të gjitha, me përjashtim:",
+    "answers": [
+      "infeksionet kronike,",
+      "përdorimi pa kriter i antibiotikëve,",
+      "rrezatim i tepruar nga rrezet e diellit,",
+      "kushtet e këqija social-ekonomike,",
+      "prematuriteti"
+    ],
+    "correct": 2,
+    "explanation": "Ekspozimi ndaj diellit nuk shkakton malnutricion; infeksionet, antibiotikët pa kriter, varfëria dhe prematuriteti e favorizojnë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-030",
+    "question": "Mjekimi i zgjedhur në Giardiazë është:",
+    "answers": [
+      "amikacina,",
+      "mebendazoli,",
+      "piperazina,",
+      "metronidazoli (Flagyl)."
+    ],
+    "correct": 3,
+    "explanation": "Giardiaza mjekohet me metronidazol; mebendazoli dhe piperazina janë për krimbat."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-031",
+    "question": "Ndërlikimi më i shpeshtë i Salmonelozës është:",
+    "answers": [
+      "prolapsi rektal",
+      "anemia",
+      "dehidrimet e tipeve të ndryshme",
+      "meningiti"
+    ],
+    "correct": 2,
+    "explanation": "Komplikacioni më i shpeshtë i salmonelozës (gastroenteritit) është dehidrimi."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-032",
+    "question": "Cili nga ekzaminimet e mëposhtme nuk ka vlerë në shigelozë?",
+    "answers": [
+      "Koprokultura,",
+      "Hemokultura,",
+      "Kërkimi për pus e gjak në feçe,",
+      "Urinë komplet"
+    ],
+    "correct": 3,
+    "explanation": "Shigeloza diagnostikohet me koprokulturë, gjetje pusi/gjaku në feçe dhe ndonjëherë hemokulturë; urina komplet nuk ndihmon."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-033",
+    "question": "Cila nga masat e mëposhtme duhet marrë në një fëmijë me shok anafilaktik të rëndë?",
+    "answers": [
+      "Veshja e tij qe te mos kete ftohte,",
+      "Ushqyerja.",
+      "Rehidrimi",
+      "Përdorimi i adrenalinës"
+    ],
+    "correct": 3,
+    "explanation": "Adrenalina është mjekimi i parë dhe jetëshpëtues në shokun anafilaktik."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-034",
+    "question": "Në dehidrimin hiperton vuan më shumë:",
+    "answers": [
+      "sistemi kardiovaskular",
+      "sistemi nervor",
+      "trakti tretës",
+      "sistemi hemopoetik"
+    ],
+    "correct": 1,
+    "explanation": "Në dehidrimin hiperton qelizat e trurit humbasin ujë, ndaj vuan më shumë sistemi nervor (irritabilitet, konvulsione, hemorragji)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-035",
+    "question": "Doza e Acetaminofenit (Paracetamol) në fëmijë është:",
+    "answers": [
+      "1 mg/kg për çdo marrje,",
+      "2 mg/kg për çdo marrje,",
+      "5 mg/kg për çdo marrje,",
+      "15 mg/kg për çdo marrje."
+    ],
+    "correct": 3,
+    "explanation": "Paracetamoli te fëmijët jepet 10–15 mg/kg për marrje, çdo 4–6 orë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-036",
+    "question": "Infiltrati eozinofilik Löffler në pulmone mund të haset në:",
+    "answers": [
+      "enterobiozë (oksiuriazë)",
+      "teniazë",
+      "askaridozë",
+      "sepsis nga Salmonella"
+    ],
+    "correct": 2,
+    "explanation": "Larvat e Ascaris kalojnë nëpër mushkëri dhe shkaktojnë infiltrat eozinofilik kalimtar (sindromi Löffler)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-037",
+    "question": "Cili nga pohimet e mëposhtme është i vërtetë për stenozën hipertrofike të pilorit?",
+    "answers": [
+      "të vjella që në lindje,",
+      "ekziston një interval pa shenja klinike ndërmjet lindjes dhe çrregullimeve të para,",
+      "ka prani të bilës në të vjella,",
+      "ka humbje të oreksit,",
+      "ka diarre"
+    ],
+    "correct": 1,
+    "explanation": "Stenoza hipertrofike e pilorit ka interval të lirë pas lindjes; të vjellat nisin në javët 2–6, nuk janë biliare."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-038",
+    "question": "Shkaktojnë çrregullime malabsorbtive të gjitha, me përjashtim:",
+    "answers": [
+      "alergjia nga proteinat e qumështit të lopës,",
+      "dermatiti atopik,",
+      "malnutricioni proteino-kalorik,",
+      "lambliaza,",
+      "Kwashiorkor-i"
+    ],
+    "correct": 1,
+    "explanation": "Dermatiti atopik është sëmundje e lëkurës dhe nuk shkakton keqthithje intestinale."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-039",
+    "question": "Sa është sasia e Tresolit që përdoret për rehidrim oral në dehidrimin e lehtë?",
+    "answers": [
+      "10 mg/kg peshë,",
+      "20 mg/kg peshë,",
+      "50 mg/kg peshë,",
+      "100 mg/kg peshë."
+    ],
+    "correct": 2,
+    "explanation": "Në dehidrimin e lehtë ORS jepet rreth 50 ml/kg në 4 orë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-040",
+    "question": "Tetania në fëmijët e vegjël është pasojë e:",
+    "answers": [
+      "rritjes së glicemisë,",
+      "uljes së kalciumit të jonizuar në gjak,",
+      "uljes së glicemisë,",
+      "rritjes së kalcemisë."
+    ],
+    "correct": 1,
+    "explanation": "Tetania vjen nga ulja e kalciumit të jonizuar, që rrit ngacmueshmërinë neuromuskulare."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-041",
+    "question": "Shkaku më i shpeshtë i urtikarieve është:",
+    "answers": [
+      "alergjia ushqimore,",
+      "infeksionet virale,",
+      "alergjia medikamentoze,",
+      "idiopatik- i pa njohur."
+    ],
+    "correct": 1,
+    "explanation": "Te fëmijët shkaku më i shpeshtë i identifikueshëm i urtikarieve akute janë infeksionet virale."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-042",
+    "question": "Prania e leukociteve në feçe vihet re në diarrenë nga:",
+    "answers": [
+      "shigella",
+      "viruset",
+      "gabimet në ushqyerje",
+      "helmimet ushqimore"
+    ],
+    "correct": 0,
+    "explanation": "Shigella invadon mukozën e kolonit, ndaj feçet përmbajnë leukocite (pus), mukus e gjak."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-043",
+    "question": "Provokimi i të vjellave ka kundërindikacion absolut në helmimet:",
+    "answers": [
+      "ushqimore,",
+      "nga marrja e lëndëve kaustike",
+      "nga paracetamoli,",
+      "nga valiumi."
+    ],
+    "correct": 1,
+    "explanation": "Me kaustikë të vjellat kundërindikohen, sepse substanca djeg përsëri ezofagun dhe rrit rrezikun e perforimit."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-044",
+    "question": "Forma e dehidrimit (i lehtë-i mesëm-i rëndë) tek fëmija vlerësohet me të gjitha, me përjashtim të?",
+    "answers": [
+      "matja e presionit arterial,",
+      "thellimi i syve,",
+      "dhimbja e kokës,",
+      "niveli i fontanelës së madhe."
+    ],
+    "correct": 2,
+    "explanation": "Dehidrimi vlerësohet me presionin, sytë e thelluar, fontanelën dhe diurezën; dhimbja e kokës nuk është kriter."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-045",
+    "question": "Toksina difteritike parapëlqen:",
+    "answers": [
+      "Indin renal",
+      "Timusin",
+      "Tiroiden",
+      "Miokardin"
+    ],
+    "correct": 3,
+    "explanation": "Toksina difterike ka afinitet për miokardin (miokardit) dhe nervat periferikë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-046",
+    "question": "Teniat janë:",
+    "answers": [
+      "viruse",
+      "baktere",
+      "krimba",
+      "myke"
+    ],
+    "correct": 2,
+    "explanation": "Teniat janë krimba (cestode), parazitë intestinalë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-047",
+    "question": "Shenja Trousseau lidhet me:",
+    "answers": [
+      "hipokalceminë",
+      "hipovitaminozën A",
+      "hipovitaminozën K",
+      "shokun anafilaktik"
+    ],
+    "correct": 0,
+    "explanation": "Shenja Trousseau (spazma e dorës pas fryrjes së manshetës) tregon hipokalcemi."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-048",
+    "question": "Doza e Adrenalinës subkutan për trajtimin e shokut anafilaktik është:",
+    "answers": [
+      "0.1 mg për çdo 10 kg peshë,",
+      "0.5 mg për çdo 10 kg peshë,",
+      "1 mg për çdo 10 kg peshë,",
+      "10 mg për çdo 10 kg peshë"
+    ],
+    "correct": 0,
+    "explanation": "Adrenalina në anafilaksi jepet 0.01 mg/kg, pra 0.1 mg për çdo 10 kg peshë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-049",
+    "question": "Vlerësimi i moshës kockore bëhet më mirë me radiografinë e:",
+    "answers": [
+      "gjurit",
+      "artikulacionit radiokarpal",
+      "kaviljes",
+      "bërrylit"
+    ],
+    "correct": 1,
+    "explanation": "Mosha kockore vlerësohet me grafi të dorës dhe kyçit (radiokarpal)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-050",
+    "question": "Për hipotiroidizmin kongenital janë karakteristike të gjitha, me përjashtim:",
+    "answers": [
+      "fontanela anteriore e posteriore shumë të mëdha",
+      "vonesë në pjekurinë skeletike",
+      "ikter",
+      "hernie umbilikale"
+    ],
+    "correct": 0,
+    "explanation": "Te hipotiroidizmi kongjenital tipike është fontanela posteriore e madhe, me ikter të zgjatur, hernie umbilikale dhe vonesë të pjekurisë kockore."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-051",
+    "question": "Një fëmije quhet prematurë kur:",
+    "answers": [
+      "ka lindur para javës së 37 të shtatëzanisë",
+      "ka lindur me lindje cezariane",
+      "nëna është në moshë të madhe",
+      "është femija i parë"
+    ],
+    "correct": 0,
+    "explanation": "Prematur është fëmija i lindur para javës së 37 të shtatzënisë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-052",
+    "question": "Fëmijët që lindin në javën e 32 të shtatëzanisë:",
+    "answers": [
+      "kanë peshë të madhe trupore",
+      "lindin pa flokë",
+      "janë vetëm vajza",
+      "organet janë të pa zhvilluara plotësisht"
+    ],
+    "correct": 3,
+    "explanation": "Në javën e 32 organet (mushkëritë, truri, veshkat) nuk janë zhvilluar plotësisht."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-053",
+    "question": "Paraliza obstetrikale e të porsalindurit nënkupton:",
+    "answers": [
+      "Prekje të pleksusit brakial",
+      "Zvogëlim të sensibilitetit në gjysmën e trupit",
+      "Paralizë të gjymtyrëve të poshtme",
+      "Dobësi muskulare në gjymtyrët e poshtme"
+    ],
+    "correct": 0,
+    "explanation": "Paraliza obstetrikale është dëmtim i pleksusit brakial gjatë lindjes (Erb-Duchenne, Klumpke)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-054",
+    "question": "Një fëmije distonik karakterizohet nga:",
+    "answers": [
+      "ndryshime të medha të tonusit muskular",
+      "ndryshime në gjatësi të gjymtyrëve të poshtme",
+      "ç'rregullime të sensibilitetit",
+      "vështirësi në komunikim"
+    ],
+    "correct": 0,
+    "explanation": "Fëmija distonik ka luhatje të mëdha dhe të pavullnetshme të tonusit muskular, me qëndrime anormale."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-055",
+    "question": "Qëllimi kryesor i trajtimit fizioterapeutik të femijës me prekje të pleksusit brakial është:",
+    "answers": [
+      "funksionaliteti në ecje",
+      "përmirësimi i ekuilibrit në statik dhe dinamik",
+      "funksionaliteti i gjymtyrës së sipërme të prekur",
+      "përforcimi i muskujve të trungut"
+    ],
+    "correct": 2,
+    "explanation": "Pleksusi brakial inervon gjymtyrën e sipërme, ndaj synimi është rikthimi i funksionit të krahut të prekur."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-056",
+    "question": "Në deformimin e shputës \"pied bot equino varus\" kemi:",
+    "answers": [
+      "Fleksion dorsal të theksuar dhe ekstension të gishtave",
+      "Fleksion plantar, inversion dhe aduksion të parashputës",
+      "Sheshim të harkut intern të këmbës",
+      "Ana e prekur ka numër më të madh se tjetra"
+    ],
+    "correct": 1,
+    "explanation": "Këmba ekuino-varus ka fleksion plantar (ekuinizëm), inversion të thembrës (varus) dhe adduksion të parakëmbës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-057",
+    "question": "Në një fëmijë spastik, qëllimi kryesor i trajtimit është:",
+    "answers": [
+      "Rritja e tonusit muskulor",
+      "Zvogëlimi i tonusit muskulor",
+      "Përforcimi muskular",
+      "Puna me ekuilibrin dhe propriocepsionin"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmija spastik qëllimi kryesor është ulja e tonusit për të lejuar lëvizje më funksionale."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-058",
+    "question": "Në rastin e një tortikolis kongenital, mund të kemi:",
+    "answers": [
+      "Deformim të shputës ekuino varus",
+      "Spasticitet",
+      "Prapambetje mendore",
+      "Prezencën e plagiocefalisë"
+    ],
+    "correct": 3,
+    "explanation": "Te tortikolisi kongjenital foshnja mban kokën gjithmonë në të njëjtin drejtim, gjë që shkakton plagiocefali pozicionale."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-059",
+    "question": "Një nga rolet e fizioterapistit në një fëmijë me tortikolis kongenital është:",
+    "answers": [
+      "të këshillojë prindërit për mënyrën e mbajtjes dhe kujdesjen e fëmijës",
+      "të ndërhyjë në politikat qeverisëse",
+      "ta shoqëroje fëmijën çdo ditë në shtëpi",
+      "të kërkojë përkrahje sociale"
+    ],
+    "correct": 0,
+    "explanation": "Fizioterapisti i mëson prindërit si ta mbajnë, pozicionojnë dhe stimulojnë fëmijën nga ana e kufizuar."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-060",
+    "question": "Testi më i shpeshtë që realizohet në fëmijët me luksacion kongenital të kokso-femoralit është:",
+    "answers": [
+      "Testi i \"Ortolanit\"",
+      "Shkalla \"Aushworth\"",
+      "Testi \"Up and GO\"",
+      "Testi i \"14 metrave\""
+    ],
+    "correct": 0,
+    "explanation": "Testi Ortolani (dhe Barlow) përdoret për depistimin e displazisë/luksacionit kongjenital të kofshës te foshnjat."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-061",
+    "question": "Në rastin e një luksacioni kongenital të kokso-femoralit, \"pozicioni i stabilitetit\" ose pozicioni i korrigjimit është:",
+    "answers": [
+      "Ektension",
+      "Fleksion; abduksion; rrotacion ekstern",
+      "Rrotacion intern",
+      "Fleksion i gjurit"
+    ],
+    "correct": 1,
+    "explanation": "Pozicioni i stabilitetit është fleksion, abduksion dhe rrotacion ekstern i kofshës, që e qendërzon kokën femorale në acetabul (si me jastëkun Pavlik)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-062",
+    "question": "Hipotonia është:",
+    "answers": [
+      "ulje të tonusit muskular",
+      "rritje të tonusit muskular",
+      "lëvizje të pavullnetshme",
+      "vështirësi respiratore"
+    ],
+    "correct": 0,
+    "explanation": "Hipotonia është ulje e tonusit muskular (foshnja \"kukull lecke\")."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-063",
+    "question": "Gjatë një seance të fizioterapisë, stimulimi me lodra i fëmijës bëhet:",
+    "answers": [
+      "në kuadër të terapisë",
+      "që fëmija të mos qaj",
+      "për të kënaqur prindërit",
+      "Nuk duhet të bëhet"
+    ],
+    "correct": 0,
+    "explanation": "Lodrat janë mjet terapeutik: motivojnë fëmijën dhe nxisin lëvizjet e synuara në seancë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-064",
+    "question": "Një fëmijë hiperaktiv prezanton:",
+    "answers": [
+      "Vështirësi në ecje",
+      "Defiçienc auditive",
+      "Defiçit të vëmendjes dhe impulsivitet motorik",
+      "Probleme të aparatit tretës"
+    ],
+    "correct": 2,
+    "explanation": "Fëmija me ADHD ka deficit të vëmendjes, hiperaktivitet dhe impulsivitet."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-065",
+    "question": "Në një rast me Spina Bifida mielomeningocele:",
+    "answers": [
+      "Shpesh është asimptomatike",
+      "Nuk ka nevojë për trajtim, vetëm mbikqyrje",
+      "Nuk prezanton probleme neurologjike",
+      "Prezanton probleme neurologjike të rënda"
+    ],
+    "correct": 3,
+    "explanation": "Mielomeningocela është forma më e rëndë e spina bifidës, me paralizë, çrregullime sfinkteriale dhe shpesh hidrocefali."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-066",
+    "question": "Thithja e kalciumit në zorrë varet nga:",
+    "answers": [
+      "hormonet e tiroides",
+      "insulina",
+      "vitamina D",
+      "përqëndrimi në gjak i vitaminës C",
+      "testosteroni"
+    ],
+    "correct": 2,
+    "explanation": "Vitamina D (kalcitrioli) nxit sintezën e proteinave transportuese të kalciumit në zorrë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-067",
+    "question": "Dermatiti atopik:",
+    "answers": [
+      "është sëmundje me predipozitë të qartë trashëguese",
+      "lidhet me praninë e parazitëve intestinalë",
+      "prek kryesisht adoleshentët",
+      "mjekohet me barna antimykotikë"
+    ],
+    "correct": 0,
+    "explanation": "Dermatiti atopik ka predispozitë të qartë trashëguese (atopi familjare)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-068",
+    "question": "Njëra nga shenjat e mëposhtme dëshmon për stenozë hipertrofike të pilorit:",
+    "answers": [
+      "të vjella biliare",
+      "anoreksia",
+      "diarrea",
+      "të vjella ushqimore pas ushqyerjes."
+    ],
+    "correct": 3,
+    "explanation": "Stenoza e pilorit jep të vjella ushqimore me presion menjëherë pas ushqyerjes."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-069",
+    "question": "Çfarë vë në dukje koprokultura?",
+    "answers": [
+      "viruset",
+      "myket",
+      "parazitet",
+      "protozoarët"
+    ],
+    "correct": 1,
+    "explanation": "Koprokultura rrit mikroorganizma në terrene kulture: baktere dhe myke (Candida); viruset dhe parazitët kërkojnë metoda të tjera."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-070",
+    "question": "Kwashiorkor:",
+    "answers": [
+      "është sëmundje infektive bakteriale,",
+      "shkaktohet nga marrja e pamjaftueshme e yndyrnave,",
+      "shkaktohet nga krimbat e rrumbullakët intestinalë,",
+      "shkaktohet nga marrja e pamjaftueshme e proteinave, e shoqëruar me marrje disi të mjaftueshme të kalorive"
+    ],
+    "correct": 3,
+    "explanation": "Kwashiorkor është mungesë e rëndë proteinash me kalori relativisht të mjaftueshme; jep edema dhe hepatomegali."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-071",
+    "question": "Në rakit është karakteristike:",
+    "answers": [
+      "hipokalcemia",
+      "proteinuria",
+      "anemia",
+      "hiperglicemia"
+    ],
+    "correct": 0,
+    "explanation": "Në rakit mungesa e vitaminës D jep hipokalcemi dhe hipofosfatemi."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-072",
+    "question": "Sa është sasia e likideve për mbushjen e shtratit vaskular në dehidrimin e mesëm?",
+    "answers": [
+      "10 ml/kg peshë",
+      "20 ml/kg peshë",
+      "50 ml/kg peshë",
+      "90 ml/kg peshë"
+    ],
+    "correct": 1,
+    "explanation": "Shtrati vaskular mbushet me bolus kristaloidësh 20 ml/kg, që përsëritet sipas nevojës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-073",
+    "question": "Hipotiroidizmi kongenital mjekohet me:",
+    "answers": [
+      "hormonin e rritjes",
+      "L-tyroksine",
+      "kortizonikë",
+      "insulinë"
+    ],
+    "correct": 1,
+    "explanation": "Hipotiroidizmi kongjenital mjekohet me L-tiroksinë sa më herët."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-074",
+    "question": "Për stenozën hipertrofike të pilorit janë të vërteta të gjitha, përveç:",
+    "answers": [
+      "është më e shpeshtë në meshkuj,",
+      "fillimisht të vjellat janë gojë-gojë, pastaj presioni shtohet,",
+      "të vjellat janë biliare,",
+      "rritja e fëmijës dëmtohet nga kjo patologji, zakonisht shfaqet në muajt e parë të jetës."
+    ],
+    "correct": 2,
+    "explanation": "Obstruksioni pilorik është para duodenit, ndaj të vjellat nuk përmbajnë bilë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-075",
+    "question": "Cili nga çrregullimet e mëposhtme është i pranishëm në shokun hipovolemik?",
+    "answers": [
+      "edema të shprehura",
+      "hiperglicemi",
+      "hiperalbuminemi",
+      "acidozë metabolike."
+    ],
+    "correct": 3,
+    "explanation": "Në shokun hipovolemik perfuzioni i dobët çon në metabolizëm anaerob dhe acidozë metabolike laktike."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-076",
+    "question": "Janë shenja të rakitit të gjitha, me përjashtim të:",
+    "answers": [
+      "kraniotabes",
+      "ngadalësim i rritjes",
+      "sulkusi i Harrisonit",
+      "skorbuti",
+      "tespiet rakitike"
+    ],
+    "correct": 3,
+    "explanation": "Kraniotabesi, vonesa e rritjes, brazda Harrison dhe \"rruazat rakitike\" janë shenja të rakitit; skorbuti vjen nga mungesa e vitaminës C."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-077",
+    "question": "Çrregullimet alergjike mund të mjekohen me sukses me të gjitha mënyrat e mëposhtme, me përjashtim të:",
+    "answers": [
+      "mënjanimit te kontaktit me alergenin",
+      "mjekimit adekuat farmakologjik [adrenalinë, anihistaminikë]",
+      "përdorimit te barnave antimikrobike",
+      "përdorimit te bronkodilatatorëve"
+    ],
+    "correct": 2,
+    "explanation": "Alergjitë trajtohen duke shmangur alergjenin, me adrenalinë, antihistaminikë e bronkodilatatorë; antimikrobikët nuk veprojnë mbi mekanizmin alergjik."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-078",
+    "question": "Karboni aktiv përdoret për trajtimin e:",
+    "answers": [
+      "intoksikacioneve në fëmijë",
+      "hipokalcemisë",
+      "diarresë dhe/ose të vjellave",
+      "hipokalcemisë"
+    ],
+    "correct": 0,
+    "explanation": "Karboni aktiv thith toksinat në zorrë dhe përdoret në intoksikime."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-079",
+    "question": "Sindromi Reye lidhet me përdorimin e:",
+    "answers": [
+      "aspirinës",
+      "aminofilinës",
+      "amfetaminës",
+      "antibiotikëve"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina te fëmijët me infeksione virale lidhet me sindromin Reye."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-080",
+    "question": "Doza e paracetamolit për uljen e temperaturës në fëmijë është:",
+    "answers": [
+      "5 mg/kg në një marrje",
+      "10 mg/kg në një marrje",
+      "15 mg/kg në një marrje",
+      "20 mg/kg në një marrje"
+    ],
+    "correct": 2,
+    "explanation": "Doza antipiretike e paracetamolit është 10–15 mg/kg për marrje; 15 mg/kg është doza efektive standarde."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-081",
+    "question": "Serumi antidifteritik:",
+    "answers": [
+      "Lidh toksinën që qarkullon në gjak",
+      "Shkrin membranat e formuara në fyt",
+      "Pengon shumimin e mikroorganizmit",
+      "Përdoret si profilaksi kundër difterisë"
+    ],
+    "correct": 0,
+    "explanation": "Serumi antidifterik neutralizon toksinën që qarkullon e lirë në gjak; nuk vepron mbi toksinën e lidhur apo mbi bakterin."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-082",
+    "question": "Për paralizat e poliomielitit njëri nga pohimet nuk është i vërtetë:",
+    "answers": [
+      "Janë flakside",
+      "Janë simetrike",
+      "Janë të përherëshme",
+      "Janë proksimale"
+    ],
+    "correct": 1,
+    "explanation": "Paralizat e poliomielitit janë flakside, asimetrike, kryesisht proksimale dhe shpesh të përhershme."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-083",
+    "question": "Paraliza e nervit glosofaringeal, me dalje të lëngjeve nga hunda, mund të vihet re në:",
+    "answers": [
+      "Rubeolë",
+      "Sinuzit",
+      "Difteri",
+      "Askaridozë"
+    ],
+    "correct": 2,
+    "explanation": "Difteria mund të japë paralizë të qiellzës së butë (nervat IX–X), me dalje të lëngjeve nga hunda."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-084",
+    "question": "Ekzantema që shfaqet edhe në lëkurën me flokë flet për:",
+    "answers": [
+      "Rubeolë",
+      "Varicelë",
+      "Fruth",
+      "Skarlatinë"
+    ],
+    "correct": 1,
+    "explanation": "Varicela prek edhe lëkurën me flokë, ndryshe nga ekzantemat e tjera."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-085",
+    "question": "Rashi kutan makulo-papulo-vezikular, i shoqëruar me temperaturë të lartë dhe prurit flet për:",
+    "answers": [
+      "Rubeolë",
+      "Varicelë",
+      "Fruth",
+      "Skarlatinë"
+    ],
+    "correct": 1,
+    "explanation": "Rashi polimorf makulo-papulo-vezikular me kruajtje dhe ethe është tipik për varicelën."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-086",
+    "question": "Janë komplikacione të varicelës të gjitha, me përjashtim të:",
+    "answers": [
+      "Qelbëzimi i elementeve kutane",
+      "Sindromi Reye",
+      "Glomerulonefriti",
+      "Herpes Zoster"
+    ],
+    "correct": 3,
+    "explanation": "Herpes zoster është riaktivizim i virusit vite më vonë, jo komplikacion i infeksionit akut të varicelës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-087",
+    "question": "Fenobarbitali (Luminali) përdoret për trajtimin e:",
+    "answers": [
+      "Giardia lamblias",
+      "Laringitit akut",
+      "Statusit konvulsiv",
+      "Skarlatinës"
+    ],
+    "correct": 2,
+    "explanation": "Fenobarbitali përdoret në trajtimin e statusit konvulsiv (sidomos te të porsalindurit)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-088",
+    "question": "Në varicelë nuk duhen përdorur:",
+    "answers": [
+      "Antihistaminikët",
+      "Aspirina",
+      "Antibiotikët",
+      "Solucionet rehidruese",
+      "Paracetamoli"
+    ],
+    "correct": 1,
+    "explanation": "Aspirina kundërindikohet në varicelë për shkak të sindromit Reye."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-089",
+    "question": "Shenja madhore e glomerulonefritit akut është:",
+    "answers": [
+      "Proteinuria",
+      "Hematuria",
+      "Hipertensioni arterial",
+      "Anemia"
+    ],
+    "correct": 1,
+    "explanation": "Shenja madhore e glomerulonefritit akut është hematuria (urinë ngjyrë çaji), me edema dhe hipertension."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-090",
+    "question": "Nuk eshtë e dobishme të përdoren për pertusin:",
+    "answers": [
+      "Oksigjenoterapi",
+      "Diazepam",
+      "Inhalacion me bronkodilatatorë",
+      "Antibiotiket"
+    ],
+    "correct": 2,
+    "explanation": "Kolla e pertusit nuk vjen nga bronkospazma, ndaj bronkodilatatorët nuk ndihmojnë."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-091",
+    "question": "Gjuha si manaferra të kuqe është karakteristike e:",
+    "answers": [
+      "Rubeolës",
+      "Parotitit",
+      "Skarlatinës",
+      "Fruthit"
+    ],
+    "correct": 2,
+    "explanation": "Gjuha \"manaferrë e kuqe\" është tipike e skarlatinës."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-092",
+    "question": "Njëra nga shenjat e mëposhtme nuk bën pjesë në kriteret madhore të Ethes Reumatizmale Akute:",
+    "answers": [
+      "Carditis",
+      "Poliarthritis",
+      "Bradikardia",
+      "Chorea minor"
+    ],
+    "correct": 2,
+    "explanation": "Bradikardia nuk është kriter madhor Jones; kriteret janë kardit, poliartrit, kore, eritemë margjinata dhe nodula subkutane."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-093",
+    "question": "Shkakton anemi ferriprive:",
+    "answers": [
+      "Hemofilia",
+      "Talasemia",
+      "Papajtueshmëria nga faktori Rh",
+      "Nënushqyerja"
+    ],
+    "correct": 3,
+    "explanation": "Nënushqyerja me mungesë hekuri shkakton anemi ferriprive."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-094",
+    "question": "Cila nga shenjat e mëposhtme nuk është karakteristike e Sindromit Nefrotik Idiopatik?",
+    "answers": [
+      "Hipoproteinemia",
+      "Edema",
+      "Poliuria",
+      "Proteinuria"
+    ],
+    "correct": 2,
+    "explanation": "Sindromi nefrotik jep proteinuri masive, hipoproteinemi dhe edema; diureza zakonisht ulet, jo rritet."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-095",
+    "question": "Në cilën moshë hasen më shpesh konvulsionet febrile?",
+    "answers": [
+      "Tek i porsalinduri",
+      "Nga muaji i parë në muajin e pestë të jetë",
+      "6 muaj - 5 vjeç",
+      "Nga 6 në 12 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Konvulsionet febrile hasen më shpesh në 6 muaj – 5 vjeç."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-096",
+    "question": "Bronkioliti nuk ka të vërtetë:",
+    "answers": [
+      "Takipne",
+      "Cianozë",
+      "Tirazh",
+      "Dispne inspiratore"
+    ],
+    "correct": 3,
+    "explanation": "Bronkioliti jep dispne ekspiratore me fishkëllimë; dispneja inspiratore është tipike për obstruksionin e sipërm."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-097",
+    "question": "Shoku anafilaktik nuk trajtohet me:",
+    "answers": [
+      "Adrenalinë",
+      "Inhalacion me bronkodilatatorë",
+      "Kortizonikë",
+      "Antibiotike"
+    ],
+    "correct": 3,
+    "explanation": "Antibiotikët nuk kanë rol në anafilaksi."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-098",
+    "question": "Diagnoza etiologjike e faringotonsilitit streptokoksik?-hemolitik të grupit A bëhet me:",
+    "answers": [
+      "Hemokulturë",
+      "Kulturë fyti",
+      "Urokulturë",
+      "Gjak komplet"
+    ],
+    "correct": 1,
+    "explanation": "Diagnoza etiologjike e faringotonsilitit me streptokok β-hemolitik grupi A bëhet me kulturë fyti (ose test i shpejtë antigjenik)."
+  },
+  {
+    "id": "fizioterapi-pediatri-rehabilitim-pediatri-099",
+    "question": "Karakteristikat klinike të infeksionit nga Hepatiti A janë si më poshtë, me përjashtim:",
+    "answers": [
+      "Periudha e inkubacionit është 15-50 ditë",
+      "Klinika ka manifestime të shumta ekstrahepatike",
+      "Transmetimi është fekal-oral",
+      "Infeksioni manifestohet me rritje të transaminazave dhe të bilirubinës"
+    ],
+    "correct": 1,
+    "explanation": "Hepatiti A rrallë ka manifestime ekstrahepatike; ka inkubacion 15–50 ditë, transmetim fekal-oral dhe rritje të transaminazave e bilirubinës."
+  }
+]

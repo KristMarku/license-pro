@@ -1,0 +1,2678 @@
+[
+  {
+    "id": "fizioterapi-paraklinike-001",
+    "question": "Cila nga brinjët e mëposhtme nuk është atipike?",
+    "answers": [
+      "E parë",
+      "E dytë",
+      "E tretë",
+      "E dymbëdhjetë"
+    ],
+    "correct": 2,
+    "explanation": "Brinjët tipike janë III–IX; brinjët I, II, X, XI dhe XII kanë veçori të veçanta dhe quhen atipike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-002",
+    "question": "Mbledhja e muskujve quhet:",
+    "answers": [
+      "Adduksion",
+      "Abduksion",
+      "Flexion",
+      "Extension"
+    ],
+    "correct": 2,
+    "explanation": "\"Mbledhja\" e segmentit (përkulja) quhet fleksion: këndi mes segmenteve zvogëlohet."
+  },
+  {
+    "id": "fizioterapi-paraklinike-003",
+    "question": "Pelvisi formohet nga kockat e mëposhtme me përjashtim të:",
+    "answers": [
+      "Oss coxae",
+      "Oss sacrum",
+      "Oss coccygeum",
+      "Vertebra lumbare e pestë"
+    ],
+    "correct": 3,
+    "explanation": "Legeni formohet nga dy kockat koksale, sakrumi dhe koksiksi; vertebra lumbare e pestë i përket kolonës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-004",
+    "question": "Skapula nuk ka Fose:",
+    "answers": [
+      "glenoidale",
+      "subskapulare",
+      "supraspinate",
+      "infraspinate"
+    ],
+    "correct": 0,
+    "explanation": "Skapula ka fosë subskapulare, supraspinoze dhe infraspinoze; sipërfaqja për humerusin quhet kavitet glenoidal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-005",
+    "question": "Humerusi nuk ka Fose:",
+    "answers": [
+      "olekrani",
+      "kapitis",
+      "radiale",
+      "koroide"
+    ],
+    "correct": 1,
+    "explanation": "Humerusi ka fosën e olekranit, radiale dhe koronoide; \"fossa capitis\" nuk është strukturë e tij."
+  },
+  {
+    "id": "fizioterapi-paraklinike-006",
+    "question": "Nuk i takon kafkës elemeti:",
+    "answers": [
+      "Calvaria",
+      "Promontorium",
+      "Glabella",
+      "Clivus"
+    ],
+    "correct": 1,
+    "explanation": "Promontoriumi i përket sakrumit; kalvaria, glabella dhe klivusi janë pjesë të kafkës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-007",
+    "question": "Procesi zigomatik mungon tek:",
+    "answers": [
+      "Kocka frontale",
+      "Kocka zigomatike",
+      "Kocka temporal",
+      "Maxilla"
+    ],
+    "correct": 1,
+    "explanation": "Kocka zigomatike ka procese frontal dhe temporal; procesi zigomatik ndodhet te kockat frontale, temporale dhe maksila."
+  },
+  {
+    "id": "fizioterapi-paraklinike-008",
+    "question": "Atlasi nuk ka:",
+    "answers": [
+      "procese artikulare",
+      "Foramen transversal",
+      "Fovea dentis",
+      "dy tuberkulume"
+    ],
+    "correct": 0,
+    "explanation": "Atlasi nuk ka trup e procese artikulare të vërteta; ka masa laterale me faqe artikulare, foramen transversal, fovea dentis dhe dy tuberkula."
+  },
+  {
+    "id": "fizioterapi-paraklinike-009",
+    "question": "Proces i skeletit torakal eshte:",
+    "answers": [
+      "stiloideus",
+      "xipfoideus",
+      "mamillaris",
+      "zygomatikus"
+    ],
+    "correct": 1,
+    "explanation": "Procesi ksifoid është pjesa fundore e sternumit, pra i skeletit torakal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-010",
+    "question": "Tek sacrum nuk gjejmë:",
+    "answers": [
+      "Facies artikularis",
+      "Linea transversal",
+      "Cornua sacralia",
+      "Spina sacralis"
+    ],
+    "correct": 3,
+    "explanation": "Sakrumi ka faqe artikulare, vija tërthore dhe brirë sakrale; nuk ka \"spina sacralis\", por krista sakrale mediane."
+  },
+  {
+    "id": "fizioterapi-paraklinike-011",
+    "question": "Cili nga muskujt e mëposhtëm nuk fillon me dy koka?",
+    "answers": [
+      "Rectus femoris",
+      "Digastrikus",
+      "Pronator teres",
+      "Gastrocnemius"
+    ],
+    "correct": 1,
+    "explanation": "Digastriku ka dy bark (venter anterior e posterior), jo dy koka; pronator teres dhe gastroknemiusi kanë dy koka."
+  },
+  {
+    "id": "fizioterapi-paraklinike-012",
+    "question": "Artikulacioni temporomabndibular është i tipit:",
+    "answers": [
+      "Cilindrik",
+      "Sferik",
+      "Elipsoid",
+      "Enarthrozis"
+    ],
+    "correct": 2,
+    "explanation": "ATM është artikulacion kondilar/elipsoid (bikondilar)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-013",
+    "question": "Muskujt pektoralë i takojnë:",
+    "answers": [
+      "Abdomenit",
+      "Pelvisit",
+      "Shpinës",
+      "Toraksit"
+    ],
+    "correct": 3,
+    "explanation": "Muskujt pektoralë janë muskuj të toraksit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-014",
+    "question": "Muskujt e mimikës:",
+    "answers": [
+      "Lëvizin manibulën",
+      "Inervohen nga n. Facial",
+      "Kanë inervime të ndryshme nga njëra -tjetra",
+      "Kanë dy pika fiksimi në kocka"
+    ],
+    "correct": 1,
+    "explanation": "Të gjithë muskujt e mimikës inervohen nga nervi facial."
+  },
+  {
+    "id": "fizioterapi-paraklinike-015",
+    "question": "M.deltoideus fiksohet në:",
+    "answers": [
+      "Oss scapula",
+      "Oss Clavikula",
+      "Oss humerusi",
+      "Vertebren e tretë"
+    ],
+    "correct": 2,
+    "explanation": "Deltoidi fiksohet (inserohet) në tuberozitetin deltoid të humerusit; origjina është në klavikulë dhe skapulë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-016",
+    "question": "Artikulacioni genu realizohet ndërmjet:",
+    "answers": [
+      "Femurit, tibies, fibules",
+      "Femurit, tibies, patelles",
+      "Femurit dhe tibies",
+      "Femurit fibula dhe patella"
+    ],
+    "correct": 1,
+    "explanation": "Artikulacioni i gjurit realizohet mes femurit, tibies dhe patellës; fibula nuk merr pjesë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-017",
+    "question": "Në lidhjet e kafkës mbizotërojnë:",
+    "answers": [
+      "Artikulacionet",
+      "Suturat",
+      "Ligamentet",
+      "Sinkondrozat"
+    ],
+    "correct": 1,
+    "explanation": "Kockat e kafkës lidhen kryesisht me sutura (lidhje fibroze)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-018",
+    "question": "Në cilin prej proceseve, qelizat shpenzojnë rreth 40% të energjisë së tyre ditore?",
+    "answers": [
+      "Ne transportin aktiv",
+      "Ne endocitozë",
+      "Ne exocytosë",
+      "Ne difuzion të lehtësuar"
+    ],
+    "correct": 0,
+    "explanation": "Transporti aktiv (pompa Na⁺/K⁺) konsumon një pjesë të madhe të energjisë ditore të qelizës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-019",
+    "question": "Me cilin lloj procesi transportohet glukoza prej proteinës mbartëse nga një zonë me përqendrim më të lartë drejt një zone me përqendrim më të ulët?",
+    "answers": [
+      "Me transportin aktiv",
+      "Endocitozën",
+      "Difuzionin e lehtësuar",
+      "Difuzionin e thjeshtë"
+    ],
+    "correct": 2,
+    "explanation": "Glukoza kalon me proteinë mbartëse në favor të gradientit pa shpenzim energjie: difuzion i lehtësuar (GLUT)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-020",
+    "question": "Pjesa e sistemit nervor që konsiderohet e pavullnetshme është:",
+    "answers": [
+      "SN somatic",
+      "SN autonom",
+      "SN sensor",
+      "SN motor"
+    ],
+    "correct": 1,
+    "explanation": "Sistemi nervor autonom (simpatik e parasimpatik) kontrollon organet e brendshme në mënyrë të pavullnetshme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-021",
+    "question": "Invaginimet e sarkolemës që formojnë zgjatime në formë gishtërinjsh, që depërtojnë në brendësi të fibrës muskulare quhen:",
+    "answers": [
+      "retikulum sarkoplazmik",
+      "retikulum endoplazmatik",
+      "tubujt T",
+      "filamentet e aktines"
+    ],
+    "correct": 2,
+    "explanation": "Tubujt T janë invaginime të sarkolemës që përcjellin potencialin e veprimit në thellësi të fibrës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-022",
+    "question": "Segmenti i miofibrilit i quajtur sarkomer, gjendet midis:",
+    "answers": [
+      "dy linjave Z",
+      "dy bandave A",
+      "dy zonave H",
+      "dy aktinave"
+    ],
+    "correct": 0,
+    "explanation": "Sarkomeri është njësia kontraktile e miofibrilit, mes dy linjave Z."
+  },
+  {
+    "id": "fizioterapi-paraklinike-023",
+    "question": "Në një sinaps neuro-muskular, neuroni e çliron neurotransmetuesin në:",
+    "answers": [
+      "pllakën motore",
+      "citoplazmën e qelizës muskulare",
+      "cisternat terminale",
+      "hapësirën sinaptike"
+    ],
+    "correct": 3,
+    "explanation": "Neuroni motor çliron acetilkolinën në hapësirën sinaptike, nga ku ajo lidhet me receptorët e pllakës motore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-024",
+    "question": "Një njësi motore përbëhet nga:",
+    "answers": [
+      "të gjitha fibrat muskulare brenda një muskuli të caktuar",
+      "nga një neuron motor dhe fibrat muskulare që ai kontrakton",
+      "të gjitha neuronet që inervojnë një pjesë të caktuar të trupit",
+      "një muskul dhe një nerv"
+    ],
+    "correct": 1,
+    "explanation": "Njësia motore = një neuron motor + të gjitha fibrat muskulare që ai inervon."
+  },
+  {
+    "id": "fizioterapi-paraklinike-025",
+    "question": "Të gjitha më poshtë janë shenja të inflamacionit përveç:",
+    "answers": [
+      "dhimbjes",
+      "skuqjes",
+      "temperatures",
+      "hypertensionit arterial"
+    ],
+    "correct": 3,
+    "explanation": "Hipertensioni arterial nuk është shenjë e inflamacionit; shenjat janë dhimbje, skuqje, nxehtësi, ënjtje dhe humbje funksioni."
+  },
+  {
+    "id": "fizioterapi-paraklinike-026",
+    "question": "Një nga molekulat e mëposhtme bën të mundur që muskuli të sigurojë energjinë e nevojshme për kontraksion duke gjeneruar ATP prej ADP. Cila është ajo?",
+    "answers": [
+      "Creatinë fosfati",
+      "Fosfokinaza",
+      "Acetilkolinesteraza",
+      "Katalaza"
+    ],
+    "correct": 0,
+    "explanation": "Kreatinë-fosfati i jep shpejt grupin fosfat ADP-së dhe rigjeneron ATP në fillim të kontraksionit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-027",
+    "question": "Cila nga qelizat e mëposhtme prodhon antikorpe?",
+    "answers": [
+      "Limfocitet T",
+      "Limfocitet B",
+      "Monocitet",
+      "Fagocitet"
+    ],
+    "correct": 1,
+    "explanation": "Limfocitet B, pasi shndërrohen në plazmocite, prodhojnë antikorpe."
+  },
+  {
+    "id": "fizioterapi-paraklinike-028",
+    "question": "Si quhen degëzimet nervore të cilat përcjellin impulsin drejt trupit të neuronit?",
+    "answers": [
+      "Aksone",
+      "Dentrite",
+      "Trupa Nissl",
+      "Neurofibrile"
+    ],
+    "correct": 1,
+    "explanation": "Dendritet përcjellin impulsin drejt trupit të neuronit; aksoni e përcjell larg tij."
+  },
+  {
+    "id": "fizioterapi-paraklinike-029",
+    "question": "Sistemi nervor autonom inervon të gjitha më poshtë përveç:",
+    "answers": [
+      "muskulit kardiak",
+      "gjendrave egzokrine",
+      "muskulit skeletik",
+      "traktit tretës"
+    ],
+    "correct": 2,
+    "explanation": "Muskuli skeletor inervohet nga sistemi nervor somatik, jo nga ai autonom."
+  },
+  {
+    "id": "fizioterapi-paraklinike-030",
+    "question": "Zgjidhni thënien e pasaktë ndër të mëposhtmet lidhur me përçimin e impulsit nevor:",
+    "answers": [
+      "Përçimi i impulsit nervor bëhet sipas ligjit gjithcka ose asgjë",
+      "Një stimulim me intensitet më të lartë shkakton impulse më të fuqishme",
+      "Përçimi i impulsit në fibrat e mielinizuara bëhet me kërcim nga një nyje Ranvier në tjetrën",
+      "Arritja e potencialit të veprimit rrit përshkueshmërinë e membranësaksonale"
+    ],
+    "correct": 1,
+    "explanation": "Sipas ligjit \"gjithçka ose asgjë\", një stimul më i fortë nuk e rrit amplitudën e impulsit; rrit vetëm frekuencën e impulseve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-031",
+    "question": "Neurotransmetuesit të cilët rrisin permeabilitetin e membranës post sinaptike për jonet Na, dhe potencojnë impulsin nervor quhen neurotransmetues:",
+    "answers": [
+      "inhibitorë",
+      "eksitues",
+      "aktive",
+      "neutral"
+    ],
+    "correct": 1,
+    "explanation": "Neurotransmetuesit eksitues hapin kanalet e Na⁺, depolarizojnë membranën postsinaptike dhe nxisin impulsin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-032",
+    "question": "Pjesa fillestare e harkut reflektor është:",
+    "answers": [
+      "interneuroni",
+      "fijet efektore",
+      "receptoëet ndijësor",
+      "neuroni motor"
+    ],
+    "correct": 2,
+    "explanation": "Harku refleks fillon te receptori ndijor, që kap stimulin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-033",
+    "question": "Aktiviteti elektrik i muskulit vlerësohet me:",
+    "answers": [
+      "EEG",
+      "EMG",
+      "ECG",
+      "MRI"
+    ],
+    "correct": 1,
+    "explanation": "EMG (elektromiografia) regjistron aktivitetin elektrik të muskujve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-034",
+    "question": "Cili është rajoni i retinës që përgjigjet për mprehtësinë e pamjes?",
+    "answers": [
+      "Sclera",
+      "Lëngu qelqor",
+      "Fovea centralis",
+      "Disku optic"
+    ],
+    "correct": 2,
+    "explanation": "Fovea centralis ka përqendrim maksimal të kunjave dhe është zona e mprehtësisë më të lartë të shikimit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-035",
+    "question": "Hormonet e mëposhtme çlirohen nga antehipofiza, përveç:",
+    "answers": [
+      "FSH",
+      "TSH",
+      "ACTH",
+      "HAD"
+    ],
+    "correct": 3,
+    "explanation": "ADH (HAD) çlirohet nga neurohipofiza (prodhohet në hipotalamus); FSH, TSH dhe ACTH vijnë nga adenohipofiza."
+  },
+  {
+    "id": "fizioterapi-paraklinike-036",
+    "question": "Hormoni i prodhuar në kortexin e gjendrës mbiveshkore që vepron në veshkë duke mbajtur Na e duke eliminuar K, dhe që indirekt ndikon në ruajtjen e presionit arterial është:",
+    "answers": [
+      "Aldosteroni",
+      "Epinefrina",
+      "Kortizoli",
+      "Adrenalina"
+    ],
+    "correct": 0,
+    "explanation": "Aldosteroni i korteksit mbiveshkor mban Na⁺ e ujë dhe eliminon K⁺ në tubulin distal, duke ndihmuar presionin arterial."
+  },
+  {
+    "id": "fizioterapi-paraklinike-037",
+    "question": "Rritja e nivelit të hormoneve të tiroides në gjak jep efektet e mëposhtme, përveç:",
+    "answers": [
+      "rënie në peshë",
+      "rritje të metabolizmit bazal",
+      "rritje të debitit kardiak",
+      "rënie të metabolizmit të karbohidrateve"
+    ],
+    "correct": 3,
+    "explanation": "Hormonet tiroidiene rrisin metabolizmin e karbohidrateve (thithje e glukozës, glikogjenolizë), jo e ulin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-038",
+    "question": "Cila pjesë (element) i eritrocitit mund të riciklohet në palcën e kockave për prodhimin e eritrociteve të reja?",
+    "answers": [
+      "Globina",
+      "I gjithë eritrociti",
+      "Biliverdina",
+      "Hekuri"
+    ],
+    "correct": 3,
+    "explanation": "Hekuri nga eritrocitet e shkatërruara riciklohet (transportohet me transferinë) në palcë për hemoglobinë të re."
+  },
+  {
+    "id": "fizioterapi-paraklinike-039",
+    "question": "Cili nga përbërësit ushqimor është më i rëndësishëm për prodhimin e eritrociteve?",
+    "answers": [
+      "Ca",
+      "Na",
+      "proteinat",
+      "vitamina B12 dhe acid Folik"
+    ],
+    "correct": 3,
+    "explanation": "Vitamina B12 dhe acidi folik janë të domosdoshme për sintezën e ADN-së së pararendësve eritrocitarë; mungesa jep anemi megaloblastike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-040",
+    "question": "Një person që ka bërë infarkt të muskulit të zemrës, probabilisht ka një bllokim të:",
+    "answers": [
+      "A. pulmonare",
+      "V. cava",
+      "Vv. coronare",
+      "A. coronare"
+    ],
+    "correct": 3,
+    "explanation": "Infarkti i miokardit vjen nga bllokimi i një arterie koronare."
+  },
+  {
+    "id": "fizioterapi-paraklinike-041",
+    "question": "Valvulat atrio ventrikulare (A-V) mbyllen gjatë ciklit kardiak kur:",
+    "answers": [
+      "pace-makeri dërgon një impuls",
+      "presioni brenda atriumeve është më i madh se presioni brenda ventrikujve",
+      "ventrikujt kontraktohen",
+      "presioni në aortë është më i madh se VM"
+    ],
+    "correct": 2,
+    "explanation": "Valvulat AV mbyllen kur ventrikujt kontraktohen dhe presioni ventrikular kalon atë atrial."
+  },
+  {
+    "id": "fizioterapi-paraklinike-042",
+    "question": "Kompleksi QRS në ECG tregon:",
+    "answers": [
+      "depolarizim të atriumeve",
+      "depolarizim të ventrikujve para kontraksionit",
+      "repolarizim të ventrikujve",
+      "zemren në qetësi"
+    ],
+    "correct": 1,
+    "explanation": "Kompleksi QRS tregon depolarizimin e ventrikujve, që i paraprin kontraksionit të tyre."
+  },
+  {
+    "id": "fizioterapi-paraklinike-043",
+    "question": "Mëlçia në digjestion prodhon:",
+    "answers": [
+      "enzima digjestive",
+      "lëndë alkaline për të neutralizuar aciditetin e stomakut",
+      "bilë për të emulguar yndyrnat në zorrën e hollë",
+      "substanca që ndihmojnë zorrën e trashë në absorbimin e ujit"
+    ],
+    "correct": 2,
+    "explanation": "Mëlçia prodhon biliarin, që emulsionon yndyrnat në zorrën e hollë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-044",
+    "question": "Çfarë e inicion reflexin e gëlltitjes?",
+    "answers": [
+      "Frika nga gëlltitja",
+      "Gjuha që vërtitet në gojë",
+      "Receptorët sensorë që ndiejnë ushqimin në farings",
+      "Receptorët e shijes"
+    ],
+    "correct": 2,
+    "explanation": "Gëlltitja reflektore nis kur bolusi stimulon receptorët sensoriale të faringut."
+  },
+  {
+    "id": "fizioterapi-paraklinike-045",
+    "question": "Receptorët e dëgjimit vendosen në:",
+    "answers": [
+      "kanalet semicirkulare",
+      "koklea",
+      "sakula",
+      "vestibule"
+    ],
+    "correct": 1,
+    "explanation": "Receptorët e dëgjimit (qelizat me qime të organit të Kortit) ndodhen në koklea."
+  },
+  {
+    "id": "fizioterapi-paraklinike-046",
+    "question": "Cilat qeliza të stomakut sekretojnë faktorin intrinsek?",
+    "answers": [
+      "Te mukozës",
+      "Parietale",
+      "Peptike",
+      "G"
+    ],
+    "correct": 1,
+    "explanation": "Qelizat parietale sekretojnë faktorin intrinsek dhe HCl."
+  },
+  {
+    "id": "fizioterapi-paraklinike-047",
+    "question": "Cila nga të mëposhtmet nuk është përbërje e lëngut pankreatik?",
+    "answers": [
+      "Kimotripsina",
+      "Amilaza",
+      "Bikarbonatet",
+      "Acidi klorhidrik"
+    ],
+    "correct": 3,
+    "explanation": "Acidi klorhidrik prodhohet në stomak; lëngu pankreatik përmban enzima (kimotripsinë, amilazë) dhe bikarbonate."
+  },
+  {
+    "id": "fizioterapi-paraklinike-048",
+    "question": "Lipoproteina që ul tensionin sipërfaqësor të alveolave dhe i bën ato të mos kolabohen quhet:",
+    "answers": [
+      "Fosfolipid",
+      "Lipoproteinë alveolare",
+      "Surfactant",
+      "Tensinogjen"
+    ],
+    "correct": 2,
+    "explanation": "Surfaktanti (lipoproteinë e prodhuar nga pneumocitet II) ul tensionin sipërfaqësor dhe parandalon kolabimin e alveolave."
+  },
+  {
+    "id": "fizioterapi-paraklinike-049",
+    "question": "Sasia maksimale e ajrit që një person mund të expirojë pas frymëmarrjes më të thellë të mundshme është:",
+    "answers": [
+      "kapaciteti pulmonar total",
+      "vëllimi expirator reservë",
+      "vëllimi residual",
+      "vëllimi reservë inspirator"
+    ],
+    "correct": 0,
+    "explanation": "Pas frymëmarrjes më të thellë mushkëritë janë në kapacitetin total; ajri që mund të nxirret prej këtej është pjesa më e madhe e tij, përveç vëllimit rezidual."
+  },
+  {
+    "id": "fizioterapi-paraklinike-050",
+    "question": "Imuniteti qelizor sigurohet nga:",
+    "answers": [
+      "A.makrofagët",
+      "Bazofilet",
+      "Qelizat T",
+      "Qelizat B"
+    ],
+    "correct": 2,
+    "explanation": "Imuniteti qelizor sigurohet nga limfocitet T; limfocitet B japin imunitetin humoral."
+  },
+  {
+    "id": "fizioterapi-paraklinike-051",
+    "question": "Oksigjeni transportohet në gjak kryesisht si:",
+    "answers": [
+      "O2 i tretur në plazëm",
+      "deoksihemoglobinë",
+      "oksihemoglobinë",
+      "karbaminëhemoglobinë"
+    ],
+    "correct": 2,
+    "explanation": "Rreth 98% e oksigjenit transportohet i lidhur me hemoglobinën si oksihemoglobinë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-052",
+    "question": "Cili nga të mëposhtmit nuk është funksion i veshkave?",
+    "answers": [
+      "Zbërthen lëndët ushqimore të ardhura me gjakun",
+      "Ndihmon në kontrollin e prodhimit të eritrociteve",
+      "Ndihmon në rregullimin e p. arterial",
+      "Rregullon përberjen, vëllimin, pH e lëngjeve të organizmit"
+    ],
+    "correct": 0,
+    "explanation": "Veshkat filtrojnë e rregullojnë lëngjet, presionin dhe eritropoezën; zbërthimi i lëndëve ushqyese nuk është funksion i tyre."
+  },
+  {
+    "id": "fizioterapi-paraklinike-053",
+    "question": "Shendeti sipas teorise Bio-Mjekesore eshte:",
+    "answers": [
+      "Mireqenie Shpirterore",
+      "Mireqenie Fizike",
+      "Mungese e semundjes",
+      "Mireqenie mendore"
+    ],
+    "correct": 2,
+    "explanation": "Modeli biomjekësor e sheh shëndetin si mungesë të sëmundjes."
+  },
+  {
+    "id": "fizioterapi-paraklinike-054",
+    "question": "Shendeti sipas OBSH eshte:",
+    "answers": [
+      "Gjendja e mireqenies se plote",
+      "Mireqenie fizike dhe shpirterore",
+      "Mireqenie mendore dhe shoqerore",
+      "Mireqenie fizike, mendore dhe shoqerore"
+    ],
+    "correct": 3,
+    "explanation": "Sipas OBSH, shëndeti është mirëqenie e plotë fizike, mendore dhe sociale, jo thjesht mungesë sëmundjeje."
+  },
+  {
+    "id": "fizioterapi-paraklinike-055",
+    "question": "Epidemiologjia studion:",
+    "answers": [
+      "Statistike",
+      "Higjene",
+      "Shpeshtesine e semundjeve",
+      "Metoda"
+    ],
+    "correct": 2,
+    "explanation": "Epidemiologjia studion shpeshtësinë dhe shpërndarjen e sëmundjeve në popullatë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-056",
+    "question": "Faktoret demografike kane te bejne me:",
+    "answers": [
+      "Nivelin e enzimave",
+      "Aktivitetin fizik",
+      "Grupet etnike",
+      "Grupin e gjakut"
+    ],
+    "correct": 2,
+    "explanation": "Grupet etnike, mosha dhe gjinia janë faktorë demografikë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-057",
+    "question": "Për ribozomet nuk është e vërtetë që:",
+    "answers": [
+      "Në to kryhet sinteza e proteinave",
+      "Përmbajnë arn",
+      "Përbëhen nga subuniteti i madh dhe i vogël",
+      "S'përmbajnë proteina strukturore"
+    ],
+    "correct": 3,
+    "explanation": "Ribozomet përbëhen nga ARNr dhe proteina strukturore, në dy subnjësi; në to sintetizohen proteinat."
+  },
+  {
+    "id": "fizioterapi-paraklinike-058",
+    "question": "Nuk është e vërtetë që bërthama:",
+    "answers": [
+      "ka përmasa të ndryshme në qeliza të ndryshme",
+      "ka forma të ndryshme ne qeliza të ndryshme",
+      "permban material gjenetik ne trajten e adn",
+      "vendoset gjithmonë në qendër të qelizës"
+    ],
+    "correct": 3,
+    "explanation": "Bërthama nuk ndodhet gjithmonë në qendër: te adipocitet dhe muskuli skeletor është periferike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-059",
+    "question": "Indi epitelial ka:",
+    "answers": [
+      "pozicion kufitar",
+      "enë gjaku",
+      "veti rigjeneruese",
+      "polaritet të theksuar në disa lloje qelizash"
+    ],
+    "correct": 0,
+    "explanation": "Indi epitelial ka pozicion kufitar: vesh sipërfaqet dhe kavitetet e trupit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-060",
+    "question": "ADN:",
+    "answers": [
+      "Gjendet vetëm në bërthamë",
+      "Shoqërohen nga proteinat histone",
+      "Organizohet në kromozome",
+      "Organizohet në kromatinë"
+    ],
+    "correct": 2,
+    "explanation": "ADN-ja organizohet në kromozome, të përbëra nga kromatinë (ADN + histone)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-061",
+    "question": "Formimi i njëkohshëm i eritrocitit, trombocitit dhe granulociteve realizohet në:",
+    "answers": [
+      "Nyjen limfatike",
+      "Lien",
+      "Palcën e kuqe të kockave",
+      "Hepar"
+    ],
+    "correct": 2,
+    "explanation": "Eritrocitet, trombocitet dhe granulocitet formohen njëkohësisht në palcën e kuqe të kockave."
+  },
+  {
+    "id": "fizioterapi-paraklinike-062",
+    "question": "Për neuronin është e gabuar që:",
+    "answers": [
+      "është njësia morfologjike dhe funksionale e indit nervor",
+      "nuk kanë aftësi të shumohen",
+      "aksonet e tij permbajne lende tigroide",
+      "dentritet janë më të shkurtër se aksoni"
+    ],
+    "correct": 2,
+    "explanation": "Lënda tigroide (trupat Nissl) gjendet në trupin qelizor dhe dendrite, jo në akson."
+  },
+  {
+    "id": "fizioterapi-paraklinike-063",
+    "question": "Në veshkë sintetizohen substancat e mëposhtme, përveç:",
+    "answers": [
+      "Reninës",
+      "Eritropoetinës",
+      "Aldosteronit",
+      "Angiotensinogjenit"
+    ],
+    "correct": 2,
+    "explanation": "Aldosteroni prodhohet në korteksin mbiveshkor; veshka prodhon reninë dhe eritropoetinën."
+  },
+  {
+    "id": "fizioterapi-paraklinike-064",
+    "question": "Epiteli i kavitetit oral është:",
+    "answers": [
+      "më i keratinizuari i trupit të njeriut",
+      "pseudo-shumështresor prizmatik",
+      "i mbuluar në sipërfaqe nga indi muskulor",
+      "shumështresor i sheshtë"
+    ],
+    "correct": 3,
+    "explanation": "Kaviteti oral vishet nga epitel shumështresor i sheshtë (kryesisht jo i keratinizuar)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-065",
+    "question": "Cili është pohim i gabuar për kompleksin Golxhi?",
+    "answers": [
+      "Vendoset përballë bërthamës",
+      "Eshtë më i shprehur në qelizat sekretore",
+      "Në to kryhet trafiku më i madh i makromolekulave",
+      "Ndërmjet tij dhe rep-it ka komunikim direkt"
+    ],
+    "correct": 3,
+    "explanation": "Golgi dhe RE nuk komunikojnë drejtpërdrejt; lidhen me vezikula transportuese."
+  },
+  {
+    "id": "fizioterapi-paraklinike-066",
+    "question": "Gjeni pohimin e gabuar në lidhje me bërthamën:",
+    "answers": [
+      "Madhësia e saj është e ndryshme në qeliza të ndryshme",
+      "Qelizat kanë gjithmonë vetëm një bërthamë",
+      "Ajo mund të gjendet në dy gjendje fizike",
+      "Kromatina është përbërja kryesore e bërthamës"
+    ],
+    "correct": 1,
+    "explanation": "Disa qeliza kanë shumë bërthama (muskuli skeletor, osteoklastet) dhe eritrocitet e pjekura s'kanë fare."
+  },
+  {
+    "id": "fizioterapi-paraklinike-067",
+    "question": "Cila nga qelizat e mëposhtme nuk është autoktone në indin",
+    "answers": [
+      "Fibroblastet",
+      "Eozinofilet",
+      "Qelizat mezenkimale",
+      "Mastocitet"
+    ],
+    "correct": 1,
+    "explanation": "Eozinofilet vijnë nga gjaku në indin lidhor; fibroblastet, qelizat mezenkimale dhe mastocitet janë qeliza të vetë indit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-068",
+    "question": "Për eritrocitet është e gabuar që:",
+    "answers": [
+      "kanë bërthamë",
+      "përmbajnë proteinën hemoglobinë",
+      "kanë formën e diskut bikonkav",
+      "kanë funksion transportin e oksigjenit dhe dioksidit të karbonit"
+    ],
+    "correct": 0,
+    "explanation": "Eritrocitet e pjekura të njeriut nuk kanë bërthamë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-069",
+    "question": "Për eozinofilet nuk është e vërtetë që:",
+    "answers": [
+      "bëjnë pjesë në seritë granulocitare",
+      "kanë granula specifike me nuancë portokalli",
+      "kanë bërthamë të rrumbullakët",
+      "rritja e numrit të tyre quhet eozinofili"
+    ],
+    "correct": 2,
+    "explanation": "Eozinofilet kanë bërthamë bilobe (në formë syzesh), jo të rrumbullakët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-070",
+    "question": "Cili funksion nuk i përket neuroglisë?",
+    "answers": [
+      "Mbështetës",
+      "Ushqyes",
+      "Përcjellës",
+      "Kufizues"
+    ],
+    "correct": 2,
+    "explanation": "Neuroglia mbështet, ushqen dhe izolon neuronet; përcjellja e impulsit është funksion i neuroneve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-071",
+    "question": "Cilat qeliza nuk përbëjnë mukozën e kavitetit nazal?",
+    "answers": [
+      "Olfaktore",
+      "Parietale",
+      "Mbështetëse",
+      "Kaliciforme"
+    ],
+    "correct": 1,
+    "explanation": "Qelizat parietale ndodhen në stomak; mukoza nazale ka qeliza olfaktore, mbështetëse dhe kaliciforme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-072",
+    "question": "Në lëkurën e hollë mungon shtresa:",
+    "answers": [
+      "bazale",
+      "e shndritshme",
+      "kokrrizore",
+      "e brirëzuar"
+    ],
+    "correct": 1,
+    "explanation": "Shtresa e shndritshme (stratum lucidum) gjendet vetëm në lëkurën e trashë të shuplakës dhe shputës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-073",
+    "question": "Gjeni pohimin e gabuar mbi uterusin:",
+    "answers": [
+      "Përbëhet nga tre shtresa",
+      "Eshtë vendi i implantimit të vezës së fekonduar",
+      "Epiteli i tij përbëhet nga dy shtresa",
+      "Shtresa muskulore është më e holla"
+    ],
+    "correct": 3,
+    "explanation": "Miometri, shtresa muskulore, është shtresa më e trashë e mitrës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-074",
+    "question": "Fibrocitet kanë tipar karakteristike:",
+    "answers": [
+      "Praninë e zgjatimeve të shumta citoplazmatike",
+      "Organelet citoplazmatike të zhvilluara",
+      "Formën boshtore të bërthamës",
+      "Bërthamën eukromatinike"
+    ],
+    "correct": 2,
+    "explanation": "Fibrocitet janë qeliza joaktive me bërthamë boshtore të zgjatur dhe pak organele."
+  },
+  {
+    "id": "fizioterapi-paraklinike-075",
+    "question": "Eritrocitet kanë tipar karakteristike:",
+    "answers": [
+      "gjatësinë 60-80 milimetër",
+      "ngjyrën blu të bërthamës",
+      "diametrin 7-8 mikrometër",
+      "formën bikonvekse"
+    ],
+    "correct": 2,
+    "explanation": "Eritrocitet kanë diametër 7–8 µm dhe formë disku bikonkav, pa bërthamë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-076",
+    "question": "Bazofilia:",
+    "answers": [
+      "Është mungesa e qelizave bazale",
+      "Nuk ekziston sepse bazofilet përbëjnë më pak se 1% të leukociteve",
+      "Është ulja e sasise së bazofileve",
+      "Është rritje e numrit të bazofileve"
+    ],
+    "correct": 3,
+    "explanation": "Bazofilia është rritja e numrit të bazofileve në gjak."
+  },
+  {
+    "id": "fizioterapi-paraklinike-077",
+    "question": "Palca e kockave nuk ka funksion:",
+    "answers": [
+      "Hematoklazik",
+      "Lokomotor",
+      "Retikulo-endotelial",
+      "Hemopoetik"
+    ],
+    "correct": 1,
+    "explanation": "Palca e kockave ka funksion hemopoetik, hematoklazik dhe retikulo-endotelial; lëvizja i përket aparatit lokomotor."
+  },
+  {
+    "id": "fizioterapi-paraklinike-078",
+    "question": "Fijet muskulare të skeletit në prerje tërthore janë:",
+    "answers": [
+      "me formë poligonale",
+      "me pamje të vijëzuar",
+      "pa bërthamë",
+      "me bërthamë në qendër të qelizës"
+    ],
+    "correct": 0,
+    "explanation": "Në prerje tërthore fibrat e muskulit skeletor janë poligonale, me bërthama periferike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-079",
+    "question": "Qelizat e mikroglisë në sistemin nervor qendror janë:",
+    "answers": [
+      "me funksion përcjellës",
+      "me origjinë nga indi muskulor",
+      "me funksion fagocitar",
+      "përbërëse të mielinës"
+    ],
+    "correct": 2,
+    "explanation": "Mikroglia janë qelizat fagocitare të SNQ."
+  },
+  {
+    "id": "fizioterapi-paraklinike-080",
+    "question": "Mukoza olfaktore në kavitetin nazal mbulon:",
+    "answers": [
+      "gjithë sipërfaqen",
+      "pjesën superiore",
+      "pjesën më të madhe",
+      "pjesën inferiore"
+    ],
+    "correct": 1,
+    "explanation": "Mukoza olfaktore mbulon vetëm pjesën e sipërme të kavitetit nazal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-081",
+    "question": "Gjendrat sublinguale:",
+    "answers": [
+      "prodhojnë sekrecion të përzier",
+      "prodhojnë sekrecion vetëm seroz",
+      "nuk kanë gjysmehënëza të xhianucit",
+      "kanë qeliza centroacinare"
+    ],
+    "correct": 0,
+    "explanation": "Gjëndrat sublinguale prodhojnë sekrecion të përzier, kryesisht mukoz."
+  },
+  {
+    "id": "fizioterapi-paraklinike-082",
+    "question": "Në përbërje të acinusit pankreatik marrin pjesë edhe",
+    "answers": [
+      "ishujt e Langerhansit",
+      "qelizat Sertoli",
+      "qelizat Centroacinare",
+      "qelizat Beta"
+    ],
+    "correct": 2,
+    "explanation": "Qelizat centroacinare (fillimi i kanalit ndërkalor) ndodhen brenda acinusit pankreatik."
+  },
+  {
+    "id": "fizioterapi-paraklinike-083",
+    "question": "Në glomerula:",
+    "answers": [
+      "Përqëndrohet urina",
+      "Ka qeliza mezangiale",
+      "Nuk ka podocite",
+      "Sintetizohet eritropoetina dhe renina"
+    ],
+    "correct": 1,
+    "explanation": "Në glomerul ka qeliza mezangiale (mbështetëse, fagocitare dhe kontraktile) krahas podociteve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-084",
+    "question": "Në terrenet qelizore nuk nevojiten:",
+    "answers": [
+      "Kushtet aseptike",
+      "Antinflamatorët",
+      "Bujonet organike",
+      "Antibiotikët"
+    ],
+    "correct": 1,
+    "explanation": "Terrenet e kulturës qelizore kërkojnë asepsi, lëndë ushqyese organike dhe antibiotikë; antiinflamatorët nuk nevojiten."
+  },
+  {
+    "id": "fizioterapi-paraklinike-085",
+    "question": "Shendeti Publik e ka fokusin ne:",
+    "answers": [
+      "Popullate",
+      "Individe",
+      "Institucione shendetesore",
+      "Politika shendetesore"
+    ],
+    "correct": 0,
+    "explanation": "Shëndeti publik fokusohet te popullata."
+  },
+  {
+    "id": "fizioterapi-paraklinike-086",
+    "question": "Eutanazia pasive:",
+    "answers": [
+      "Eshte e pranueshme në stadin terminal të një sëmundje të pashërueshme",
+      "Kërkon dhënien e një sërë medikamentesh që përshpejtojnë",
+      "Zgjat vuajtjen e pacientit",
+      "Zbatimi i saj është në kundërshtim me konceptin e së drejtës për të vdekur"
+    ],
+    "correct": 0,
+    "explanation": "Eutanazia pasive (mosfillimi/ndërprerja e trajtimit që zgjat agoninë) konsiderohet e pranueshme në stadin terminal të sëmundjes së pashërueshme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-087",
+    "question": "Ekzaminimi objektiv nga pikëpamja etike:",
+    "answers": [
+      "merr për bazë edhe faktorët psikologjikë, shumë të rëndësishëm për pacientin",
+      "është më i rëndësishëm se egzaminimi subjektiv",
+      "mund të jetë i barasvlefshëm me egzaminimin subjektiv",
+      "duhet të jetë gjithmonë i barasvlefshëm me ekzaminimin subjektiv"
+    ],
+    "correct": 0,
+    "explanation": "Nga pikëpamja etike, ekzaminimi objektiv duhet të marrë parasysh edhe faktorët psikologjikë të pacientit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-088",
+    "question": "Në gjendjen vegjetative ndërprerja e ushqyerjes nazogastrike është e pranueshme sipas:",
+    "answers": [
+      "parimit të totalitetit",
+      "konceptit të cilësisë së jetës",
+      "konceptit të shenjtërimit të jetës",
+      "parimit të konfidencialitetit"
+    ],
+    "correct": 1,
+    "explanation": "Ndërprerja e ushqyerjes në gjendje vegjetative mbështetet te koncepti i cilësisë së jetës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-089",
+    "question": "Sjellja regresive e pacientit e shfaqur gjatë periudhës kalimtare ose të tranzicionit:",
+    "answers": [
+      "është e pakthyeshme",
+      "vonon kohën e shërimit të pacientit",
+      "është karakteristikë për stadin e tretë ose të konvalishencës",
+      "është normale për pacientin"
+    ],
+    "correct": 3,
+    "explanation": "Në fazën e pranimit të sëmundjes regresioni është i nevojshëm: pacienti pranon varësinë dhe kujdesin që i duhet."
+  },
+  {
+    "id": "fizioterapi-paraklinike-090",
+    "question": "Kujdesi mjekësor paliativ:",
+    "answers": [
+      "konsiston në zgjatjen e jetës së pacientit",
+      "vepron mbi shkakun e një sëmundjeje",
+      "përdoret në stadin terminal të një sëmundjeje të pashërueshme",
+      "përfshin vetëm terapinë psikologjike të pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Kujdesi paliativ përdoret në stadin terminal të sëmundjes së pashërueshme për të lehtësuar vuajtjet."
+  },
+  {
+    "id": "fizioterapi-paraklinike-091",
+    "question": "Eutanazia pasive:",
+    "answers": [
+      "zgjat jetën e pacientit",
+      "kërkon përdorimin e terapisë intensive",
+      "zbatohet në sëmundje të pashërueshme, pavarësisht stadit të",
+      "refuzon teprimin terapeutik"
+    ],
+    "correct": 3,
+    "explanation": "Eutanazia pasive refuzon teprimin terapeutik, pra trajtimet që vetëm zgjasin agoninë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-092",
+    "question": "Konsenti është shprehje e parimit:",
+    "answers": [
+      "utilitarist",
+      "të pavarësisë dhe paprekshmërisë së personit",
+      "të totalitetit",
+      "konfidencialitetit"
+    ],
+    "correct": 1,
+    "explanation": "Konsenti shpreh parimin e autonomisë dhe paprekshmërisë së personit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-093",
+    "question": "Cila nga shprehjet e mëposhtme mbi Moralin është e gabuar?",
+    "answers": [
+      "Ka të bëjë drejtpërdrejt me veprimet që pasqyrojnë sjelljet e njerëzve",
+      "Normat janë të dhëna",
+      "Ka një domethenie më të gjerë dhe me të thellë sesa Etika",
+      "Në themel të cdo veprimi moral qëndron fjala \"duhet\""
+    ],
+    "correct": 2,
+    "explanation": "Etika është kuptim më i gjerë dhe teorik se morali; morali ka të bëjë me normat konkrete të sjelljes."
+  },
+  {
+    "id": "fizioterapi-paraklinike-094",
+    "question": "Në teoritë e jo pasojave veprimi është:",
+    "answers": [
+      "i drejtë nëse ai është i bazuar vetëm në ligje apo rregullore",
+      "korrekt nëse funksionon dhe nëse është mëse i domosdoshëm",
+      "i mirë për aq kohë sa efektet janë të mira",
+      "i mirë nëse nga ky përfiton vetë personi"
+    ],
+    "correct": 0,
+    "explanation": "Në teoritë jo-konsekuencialiste (deontologjike) veprimi gjykohet sipas rregullave/detyrave, jo sipas pasojave."
+  },
+  {
+    "id": "fizioterapi-paraklinike-095",
+    "question": "Mjekimi paliativ:",
+    "answers": [
+      "përdoret te një sëmundje e pakurueshme pavarësisht stadit të sëmundjes",
+      "përfshin vetëm mjekimin me barna të pacientit",
+      "ruan dinjitetin dhe pavarësinë e pacientit",
+      "përdoret tek pacientët që vuajnë nga sëmundje kronike"
+    ],
+    "correct": 2,
+    "explanation": "Mjekimi paliativ synon ruajtjen e dinjitetit, pavarësisë dhe cilësisë së jetës së pacientit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-096",
+    "question": "Koncepti i cilesisë së jetës, në rrethanat kur jeta e pacientit mbahet në kushte artificiale:",
+    "answers": [
+      "ve theksin tek ekzistenca biologjike e jetës, pavarësisht cilësisë",
+      "mbështet konceptin e karakterit të shenjtë të jetës",
+      "thekson se jeta e njeriut nuk duhet të zgjatet",
+      "mbështet zgjatjen e jetës së pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Koncepti i cilësisë së jetës thekson se jeta e mbajtur artificialisht pa cilësi nuk duhet zgjatur me çdo kusht."
+  },
+  {
+    "id": "fizioterapi-paraklinike-097",
+    "question": "Plotësimi i detyrës së parandalimit të sëmundjeve ka çuar në konflikt me parimin e:",
+    "answers": [
+      "universalitetit",
+      "mirëbërësisë",
+      "konfidencialitetit",
+      "barazisë"
+    ],
+    "correct": 2,
+    "explanation": "Parandalimi (p.sh. njoftimi i sëmundjeve ngjitëse) mund të hyjë në konflikt me konfidencialitetin e pacientit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-098",
+    "question": "Parimi i pavarësisë së pacientit për të refuzuar mjekimin hyn në konflikt me parimin:",
+    "answers": [
+      "utilitarist",
+      "barazisë",
+      "drejtësisë dhe paanshmërisë",
+      "mirëbërësisë"
+    ],
+    "correct": 3,
+    "explanation": "Kur pacienti refuzon mjekimin, autonomia e tij përplaset me parimin e mirëbërësisë së mjekut."
+  },
+  {
+    "id": "fizioterapi-paraklinike-099",
+    "question": "Simptoma e hospitalitetit është karakteristike për ata pacientë, te cilët:",
+    "answers": [
+      "nuk e durojne dot varësinë nga të tjerët",
+      "e kanë të vështirë të zbatojnë regjimin e këshilluar",
+      "fillojnë të preokupohen për vetveten që të rifillojnë punën sa më",
+      "e pelqejnë shumë regresionin dhe duan që ta zgjasin atë pambarim"
+    ],
+    "correct": 3,
+    "explanation": "Sindromi i hospitalizmit shfaqet te pacientët që e pëlqejnë regresionin dhe varësinë dhe duan ta zgjasin qëndrimin në spital."
+  },
+  {
+    "id": "fizioterapi-paraklinike-100",
+    "question": "Në cilin rast nuk duhet të respektohet sekreti mjekësor:",
+    "answers": [
+      "Sëmundje të trashëguara",
+      "Somnambulizmi",
+      "Disa sëmundje të rënda infektive",
+      "Enuresis nokturna"
+    ],
+    "correct": 2,
+    "explanation": "Sekreti mjekësor mund të mos ruhet kur ka rrezik për shëndetin publik, si në disa sëmundje të rënda infektive që duhen deklaruar."
+  },
+  {
+    "id": "fizioterapi-paraklinike-101",
+    "question": "Cili nga pohimet mbi Fatkeqësinë mjekësore është i gabuar?",
+    "answers": [
+      "Eshte e lidhur me sëmundje të rënda të pacientit",
+      "Vjen si pasojë e veçorive individuale të organizmit",
+      "Vjen si pasojë e një gabimi apo pakujdesie të njeriut të",
+      "Eshtë pasojë e ndërlikimeve gjatë proçedurave të ndryshme"
+    ],
+    "correct": 2,
+    "explanation": "Fatkeqësia mjekësore lind nga gjendja e pacientit ose veçoritë e tij, pa faj njerëzor; gabimi ose pakujdesia e punonjësit përbën gabim mjekësor."
+  },
+  {
+    "id": "fizioterapi-paraklinike-102",
+    "question": "Jatrogjenitë mund të njihen ndryshe dhe si:",
+    "answers": [
+      "gabime diagnostike",
+      "fatkeqësi mjekësore",
+      "sëmundje sugjestionuese në mjekësi",
+      "gabime terapeutike"
+    ],
+    "correct": 2,
+    "explanation": "Jatrogjenitë njihen edhe si sëmundje sugjestionuese, të shkaktuara nga fjalët ose sjellja e personelit shëndetësor."
+  },
+  {
+    "id": "fizioterapi-paraklinike-103",
+    "question": "Lëvizja \"Hospike\" iu ofron ndihmë:",
+    "answers": [
+      "të sëmurëve kronikë",
+      "pacientëve me nivel të ulët ekonomik",
+      "të sëmurëve të pashpresë për jetën",
+      "të sëmurëve handikapatë"
+    ],
+    "correct": 2,
+    "explanation": "Lëvizja Hospice ofron kujdes për të sëmurët në fund të jetës, pa shpresë shërimi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-104",
+    "question": "Tek pacientet e moshuar ka:",
+    "answers": [
+      "shtim të perceptimit të dhimbjes",
+      "ulje të pragut të dhimbjes",
+      "dhimbje atipike",
+      "rigjenerim të neuroneve në palcën shpinore"
+    ],
+    "correct": 2,
+    "explanation": "Te të moshuarit dhimbja shpesh është atipike (p.sh. infarkt pa dhimbje), ndaj nënvlerësohet lehtë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-105",
+    "question": "Cili nga pohimet e mëposhtme që lidhen me Teprimin terapeutik është i gabuar?",
+    "answers": [
+      "Përdoret tek pacientet në stadin terminal të sëmundjes",
+      "Ka për qëllim zgjatjen e jetës së pacientit",
+      "Nga pikëpamja etike pranohet në bazë të konceptit të së drejtës për te vdekur",
+      "Eshtë në përputhje me konceptin e shenjtërimit të jetës"
+    ],
+    "correct": 2,
+    "explanation": "Teprimi terapeutik bie ndesh me të drejtën për të vdekur me dinjitet; mbështetet te koncepti i shenjtërisë së jetës."
+  },
+  {
+    "id": "fizioterapi-paraklinike-106",
+    "question": "Testamenti i jetës:",
+    "answers": [
+      "i paraprin përdorimit të eutanazinë aktive",
+      "shkruhet nga pacienti në momentet e fundit të jetës së tij",
+      "hyn në fuqi pas vdekjes së pacientit",
+      "mbështetet në zbatimin e konsentit"
+    ],
+    "correct": 3,
+    "explanation": "Testamenti i jetës është shprehje paraprake e vullnetit të pacientit dhe mbështetet në konsentin e informuar."
+  },
+  {
+    "id": "fizioterapi-paraklinike-107",
+    "question": "Pranimi zyrtar i Eutanazisë aktive do të rritë mundësitë për:",
+    "answers": [
+      "kërkime në fushën e mjekësisë paliative",
+      "zbulimin e ndonjë medikamenti të ri për shpëtimin e pacientit",
+      "abuzime të ndryshme me pacientët",
+      "përjashtimin e ndonjë diagnoze të gabuar në lidhje me pacientin"
+    ],
+    "correct": 2,
+    "explanation": "Legalizimi i eutanazisë aktive rrit rrezikun e abuzimeve me pacientët vulnerabël."
+  },
+  {
+    "id": "fizioterapi-paraklinike-108",
+    "question": "Gabimet mjekësore të shkaktuara nga vetë njerëzit e shëndetësisë quhen:",
+    "answers": [
+      "gabime diagnostike",
+      "jatrogjeni",
+      "gabime tekniko- kuruese",
+      "gabime taktiko- kuruese"
+    ],
+    "correct": 1,
+    "explanation": "Jatrogjeni quhen dëmet e shkaktuara te pacienti nga vetë punonjësit e shëndetësisë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-109",
+    "question": "Cila nga shprehjet e mëposhtme në lidhje me dashjen kriminale është e gabuar?",
+    "answers": [
+      "Bën pjesë ne Shkeljet e Kodit Penal",
+      "Quhet krim mjekësor",
+      "Bën pjesë ne shkeljet e Kodit Deontologjik",
+      "Kryhet me qëllim nga njeriu i shëndetësisë"
+    ],
+    "correct": 2,
+    "explanation": "Dashja kriminale është krim mjekësor i kryer me qëllim dhe ndëshkohet nga Kodi Penal, jo vetëm si shkelje deontologjike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-110",
+    "question": "Në dhimbjen akute pacienti:",
+    "answers": [
+      "flet për dhimbjen vetëm po të pyetet",
+      "është i përqendruar në dhimbje",
+      "interesohet më tepër për probleme të tjera sesa për dhimbjen",
+      "ka shprehje normale të fytyrës"
+    ],
+    "correct": 1,
+    "explanation": "Në dhimbjen akute pacienti është i përqendruar te dhimbja, me grimasa dhe ankesa."
+  },
+  {
+    "id": "fizioterapi-paraklinike-111",
+    "question": "Në dhimbjen kronike pacienti:",
+    "answers": [
+      "shfaq grimasa në fytyrë",
+      "flet shumicën e kohës për dhimbjen",
+      "qan dhe rënkon gjithë kohën nga dhimbja",
+      "ka shenja depresioni"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja kronike shoqërohet shpesh me shenja depresioni, ndërsa reagimet e dukshme të dhimbjes janë më të pakta."
+  },
+  {
+    "id": "fizioterapi-paraklinike-112",
+    "question": "Ligji i nje shteti vepron:",
+    "answers": [
+      "ne te gjithe territorin e atij shteti,",
+      "ne ate shtet dhe ne shtete afer tij,",
+      "vetem ne siperfaqen tokesore te shtetit,",
+      "vetem ne hapesiren ajrore."
+    ],
+    "correct": 0,
+    "explanation": "Ligji i një shteti zbatohet në gjithë territorin e tij (tokësor, ujor dhe ajror)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-113",
+    "question": "Tabletat janë:",
+    "answers": [
+      "ekstrakte alkolike",
+      "pluhura te komprimuara ne makineri te posaçme",
+      "forma farmaceutike të buta që përdoren për lyerjen e lëkurës",
+      "tretësira ujore që përdoren me anë të aparateve të posaçme"
+    ],
+    "correct": 1,
+    "explanation": "Tabletat janë pluhura të kompresuara me makineri të posaçme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-114",
+    "question": "Rrugë natyrale e marrjes se barit është:",
+    "answers": [
+      "Subkutane",
+      "Intramuskulare",
+      "Intravenoze",
+      "Inhalatore"
+    ],
+    "correct": 3,
+    "explanation": "Midis opsioneve, rruga inhalatore është e vetmja \"natyrale\", sepse bari hyn përmes frymëmarrjes pa thyer barrierat e trupit; të tjerat janë parenterale."
+  },
+  {
+    "id": "fizioterapi-paraklinike-115",
+    "question": "Gjate administrimit te barit me rrugë intravenoze:",
+    "answers": [
+      "efekti i barit është i ngadaltë",
+      "efekti i barit është i kontrollueshem",
+      "nuk mund te japim sasi te madhe bari",
+      "reaksionet anafilaktike jane me te lehta"
+    ],
+    "correct": 1,
+    "explanation": "Rruga intravenoze jep efekt të menjëhershëm dhe të kontrollueshëm, sepse doza dhe shpejtësia rregullohen direkt."
+  },
+  {
+    "id": "fizioterapi-paraklinike-116",
+    "question": "Takifilaksia është:",
+    "answers": [
+      "intolerance e lindur e organizmit ndaj nje bari te caktuar",
+      "fenomeni i mbarimit te shpejte te efektit te nje bari ndonese administrimi i tij vazhdon",
+      "forme e veçante e ambientimit",
+      "ndjeshmeria e rritur e fituar e organizmit nga marrja e perseritur e barnave"
+    ],
+    "correct": 1,
+    "explanation": "Takifilaksia është humbja e shpejtë e efektit të barit pas dozave të përsëritura në kohë të shkurtër."
+  },
+  {
+    "id": "fizioterapi-paraklinike-117",
+    "question": "Adrenomimetiket shkaktojne:",
+    "answers": [
+      "Mioze",
+      "Ngushtim te bronkeve",
+      "Rritje te levizshmerine se zorreve",
+      "Nxitje te sistemit nervor qendror"
+    ],
+    "correct": 3,
+    "explanation": "Adrenomimetikët stimulojnë SNQ; japin midriazë, bronkodilatacion dhe ulin motilitetin intestinal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-118",
+    "question": "Adrenomimetiket nuk duhen dhene ne te semuret:",
+    "answers": [
+      "Astmatike",
+      "Bradikardike",
+      "Me arrest kardiak",
+      "Hipertonike"
+    ],
+    "correct": 3,
+    "explanation": "Adrenomimetikët rrisin presionin arterial, ndaj shmangen te hipertensivët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-119",
+    "question": "Adrenalina nuk duhet kombinuar me:",
+    "answers": [
+      "Betablokuesit",
+      "Analgjeziket opioide",
+      "Benzodiazepinat",
+      "Barbiturate"
+    ],
+    "correct": 0,
+    "explanation": "Me beta-bllokuesit adrenalina vepron vetëm mbi receptorët α, duke shkaktuar vazokonstriksion të fortë, hipertension dhe bradikardi refleksive."
+  },
+  {
+    "id": "fizioterapi-paraklinike-120",
+    "question": "Alfa-adrenobllokuesit perdoren per mjekimin e:",
+    "answers": [
+      "Hipotensionit",
+      "Takikardise",
+      "Isuficiences kardiake",
+      "Depresionit"
+    ],
+    "correct": 2,
+    "explanation": "Alfa-bllokuesit (p.sh. prazosina) shkaktojnë vazodilatacion arterial e venoz dhe ulin parangarkesën e pasngarkesën në insuficiencën kardiake."
+  },
+  {
+    "id": "fizioterapi-paraklinike-121",
+    "question": "Efekti anesor kryesor i alfa-adrenobllokuesve eshte:",
+    "answers": [
+      "Hypotensioni I theksuar postural",
+      "Retensioni urinar",
+      "Diareja",
+      "Dhimbje artikulare"
+    ],
+    "correct": 0,
+    "explanation": "Efekti anësor kryesor i alfa-bllokuesve është hipotensioni ortostatik, sidomos me dozën e parë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-122",
+    "question": "Beta-bllokuesit perdoren per mjekimin e:",
+    "answers": [
+      "Podagres",
+      "Diabetit",
+      "Takiaritmive",
+      "Bronkitit kronik"
+    ],
+    "correct": 2,
+    "explanation": "Beta-bllokuesit ulin frekuencën dhe përçueshmërinë AV, ndaj përdoren në takiaritmi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-123",
+    "question": "Beta-bllokuesit kunderindikohen ne:",
+    "answers": [
+      "Insuficiencen kardiake",
+      "Hypertension",
+      "Takikardi",
+      "Ne semundjen migrenoze"
+    ],
+    "correct": 0,
+    "explanation": "Në insuficiencën kardiake të dekompensuar beta-bllokuesit e ulin më tej kontraktilitetin, ndaj kundërindikohen."
+  },
+  {
+    "id": "fizioterapi-paraklinike-124",
+    "question": "Kolinomimetiket shkaktojne:",
+    "answers": [
+      "Midriaze",
+      "Ulin djersitjen",
+      "Bradikardi",
+      "Bronkodilatacion"
+    ],
+    "correct": 2,
+    "explanation": "Kolinomimetikët stimulojnë receptorët muskarinikë: bradikardi, mioza, djersitje e shtuar dhe bronkokonstriksion."
+  },
+  {
+    "id": "fizioterapi-paraklinike-125",
+    "question": "A.C.E inhibitoret kunderindikohen ne:",
+    "answers": [
+      "Hipertension",
+      "Diabet",
+      "Hiperkalemi",
+      "Insuficience kardiake"
+    ],
+    "correct": 2,
+    "explanation": "ACE-inhibitorët mbajnë kaliumin, ndaj kundërindikohen në hiperkalemi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-126",
+    "question": "Kolinomimetiket perdoren per mjekimin e:",
+    "answers": [
+      "Glaukomes",
+      "Astmes bronkiale",
+      "Bradikardive",
+      "Diareve acute"
+    ],
+    "correct": 0,
+    "explanation": "Kolinomimetikët (pilokarpina) japin miozë dhe lehtësojnë daljen e humorit ujor, duke ulur presionin intraokular në glaukomë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-127",
+    "question": "M-kolinobllokuesit shkaktojne:",
+    "answers": [
+      "Mioze",
+      "Shtim te sekrecioneve bronkiale",
+      "Bronkodilatacion",
+      "Bradikardi"
+    ],
+    "correct": 2,
+    "explanation": "M-kolinobllokuesit (atropina) japin bronkodilatacion, midriazë, takikardi dhe ulje të sekrecioneve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-128",
+    "question": "M-kolinobllokuesit perdoren per mjekimin e:",
+    "answers": [
+      "Kolikes renale",
+      "Glaukomes",
+      "Hipertrofise se prostates",
+      "Hipertermise"
+    ],
+    "correct": 0,
+    "explanation": "M-kolinobllokuesit relaksojnë muskulaturën e lëmuar të rrugëve urinare dhe biliare, ndaj përdoren në kolikë renale."
+  },
+  {
+    "id": "fizioterapi-paraklinike-129",
+    "question": "M-kolinobllokuesit kunderindikohen ne:",
+    "answers": [
+      "Ulceren peptike",
+      "Parkinson",
+      "Bradikardi",
+      "Atonite intenstinale"
+    ],
+    "correct": 3,
+    "explanation": "M-kolinobllokuesit ulin peristaltikën, ndaj kundërindikohen në atoninë intestinale (si edhe në glaukomë dhe hipertrofinë e prostatës)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-130",
+    "question": "Efekti anesor kryesor qe vihet re gjate perdorimit te miorelaksanteve është:",
+    "answers": [
+      "Apnea",
+      "Hipertensioni",
+      "Hipernatremia",
+      "Hipotermia"
+    ],
+    "correct": 0,
+    "explanation": "Miorelaksantët paralizojnë edhe muskujt respiratorë, ndaj rreziku kryesor është apnea."
+  },
+  {
+    "id": "fizioterapi-paraklinike-131",
+    "question": "Morfina shkakton:",
+    "answers": [
+      "Midriaze",
+      "Frenim te qendres se frymemarrjes",
+      "Shton oreksin",
+      "Diare"
+    ],
+    "correct": 1,
+    "explanation": "Morfina frenon qendrën e frymëmarrjes; jep gjithashtu miozë dhe kapsllëk."
+  },
+  {
+    "id": "fizioterapi-paraklinike-132",
+    "question": "Aspirina perdoret per mjekimin e:",
+    "answers": [
+      "Ethes reumatizmale",
+      "Per uljen e temperatures ne moshat pediatrike",
+      "Insuficiences renale",
+      "Parkinsonit"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina në doza të larta anti-inflamatore është klasike për ethen reumatizmale; te fëmijët me ethe nga virusi shmanget (sindromi Reye)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-133",
+    "question": "Aspirina kunderindikohet ne:",
+    "answers": [
+      "Hipertension",
+      "Uljen e temperatures",
+      "Dhimbjet e kokes",
+      "Ulceren gastro-duodenale"
+    ],
+    "correct": 3,
+    "explanation": "Aspirina frenon prostaglandinat mbrojtëse të mukozës gastrike, ndaj kundërindikohet në ulçerën gastro-duodenale."
+  },
+  {
+    "id": "fizioterapi-paraklinike-134",
+    "question": "Bari i zgjedhur per mjekimin e atakut gutoz është:",
+    "answers": [
+      "Allopurinoli",
+      "Probenicidi",
+      "Sulfipirazoni",
+      "Kolkicina"
+    ],
+    "correct": 3,
+    "explanation": "Në atakun akut të podagrës zgjidhet kolkicina (ose AINS); allopurinoli dhe uricozurikët përdoren në periudhën ndërmjet atakeve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-135",
+    "question": "Cili nga keto barna anestezik jep rritje te tensionit arterial?",
+    "answers": [
+      "Tiopentali",
+      "Midazolami",
+      "Ketamina",
+      "Fentanyli"
+    ],
+    "correct": 2,
+    "explanation": "Ketamina stimulon sistemin simpatik dhe rrit presionin arterial e frekuencën kardiake."
+  },
+  {
+    "id": "fizioterapi-paraklinike-136",
+    "question": "Benzodiazepinat shfaqin efekt:",
+    "answers": [
+      "Eksitues",
+      "Hipertensiv",
+      "Myorelaksant",
+      "Anksioz"
+    ],
+    "correct": 2,
+    "explanation": "Benzodiazepinat kanë efekt anksiolitik, sedativ, antikonvulsiv dhe miorelaksant."
+  },
+  {
+    "id": "fizioterapi-paraklinike-137",
+    "question": "Barbiturate kunderindikohen ne:",
+    "answers": [
+      "Epilepsi",
+      "Porfiri",
+      "Hypertension",
+      "Takikardi"
+    ],
+    "correct": 1,
+    "explanation": "Barbituratet induktojnë sintezën e porfirinave dhe mund të shkaktojnë krizë akute te porfiria."
+  },
+  {
+    "id": "fizioterapi-paraklinike-138",
+    "question": "Bari i zgjedhur per mjekimin e statusit epileptik është:",
+    "answers": [
+      "Acidi Valproik",
+      "Karbamazepina",
+      "Diazepami",
+      "Trimetadioni"
+    ],
+    "correct": 2,
+    "explanation": "Në statusin epileptik bari i zgjedhur fillestar është benzodiazepina IV (diazepam/lorazepam)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-139",
+    "question": "Antipsikotiket kunderindikohen ne:",
+    "answers": [
+      "Parkinson",
+      "Alzheimer",
+      "Skizofreni",
+      "Ne pacientet me te vjella"
+    ],
+    "correct": 0,
+    "explanation": "Antipsikotikët bllokojnë receptorët e dopaminës dhe e rëndojnë Parkinsonin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-140",
+    "question": "Kriperat e litiumit perdoren per mjekimin e:",
+    "answers": [
+      "Epilepsise",
+      "Parkinsonit",
+      "Gjendjes maniakale",
+      "Miastenise grave"
+    ],
+    "correct": 2,
+    "explanation": "Litiumi është stabilizues humori dhe përdoret për gjendjet maniakale dhe çrregullimin bipolar."
+  },
+  {
+    "id": "fizioterapi-paraklinike-141",
+    "question": "Kofeina perdoret per mjekimin e:",
+    "answers": [
+      "Insuficiences acute cirkulatore",
+      "Hipertensionit",
+      "Takikardise",
+      "Hipertireoze"
+    ],
+    "correct": 0,
+    "explanation": "Kofeina stimulon qendrat vazomotore e respiratore dhe zemrën, ndaj është përdorur në insuficiencën akute cirkulatore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-142",
+    "question": "Glukozidet kardiake perdoren per mjekimin e:",
+    "answers": [
+      "Hipertensionit",
+      "Insuficiences kardiake",
+      "Fibrilacionit ventricular",
+      "Perikarditit adeziv"
+    ],
+    "correct": 1,
+    "explanation": "Glikozidet kardiake (digoksina) rrisin kontraktilitetin e miokardit dhe përdoren në insuficiencën kardiake."
+  },
+  {
+    "id": "fizioterapi-paraklinike-143",
+    "question": "Glukozidet kardiake kunderindikohen ne:",
+    "answers": [
+      "Flaterin atrial",
+      "Fibrilacionin atrial",
+      "Infarktin e miokardit",
+      "Takikardine paroksizmale supraventrikulare"
+    ],
+    "correct": 2,
+    "explanation": "Në infarktin e miokardit digitalikët rrisin konsumin e oksigjenit dhe rrezikun e aritmive ventrikulare."
+  },
+  {
+    "id": "fizioterapi-paraklinike-144",
+    "question": "Kinidina perdoret per mjekimin e:",
+    "answers": [
+      "Aritmive atriale",
+      "Astmes bronkiale",
+      "Parkinsonit",
+      "Epilepsise"
+    ],
+    "correct": 0,
+    "explanation": "Kinidina (antiaritmik klasa IA) përdoret për aritmitë atriale."
+  },
+  {
+    "id": "fizioterapi-paraklinike-145",
+    "question": "Bari qe preferohet ne aritmite e shkaktuara nga helmimi me digitalike është:",
+    "answers": [
+      "Verapamili",
+      "Amidaroni",
+      "Difedani",
+      "Lidokaina"
+    ],
+    "correct": 2,
+    "explanation": "Fenitoina (difedani) preferohet në aritmitë nga helmimi me digitalikë, sepse shtyp automatizmin ektopik pa rënduar përçueshmërinë AV."
+  },
+  {
+    "id": "fizioterapi-paraklinike-146",
+    "question": "Bari qe preferohet ne mjekimin e krizes anginoze eshte:",
+    "answers": [
+      "Propanololi",
+      "Kinidina",
+      "Digoksina",
+      "Trinitrina"
+    ],
+    "correct": 3,
+    "explanation": "Në krizën anginoze zgjidhet trinitrina sublinguale, që vepron brenda minutash me vazodilatacion."
+  },
+  {
+    "id": "fizioterapi-paraklinike-147",
+    "question": "Cili nga barnat kalcibllokues mund te perdoret edhe si",
+    "answers": [
+      "Nifedipina",
+      "Verapamili",
+      "Amlodipina",
+      "Nikardipina"
+    ],
+    "correct": 1,
+    "explanation": "Verapamili ngadalëson përçueshmërinë AV dhe përdoret si antiaritmik (klasa IV); dihidropiridinat veprojnë kryesisht mbi enët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-148",
+    "question": "Diuretiket tiazidike kunderindikohen ne:",
+    "answers": [
+      "Hipertoni",
+      "Insuficiencen renale",
+      "Edemen kardiake",
+      "Edemen hepatike"
+    ],
+    "correct": 1,
+    "explanation": "Në insuficiencën renale të avancuar tiazidet janë joefikase dhe mund ta rëndojnë funksionin renal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-149",
+    "question": "Kufizimi i proteinave rekomandohet ne:",
+    "answers": [
+      "shtatzeni",
+      "semundjet e veshkave",
+      "diabet mellitus",
+      "semundjet e tiroides"
+    ],
+    "correct": 1,
+    "explanation": "Në sëmundjet e veshkave kufizohen proteinat për të ulur ngarkesën azotike dhe progresionin e dëmtimit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-150",
+    "question": "Kufizimi i yndyrnave rekomandohet ne:",
+    "answers": [
+      "steatozen hepatike",
+      "diabetin mellitus",
+      "cirrozen hepatike",
+      "nenpeshe"
+    ],
+    "correct": 0,
+    "explanation": "Në steatozën hepatike kufizohen yndyrnat (dhe karbohidratet e thjeshta) për të ulur akumulimin e yndyrës në mëlçi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-151",
+    "question": "Proteinat duhet te zene ne kalorazhin ditor:",
+    "answers": [
+      "30%",
+      "50%",
+      "20%",
+      "40%"
+    ],
+    "correct": 2,
+    "explanation": "Proteinat duhet të japin rreth 15–20% të kalorive ditore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-152",
+    "question": "Konstitucioni android karakterizohet nga perimetri:",
+    "answers": [
+      "abdominal = perimetri gluteal",
+      "abdominal > perimeti gluteal",
+      "torakal>perimetri gluteal",
+      "gluteal>perimetri abdominal"
+    ],
+    "correct": 1,
+    "explanation": "Tipi android (forma \"mollë\") ka perimetër abdominal më të madh se gluteal, me rrezik më të lartë kardiometabolik."
+  },
+  {
+    "id": "fizioterapi-paraklinike-153",
+    "question": "Obeziteti eshte pjese e:",
+    "answers": [
+      "Sindromit metabolik",
+      "Sindromit nefrotik",
+      "Sindromit koronar akut",
+      "Sindromit radikular"
+    ],
+    "correct": 0,
+    "explanation": "Obeziteti abdominal është komponent i sindromit metabolik (me hipertension, dislipidemi dhe hiperglicemi)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-154",
+    "question": "Veza permban me teper:",
+    "answers": [
+      "Yndyrna",
+      "Fibra",
+      "Proteina",
+      "Karbohidrate"
+    ],
+    "correct": 2,
+    "explanation": "Veza është burim i pasur me proteina me vlerë të lartë biologjike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-155",
+    "question": "Kalorazhi ditor per nje peshe ideale tek meshkujt varion:",
+    "answers": [
+      "2000-2500 kal/dite",
+      "1500-2000 kal/dite",
+      "2500-3000 kal/dite",
+      "2000-3000 kal/dite"
+    ],
+    "correct": 0,
+    "explanation": "Për një mashkull me peshë ideale dhe aktivitet të zakonshëm nevojiten rreth 2000–2500 kcal/ditë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-156",
+    "question": "Lipidet duhet te zene ne kalorazhin ditor:",
+    "answers": [
+      "70%",
+      "20%",
+      "30%",
+      "10%"
+    ],
+    "correct": 2,
+    "explanation": "Lipidet duhet të japin rreth 25–30% të kalorive ditore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-157",
+    "question": "Magneziumi gjendet me shumice tek:",
+    "answers": [
+      "peshku",
+      "bulmeti",
+      "dritherat",
+      "perimet"
+    ],
+    "correct": 2,
+    "explanation": "Drithërat e plota (si dhe frutat me lëvozhgë e bishtajoret) janë burime të mira magnezi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-158",
+    "question": "BMI = 23 shpreh:",
+    "answers": [
+      "mbipeshe",
+      "obezitet",
+      "peshe ideale",
+      "nenpeshe"
+    ],
+    "correct": 2,
+    "explanation": "BMI 18.5–24.9 korrespondon me peshë normale; 23 është peshë ideale."
+  },
+  {
+    "id": "fizioterapi-paraklinike-159",
+    "question": "Jodi gjendet me pak tek:",
+    "answers": [
+      "portokalli",
+      "veza",
+      "geshtenja",
+      "lakra"
+    ],
+    "correct": 0,
+    "explanation": "Frutat, si portokalli, kanë shumë pak jod; burimet kryesore janë peshku, produktet e detit, veza dhe kripa e jodizuar."
+  },
+  {
+    "id": "fizioterapi-paraklinike-160",
+    "question": "Obeziteti morbid i korrespondon:",
+    "answers": [
+      "BMI = 30",
+      "BMI = 25",
+      "BMI > 40",
+      "BMI > 35"
+    ],
+    "correct": 2,
+    "explanation": "Obeziteti morbid (klasa III) korrespondon me BMI >40."
+  },
+  {
+    "id": "fizioterapi-paraklinike-161",
+    "question": "Konstipacioni tregon deficit ne:",
+    "answers": [
+      "proteina",
+      "yndyrna",
+      "vitamina",
+      "fibra"
+    ],
+    "correct": 3,
+    "explanation": "Kapsllëku lidhet shpesh me marrje të pamjaftueshme fibrash dhe lëngjesh."
+  },
+  {
+    "id": "fizioterapi-paraklinike-162",
+    "question": "Obeziteti eshte i shpeshte ne:",
+    "answers": [
+      "diabetin mellitus tip 2",
+      "bulimi",
+      "HTA",
+      "depression"
+    ],
+    "correct": 0,
+    "explanation": "Obeziteti është faktori kryesor i rrezikut dhe shoqëron shpesh diabetin tip 2."
+  },
+  {
+    "id": "fizioterapi-paraklinike-163",
+    "question": "Pacientet me kalkuloze renale duhet te kufizojne me teper:",
+    "answers": [
+      "lengjet",
+      "proteinat",
+      "bulmetin",
+      "frutat"
+    ],
+    "correct": 2,
+    "explanation": "Te kalkuloza renale kalcike rekomandohet të mos teprohet me bulmetin e pasur me kalcium, duke rritur marrjen e lëngjeve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-164",
+    "question": "Grate shtatzena nenpeshe duhet te respektojne kalorazhin ditor:",
+    "answers": [
+      "te njejte me shtatzanat me peshe normale",
+      "dyfishin e kalorazhit normal",
+      "ne varesi te BMI",
+      "ne varesi te gjatesise trupore"
+    ],
+    "correct": 2,
+    "explanation": "Kalorazhi në shtatzëni përcaktohet sipas BMI para shtatzënisë; gruaja nënpeshë ka nevojë për më shumë kalori."
+  },
+  {
+    "id": "fizioterapi-paraklinike-165",
+    "question": "Acidi folik eshte i domosdoshem ne:",
+    "answers": [
+      "menopauze",
+      "pubertet",
+      "shtatzani",
+      "periudhen pas lindjes"
+    ],
+    "correct": 2,
+    "explanation": "Acidi folik është i domosdoshëm në shtatzëni (dhe para konceptimit) për të parandaluar defektet e tubit neural."
+  },
+  {
+    "id": "fizioterapi-paraklinike-166",
+    "question": "Karbohidratet duhet te zene ne kalorazhin ditor:",
+    "answers": [
+      "50%",
+      "30%",
+      "20%",
+      "10%"
+    ],
+    "correct": 0,
+    "explanation": "Karbohidratet duhet të japin rreth 50–55% të kalorive ditore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-167",
+    "question": "Vegjetarianet preken me shpesh nga:",
+    "answers": [
+      "semundjet kardio-vaskulare",
+      "anemia",
+      "obeziteti",
+      "diabeti mellitus"
+    ],
+    "correct": 1,
+    "explanation": "Vegjetarianët rrezikojnë më shpesh anemi nga mungesa e hekurit hem dhe vitaminës B12."
+  },
+  {
+    "id": "fizioterapi-paraklinike-168",
+    "question": "Kalorazhi ditor per nje peshe ideale tek femrat varion:",
+    "answers": [
+      "2000-2500 kal/dite",
+      "1500-2000 kal/dite",
+      "2500-3000 kal/dite",
+      "2000-3000 kal/dite"
+    ],
+    "correct": 1,
+    "explanation": "Për një femër me peshë ideale nevojiten rreth 1500–2000 kcal/ditë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-169",
+    "question": "Cili frut u rekomandohet me teper personave me mbipeshe?",
+    "answers": [
+      "molla jeshile",
+      "manaferrat",
+      "banane",
+      "kivi"
+    ],
+    "correct": 0,
+    "explanation": "Molla jeshile ka pak sheqer e kalori dhe shumë fibra, ndaj rekomandohet te personat me mbipeshë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-170",
+    "question": "Konstitucioni genoid karakterizohet nga:",
+    "answers": [
+      "perimetri abdominal<perimetri gluteal",
+      "perimetri abdominal=perimeti gluteal",
+      "perimetri torakal>perimetri gluteal",
+      "perimetri gluteal<perimetri abdominal"
+    ],
+    "correct": 0,
+    "explanation": "Tipi gjinoid (forma \"dardhë\") ka perimetër gluteal më të madh se abdominal."
+  },
+  {
+    "id": "fizioterapi-paraklinike-171",
+    "question": "Nje person me BMI 35 duhet t`i nenshtrohet nje diete:",
+    "answers": [
+      "hypokalorike me 2400 kalori",
+      "hypokalorike me 1400 kalori",
+      "hypokalorike me 1000 kalori",
+      "hypokalorike me 3000 kalori"
+    ],
+    "correct": 1,
+    "explanation": "Me BMI 35 rekomandohet dietë hipokalorike e moderuar rreth 1200–1500 kcal (1400 kcal), që të ulet pesha gradualisht dhe pa rrezik."
+  },
+  {
+    "id": "fizioterapi-paraklinike-172",
+    "question": "Personat me hypertension arterial duhet te kufizojne:",
+    "answers": [
+      "proteinat",
+      "perimet",
+      "mishin",
+      "kripen ne ushqim"
+    ],
+    "correct": 3,
+    "explanation": "Hipertensivët duhet të kufizojnë kripën (natriumin)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-173",
+    "question": "Ngrenia e tepert e karbohidrateve mund te shkaktoje:",
+    "answers": [
+      "diabet te sheqerit",
+      "mbipeshe",
+      "te vjella",
+      "diarre"
+    ],
+    "correct": 1,
+    "explanation": "Teprica e karbohidrateve shndërrohet në yndyrë dhe shkakton mbipeshë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-174",
+    "question": "Kalorazh me te madh per njesi grami kane:",
+    "answers": [
+      "yndyrnat",
+      "kriperat minerale",
+      "karbohidratet",
+      "proteinat"
+    ],
+    "correct": 0,
+    "explanation": "Yndyrnat japin 9 kcal/g, më shumë se proteinat dhe karbohidratet (4 kcal/g)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-175",
+    "question": "Yndyrnat bimore jane te pasura me:",
+    "answers": [
+      "acide yndyrore te pangopura",
+      "kolesterol",
+      "trigliceride",
+      "acide yndyrore te ngopura"
+    ],
+    "correct": 0,
+    "explanation": "Yndyrnat bimore janë të pasura me acide yndyrore të pangopura."
+  },
+  {
+    "id": "fizioterapi-paraklinike-176",
+    "question": "BMI = 17 shpreh:",
+    "answers": [
+      "mbipeshe",
+      "obezitet",
+      "peshe ideale",
+      "nenpeshe"
+    ],
+    "correct": 3,
+    "explanation": "BMI <18.5 tregon nënpeshë; 17 është nënpeshë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-177",
+    "question": "Cili frut u rekomandohet me teper diabetikeve?",
+    "answers": [
+      "rrushi",
+      "molla",
+      "fiku",
+      "portokalli"
+    ],
+    "correct": 1,
+    "explanation": "Molla ka indeks glicemik të ulët dhe shumë fibra, ndaj rekomandohet te diabetikët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-178",
+    "question": "Kalorazhi ditor i grave shtatzana eshte:",
+    "answers": [
+      "i njejte me grate normale",
+      "me i vogel se grate normale",
+      "me i madh se grate normale",
+      "varet nga BMI e gruas ne fillim te shtatzanise"
+    ],
+    "correct": 2,
+    "explanation": "Shtatzëna ka nevojë për më shumë kalori se gruaja jo shtatzënë, sidomos në tremujorin e dytë dhe të tretë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-179",
+    "question": "Rritja e yndyrnave ne gjak shkaktohet nga konsumimi me teper i:",
+    "answers": [
+      "mishit te vicit",
+      "mishit te pules",
+      "mishit te qingjit",
+      "peshkut te liqenit"
+    ],
+    "correct": 2,
+    "explanation": "Mishi i qengjit është i pasur me yndyrna të ngopura, që rrisin lipidet në gjak."
+  },
+  {
+    "id": "fizioterapi-paraklinike-180",
+    "question": "Konsumimi i tepert i bulmetit mund te shkaktoje:",
+    "answers": [
+      "osteoporoze",
+      "rakitizem",
+      "gure ne rruget urinare",
+      "obezitet"
+    ],
+    "correct": 2,
+    "explanation": "Teprica e bulmetit (kalciumit) mund të favorizojë gurët në rrugët urinare."
+  },
+  {
+    "id": "fizioterapi-paraklinike-181",
+    "question": "Marrja e proteinave zakonisht rekomandohet ne:",
+    "answers": [
+      "semundjet e gjakut",
+      "pubertet",
+      "semundjet e kockave",
+      "semundjet e mushkerive"
+    ],
+    "correct": 1,
+    "explanation": "Në pubertet rritja e shpejtë kërkon marrje më të madhe proteinash."
+  },
+  {
+    "id": "fizioterapi-paraklinike-182",
+    "question": "Konsumimi i peshkut kufizohet gjate:",
+    "answers": [
+      "shtatzanise",
+      "pubertetit",
+      "menopauzes",
+      "laktacionit"
+    ],
+    "correct": 0,
+    "explanation": "Në shtatzëni kufizohet peshku i madh grabitqar për shkak të merkurit, toksik për sistemin nervor të fetusit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-183",
+    "question": "Vitamina E rekomandohet ne:",
+    "answers": [
+      "dhimbjet e kokes",
+      "renien e flokeve",
+      "anemi",
+      "osteoporoze"
+    ],
+    "correct": 1,
+    "explanation": "Vitamina E përdoret si antioksidant mbështetës për lëkurën dhe flokët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-184",
+    "question": "Regjimi ushqimor per nje peshe ideale duhet te permbaje:",
+    "answers": [
+      "3 vakte/dite",
+      "4 vakte/dite",
+      "5-6 vakte te vogla/dite",
+      "3 vakte te medha dhe 3 vakte te vogla/dite"
+    ],
+    "correct": 2,
+    "explanation": "Rekomandohen 5–6 vakte të vogla në ditë për të mbajtur glicemi të qëndrueshme dhe për të shmangur ngrënien e tepërt."
+  },
+  {
+    "id": "fizioterapi-paraklinike-185",
+    "question": "Karbohidratet e keqia permbahen me me shumice tek:",
+    "answers": [
+      "buka",
+      "perimet",
+      "drithert",
+      "frutat"
+    ],
+    "correct": 0,
+    "explanation": "Buka e bardhë e rafinuar përmban karbohidrate të thjeshta me indeks glicemik të lartë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-186",
+    "question": "Studimi deskriptiv:",
+    "answers": [
+      "Ben vetem pershkrimin e gjerave,",
+      "Nuk perdoret per studimin e ekspozimeve,",
+      "Nuk perdoret per studimin e efekteve,",
+      "Perdoret vetem per ekspozimet."
+    ],
+    "correct": 0,
+    "explanation": "Studimi deskriptiv përshkruan shpërndarjen e dukurive (kush, ku, kur) pa testuar hipoteza."
+  },
+  {
+    "id": "fizioterapi-paraklinike-187",
+    "question": "Studimet ekologjike:",
+    "answers": [
+      "Njesia e anelizes eshte individi,",
+      "Jane te dobishme per gjenerimin e hipotezave,",
+      "Vleresohen te plota per percaktimin e shkakesise,",
+      "Jane te kushtueshme."
+    ],
+    "correct": 1,
+    "explanation": "Studimet ekologjike analizojnë grupe/popullata dhe janë të dobishme për të gjeneruar hipoteza."
+  },
+  {
+    "id": "fizioterapi-paraklinike-188",
+    "question": "Kontrolli i ekspozimit ndaj Faktoreve Demtues ne nivel personi:",
+    "answers": [
+      "Duhet menduar si zgjidhja kryesore,",
+      "Lidhet me numrin e personave te ekspozuar,",
+      "Nuk ka te beje me rregullimin e kohes se ekspozimit,",
+      "Nuk ka te beje me nderrimin e detyrave."
+    ],
+    "correct": 1,
+    "explanation": "Kontrolli i ekspozimit në nivel personi lidhet me numrin e personave të ekspozuar, kohën e ekspozimit dhe rotacionin e detyrave."
+  },
+  {
+    "id": "fizioterapi-paraklinike-189",
+    "question": "Indikatoret per monitorimin e riskut:",
+    "answers": [
+      "Nuk ka vlere besueshmeria,",
+      "Nuk eshte e rendesishme lehtesia e matjes,",
+      "Nuk duhet te jene te lidhur ngushte me risqet,",
+      "Duhet te shfaqen shpejt pas ekspozimit"
+    ],
+    "correct": 3,
+    "explanation": "Treguesit e monitorimit të riskut duhet të shfaqen shpejt pas ekspozimit, të jenë të besueshëm, të lehtë për t'u matur dhe të lidhur me riskun."
+  },
+  {
+    "id": "fizioterapi-paraklinike-190",
+    "question": "Kalimi i lendeve toksike ne gjak:",
+    "answers": [
+      "Nuk lidhet me perqendrimin,",
+      "Varet nga kohezgjatja e ekspozimit,",
+      "Nuk lidhet me tretshmerine e l. toksike ne inde,",
+      "Nuk varet nga sasia e ajerit te thither."
+    ],
+    "correct": 1,
+    "explanation": "Kalimi i toksikëve në gjak varet nga kohëzgjatja e ekspozimit, përqendrimi, tretshmëria dhe ventilimi."
+  },
+  {
+    "id": "fizioterapi-paraklinike-191",
+    "question": "SO2 si lende ndotese ne ajer:",
+    "answers": [
+      "Efekti kryesor-demtimi i trurit,",
+      "Nuk ka lidhje me rreshjet acid,",
+      "Ndotesi kryesor me permbajtje squfuri,",
+      "Eshte bere problem vetem dekadat e fundit."
+    ],
+    "correct": 2,
+    "explanation": "SO₂ është ndotësi kryesor me squfur; vjen nga djegia e lëndëve djegëse fosile dhe shkakton shirat acide."
+  },
+  {
+    "id": "fizioterapi-paraklinike-192",
+    "question": "Fluoruret:",
+    "answers": [
+      "Futen ne organizem kryesisht me ane te ushqimeve,",
+      "Merren ma ane te ujit te pishem,",
+      "Mungesa e tyre ne uje ul incidencene kariesit,",
+      "Flurore me pakice-shfaqeje e flurozes."
+    ],
+    "correct": 1,
+    "explanation": "Fluoruret merren kryesisht me ujin e pijshëm."
+  },
+  {
+    "id": "fizioterapi-paraklinike-193",
+    "question": "Pamjaftueshmeria e hekurit:",
+    "answers": [
+      "Risku i anemise nuk eshte madh per grate,",
+      "Nuk ndikohet nga parazitozat,",
+      "Ndikohet nga dieta,",
+      "Haset me shume ne vendet e zhvilluara"
+    ],
+    "correct": 2,
+    "explanation": "Mungesa e hekurit ndikohet nga dieta, parazitozat dhe humbjet e gjakut; është më e shpeshtë te gratë dhe në vendet në zhvillim."
+  },
+  {
+    "id": "fizioterapi-paraklinike-194",
+    "question": "Efektet shendetesore te pesticideve:",
+    "answers": [
+      "Nuk prekin sistemin imun te organizmit,",
+      "Nuk prekin organet e riprodhimit,",
+      "Nuk demtojne lekuren,",
+      "Kane efekte teratogjenike."
+    ],
+    "correct": 3,
+    "explanation": "Pesticidet mund të kenë efekte teratogjene, krahas efekteve mbi lëkurën, imunitetin dhe riprodhimin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-195",
+    "question": "Strehimi dhe shendeti:",
+    "answers": [
+      "Strehimi nuk ndikon mbi incidencat semundjeve ngjitese,",
+      "Risku per Ca pulm nuk lidhet me strehimin,",
+      "Shendeti psikosocial ndikohet nga dendesia e banimit,",
+      "Strehimi nuk ka te beje me aksidentet"
+    ],
+    "correct": 2,
+    "explanation": "Dendësia e lartë e banimit ndikon në shëndetin psikosocial."
+  },
+  {
+    "id": "fizioterapi-paraklinike-196",
+    "question": "Efektet ekstraauditive te zhurmave:",
+    "answers": [
+      "Nuk lidhen me presionin arterial,",
+      "Nuk ka crregullime te gjumit,",
+      "Ndikon mbi sistemin imun,",
+      "Rritja e irritabilitetit SNQ"
+    ],
+    "correct": 3,
+    "explanation": "Zhurma ka efekte ekstraauditive: rrit irritabilitetin e SNQ, prish gjumin dhe rrit presionin arterial."
+  },
+  {
+    "id": "fizioterapi-paraklinike-197",
+    "question": "Programi i nje qyteti te shendetshem:",
+    "answers": [
+      "Zgjedhjet jane multisektoriale,",
+      "Rritje e pjesemarrjes ne vendimmarrje,",
+      "Roli i publikut i paperfillshem,",
+      "Nje akt dhe jo process ne vazhdimesi."
+    ],
+    "correct": 0,
+    "explanation": "Programi i qytetit të shëndetshëm kërkon zgjidhje shumësektoriale dhe pjesëmarrje të qytetarëve, si proces i vazhdueshëm."
+  },
+  {
+    "id": "fizioterapi-paraklinike-198",
+    "question": "Lendet djegese te biomases:",
+    "answers": [
+      "Nuk permbajne pjeseza te respirueshme,",
+      "Permbajne (SO)x,",
+      "Problem ne vendet e varfera,",
+      "Nuk permbajne HPA"
+    ],
+    "correct": 2,
+    "explanation": "Djegia e biomasës brenda në shtëpi është problem kryesisht në vendet e varfra."
+  },
+  {
+    "id": "fizioterapi-paraklinike-199",
+    "question": "Shendeti mjedisor:",
+    "answers": [
+      "Nuk lidhet me kualitetin e jetes,",
+      "Nuk ndikohet nga faktoret sociale,",
+      "Ka lidhje me agjentet biologjike,",
+      "Jo lidhje me shendetin e gjeneratave pasardhese."
+    ],
+    "correct": 2,
+    "explanation": "Shëndeti mjedisor lidhet me agjentët biologjikë, kimikë e fizikë të mjedisit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-200",
+    "question": "Ekspozimi:",
+    "answers": [
+      "Nuk merr ne konsiderate llojin e ndotesit,",
+      "Ndikohet nga elementi kohe,",
+      "Nuk ka lidhje me sasine e ndotesit,",
+      "Nuk merr parasysh futjen e ndotesit"
+    ],
+    "correct": 1,
+    "explanation": "Ekspozimi varet nga koha (kohëzgjatja dhe frekuenca), lloji dhe sasia e ndotësit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-201",
+    "question": "Tranzicioni demografik:",
+    "answers": [
+      "Lidhet me numrin e vdekjeve,",
+      "Nuk ndikohet nga numri i lindjeve,",
+      "Ndikon mbi numrin e popullates,",
+      "Nuk ka lidhje me shendetin"
+    ],
+    "correct": 2,
+    "explanation": "Tranzicioni demografik (ndryshimi i lindshmërisë dhe vdekshmërisë) ndikon në numrin dhe strukturën e popullsisë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-202",
+    "question": "Problemet e shendetit mjedisor:",
+    "answers": [
+      "Lidhen me migrimin, lindjet, etj,",
+      "Nuk ndikohen nga varferia,",
+      "Nuk lidhen me konsumin,",
+      "Nuk ndikohen nga politikat makroekonomike."
+    ],
+    "correct": 0,
+    "explanation": "Problemet e shëndetit mjedisor lidhen me migrimin, lindshmërinë, varfërinë, konsumin dhe politikat ekonomike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-203",
+    "question": "Vleresimi i ekspozimit human:",
+    "answers": [
+      "Doza matet me lehtesi,",
+      "Me mire matja e perqendrimit,",
+      "Doza e marre nuk varet nga vecorite e individit,",
+      "Doza eshte ne funksion te kohes se ekspozimit"
+    ],
+    "correct": 3,
+    "explanation": "Doza është funksion i përqendrimit dhe i kohës së ekspozimit."
+  },
+  {
+    "id": "fizioterapi-paraklinike-204",
+    "question": "Metodat direkte te vleres se ekspozimit:",
+    "answers": [
+      "Perfshijne metodat matematikore,",
+      "Perdoren aparatet vetiake te monitorimit,",
+      "Perdoren pyetesoret,",
+      "Perdoren ditaret e punetoreve."
+    ],
+    "correct": 1,
+    "explanation": "Metodat direkte matin ekspozimin me aparate personale monitorimi; pyetësorët dhe ditarët janë metoda indirekte."
+  },
+  {
+    "id": "fizioterapi-paraklinike-205",
+    "question": "Varferia:",
+    "answers": [
+      "Nuk ka lidhje me jetegjatesine",
+      "Nuk lidhet me vdekshmerine foshnjore",
+      "Nuk ndikon mbi incidencen e semundjeve ngjitese",
+      "Ndikon mbi incidencen e paaftesise"
+    ],
+    "correct": 3,
+    "explanation": "Varfëria rrit incidencën e paaftësisë, sëmundjeve ngjitëse dhe vdekshmërisë foshnjore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-206",
+    "question": "Fusha elektromanjetike:",
+    "answers": [
+      "Eshte nje rezatim i llojit jonizues",
+      "Nuk haste rreth linjave elektrike",
+      "Shkakton kataraktin e syrit",
+      "Mund te shkaktoje kancerin"
+    ],
+    "correct": 3,
+    "explanation": "Fushat elektromagnetike konsiderohen si kancerogjen i mundshëm (p.sh. lidhje e dyshuar me leukeminë te fëmijët)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-207",
+    "question": "Zhiva (Merkuri):",
+    "answers": [
+      "Nxirret ne mjedis nga automjetet",
+      "Perdoret si antiseptic/antifungal",
+      "Nuk haset ne prodhimin e pasqyrave",
+      "Nuk haset ne punimet e veshjes me ar"
+    ],
+    "correct": 1,
+    "explanation": "Merkuri është përdorur si antiseptik dhe antifungal (p.sh. në disa preparate të vjetra)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-208",
+    "question": "Indikatoret e shendetit mjedisor:",
+    "answers": [
+      "ESH e perdour duhet te shfaqet pas nje kohe te gjate",
+      "Te jene te lidhur me risqet dhe ekspozimin",
+      "Nuk ka rendesi lehtesia e matjes",
+      "Nuk ka vlere besueshmeria"
+    ],
+    "correct": 1,
+    "explanation": "Treguesit e shëndetit mjedisor duhet të jenë të lidhur me riskun dhe ekspozimin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-209",
+    "question": "Perfitim i drejtperdrejte nga manaxhimi i nje ESHM:",
+    "answers": [
+      "Nuk lidhen me jetet e fituara",
+      "Nuk kane te bejne me vitet e fituara te jetes",
+      "Nuk lidhen me vdekshmerine",
+      "Lidhen me kursimet ne sistemin shendetesor"
+    ],
+    "correct": 3,
+    "explanation": "Menaxhimi i rreziqeve mjedisore sjell kursime në sistemin shëndetësor, krahas jetëve dhe viteve të fituara."
+  },
+  {
+    "id": "fizioterapi-paraklinike-210",
+    "question": "Akumulimi i lendeve ndotese ne ajer:",
+    "answers": [
+      "Nuk lidhet me relievin e tokes",
+      "Nuk lidhet me levizjet e ajrit",
+      "Lidhet me rezatimin diellor",
+      "Nuk lidhet me inversionet temperaturore"
+    ],
+    "correct": 2,
+    "explanation": "Rrezatimi diellor nxit reaksione fotokimike (smog) dhe ndikon në akumulimin e ndotësve."
+  },
+  {
+    "id": "fizioterapi-paraklinike-211",
+    "question": "Semundjet qe perhapen me ane te ajrit:",
+    "answers": [
+      "Malarja",
+      "Ethet Dengue",
+      "Schistosomiaza",
+      "Tifoja"
+    ],
+    "correct": 3,
+    "explanation": "Tifoja është sëmundja që nuk transmetohet me vektor insekt apo me ujë stagnues; malaria e dengja transmetohen me mushkonja, skistozomiaza me ujë."
+  },
+  {
+    "id": "fizioterapi-paraklinike-212",
+    "question": "Efektet toksike te pesticideve:",
+    "answers": [
+      "Nuk lidhet me substancat mbajtese",
+      "Lidhen me rrugen e ekspozimit",
+      "Nuk lidhen perberes qe permiresojne absorbimin",
+      "Nuk lidhet me dozen"
+    ],
+    "correct": 1,
+    "explanation": "Toksiciteti i pesticideve varet nga rruga e ekspozimit, doza dhe përbërësit shoqërues."
+  },
+  {
+    "id": "fizioterapi-paraklinike-213",
+    "question": "Vendbanimet humane si ekosisteme:",
+    "answers": [
+      "Nuk lidhen me furnizimin me uje",
+      "Nuk ndikohen nga ujerat e hapura",
+      "Nuk lidhen me kushtet per jeten e eger",
+      "Lidhen me qeverisjen lokale"
+    ],
+    "correct": 3,
+    "explanation": "Vendbanimet njerëzore si ekosisteme lidhen me qeverisjen lokale, furnizimin me ujë dhe mjedisin."
+  },
+  {
+    "id": "fizioterapi-paraklinike-214",
+    "question": "Tranzicioni demografik:",
+    "answers": [
+      "Nr. i vdekjeve eshte i ulet",
+      "Nr. i lindjeve eshte i ulet",
+      "Perben nje periudhe",
+      "Perben nje moment"
+    ],
+    "correct": 2,
+    "explanation": "Tranzicioni demografik është një periudhë kalimi nga lindshmëri e vdekshmëri e lartë në të ulët."
+  },
+  {
+    "id": "fizioterapi-paraklinike-215",
+    "question": "Rreziqet fizike jane ato:",
+    "answers": [
+      "nga mjetet motorrike",
+      "nga sportet",
+      "nga rrezatimet",
+      "demtimet ne vendin e punes"
+    ],
+    "correct": 2,
+    "explanation": "Rreziqet fizike përfshijnë rrezatimet, zhurmën, vibracionet dhe temperaturat ekstreme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-216",
+    "question": "Studimet e toksicitetit akut:",
+    "answers": [
+      "Perdoren per matjen toksicikt te lendeve",
+      "Jane mjaftueshem per karakterizuara nga toksicitet, kimikat",
+      "Perdoren per kancerogenet",
+      "Nuk perfshijne DL50 dhe PL 50"
+    ],
+    "correct": 0,
+    "explanation": "Studimet e toksicitetit akut përdoren për të matur toksicitetin e lëndëve (p.sh. DL50)."
+  },
+  {
+    "id": "fizioterapi-paraklinike-217",
+    "question": "Treguesi i viteve potenciale te humbura te jetes:",
+    "answers": [
+      "Tenton te gjykoje humbjen e jetes humane",
+      "Nuk lidhet me nr e viteve produktive te jetes qe humbasin",
+      "Perdoret per te pershkruar humbjen e kontributeve",
+      "Demtimet shpjegojne nje vogel te VPHJ"
+    ],
+    "correct": 0,
+    "explanation": "Vitet potenciale të humbura të jetës vlerësojnë humbjen e jetës njerëzore, sidomos nga vdekjet e parakohshme."
+  },
+  {
+    "id": "fizioterapi-paraklinike-218",
+    "question": "Indikatoret ne shendetin mjedisor:",
+    "answers": [
+      "Jane te domosdoshem ne monitorimin e riskut",
+      "Nuk lidhen me jetegjatesine e pritshme",
+      "Nuk perfshijne peshen ne lindje",
+      "Nuk perfshijne vdekjet e parakohshme"
+    ],
+    "correct": 0,
+    "explanation": "Treguesit janë të domosdoshëm për monitorimin e riskut mjedisor."
+  },
+  {
+    "id": "fizioterapi-paraklinike-219",
+    "question": "Kontrolli i cilesise se ajrit te jashtem:",
+    "answers": [
+      "Lidhet me vendet e ndertimit",
+      "Lidhet me kontrollin e emisioneve",
+      "Nuk lidhet me transportin",
+      "Nuk lidhet me energjine"
+    ],
+    "correct": 1,
+    "explanation": "Cilësia e ajrit të jashtëm kontrollohet kryesisht duke kontrolluar emisionet."
+  },
+  {
+    "id": "fizioterapi-paraklinike-220",
+    "question": "Kerkesat energjitike te organizmit:",
+    "answers": [
+      "Nuk maten me K Joul",
+      "Nuk lidhen me permasat trupore",
+      "Ndikohen nga klima",
+      "Nuk varen nga gjendja fiziologjike"
+    ],
+    "correct": 2,
+    "explanation": "Nevojat energjetike ndikohen nga klima, përmasat trupore dhe gjendja fiziologjike."
+  },
+  {
+    "id": "fizioterapi-paraklinike-221",
+    "question": "Zgjedhja e ushqimeve:",
+    "answers": [
+      "Nuk lidhet me ndikimet kulturore",
+      "Nuk varet nga mundesia e sigurimit te ushqimeve",
+      "Nuk varet nga shija, era, paraqitja",
+      "Varet nga kostoja dhe pershtatshmeria"
+    ],
+    "correct": 3,
+    "explanation": "Zgjedhja e ushqimeve varet nga kostoja, përshtatshmëria, kultura dhe vetitë shqisore."
+  },
+  {
+    "id": "fizioterapi-paraklinike-222",
+    "question": "Encefalopatia spongiforme:",
+    "answers": [
+      "Shkaktohet nga nje bakter",
+      "Shkaktohet nga nje ameba",
+      "Ka si vektor kepushat",
+      "Perhapet me ushqimin e gjedhit"
+    ],
+    "correct": 3,
+    "explanation": "Encefalopatia spongiforme (lopa e çmendur) përhapet me mish gjedhi të infektuar nga prionet."
+  },
+  {
+    "id": "fizioterapi-paraklinike-223",
+    "question": "Energjia dhe efektet direkte mbi shendetin:",
+    "answers": [
+      "Jo rrezik te rendesishem profesional",
+      "Jo stres psikologjik",
+      "Ndryshime ekologjike",
+      "Jo permiresim te vaditjes"
+    ],
+    "correct": 2,
+    "explanation": "Prodhimi dhe përdorimi i energjisë sjellin ndryshime ekologjike që ndikojnë shëndetin."
+  }
+]

@@ -1,0 +1,806 @@
+[
+  {
+    "id": "logopedi-neurologji-001",
+    "question": "Vlerësimi i funksioneve të larta superiore është i rëndësishëm për:",
+    "answers": [
+      "Lokalizimin e zonës së të folurës",
+      "Përmasat e lobit oksipita",
+      "Kontributin semiologjik në lokalizimin e një lezioni",
+      "Përcaktimin e aftësive përshtatëse personale të pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Funksionet e larta (gjuha, memoria, praksia, gnozia) lidhen me zona specifike të korteksit, ndaj ekzaminimi i tyre ndihmon në lokalizimin e lezionit."
+  },
+  {
+    "id": "logopedi-neurologji-002",
+    "question": "Cila nga shenjat e mëposhtme ka të bëje me çrregullim të vëmendjes:",
+    "answers": [
+      "Aprosessia",
+      "Apraksia",
+      "Përqëndrimi",
+      "Ataksia"
+    ],
+    "correct": 0,
+    "explanation": "Aproseksia (aprosessia) është paaftësi për të përqendruar dhe mbajtur vëmendjen, pra çrregullim i vëmendjes; apraksia dhe ataksia janë çrregullime motore."
+  },
+  {
+    "id": "logopedi-neurologji-003",
+    "question": "Çrregullimet e leximit quhen:",
+    "answers": [
+      "Afazi",
+      "Anosmi",
+      "Disleksi",
+      "Aprosesi"
+    ],
+    "correct": 2,
+    "explanation": "Disleksia është çrregullim i leximit; afazia prek gjuhën, anosmia nuhatjen."
+  },
+  {
+    "id": "logopedi-neurologji-004",
+    "question": "Apraksite janë:",
+    "answers": [
+      "Paaftësi për të kryer lëvizje të vullnetëshme në mungesë të deficiteve motore",
+      "Paaftësi për të folur",
+      "Paaftësi për të nuhatur",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Apraksia është paaftësi për të kryer lëvizje të vullnetshme të mësuara, megjithëse forca, sensibiliteti dhe koordinimi janë të ruajtura."
+  },
+  {
+    "id": "logopedi-neurologji-005",
+    "question": "Çrregullimet e memories janë:",
+    "answers": [
+      "Amnezitë",
+      "Afazitë",
+      "Agrafitë",
+      "Disfagitë"
+    ],
+    "correct": 0,
+    "explanation": "Amnezitë janë çrregullime të memories; afazia prek gjuhën, agrafia shkrimin, disfagia gëlltitjen."
+  },
+  {
+    "id": "logopedi-neurologji-006",
+    "question": "Empiema subdurale është:",
+    "answers": [
+      "Lezion supurativ i lokalizuar e i kufizuar në hapësirën subdurale",
+      "Lezion supurativ difuz",
+      "Lezion supurativ multifocal",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Empiema subdurale është koleksion pusi i kufizuar në hapësirën subdurale, mes durës dhe araknoidesë."
+  },
+  {
+    "id": "logopedi-neurologji-007",
+    "question": "Infeksionet fungale të SNQ mund të ndodhin si:",
+    "answers": [
+      "Meningit fungal",
+      "Abscese cerebrale",
+      "Masa solide inflamatore",
+      "Malformacione artero-venoze"
+    ],
+    "correct": 0,
+    "explanation": "Infeksionet fungale të SNQ shfaqen më shpesh si meningit fungal (p.sh. kriptokokal), sidomos te imunokompromentuarit."
+  },
+  {
+    "id": "logopedi-neurologji-008",
+    "question": "Hemisferat cerebrale janë:",
+    "answers": [
+      "Identike me njëra-tjetrën",
+      "Thuajse identike me njëra-tjetrën",
+      "Plotësisht të ndryshme nga njëra-tjetra",
+      "Të pakrahasueshme"
+    ],
+    "correct": 1,
+    "explanation": "Hemisferat janë thuajse identike nga ana anatomike, por kanë asimetri të vogla strukturore dhe funksionale."
+  },
+  {
+    "id": "logopedi-neurologji-009",
+    "question": "Hemisferat dallojnë nga njëra-tjetra nga:",
+    "answers": [
+      "Përmasat e lobit frontal",
+      "Përmasat e lobit temporal",
+      "Lokalizimi i zonës së të folurës",
+      "Përmasat e lobit oksipital"
+    ],
+    "correct": 2,
+    "explanation": "Dallimi kryesor funksional mes hemisferave është lateralizimi i gjuhës: zonat e të folurit janë zakonisht në hemisferën e majtë."
+  },
+  {
+    "id": "logopedi-neurologji-010",
+    "question": "Ndarja e hemisferave për arsye didaktike bëhet në:",
+    "answers": [
+      "2 lobe",
+      "3 lobe",
+      "4 lobe",
+      "5 lobe"
+    ],
+    "correct": 2,
+    "explanation": "Për qëllime didaktike çdo hemisferë ndahet në 4 lobe: frontal, parietal, temporal dhe okcipital."
+  },
+  {
+    "id": "logopedi-neurologji-011",
+    "question": "Korteksi cerebral përbëhet nga:",
+    "answers": [
+      "Kryesisht trupa qelizash nervore",
+      "Kryesisht zgjatimet e qelizave nervore",
+      "Kryesisht qeliza mbështetëse (jo neurone)",
+      "Trupa qelizore dhe zgjatime të qelizave nervore në sasi thuajse të barabarta"
+    ],
+    "correct": 0,
+    "explanation": "Korteksi cerebral është substancë gri, e përbërë kryesisht nga trupa qelizash nervore; zgjatimet e mielinizuara formojnë substancën e bardhë."
+  },
+  {
+    "id": "logopedi-neurologji-012",
+    "question": "Vlerësimi i funksioneve të larta konjitive është i rëndësishëm për:",
+    "answers": [
+      "Kontributin semiologjik në lokalizimin e një lezioni",
+      "Vlerësimin e koeficientit të inteligjencës",
+      "Vlerësimin e funksionit cerebellar të pacientit",
+      "Vleresimin e aftësive motorike të pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Vlerësimi i funksioneve të larta konjitive ndihmon në lokalizimin e lezionit, sepse çdo funksion lidhet me një rajon të caktuar kortikal."
+  },
+  {
+    "id": "logopedi-neurologji-013",
+    "question": "Cila nga shenjat e mëposhtme ka të bëjë me çrregullim të vëmendjes:",
+    "answers": [
+      "Afazia",
+      "Apraksia",
+      "Aleksia",
+      "Shpërqëndrimi"
+    ],
+    "correct": 3,
+    "explanation": "Shpërqendrimi është shenjë e çrregullimit të vëmendjes; afazia, apraksia dhe aleksia janë çrregullime të funksioneve të tjera."
+  },
+  {
+    "id": "logopedi-neurologji-014",
+    "question": "Afazia është:",
+    "answers": [
+      "Çrregullim i vëmendjes",
+      "Çrregullim i të folurit",
+      "Çrregullim i nuhatjes",
+      "Çrregullim i shikimit"
+    ],
+    "correct": 1,
+    "explanation": "Afazia është çrregullim i gjuhës (të folurit) nga dëmtimi i zonave kortikale të gjuhës."
+  },
+  {
+    "id": "logopedi-neurologji-015",
+    "question": "Çrregullimet e leximit quhen:",
+    "answers": [
+      "Disleksi",
+      "Afazi",
+      "Anosmi",
+      "Agnozi"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimet e leximit quhen disleksi; agnozia është çrregullim i njohjes."
+  },
+  {
+    "id": "logopedi-neurologji-016",
+    "question": "Apraksia është:",
+    "answers": [
+      "Paaftësi për të kryer lëvizje të vullnetshme në mungesë të defiçiteve motore",
+      "Paaftësi për të folur",
+      "Paaftësi për të nuhatur",
+      "Paaftësi për të shkruar"
+    ],
+    "correct": 0,
+    "explanation": "Apraksia është paaftësi për lëvizje të vullnetshme të qëllimshme pa deficit motor, sensitiv apo koordinimi."
+  },
+  {
+    "id": "logopedi-neurologji-017",
+    "question": "Çrregullimet e memories quhen:",
+    "answers": [
+      "Afazi",
+      "Agrafi",
+      "Amnezi",
+      "Disfagi"
+    ],
+    "correct": 2,
+    "explanation": "Çrregullimet e memories quhen amnezi."
+  },
+  {
+    "id": "logopedi-neurologji-018",
+    "question": "Nervi cranial tek i cili mund të ndodhë dëmtim central apo periferik është:",
+    "answers": [
+      "Nervi II",
+      "Nervi V",
+      "Nervi IX",
+      "Nervi VII"
+    ],
+    "correct": 3,
+    "explanation": "Nervi facial (VII) mund të dëmtohet qendrorisht (paralizë e gjysmës së poshtme të fytyrës) ose periferikisht (paralizë e gjithë hemifytyrës)."
+  },
+  {
+    "id": "logopedi-neurologji-019",
+    "question": "Anosmia është shenjë e dëmtimit të:",
+    "answers": [
+      "Nervave olfaktorë",
+      "Nervave facial",
+      "Nervave glosofaringealë",
+      "Nervave trigeminalë"
+    ],
+    "correct": 0,
+    "explanation": "Anosmia (humbja e nuhatjes) tregon dëmtim të nervave olfaktorë (I)."
+  },
+  {
+    "id": "logopedi-neurologji-020",
+    "question": "Hemianopsia është:",
+    "answers": [
+      "Deficit motor",
+      "Çrregullim sensitiv",
+      "Deficit i fushës vizive",
+      "Çrregullim i ekuilibrit"
+    ],
+    "correct": 2,
+    "explanation": "Hemianopsia është humbje e gjysmës së fushës vizive, nga dëmtimi i rrugëve optike pas kiazmës."
+  },
+  {
+    "id": "logopedi-neurologji-021",
+    "question": "Ptoza palpebrale haset në dëmtimet e:",
+    "answers": [
+      "Nervit olfaktor",
+      "Nervit okulomotor",
+      "Nervit trigeminal",
+      "Nervit hypogloss"
+    ],
+    "correct": 1,
+    "explanation": "Nervi okulomotor (III) inervon muskulin ngritës të qepallës, ndaj dëmtimi i tij jep ptozë palpebrale."
+  },
+  {
+    "id": "logopedi-neurologji-022",
+    "question": "Shenja e \"Bell\" haset në:",
+    "answers": [
+      "Neuralginë trigeminale",
+      "Paralizën faciale centrale",
+      "Paralizën faciale periferike",
+      "Neuralgjinë glosso-faringeale"
+    ],
+    "correct": 2,
+    "explanation": "Shenja Bell (syri rrotullohet lart kur pacienti përpiqet ta mbyllë) haset në paralizën faciale periferike, ku orbicularis oculi nuk funksionon."
+  },
+  {
+    "id": "logopedi-neurologji-023",
+    "question": "Në dëmtimet e nervit glosso-faringeal kemi humbjen e shijes në:",
+    "answers": [
+      "1/3 e përparme të gjuhës",
+      "1/3 e mesme të gjuhës",
+      "1/3 e pasme të gjuhës",
+      "Gjithë gjuhën"
+    ],
+    "correct": 2,
+    "explanation": "Nervi glosofaringeal (IX) përcjell shijen nga 1/3 e pasme e gjuhës; 2/3 e përparme i përkasin nervit facial."
+  },
+  {
+    "id": "logopedi-neurologji-024",
+    "question": "Nervi hypogloss është:",
+    "answers": [
+      "Nerv sensitiv",
+      "Nerv motor",
+      "Nerv miks (sensitivo-motor)",
+      "Nerv me funksion parasimpatik"
+    ],
+    "correct": 1,
+    "explanation": "Nervi hipoglos (XII) është nerv motor i pastër për muskujt e gjuhës."
+  },
+  {
+    "id": "logopedi-neurologji-025",
+    "question": "Shenja \"Babinski\" haset në:",
+    "answers": [
+      "Dëmtime të rrugëve ekstrapiramidale",
+      "Dëmtime të nervave kraniale",
+      "Dëmtime cerebellare",
+      "Dëmtime të rrugëve piramidale"
+    ],
+    "correct": 3,
+    "explanation": "Shenja Babinski (ekstension i gishtit të madh) tregon dëmtim të rrugës piramidale (neuronit motor të sipërm)."
+  },
+  {
+    "id": "logopedi-neurologji-026",
+    "question": "Tremori cerebellar është tremor:",
+    "answers": [
+      "Intencional vecanërisht në fund të lëvizjes",
+      "Tremor qetësie",
+      "Me përqëndrim distal",
+      "Shoqëruar me çrregullime të të folurit"
+    ],
+    "correct": 0,
+    "explanation": "Tremori cerebelar është intencional: shfaqet gjatë lëvizjes së qëllimshme dhe shtohet kur gishti i afrohet objektivit."
+  },
+  {
+    "id": "logopedi-neurologji-027",
+    "question": "Hypotonia muskulare është:",
+    "answers": [
+      "Pakësim i rezistencës ndaj lëvizjes pasive të anësive",
+      "Shtim i rezistencës ndaj lëvizjes pasive të anësive",
+      "Reziztencë e pandryshuar ndaj lëvizjes pasive të anësive",
+      "Mungesë e rezistencës ndaj lëvizjes pasive të anësive"
+    ],
+    "correct": 0,
+    "explanation": "Hipotonia është pakësim i rezistencës ndaj lëvizjes pasive të gjymtyrëve."
+  },
+  {
+    "id": "logopedi-neurologji-028",
+    "question": "Në mononeuropati kemi dëmtim të trunkut të nervit periferik nga:",
+    "answers": [
+      "Shkaqe metabolike",
+      "Trauma apo kompresioni",
+      "Shkaqe infektive",
+      "Shkaqe gjenetike"
+    ],
+    "correct": 1,
+    "explanation": "Mononeuropatia prek një nerv të vetëm, zakonisht nga trauma ose kompresioni (p.sh. tuneli karpal)."
+  },
+  {
+    "id": "logopedi-neurologji-029",
+    "question": "Në sindromat miastenike dëmtimi primar është në:",
+    "answers": [
+      "Nervat periferikë",
+      "Fibrat muskulare",
+      "Pllakën neuro-muskulare",
+      "Sistemin nervor qëndror"
+    ],
+    "correct": 2,
+    "explanation": "Te miastenia dëmtimi është në pllakën neuromuskulare (antitrupa kundër receptorëve të acetilkolinës)."
+  },
+  {
+    "id": "logopedi-neurologji-030",
+    "question": "Në miopatitë dëmtimi primar është në:",
+    "answers": [
+      "Mekanizmin e kontraksionit muskular",
+      "Ne junksionin muskul-nerv",
+      "Ne nervat periferikë",
+      "Në harqet reflektore"
+    ],
+    "correct": 0,
+    "explanation": "Te miopatitë dëmtimi primar është te vetë fibra muskulare dhe mekanizmi i kontraksionit, jo te nervi ose sinapsa."
+  },
+  {
+    "id": "logopedi-neurologji-031",
+    "question": "Rezervat neuronale me glukozë janë të mjaftueshme për:",
+    "answers": [
+      "05-1 min",
+      "1-15 min",
+      "15-2 min",
+      "2-3min"
+    ],
+    "correct": 3,
+    "explanation": "Rezervat e glukozës/energjisë së neuroneve janë shumë të kufizuara dhe mbarojnë brenda 2–3 minutave pa furnizim."
+  },
+  {
+    "id": "logopedi-neurologji-032",
+    "question": "Furnizimi arterial i trurit sigurohet nga:",
+    "answers": [
+      "2 arterie cerebri anterior",
+      "2 arteriet cerebri media",
+      "2 arteriet communicante anterior dhe 2 arteriet communicante posteriore",
+      "2 arteriet karotis dhe 2 arteriet vertebrale"
+    ],
+    "correct": 3,
+    "explanation": "Truri ushqehet nga 2 arteriet karotide të brendshme dhe 2 arteriet vertebrale, që bashkohen në poligonin e Willis-it."
+  },
+  {
+    "id": "logopedi-neurologji-033",
+    "question": "Patologjitë cerebrovaskulare karakterizohen nga:",
+    "answers": [
+      "Deficite subakute neurologjike nga çrregullim metabolic",
+      "Deficite akute neurologjike nga çrregullim i sistemit cerebro-vaskular",
+      "Deficit neurologjik me bazë gjenetike",
+      "Deficit neurologjik nga intoksikacionet"
+    ],
+    "correct": 1,
+    "explanation": "Patologjitë cerebrovaskulare (iskemi, hemorragji) japin deficite neurologjike akute nga çrregullimi i qarkullimit cerebral."
+  },
+  {
+    "id": "logopedi-neurologji-034",
+    "question": "Skleroza multiple është patologji:",
+    "answers": [
+      "Dismielinizante hereditare",
+      "Dismielinizante e fituar",
+      "Demielinizante",
+      "Metabolike"
+    ],
+    "correct": 2,
+    "explanation": "Skleroza multiple është sëmundje autoimune demielinizante: shkatërron mielinën e formuar normalisht."
+  },
+  {
+    "id": "logopedi-neurologji-035",
+    "question": "Morbus Alzheimer është sëmundje:",
+    "answers": [
+      "Demielinizante",
+      "Degjenerative progressive",
+      "Traumatike",
+      "Metabolike"
+    ],
+    "correct": 1,
+    "explanation": "Alzheimer është sëmundje neurodegjenerative progresive, shkaku më i shpeshtë i demencës."
+  },
+  {
+    "id": "logopedi-neurologji-036",
+    "question": "Në morbus Alzheimer ndodh:",
+    "answers": [
+      "Humbje progressive neuronale në korteksin e lobeve parietale e temporal",
+      "Humbje progressive neuronale në korteksin e lobeve oksipitale e frontale",
+      "Humbje progressive neuronale në korteksin e lobeve frontale e parietale",
+      "Humbje progressive neuronale në korteksin e lobeve oksipitale e parietale"
+    ],
+    "correct": 0,
+    "explanation": "Në Alzheimer humbja neuronale fillon në lobin temporal medial (hipokampus) dhe prek korteksin temporo-parietal."
+  },
+  {
+    "id": "logopedi-neurologji-037",
+    "question": "Skleroza laterale amiotrofike (SLA) karakterizohet nga:",
+    "answers": [
+      "Humbje progressive neuronale në korteksin frontal",
+      "Humbje neuronale në traktin pyramidal",
+      "Humbje neuronale në fashikujt posterior",
+      "Humbje neuronale në cornu anterior të medulles spinale"
+    ],
+    "correct": 3,
+    "explanation": "SLA prek neuronet motore; \"amiotrofike\" i referohet humbjes së neuroneve në brirët e përparmë të palcës, që jep atrofi muskulare."
+  },
+  {
+    "id": "logopedi-neurologji-038",
+    "question": "Atrofitë spinocerebellare janë:",
+    "answers": [
+      "Patologji demielinizante",
+      "Patologji metabolike",
+      "Patologji hereditare",
+      "Patologji vaskulare"
+    ],
+    "correct": 2,
+    "explanation": "Atrofitë spinocerebelare janë sëmundje të trashëguara (shpesh autosomale dominante) me degjenerim të cerebelumit dhe palcës."
+  },
+  {
+    "id": "logopedi-neurologji-039",
+    "question": "Patologjitë metabolike të trashëguara të sistemit nervor shkaktohen nga:",
+    "answers": [
+      "Defekte të një gjeni që kodon për një enzimë apo proteinë të rëndësishme",
+      "Defekte të kontraksionit muskular",
+      "Defekte të funksionit të harkut reflektor",
+      "Defekte të funksionit të pllakës neuro-muskulare"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundjet metabolike të trashëguara vijnë nga defekti i një gjeni që kodon një enzimë ose proteinë transportuese."
+  },
+  {
+    "id": "logopedi-neurologji-040",
+    "question": "Morbus Willson është pasojë e:",
+    "answers": [
+      "Anomalisë së një proteine transportuese të hekurit në organizëm",
+      "Anomalisë së një proteine transportuese të klorit në organizëm",
+      "Anomalisë së një protein transportuese të azotit në organizëm",
+      "Anomalisë së një proteine transportuese të bakrit në organizëm"
+    ],
+    "correct": 3,
+    "explanation": "Sëmundja Wilson vjen nga defekti i ATP7B, proteinë transportuese e bakrit, me akumulim bakri në mëlçi dhe tru."
+  },
+  {
+    "id": "logopedi-neurologji-041",
+    "question": "MMSE është test i cili përdoret:",
+    "answers": [
+      "Për të vlerësuar forcën muskulare",
+      "Për të vlerësuar funksionet e larta konjitive",
+      "Për të vlerësuar sensibilitetin",
+      "Për të vlerësuar ekuilibrin"
+    ],
+    "correct": 1,
+    "explanation": "MMSE (Mini Mental State Examination) vlerëson funksionet konjitive: orientimin, memorien, vëmendjen, gjuhën."
+  },
+  {
+    "id": "logopedi-neurologji-042",
+    "question": "Prova Romberg përdoret:",
+    "answers": [
+      "Për vlerësimin e ekuilibrit",
+      "Për vlerësimin e memories",
+      "Për vlerësimin e sensibilitetit",
+      "Për vlerësimin e të folurit"
+    ],
+    "correct": 0,
+    "explanation": "Prova Romberg vlerëson ekuilibrin statik me sy hapur e të mbyllur; pozitive në ataksinë proprioceptive."
+  },
+  {
+    "id": "logopedi-neurologji-043",
+    "question": "Dëmtimet e motoneuroneve inferior shkaktojnë:",
+    "answers": [
+      "Reflekse të pandryshuara",
+      "Hiperrefleksi",
+      "Hyporefleksi",
+      "Arefleksi"
+    ],
+    "correct": 2,
+    "explanation": "Dëmtimi i neuronit motor të poshtëm jep hiporefleksi/arefleksi, hipotoni, atrofi dhe fashikulacione."
+  },
+  {
+    "id": "logopedi-neurologji-044",
+    "question": "Dëmtimet e motoneuroneve superiore shkaktojnë:",
+    "answers": [
+      "Reflekse të pandryshuara",
+      "Hiperrefleksi",
+      "Hyporefleksi",
+      "Arefleksi"
+    ],
+    "correct": 1,
+    "explanation": "Dëmtimi i neuronit motor të sipërm jep hiperrefleksi, spasticitet dhe Babinski pozitiv."
+  },
+  {
+    "id": "logopedi-neurologji-045",
+    "question": "Zona motore primare ndodhet në:",
+    "answers": [
+      "Korteksin motor",
+      "Korteksin parietal",
+      "Korteksin oksipital",
+      "Korteksin temporal"
+    ],
+    "correct": 0,
+    "explanation": "Zona motore primare ndodhet në korteksin motor, në girusin precentral të lobit frontal."
+  },
+  {
+    "id": "logopedi-neurologji-046",
+    "question": "Dhimbja neuropatike është dhimbje që shkaktohet nga:",
+    "answers": [
+      "Lezione të korteksit cerebral",
+      "Lezione të radikseve nervore",
+      "Lezione muskulare",
+      "Lezione të fibrave nervore"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja neuropatike lind nga dëmtimi i vetë fibrave nervore të sistemit somatosensorial, jo nga stimulimi i nociceptorëve."
+  },
+  {
+    "id": "logopedi-neurologji-047",
+    "question": "Për të ekzaminuar sensibilitetin termik përdoren:",
+    "answers": [
+      "Një epruvetë qelqi me ujë të ngrohtë",
+      "Një epruvetë qelqi me ujë të ftohtë",
+      "Dy epruveta qelqi njëra me ujë të ngrohtë dhe tjetra me ujë të ftohtë",
+      "Një age sterile"
+    ],
+    "correct": 2,
+    "explanation": "Sensibiliteti termik provohet me dy epruveta, një me ujë të ngrohtë dhe një me ujë të ftohtë, për të parë nëse pacienti i dallon."
+  },
+  {
+    "id": "logopedi-neurologji-048",
+    "question": "Zona sensore primare ndodhet në:",
+    "answers": [
+      "Korteksin frontal",
+      "Korteksin parietal",
+      "Korteksin oksipital",
+      "Korteksin temporal"
+    ],
+    "correct": 1,
+    "explanation": "Zona sensoriale primare ndodhet në girusin postcentral të lobit parietal."
+  },
+  {
+    "id": "logopedi-neurologji-049",
+    "question": "Në sindromën hipotalamike (dëmtime të hipotalamusit) kemi:",
+    "answers": [
+      "Hypoestezi dhe disestezi",
+      "Hiperestezi",
+      "Hypoestezi",
+      "Anestezi"
+    ],
+    "correct": 0,
+    "explanation": "Dëmtimi talamik/hipotalamik jep hipoestezi të anës së kundërt të shoqëruar me disestezi dhe dhimbje të pakëndshme."
+  },
+  {
+    "id": "logopedi-neurologji-050",
+    "question": "Halucinacionet olfaktore kanë të bëjnë me:",
+    "answers": [
+      "Mungesën e nuhatjes",
+      "Ekzagjerimin e nuhatjes",
+      "Mungesën e shijes",
+      "Perceptimin e aromave inekzistente"
+    ],
+    "correct": 3,
+    "explanation": "Halucinacionet olfaktore janë perceptim i erërave që nuk ekzistojnë (p.sh. aura e epilepsisë temporale)."
+  },
+  {
+    "id": "logopedi-neurologji-051",
+    "question": "Ataksia statike është:",
+    "answers": [
+      "Paaftësia për të ruajtur ekuilibrin në pozicionin në këmbë",
+      "Paaftësia për të ruajtur ekuilibrin në ecje me sytë hapur",
+      "Paaftësia për të ruajtur ekuilibrin në ecje me sytë mbyllur",
+      "Paaftësia për të kryer provën index-nasi"
+    ],
+    "correct": 0,
+    "explanation": "Ataksia statike është pamundësi për të mbajtur ekuilibrin në qëndrim në këmbë."
+  },
+  {
+    "id": "logopedi-neurologji-052",
+    "question": "Dismetria është:",
+    "answers": [
+      "Paaftësia për ruajtjen e ekuilibrit në ecje",
+      "Paaftësia për të arritur në mënyrë korrekte një shenjë",
+      "Paaftësia për të kapur një objekt",
+      "Paaftësia për të ecur me sytë mbyllur"
+    ],
+    "correct": 1,
+    "explanation": "Dismetria është pamundësi për ta arritur saktë objektivin (e kalon ose nuk e arrin); shenjë cerebelare në provën gisht–hundë."
+  },
+  {
+    "id": "logopedi-neurologji-053",
+    "question": "Agnozia është:",
+    "answers": [
+      "Çrregullim i kuptimit të të folurës",
+      "Çrregullim i orientimit në kohë dhe hapësirë",
+      "Çrregullim i njohjes së objekteve në prani të sistemeve sensoriale intakte",
+      "Çrregullim i sensibilitetit taktil"
+    ],
+    "correct": 2,
+    "explanation": "Agnozia është pamundësi për të njohur objektet, megjithëse shqisat janë të paprekura."
+  },
+  {
+    "id": "logopedi-neurologji-054",
+    "question": "Elektroneurografia përcakton:",
+    "answers": [
+      "Aktivitetin elektrik kortikal",
+      "Vijueshmërinë funksionale të harqeve reflektore",
+      "Funksionin e fibrave muskulare",
+      "Shpejtësinë e konduksionit nervor motor apo sensitiv"
+    ],
+    "correct": 3,
+    "explanation": "Elektroneurografia mat shpejtësinë e përcjelljes nervore motore dhe sensitive të nervave periferikë."
+  },
+  {
+    "id": "logopedi-neurologji-055",
+    "question": "Epilepsia reflektore përbëhet nga atake epileptike që:",
+    "answers": [
+      "Shpërthejnë pas një stimuli të caktuar",
+      "Janë të palidhura me stimuj të ndryshëm",
+      "Hasen më tepër në të rriturit",
+      "Janë me bazë gjenetike"
+    ],
+    "correct": 0,
+    "explanation": "Epilepsia reflektore ka kriza të provokuara nga një stimul specifik (dritë intermitente, lexim, muzikë)."
+  },
+  {
+    "id": "logopedi-neurologji-056",
+    "question": "EEG bën regjistrimin e:",
+    "answers": [
+      "Funksionit të harqeve reflektore",
+      "Aktivitetit elektrik kortikal",
+      "Funksionit të fibrave muskulare",
+      "Funksionit të fibrave nervore"
+    ],
+    "correct": 1,
+    "explanation": "EEG regjistron aktivitetin elektrik të korteksit cerebral."
+  },
+  {
+    "id": "logopedi-neurologji-057",
+    "question": "Aura e migrenës është:",
+    "answers": [
+      "Faza e dhimbjes maksimale të kokës",
+      "Periudha pas qetësimit të kësaj dhimbjeje",
+      "Simptomatologjia specifike që shfaqet para dhimbjes",
+      "Nuk ka lidhje me dhimbjen e kokës"
+    ],
+    "correct": 2,
+    "explanation": "Aura është simptomatologji neurologjike kalimtare (vizive, sensitive) që i paraprin dhimbjes së kokës."
+  },
+  {
+    "id": "logopedi-neurologji-058",
+    "question": "Triada që karakterizon sëmundjen e Parkinsonit është:",
+    "answers": [
+      "Hiperkinezi, parestezi, tremor",
+      "Hiperkinezi, asteni, tremor",
+      "Hypokinezi, rigiditet, tremor",
+      "Hypokinezi,asteni, tremor"
+    ],
+    "correct": 2,
+    "explanation": "Triada e Parkinsonit: hipokinezi/bradikinezi, rigiditet dhe tremor qetësie."
+  },
+  {
+    "id": "logopedi-neurologji-059",
+    "question": "Shkalla e Glasgow përdoret:",
+    "answers": [
+      "Për të vlerësuar gjendjen e neonatin pas lindjes",
+      "Gjendjen e ndërgjegjes",
+      "Për të vlerësuar risqet e hipertensionit",
+      "Për të vlerësuar reklekset e thella"
+    ],
+    "correct": 1,
+    "explanation": "Shkalla Glasgow vlerëson nivelin e ndërgjegjes përmes hapjes së syve, përgjigjes verbale dhe motore (3–15 pikë)."
+  },
+  {
+    "id": "logopedi-neurologji-060",
+    "question": "Pacienti me afazi të tipit Wernicke:",
+    "answers": [
+      "Është në gjendje të dëgjojë të kuptojë por nuk flet dot",
+      "Nuk është në gjendje as të dëgjoje as të kuptojë",
+      "Flet rrjedhshëm por biseda e tij është pa sens llogjik",
+      "Flet rrjedhshëm por nuk dëgjon"
+    ],
+    "correct": 2,
+    "explanation": "Afazia Wernicke është afazi e rrjedhshme: pacienti flet shumë, por pa kuptim, dhe nuk e kupton gjuhën."
+  },
+  {
+    "id": "logopedi-neurologji-061",
+    "question": "Në hemiplegjinë tek i rrituri kemi:",
+    "answers": [
+      "Dëmtim të palcës së kurrizit",
+      "Dëmtim të motoneuronit të parë",
+      "Dëmtim të motoneuronit të dytë",
+      "Dëmtim të sistemit ekstapiramidal"
+    ],
+    "correct": 1,
+    "explanation": "Hemiplegjia tek i rrituri (p.sh. pas insultit) vjen nga dëmtimi i neuronit motor të parë (qendror) të rrugës piramidale."
+  },
+  {
+    "id": "logopedi-neurologji-062",
+    "question": "Në faktorët e riskut për insult cerebral futen:",
+    "answers": [
+      "Hipertensioni duhani alkooli",
+      "Alkooli duhani avitaminozat",
+      "Duhani aspirina hipertensioni",
+      "Alkooli heparina duhani"
+    ],
+    "correct": 0,
+    "explanation": "Faktorë rreziku kryesorë për insult janë hipertensioni, duhani dhe alkooli; aspirina dhe heparina përdoren në parandalim/trajtim."
+  },
+  {
+    "id": "logopedi-neurologji-063",
+    "question": "Neuropatia periferike nuk mund të shkaktohet nga:",
+    "answers": [
+      "Diabeti",
+      "Avitaminozat",
+      "Alkooli",
+      "Hypotensioni"
+    ],
+    "correct": 3,
+    "explanation": "Neuropatia periferike shkaktohet nga diabeti, avitaminozat (B1, B12) dhe alkooli; hipotensioni nuk është shkak."
+  },
+  {
+    "id": "logopedi-neurologji-064",
+    "question": "Çrregullimet e ekuilibrit nuk varen nga:",
+    "answers": [
+      "Patologji të veshit të brendshëm",
+      "Artroza cervikale",
+      "Patologjitë e cerebelumit",
+      "Distrofia muskulare"
+    ],
+    "correct": 3,
+    "explanation": "Ekuilibri varet nga veshi i brendshëm, cerebelumi dhe proprioceptorët cervikalë; distrofia muskulare jep dobësi, jo çrregullim të sistemit të ekuilibrit."
+  },
+  {
+    "id": "logopedi-neurologji-065",
+    "question": "Nistagmusi është një shenjë klinike që i referohet:",
+    "answers": [
+      "Aparatit lokomotor",
+      "Aparatit digerent",
+      "Aparatit viziv",
+      "Aparatit ekskretor"
+    ],
+    "correct": 2,
+    "explanation": "Nistagmusi është lëvizje ritmike e pavullnetshme e syve, shenjë që i përket aparatit viziv-vestibular."
+  },
+  {
+    "id": "logopedi-neurologji-066",
+    "question": "Paraplegjia intereson:",
+    "answers": [
+      "Gjysmën e majtë të trupi",
+      "Gjysmën e djathtë të trupit",
+      "Një nga gjymtyrët e poshtëm",
+      "Gjysmën inferiore të trupi"
+    ],
+    "correct": 3,
+    "explanation": "Paraplegjia është paralizë e gjysmës së poshtme të trupit (të dy gjymtyrët e poshtme)."
+  },
+  {
+    "id": "logopedi-neurologji-067",
+    "question": "Ataksia është:",
+    "answers": [
+      "Çrregullim ekuilibri",
+      "Sinomin i afazisë",
+      "Çrregullim i të folurit",
+      "Çrregullim i tonusit muskular"
+    ],
+    "correct": 0,
+    "explanation": "Ataksia është çrregullim i koordinimit dhe ekuilibrit."
+  }
+]

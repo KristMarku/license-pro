@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "logopedi-anatomi-normale-001",
+    "question": "Brinjët e lira janë:",
+    "answers": [
+      "I - II",
+      "VII - VIII",
+      "XI - XII",
+      "VIII – IX"
+    ],
+    "correct": 2,
+    "explanation": "Brinjët XI dhe XII quhen të lira (luhatëse), sepse skajet e përparme nuk lidhen me sternumin as me kërcin brinjor sipër."
+  },
+  {
+    "id": "logopedi-anatomi-normale-002",
+    "question": "Fossa glenoidale ndodhet në:",
+    "answers": [
+      "Brinjë",
+      "Sternum",
+      "Os.iliace",
+      "Scapul"
+    ],
+    "correct": 3,
+    "explanation": "Fossa glenoidale ndodhet në këndin lateral të skapulës dhe artikulohet me kokën e humerusit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-003",
+    "question": "Është pjesë e scapulës:",
+    "answers": [
+      "Procesi zigomatik",
+      "Procesi stiloid",
+      "Procesi coracoid",
+      "Procesi acromial"
+    ],
+    "correct": 2,
+    "explanation": "Procesi korakoid është zgjatim i skapulës që del përpara; procesi zigomatik dhe stiloid i përkasin kockës temporale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-004",
+    "question": "Te cilat kocka dallojmë: Diafizën, Epifizën proximale dhe distale:",
+    "answers": [
+      "Kockat e përziera",
+      "Kockat spongioze",
+      "Kockat sesamoide",
+      "Kockat e shkurtra"
+    ],
+    "correct": 0,
+    "explanation": "Kockat me diafizë dhe dy epifiza (proksimale e distale) kanë ndërtim të përzier: kockë kompakte në diafizë dhe spongioze në epifiza."
+  },
+  {
+    "id": "logopedi-anatomi-normale-005",
+    "question": "Atlasi nuk ka:",
+    "answers": [
+      "Trup",
+      "Dy harqe",
+      "Fovea dentis",
+      "Tuberculum anterior"
+    ],
+    "correct": 0,
+    "explanation": "Atlasi (C1) nuk ka trup vertebral: ka dy harqe, masa laterale dhe fovea dentis ku artikulohet dhëmbi i aksisit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-006",
+    "question": "Facia aurikulare është pjesë e :",
+    "answers": [
+      "Os. Costae",
+      "Os. Mandibule",
+      "Os. Clavicule",
+      "Os. Sakrum"
+    ],
+    "correct": 3,
+    "explanation": "Facies auricularis është sipërfaqja artikulare e sakrumit (dhe e iliumit) për artikulacionin sakroiliak."
+  },
+  {
+    "id": "logopedi-anatomi-normale-007",
+    "question": "Fovea capitis ndodhet në :",
+    "answers": [
+      "Os. Iliake",
+      "Os. Mandibule",
+      "Caput femuri",
+      "Os. Sternum"
+    ],
+    "correct": 2,
+    "explanation": "Fovea capitis është gropëz në kokën e femurit ku ngjitet ligamenti i kokës së femurit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-008",
+    "question": "Artikulacioni atlanto-oxipital është i tipit:",
+    "answers": [
+      "Trochlear",
+      "Cilindrik",
+      "Elipsoid",
+      "Selar",
+      "Sferik"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni atlanto-okcipital është elipsoid: lejon fleksion-ekstension (\"po\") dhe pjerrje anësore."
+  },
+  {
+    "id": "logopedi-anatomi-normale-009",
+    "question": "Artikulacioni costo-vertebral realizohet midis:",
+    "answers": [
+      "Brinjës me acromion",
+      "Scapula me proces coracoid",
+      "Procesit transeversal të vertebrave me tuberkulave costale",
+      "Capitis costae me fovea costalis të trupit të vertebrave"
+    ],
+    "correct": 3,
+    "explanation": "Artikulacioni kosto-vertebral realizohet mes kokës së brinjës dhe foveave kostale të trupave vertebralë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-010",
+    "question": "Art. karpo- metacarpal bën këto lëvizje :",
+    "answers": [
+      "Flexion-Extension",
+      "Pronacio-Supinacio",
+      "Rrëshqitëse",
+      "Rotatore",
+      "Abduxio-Adduxio"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacionet karpo-metakarpale të gishtave II–V janë artikulacione të sheshta me lëvizje rrëshqitëse (gishti i madh ka artikulacion shale)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-011",
+    "question": "Në M. suprahiod futen :",
+    "answers": [
+      "M. Platyzma",
+      "M. Digastricus",
+      "M. Scalen",
+      "M. Sternotiroid"
+    ],
+    "correct": 1,
+    "explanation": "Muskulit digastrik i përkasin muskujt suprahioidë (bashkë me milohioidin, gjeniohioidin dhe stilohioidin)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-012",
+    "question": "Janë muskuj të shpinës, me përjashtim të:",
+    "answers": [
+      "M. Trapezius",
+      "Latisimus Dorsi",
+      "M. Romboid",
+      "M. Levator- Scapule",
+      "M. Deltoid"
+    ],
+    "correct": 4,
+    "explanation": "Deltoidi është muskul i supit; trapezi, latissimus dorsi, romboidët dhe levator scapulae janë muskuj të shpinës."
+  },
+  {
+    "id": "logopedi-anatomi-normale-013",
+    "question": "Janë muskuj të supit, me përjashtim të:",
+    "answers": [
+      "M. Deltoideus",
+      "M. Supraspinatus",
+      "M. Infraspinatus",
+      "M. Teres minor",
+      "M. Latisimus dorsi"
+    ],
+    "correct": 4,
+    "explanation": "Latissimus dorsi është muskul i shpinës; deltoidi, supraspinatusi, infraspinatusi dhe teres minor janë muskuj të supit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-014",
+    "question": "Janë muskuj të përparmë të kofshës:",
+    "answers": [
+      "M. Biceps Femori",
+      "M. Semitendinos",
+      "M. Quadriceps",
+      "M. Semimembranoz",
+      "M. Popliteus"
+    ],
+    "correct": 2,
+    "explanation": "Kuadricepsi është muskuli i përparmë i kofshës; bicepsi femoral, semitendinozi dhe semimembranozi janë të pasmë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-015",
+    "question": "Janë muskujt medial të kofshës me përjashtim të:",
+    "answers": [
+      "M. Sartorius",
+      "M. Pektineus",
+      "M. Adductor- Brevis",
+      "M. Adduktor Magnus+Longus",
+      "M. Gracilis"
+    ],
+    "correct": 0,
+    "explanation": "Sartoriusi është muskul i përparmë i kofshës; pektineusi, adduktorët dhe gracilisi formojnë grupin medial."
+  },
+  {
+    "id": "logopedi-anatomi-normale-016",
+    "question": "Muskujt e përparmë të kërcirit janë:",
+    "answers": [
+      "M. Gastroknemius",
+      "M. Soleus",
+      "M. Plantar",
+      "M. Tibial anterior"
+    ],
+    "correct": 3,
+    "explanation": "Tibialis anterior është muskul i përparmë i kërcirit; gastroknemiusi, soleusi dhe plantari janë të pasmë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-017",
+    "question": "Muskujt e pasëm të kërcirit bëjnë:",
+    "answers": [
+      "Flexion të artikulacion të gjurit",
+      "Extension të artikulacion të gjurit",
+      "Abduxion të artikulacion të gjurit",
+      "Flexion plantar të artikulacion talo-krural"
+    ],
+    "correct": 3,
+    "explanation": "Muskujt e pasëm të kërcirit (tricepsi sural) bëjnë fleksionin plantar në artikulacionin talo-krural."
+  },
+  {
+    "id": "logopedi-anatomi-normale-018",
+    "question": "Muskuli deltoid kryen këto funksione kur kontraktohen të tre degët e tij:",
+    "answers": [
+      "Rotacion të krahut",
+      "Flexion të krahut",
+      "Ngre krahun horizontalisht-abduxion",
+      "Extension të krahut"
+    ],
+    "correct": 2,
+    "explanation": "Kur kontraktohen të tri pjesët, deltoidi bën abduksion të krahut deri në horizontale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-019",
+    "question": "Artikulacioni C/F realizon këto lëvizje me përjashtim të:",
+    "answers": [
+      "Fexion",
+      "Cirkumduxio",
+      "Extension",
+      "Adduxion"
+    ],
+    "correct": 2,
+    "explanation": "Ekstensioni i kofshës është lëvizja më e kufizuar e artikulacionit koksofemoral (rreth 10–20°), sepse e frenon ligamenti iliofemoral."
+  },
+  {
+    "id": "logopedi-anatomi-normale-020",
+    "question": "Artikulacioni S/H është artikulacion i tipit :",
+    "answers": [
+      "Elipsoid",
+      "Trochlear",
+      "Sferik",
+      "Enartrozis",
+      "Cilindrik"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni skapulo-humeral është artikulacion sferik (enartrozë), që lejon lëvizje në të gjitha planet."
+  },
+  {
+    "id": "logopedi-anatomi-normale-021",
+    "question": "Flexionin e artikulacionit të gjurit e realizojnë muskujt:",
+    "answers": [
+      "Muskujt e përparmë të kofshës",
+      "Muskujt e pasëm të kofshës",
+      "Muskujt e pasëm të kërcirit",
+      "Muskujt medial të kofshës"
+    ],
+    "correct": 1,
+    "explanation": "Fleksionin e gjurit e bëjnë kryesisht muskujt e pasëm të kofshës (hamstringët)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-022",
+    "question": "Quhen muskuj të antigravitetit të cilët e marrin funksionin pas vitit të parë të jetës:",
+    "answers": [
+      "M e abdomenit",
+      "M e përparmë të kofshës",
+      "M e pasëm të bacinit",
+      "M e lateral të kofshës"
+    ],
+    "correct": 2,
+    "explanation": "Pas vitit të parë, kur fëmija qëndron e ecën, muskujt e pasëm të legenit (gluteusi) marrin funksionin antigravitacional."
+  },
+  {
+    "id": "logopedi-anatomi-normale-023",
+    "question": "Janë muskuj te shpinës, përveç:",
+    "answers": [
+      "M. Trapezius",
+      "M. Latisimus dorsi (m. i gjerë)",
+      "M. Pektoral",
+      "M. Levator skapule",
+      "M. Romboid"
+    ],
+    "correct": 2,
+    "explanation": "Muskuli pektoral është muskul i kraharorit, jo i shpinës."
+  },
+  {
+    "id": "logopedi-anatomi-normale-024",
+    "question": "Nuk janë muskuj të anës së përparme të trungut (kraharorit):",
+    "answers": [
+      "M. Pectoral major + minor",
+      "M. Subclavius",
+      "M. Seratus Anterior",
+      "M. Intercostal Intern+Extern",
+      "M. Subscapular"
+    ],
+    "correct": 4,
+    "explanation": "Subskapularisi ndodhet në faqen e përparme të skapulës dhe është muskul i supit (manshetës rotatore), jo i murit të kraharorit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-025",
+    "question": "Diafragma është muskul që merr pjesë në:",
+    "answers": [
+      "Flexion të kolonës",
+      "Extension të kolonës",
+      "Merr pjesë në frymëmarrje",
+      "Ndihmon në drejt qëndrimin e bustit"
+    ],
+    "correct": 2,
+    "explanation": "Diafragma është muskuli kryesor i frymëmarrjes: kur kontraktohet, zbret dhe zgjeron kavitetin torakal."
+  },
+  {
+    "id": "logopedi-anatomi-normale-026",
+    "question": "Muskujt anësor të barkut formojnë murin lateral abdominal, me përjashtim të:",
+    "answers": [
+      "M.rectus abdomim",
+      "M. obliqus abdominis externus",
+      "M. obliqus obdiminis internus",
+      "M. transversus abdominis"
+    ],
+    "correct": 0,
+    "explanation": "Rectus abdominis ndodhet në murin e përparmë; muri lateral formohet nga obliqui i jashtëm, i brendshëm dhe transversi."
+  },
+  {
+    "id": "logopedi-anatomi-normale-027",
+    "question": "Janë koka çifte të kafkës, me përjashtim të:",
+    "answers": [
+      "Os. Temporale",
+      "Os. Maxillare",
+      "Os. parietale",
+      "Os. Vomer"
+    ],
+    "correct": 3,
+    "explanation": "Vomeri është kockë teke e mesme; temporalja, maksilarja dhe parietalja janë kocka çifte."
+  },
+  {
+    "id": "logopedi-anatomi-normale-028",
+    "question": "M. e qafës janë:",
+    "answers": [
+      "M. Platysma",
+      "M. Supraspinata",
+      "M. Infra Spinata",
+      "M. Teres Major",
+      "M. Subscapular"
+    ],
+    "correct": 0,
+    "explanation": "Platysma është muskul sipërfaqësor i qafës; supraspinatusi, infraspinatusi, teres major dhe subskapularisi janë muskuj të supit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-029",
+    "question": "Muskujt e përparmë të krahut quhen m. flektor dhe janë:",
+    "answers": [
+      "M. Triceps brachi",
+      "M. Brachialis",
+      "M. Anconeus",
+      "M. Flexor carpi radial"
+    ],
+    "correct": 1,
+    "explanation": "Brachialis është muskul fleksor i përparmë i krahut; tricepsi dhe ankoneusi janë ekstensorë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-030",
+    "question": "Muskujt tibial posterior janë:",
+    "answers": [
+      "M. Extensor hallucis longus",
+      "M. Soleus",
+      "M. Extensor digitorum longus",
+      "M. Peroneus longus"
+    ],
+    "correct": 1,
+    "explanation": "Soleusi është muskul i pasëm i kërcirit; ekstensorët janë të përparmë, peroneusi është lateral."
+  },
+  {
+    "id": "logopedi-anatomi-normale-031",
+    "question": "Foosa poplitea ndodhet në:",
+    "answers": [
+      "Në nivel të artikulacionit S/H",
+      "Në nivel të artikulacionit cubiti",
+      "Në nivel të artikulacionit genu",
+      "Në nivel të artikulacionit talo krural"
+    ],
+    "correct": 2,
+    "explanation": "Fossa poplitea është gropa në pjesën e pasme të gjurit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-032",
+    "question": "Artikulacioni Cubiti realizohet midis:",
+    "answers": [
+      "Trohlea humeri dhe incizura olekran e ulnës",
+      "Faies kondilare të tibies dhe kondileve femorale",
+      "Fossa acetabulare dhe kaput femori",
+      "Fossa glenoidale dhe kaput humeri"
+    ],
+    "correct": 0,
+    "explanation": "Artikulacioni i bërrylit realizohet kryesisht mes trokleës së humerusit dhe incizurës trokleare të ulnës."
+  },
+  {
+    "id": "logopedi-anatomi-normale-033",
+    "question": "Artikulacioni coxo-femoral realizohet midis këtyre sipërfaqeve artikulare:",
+    "answers": [
+      "Fossa glenoidale me epifizën proximale të humerusit (kaput humeri)",
+      "Trochlea tali me sipërfaqen artikulare talare të tibies",
+      "Fossa acetabulare me kaput femori",
+      "Epifizës distale të radiusit me rreshtin proximal të karpeve"
+    ],
+    "correct": 2,
+    "explanation": "Artikulacioni koksofemoral realizohet mes acetabulit të kockës së legenit dhe kokës së femurit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-034",
+    "question": "Artikulacioni genu kryen këto lëvizje:",
+    "answers": [
+      "Abduxion",
+      "Adduxion",
+      "Flexion",
+      "Cirkumduxio"
+    ],
+    "correct": 2,
+    "explanation": "Gjuri është kryesisht artikulacion trokleo-kondilar që bën fleksion-ekstension (dhe pak rrotullim kur është i përkulur)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-035",
+    "question": "Artikulacioni temporo-mandibular është artikulacioni midis:",
+    "answers": [
+      "Os oxipitale me atllasin",
+      "Os frontale me os parietale",
+      "Os sfenoidale me os temporale",
+      "Os mandibulare (kaput) me os temporale (foosa mandibulare)"
+    ],
+    "correct": 3,
+    "explanation": "ATM realizohet mes kokës së mandibulës dhe fosës mandibulare të kockës temporale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-036",
+    "question": "Kockat e kafkës janë të palëvizhme me përjashtim të:",
+    "answers": [
+      "Os frontale",
+      "Os mandibulare",
+      "Os sfenoidale",
+      "Os etmoidale"
+    ],
+    "correct": 1,
+    "explanation": "Mandibula është e vetmja kockë e lëvizshme e kafkës, falë artikulacionit temporomandibular."
+  },
+  {
+    "id": "logopedi-anatomi-normale-037",
+    "question": "Gjuha është organ muskular që merr pjesë në:",
+    "answers": [
+      "Përtypje",
+      "Njomjen e ushqimit",
+      "Tretjen e ushqimit",
+      "Artikulim të fjalës"
+    ],
+    "correct": 3,
+    "explanation": "Gjuha merr pjesë në artikulimin e tingujve: ndryshon formën dhe pozicionin e saj për të prodhuar fonemat."
+  },
+  {
+    "id": "logopedi-anatomi-normale-038",
+    "question": "Area olfaktore ndodhet në:",
+    "answers": [
+      "Kavitetin e gojës",
+      "Kavitetin e hundës",
+      "Kavitetin e barkut",
+      "Në siperfaqe të gjuhës"
+    ],
+    "correct": 1,
+    "explanation": "Zona olfaktore ndodhet në pjesën e sipërme të kavitetit të hundës."
+  },
+  {
+    "id": "logopedi-anatomi-normale-039",
+    "question": "Pallatum molae ose qiellza e butë ka si funksion:",
+    "answers": [
+      "Artikulimin e fjalës",
+      "Përcjelljen e ushqimit",
+      "Mbyll orofaringun gjatë gëlltitjes",
+      "Mbyll nazofaringun gjatë gëlltitjes"
+    ],
+    "correct": 3,
+    "explanation": "Gjatë gëlltitjes qiellza e butë ngrihet dhe mbyll nazofaringun, që ushqimi të mos kalojë në hundë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-040",
+    "question": "Kordat zanore janë të vendosura në:",
+    "answers": [
+      "Ezofag",
+      "Faring",
+      "Laring",
+      "Trake"
+    ],
+    "correct": 2,
+    "explanation": "Kordat vokale ndodhen në laring."
+  },
+  {
+    "id": "logopedi-anatomi-normale-041",
+    "question": "Nr. i unazave të trakesë është:",
+    "answers": [
+      "10-14",
+      "14-18",
+      "16-20",
+      "20-24"
+    ],
+    "correct": 2,
+    "explanation": "Trakeja ka rreth 16–20 unaza kërcore në formë patkoi."
+  },
+  {
+    "id": "logopedi-anatomi-normale-042",
+    "question": "Në lobujt hepatik gjaku rrjedh:",
+    "answers": [
+      "Nga hapësirat portale drejt venave centrale",
+      "Nga venat centrale në hapësirën portale",
+      "Qarkullon brenda hapësirës portale",
+      "Qarkullon deri në venën centrale"
+    ],
+    "correct": 0,
+    "explanation": "Në lobulin hepatik gjaku rrjedh nga hapësirat portale (degë të venës porta dhe arteries hepatike) drejt venës centrale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-043",
+    "question": "Pankreasi është gjendër me sekrecion endokrin dhe exokrin dhe prodhon:",
+    "answers": [
+      "Bilirubinë",
+      "Insulinë",
+      "Pepsinë",
+      "HCL"
+    ],
+    "correct": 1,
+    "explanation": "Pankreasi endokrin (ishujt e Langerhans-it) prodhon insulinë; pjesa ekzokrine prodhon enzima tretëse."
+  },
+  {
+    "id": "logopedi-anatomi-normale-044",
+    "question": "Hepari vendoset në:",
+    "answers": [
+      "Hypokondrin e majtë",
+      "Hypokondrin e djathtë",
+      "Në hemitoraxin e majtë",
+      "Në hemitoraxin e djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Mëlçia ndodhet kryesisht në hipokondrin e djathtë, nën diafragmë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-045",
+    "question": "Në faqen inferiore të heparit del:",
+    "answers": [
+      "Nervi hepatik",
+      "Vena hepatika",
+      "Duktusi hepatik comun",
+      "Arteria hepatika"
+    ],
+    "correct": 2,
+    "explanation": "Nga hilusi i faqes së poshtme të mëlçisë del duktusi hepatik i përbashkët; futen vena porta dhe arteria hepatike."
+  },
+  {
+    "id": "logopedi-anatomi-normale-046",
+    "question": "Duktus koledok derdh në duoden këtë lëng:",
+    "answers": [
+      "Pankreatik",
+      "Biliar",
+      "Gastrik",
+      "Insulin"
+    ],
+    "correct": 1,
+    "explanation": "Duktusi koledok derdh biliarin në duoden, në papillën e madhe duodenale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-047",
+    "question": "Eshtë pjesë e zorrës së hollë:",
+    "answers": [
+      "Zorra sigmoide",
+      "Duodeni",
+      "Rectumi",
+      "Procesi vermiforms"
+    ],
+    "correct": 1,
+    "explanation": "Duodeni është pjesa e parë e zorrës së hollë; sigmoidi, rektumi dhe apendiksi i përkasin zorrës së trashë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-048",
+    "question": "Sfinkter oddi ndodhet në:",
+    "answers": [
+      "Stomak",
+      "Mëlçi",
+      "Duoden",
+      "Ezofag"
+    ],
+    "correct": 2,
+    "explanation": "Sfinkteri i Odit ndodhet në duoden, në daljen e koledokut dhe duktusit pankreatik (papilla Vater)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-049",
+    "question": "Pulmoni dexter ka:",
+    "answers": [
+      "1 lob",
+      "2 lobe",
+      "3 lobe",
+      "4 lobe"
+    ],
+    "correct": 2,
+    "explanation": "Mushkëria e djathtë ka 3 lobe, e majta 2."
+  },
+  {
+    "id": "logopedi-anatomi-normale-050",
+    "question": "Në hilusin renal:",
+    "answers": [
+      "Futen nervat dhe venat renale, del a.renale dhe ureteri",
+      "Futet ureteri dhe a.renale, dalin nervat dhe a.renale",
+      "Futet v.renalis dhe ureteri, dalin nervat dhe a.renale",
+      "Futet a.renale dhe nerva , del ureteri dhe venat renale"
+    ],
+    "correct": 3,
+    "explanation": "Në hilusin renal futen arteria renale dhe nervat, dalin vena renale dhe ureteri."
+  },
+  {
+    "id": "logopedi-anatomi-normale-051",
+    "question": "Në hilusin pulmonar nuk futet:",
+    "answers": [
+      "Arteria pulmonare",
+      "Venat pulmonare",
+      "Bronket pulmonare",
+      "Nervat pulmonar"
+    ],
+    "correct": 1,
+    "explanation": "Në hilusin pulmonar futen arteria pulmonare, bronku dhe nervat; venat pulmonare dalin."
+  },
+  {
+    "id": "logopedi-anatomi-normale-052",
+    "question": "Njësia bazë funksionale e veshkës është:",
+    "answers": [
+      "Alveola",
+      "Glomeruli renal",
+      "Nefroni",
+      "Hepatociti"
+    ],
+    "correct": 2,
+    "explanation": "Njësia funksionale e veshkës është nefroni (glomerul + tubula)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-053",
+    "question": "Ureterët kanë gjatësi:",
+    "answers": [
+      "15cm",
+      "20cm",
+      "25cm",
+      "30cm"
+    ],
+    "correct": 2,
+    "explanation": "Ureteri ka gjatësi rreth 25–30 cm."
+  },
+  {
+    "id": "logopedi-anatomi-normale-054",
+    "question": "Eshtë shtresa e brendshme e mitrës:",
+    "answers": [
+      "Perimetri",
+      "Endometri",
+      "Miometri",
+      "Parametrium"
+    ],
+    "correct": 1,
+    "explanation": "Endometri është shtresa e brendshme mukoze e mitrës; miometri është muskulore, perimetri seroze."
+  },
+  {
+    "id": "logopedi-anatomi-normale-055",
+    "question": "Zemra vendoset në:",
+    "answers": [
+      "Hemitoraxin e majtë në mediastinin anterior",
+      "Hemitoraxin e majtë në mediastinin posterior",
+      "Hemitoraxin e majtë në mediastinin medial",
+      "Në hypokondrin e majtë"
+    ],
+    "correct": 2,
+    "explanation": "Zemra ndodhet në mediastinin e mesëm, me dy të tretat e saj në të majtë të vijës së mesit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-056",
+    "question": "Në anën e majtë të zemrës ndodhen këta ostiume, përveç:",
+    "answers": [
+      "Ostiumi aortal",
+      "Ostiumi i trungut pulmonar",
+      "Ostiumi i 4 venave pulmonare",
+      "Ostiumi atrio ventrikular i majtë"
+    ],
+    "correct": 1,
+    "explanation": "Ostiumi i trungut pulmonar ndodhet në ventrikulin e djathtë; ana e majtë ka ostiumet e venave pulmonare, mitral dhe aortal."
+  },
+  {
+    "id": "logopedi-anatomi-normale-057",
+    "question": "Janë cipa që mbështjellin zemrën:",
+    "answers": [
+      "Peritoneumi",
+      "Perikardi",
+      "Perimetri",
+      "Mediastini"
+    ],
+    "correct": 1,
+    "explanation": "Perikardi është cipa seroze-fibroze që mbështjell zemrën."
+  },
+  {
+    "id": "logopedi-anatomi-normale-058",
+    "question": "Përmbajnë gjak venoz të gjitha, përveç:",
+    "answers": [
+      "Vena cava superior",
+      "Vena cava inferior",
+      "Venat pulmonare",
+      "Vena hepatika"
+    ],
+    "correct": 2,
+    "explanation": "Venat pulmonare sjellin gjak arterial (të oksigjenuar) nga mushkëritë në atriumin e majtë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-059",
+    "question": "Aorta e merr fillimin nga:",
+    "answers": [
+      "Atriumi i majtë",
+      "Atriumi i djathtë",
+      "Ventrikuli i majtë",
+      "Ventrikuli i djathtë"
+    ],
+    "correct": 2,
+    "explanation": "Aorta del nga ventrikuli i majtë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-060",
+    "question": "Në vena cava superior derdhin gjakun venoz:",
+    "answers": [
+      "Vena porta",
+      "Venat ovariale",
+      "Venat iliake",
+      "Venat jugulare"
+    ],
+    "correct": 3,
+    "explanation": "Venat jugulare derdhen nëpërmjet venave brakiocefalike në venën kava superiore."
+  },
+  {
+    "id": "logopedi-anatomi-normale-061",
+    "question": "Nga aorta torakale marrin fillimin e tyre:",
+    "answers": [
+      "Arteria subklavia",
+      "Arteria carotis externa",
+      "Arteria oftalmika",
+      "Arteria intercostale"
+    ],
+    "correct": 3,
+    "explanation": "Arteriet interkostale posteriore dalin nga aorta torakale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-062",
+    "question": "Arteria brachiale është degë e:",
+    "answers": [
+      "Aortës torakale",
+      "Arteries axillare",
+      "Arteries carotis interna",
+      "Aortes abdominale"
+    ],
+    "correct": 1,
+    "explanation": "Arteria brakiale është vazhdimi i arteries aksilare."
+  },
+  {
+    "id": "logopedi-anatomi-normale-063",
+    "question": "Arteria ezofageale e merr fillimin nga:",
+    "answers": [
+      "Aorta torakale",
+      "Arteria carotis externa",
+      "Arteria subklavia",
+      "Arteria carotis interna"
+    ],
+    "correct": 0,
+    "explanation": "Arteriet ezofageale janë degë viscerale të aortës torakale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-064",
+    "question": "Trungu coeliacus ështe degë e:",
+    "answers": [
+      "Aortës ascedente",
+      "Aortës torakale",
+      "Aortës abdominale",
+      "Harkut të aortës"
+    ],
+    "correct": 2,
+    "explanation": "Trungu celiak është dega e parë e paçiftë e aortës abdominale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-065",
+    "question": "Arteria ilaka interna ndahet në këto degë:",
+    "answers": [
+      "Arteria vezikalis superior dhe inferior",
+      "Arteria femoralis",
+      "Arteria tibialis anterior",
+      "Arteria poplitea"
+    ],
+    "correct": 0,
+    "explanation": "Arteria iliake e brendshme jep degë viscerale për organet e legenit, si arteriet vezikale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-066",
+    "question": "Arteria tibiale posteriore është degë e:",
+    "answers": [
+      "Arteries iliake interna",
+      "Arteries iliake externa",
+      "Aortës abdominale",
+      "Arteries carotis interna"
+    ],
+    "correct": 1,
+    "explanation": "Arteria iliake e jashtme vazhdon si femorale, pastaj poplitea, e cila ndahet në tibiale të përparme e të pasme."
+  },
+  {
+    "id": "logopedi-anatomi-normale-067",
+    "question": "Vena cava inferiore e derdh gjakun venoz në:",
+    "answers": [
+      "Atriumin e majtë",
+      "Atriumin e djathtë",
+      "Ventrikulin e majtë",
+      "Ventrikulin e djathtë"
+    ],
+    "correct": 1,
+    "explanation": "Vena kava inferiore derdhet në atriumin e djathtë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-068",
+    "question": "Vena që bëjmë injeksionet intra venë në fossa cubiti quhet:",
+    "answers": [
+      "Vena axillare",
+      "Vena subclavia",
+      "Vena mediana cubiti",
+      "Vena basilika"
+    ],
+    "correct": 2,
+    "explanation": "Injeksionet IV në gropën kubitale bëhen zakonisht në venën mediane kubitale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-069",
+    "question": "Vena më e madhe e extremiteteve të sipërme quhet:",
+    "answers": [
+      "Vena cephalika",
+      "Vena mediana",
+      "Vena basilika",
+      "Vena axillare"
+    ],
+    "correct": 2,
+    "explanation": "Vena bazilike është vena sipërfaqësore më e madhe e gjymtyrës së sipërme."
+  },
+  {
+    "id": "logopedi-anatomi-normale-070",
+    "question": "Derdhin gjakun venoz në vena cava superior:",
+    "answers": [
+      "Vena iliaka externa",
+      "Vena iliaka interna",
+      "Vena jugulare",
+      "Venat hepatika"
+    ],
+    "correct": 2,
+    "explanation": "Venat jugulare derdhen në sistemin e venës kava superiore; iliaket dhe hepatiket i përkasin kava inferiore."
+  },
+  {
+    "id": "logopedi-anatomi-normale-071",
+    "question": "Sistemi nervor qëndror përbëhet nga:",
+    "answers": [
+      "Nervat spinal",
+      "Nervat cranial",
+      "Palca e kurrizit",
+      "Cipat e trurit"
+    ],
+    "correct": 2,
+    "explanation": "SNQ përbëhet nga truri dhe palca kurrizore; nervat kranialë dhe spinalë i përkasin sistemit periferik."
+  },
+  {
+    "id": "logopedi-anatomi-normale-072",
+    "question": "Nervat spinal për extremitetet e sipërme dalin në nivel të:",
+    "answers": [
+      "C4-Th1",
+      "Th1-Th12",
+      "L1-S3",
+      "S4-CO1"
+    ],
+    "correct": 0,
+    "explanation": "Gjymtyrët e sipërme inervohen nga pleksusi brakial, që formohet nga rrënjët C5–Th1 (me kontribut nga C4)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-073",
+    "question": "Nervat spinal për extremitetet e poshtme dalin në nivel të:",
+    "answers": [
+      "C4-Th1",
+      "Th1-Th12",
+      "L1-S3",
+      "S4-CO1"
+    ],
+    "correct": 2,
+    "explanation": "Gjymtyrët e poshtme inervohen nga pleksusi lumbosakral (L1–S3)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-074",
+    "question": "Sa çifte nervash spinal janë:",
+    "answers": [
+      "12 çifte",
+      "24 çifte",
+      "31 çifte",
+      "34 çifte"
+    ],
+    "correct": 2,
+    "explanation": "Ka 31 çifte nervash spinalë: 8 cervikalë, 12 torakalë, 5 lumbarë, 5 sakralë, 1 koksigjeal."
+  },
+  {
+    "id": "logopedi-anatomi-normale-075",
+    "question": "Degët ngjitëse të nervave spinal janë rrugë:",
+    "answers": [
+      "Motore",
+      "Sensitive",
+      "Motore -sensitive",
+      "Asociative"
+    ],
+    "correct": 2,
+    "explanation": "Degët e nervave spinalë përmbajnë fibra motore dhe sensitive, pra janë rrugë të përziera."
+  },
+  {
+    "id": "logopedi-anatomi-normale-076",
+    "question": "Në truncus cerebri marrin pjesë:",
+    "answers": [
+      "Medula spinale",
+      "Ponsi",
+      "Cerebelumi",
+      "Ventrikuli i IV"
+    ],
+    "correct": 1,
+    "explanation": "Trungu i trurit përbëhet nga truri i mesëm, ponsi dhe medulla oblongata."
+  },
+  {
+    "id": "logopedi-anatomi-normale-077",
+    "question": "Pons ose ura lidh midis tyre këto pjesë të trurit:",
+    "answers": [
+      "Sipër pons me trurin e madh",
+      "Poshtë me medulla spinale",
+      "Poshtë me medulla oblongata",
+      "Pas me trurin e mesëm"
+    ],
+    "correct": 2,
+    "explanation": "Ponsi lidhet poshtë me medulla oblongata, sipër me trurin e mesëm dhe pas me cerebelumin."
+  },
+  {
+    "id": "logopedi-anatomi-normale-078",
+    "question": "Eshtë organ i ekulibrit, ndjeshmërisë së thellë, kjo pjesë e trurit:",
+    "answers": [
+      "Truri mesëm",
+      "Truri fundor",
+      "Medula oblongata",
+      "Truri i vogël"
+    ],
+    "correct": 3,
+    "explanation": "Truri i vogël (cerebelumi) rregullon ekuilibrin, koordinimin dhe tonusin, duke përpunuar ndjeshmërinë e thellë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-079",
+    "question": "Lëngu cerebro spinal qarkullon nëpër:",
+    "answers": [
+      "Ventrikujt e trurit",
+      "Trurin madh",
+      "Trurin e vogël",
+      "Medula oblongata"
+    ],
+    "correct": 0,
+    "explanation": "Likuori prodhohet nga pleksuset koroide dhe qarkullon nëpër ventrikujt e trurit dhe hapësirën subaraknoidale."
+  },
+  {
+    "id": "logopedi-anatomi-normale-080",
+    "question": "Qendra kortikale e dëgjimit ndodhet në lobin:",
+    "answers": [
+      "Oxipital të truri të madh",
+      "Frontal të truri të madh",
+      "Temporal të truri të madh",
+      "Parietal të truri të madh"
+    ],
+    "correct": 2,
+    "explanation": "Qendra kortikale e dëgjimit ndodhet në lobin temporal (girusi i Heschl-it)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-081",
+    "question": "Morbus Parkinson vjen si pasojë e dëmtimeve të:",
+    "answers": [
+      "Nervave kraniale",
+      "Nukleuseve bazale -motorike të trurit të madh",
+      "Trurit te vogë",
+      "Pars oxipitale të trurit të madh"
+    ],
+    "correct": 1,
+    "explanation": "Parkinsoni vjen nga dëmtimi i ganglioneve bazale, sidomos i substancës nigra."
+  },
+  {
+    "id": "logopedi-anatomi-normale-082",
+    "question": "Realizon këto funksione sistemi komisural i trurit të madh:",
+    "answers": [
+      "Trasmeton impulsin nervor",
+      "Lidh giruse brenda një hemisfere",
+      "Lidh nukleuset midis pjesëve të ndryshme të trurit",
+      "Lidh hemisferën e majtë me hemisferën e djathtë"
+    ],
+    "correct": 3,
+    "explanation": "Sistemi komisural (sidomos trupi kallos) lidh hemisferën e majtë me të djathtën."
+  },
+  {
+    "id": "logopedi-anatomi-normale-083",
+    "question": "Në afazinë motore Broca, pacienti:",
+    "answers": [
+      "Nuk dëgjon",
+      "Nuk kupton",
+      "Nuk flet dot",
+      "Nuk përgjigjet saktë"
+    ],
+    "correct": 2,
+    "explanation": "Në afazinë Broca pacienti kupton, por e ka shumë të vështirë të flasë (i folur jo i rrjedhshëm)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-084",
+    "question": "Në afazinë Sensore-Wernicke, pacienti:",
+    "answers": [
+      "Nuk flet dot",
+      "Nuk dëgjon",
+      "Nuk përgjigjet për atë që pyetet",
+      "Nuk artikulon dot fjalët"
+    ],
+    "correct": 2,
+    "explanation": "Në afazinë Wernicke pacienti nuk e kupton pyetjen dhe flet rrjedhshëm, por pa lidhje me atë që i pyetet."
+  },
+  {
+    "id": "logopedi-anatomi-normale-085",
+    "question": "Nervat cranial janë:",
+    "answers": [
+      "10 çifte",
+      "12 çifte",
+      "14 çifte",
+      "16 çifte"
+    ],
+    "correct": 1,
+    "explanation": "Ka 12 çifte nervash kranialë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-086",
+    "question": "Nervi optik është:",
+    "answers": [
+      "Sensorial",
+      "Motor",
+      "Motor-sensitiv",
+      "I përzier"
+    ],
+    "correct": 0,
+    "explanation": "Nervi optik (II) është nerv sensorial, përcjell informacionin vizual."
+  },
+  {
+    "id": "logopedi-anatomi-normale-087",
+    "question": "Dëmtimi i nervit stato-akustik jep këto patologji:",
+    "answers": [
+      "Verbim",
+      "Humbje të nuhatjes",
+      "Humbje të ekulibrit",
+      "Humbje të shijes"
+    ],
+    "correct": 2,
+    "explanation": "Nervi statoakustik (VIII) ka degën vestibulare për ekuilibrin dhe kokleare për dëgjimin."
+  },
+  {
+    "id": "logopedi-anatomi-normale-088",
+    "question": "Nervi olfaktor është nerv që na jep impulse për:",
+    "answers": [
+      "Nuhatje",
+      "Shije",
+      "Shikim",
+      "Presionin e gjakut"
+    ],
+    "correct": 0,
+    "explanation": "Nervi olfaktor (I) përcjell impulset e nuhatjes."
+  },
+  {
+    "id": "logopedi-anatomi-normale-089",
+    "question": "Dega për inervimin e muskulit sfinkter pupile është degë e nervit:",
+    "answers": [
+      "Abducens",
+      "Oculomotor",
+      "Trochlear",
+      "Hypoglosus"
+    ],
+    "correct": 1,
+    "explanation": "Sfinkteri i pupilës inervohet nga fibrat parasimpatike të nervit okulomotor (III)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-090",
+    "question": "Nervi trigeminal është nerv:",
+    "answers": [
+      "Sensorial",
+      "Motor",
+      "Motor-sensitiv",
+      "I përzier"
+    ],
+    "correct": 2,
+    "explanation": "Nervi trigeminal (V) është nerv motor-sensitiv: ndjeshmëria e fytyrës dhe muskujt e përtypjes."
+  },
+  {
+    "id": "logopedi-anatomi-normale-091",
+    "question": "Janë degë të nervit trigeminal:",
+    "answers": [
+      "N. Cochlear",
+      "N. Vestibular",
+      "N.glosofaringeal",
+      "N. Maxillar"
+    ],
+    "correct": 3,
+    "explanation": "Trigeminali ndahet në tri degë: oftalmike, maksilare dhe mandibulare."
+  },
+  {
+    "id": "logopedi-anatomi-normale-092",
+    "question": "Nervi facial është degë e nervit:",
+    "answers": [
+      "Oculomotor",
+      "Stato- acustik",
+      "Intermediofacial",
+      "Optic"
+    ],
+    "correct": 2,
+    "explanation": "Nervi facial dhe nervi intermedius formojnë së bashku nervin intermedio-facial (VII)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-093",
+    "question": "Nervi vag del nga kafka nëpërmjet forame jugulare së bashku me nervin:",
+    "answers": [
+      "Optik",
+      "Glosofaringeal",
+      "Abducens",
+      "Trgemini"
+    ],
+    "correct": 1,
+    "explanation": "Nga foramen jugulare dalin nervi glosofaringeal (IX), vagu (X) dhe aksesori (XI)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-094",
+    "question": "Nervat spinal janë vetëm nerva:",
+    "answers": [
+      "Motor",
+      "Sensitiv",
+      "Sensitivo-motor",
+      "Asociativ"
+    ],
+    "correct": 2,
+    "explanation": "Nervat spinalë janë të përzier (sensitivo-motorë): rrënja e pasme sensitive bashkohet me të përparmen motore."
+  },
+  {
+    "id": "logopedi-anatomi-normale-095",
+    "question": "Plexusi i krahut formohet nga degët e përparme të nervave:",
+    "answers": [
+      "C4-C7",
+      "C7-TH1",
+      "TH1-TH4",
+      "C5-TH 1"
+    ],
+    "correct": 3,
+    "explanation": "Pleksusi brakial formohet nga degët e përparme të nervave C5–Th1."
+  },
+  {
+    "id": "logopedi-anatomi-normale-096",
+    "question": "Dëmtimi i kujt nervi i jep dorës pamjen e\" kthetrës së maces\":",
+    "answers": [
+      "N. Supraclavikular",
+      "N. Radial",
+      "N. Ulnar",
+      "N. Median"
+    ],
+    "correct": 2,
+    "explanation": "Dëmtimi i nervit ulnar jep \"dorën kthetër\": hiperekstension i gishtave IV–V në MCP dhe fleksion në IP."
+  },
+  {
+    "id": "logopedi-anatomi-normale-097",
+    "question": "Dëmtimi i kujt nervi jep pamjen e \"gishtave të obsetrit\" ose \"të marrjes leje\":",
+    "answers": [
+      "N. Supraclavikular",
+      "N. Radial",
+      "N. Ulnar",
+      "N. Median"
+    ],
+    "correct": 3,
+    "explanation": "Dëmtimi i nervit median jep \"dorën e bekimit\": kur provon të mbyllë grushtin, gishtat II–III mbeten të shtrirë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-098",
+    "question": "Nervi ischiatikus është degë e plexit:",
+    "answers": [
+      "Brachial",
+      "Lumbar",
+      "Sacral",
+      "Coccsygeal"
+    ],
+    "correct": 2,
+    "explanation": "Nervi ishiatik është dega kryesore e pleksusit sakral."
+  },
+  {
+    "id": "logopedi-anatomi-normale-099",
+    "question": "Nervi ischiatikus shërben për inervimin e:",
+    "answers": [
+      "M. Extensiv të kërcirit",
+      "M. E pasëm të kofshës",
+      "Lëkurën e kofshës",
+      "M. Medial të kofshës"
+    ],
+    "correct": 1,
+    "explanation": "Nervi ishiatik inervon muskujt e pasëm të kofshës dhe, me degët e tij, të gjithë muskujt nën gju."
+  },
+  {
+    "id": "logopedi-anatomi-normale-100",
+    "question": "Prodhon hormonin e rritjes gjendra e:",
+    "answers": [
+      "Paratiroides",
+      "Epifiza",
+      "Hypofiza",
+      "Tiroides"
+    ],
+    "correct": 2,
+    "explanation": "Hormoni i rritjes prodhohet nga adenohipofiza."
+  },
+  {
+    "id": "logopedi-anatomi-normale-101",
+    "question": "Cili hormone kontrollon % e CA në kocka:",
+    "answers": [
+      "Parathormoni",
+      "Kalcitonina",
+      "Insulina",
+      "Tiroxina"
+    ],
+    "correct": 0,
+    "explanation": "Parathormoni është rregullatori kryesor i kalciumit: e çliron nga kocka dhe rrit kalceminë."
+  },
+  {
+    "id": "logopedi-anatomi-normale-102",
+    "question": "Morbus Bazedov shfaqet kur kemi:",
+    "answers": [
+      "Hiper funksion të tiroides",
+      "Hipo funksion të tiroides",
+      "Tiroidit autoimunitar",
+      "Tiroidit viral"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja Basedow-Graves është hipertiroidizëm autoimun (antitrupa që stimulojnë receptorin e TSH)."
+  },
+  {
+    "id": "logopedi-anatomi-normale-103",
+    "question": "Rregullon metabolozmin e K, NA në organizmin e njeriut hormoni i:",
+    "answers": [
+      "Paratiroides",
+      "Tiroides",
+      "Suprarenales",
+      "Epifizës"
+    ],
+    "correct": 2,
+    "explanation": "Aldosteroni i korteksit mbiveshkor rregullon metabolizmin e natriumit dhe kaliumit."
+  },
+  {
+    "id": "logopedi-anatomi-normale-104",
+    "question": "Hormoni i hipofizës (neurohipofiza) ka si funksion:",
+    "answers": [
+      "Rritjen e trupit",
+      "Shton diurezën",
+      "Zgjeron enët e gjakut",
+      "Ngushton enët e gjakut"
+    ],
+    "correct": 3,
+    "explanation": "Vazopresina (ADH) e neurohipofizës ul diurezën dhe në doza të larta ngushton enët e gjakut."
+  },
+  {
+    "id": "logopedi-anatomi-normale-105",
+    "question": "Futet në hormonet mashkullore:",
+    "answers": [
+      "Estrogjenet",
+      "Folikulostimulues",
+      "Testosteroni",
+      "Prolaktina"
+    ],
+    "correct": 2,
+    "explanation": "Testosteroni është hormoni kryesor mashkullor."
+  },
+  {
+    "id": "logopedi-anatomi-normale-106",
+    "question": "Rritja e sasisë së insulinës në gjak shkakton sëmundjen e:",
+    "answers": [
+      "Gjigantizëm",
+      "Diabet mellitus",
+      "Diabet insipid",
+      "Miksedemë"
+    ],
+    "correct": 1,
+    "explanation": "Diabeti mellitus është sëmundja që lidhet me çrregullimin e sekretimit ose veprimit të insulinës."
+  },
+  {
+    "id": "logopedi-anatomi-normale-107",
+    "question": "Tetania shkaktohet nga mungesa e CA në gjak e cila vjen nga:",
+    "answers": [
+      "Rritja e hormonit të tiroides",
+      "Rritja e hormonit të paratiroides",
+      "Ulja e hormonit të tiroides",
+      "Ulja e hormonit të paratiroides"
+    ],
+    "correct": 3,
+    "explanation": "Ulja e parathormonit (hipoparatiroidizmi) ul kalceminë dhe shkakton tetani."
+  },
+  {
+    "id": "logopedi-anatomi-normale-108",
+    "question": "Nanizmi vjen si pasojë e:",
+    "answers": [
+      "Rritjes se hormonit të hipofizës",
+      "Rritjes se hormonit të epifizës",
+      "Uljes se hormonit të hipofizës",
+      "Uljes se hormonit të epifizës"
+    ],
+    "correct": 2,
+    "explanation": "Nanizmi hipofizar vjen nga mungesa e hormonit të rritjes së hipofizës në fëmijëri."
+  },
+  {
+    "id": "logopedi-anatomi-normale-109",
+    "question": "Janë pjesë të veshit të brendshëm:",
+    "answers": [
+      "Malleus (cekici)",
+      "Incus (kudhra)",
+      "Cochlea",
+      "Stapes (yzengjia)"
+    ],
+    "correct": 2,
+    "explanation": "Koklea është pjesë e veshit të brendshëm; çekiçi, kudhra dhe yzengjia janë kockëzat e veshit të mesëm."
+  },
+  {
+    "id": "logopedi-anatomi-normale-110",
+    "question": "Janë pjesë të veshit të mesëm:",
+    "answers": [
+      "Kanalet semicirkulare",
+      "Incus (kudhra)",
+      "Cochlea",
+      "Organi i Kortit"
+    ],
+    "correct": 1,
+    "explanation": "Kudhra është kockëz e veshit të mesëm; kanalet gjysmërrethore, koklea dhe organi i Kortit janë në veshin e brendshëm."
+  },
+  {
+    "id": "logopedi-anatomi-normale-111",
+    "question": "Janë pjesë të tunika vaskuloza (uvea) të syrit:",
+    "answers": [
+      "Irisi",
+      "Sklera",
+      "Kornea",
+      "Kristalini"
+    ],
+    "correct": 0,
+    "explanation": "Uvea përbëhet nga irisi, trupi ciliar dhe koroidea; sklera e kornea formojnë tunikën fibroze."
+  },
+  {
+    "id": "logopedi-anatomi-normale-112",
+    "question": "Tunika nervoza bulbi përbëhet nga:",
+    "answers": [
+      "Chorioidea",
+      "Irisi",
+      "Gjendrat lakrimale",
+      "Retina"
+    ],
+    "correct": 3,
+    "explanation": "Tunika nervore e syrit është retina."
+  },
+  {
+    "id": "logopedi-anatomi-normale-113",
+    "question": "Retina përmban disa lloje qelizash që janë:",
+    "answers": [
+      "1 tip qelizash",
+      "2 tipe qelizash",
+      "3 tipe qelizash",
+      "4 tipe qelizash"
+    ],
+    "correct": 2,
+    "explanation": "Retina ka tri shtresa kryesore neuronesh: fotoreceptorë, qeliza bipolare dhe qeliza ganglionare."
+  }
+]

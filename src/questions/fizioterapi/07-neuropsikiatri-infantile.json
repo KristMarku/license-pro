@@ -1,0 +1,458 @@
+[
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-001",
+    "question": "Fëmija ka kontroll të posturës në:",
+    "answers": [
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç",
+      "6 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Kontrolli i mirë postural (ekuilibri në një këmbë, qëndrimi i drejtë) maturohet rreth 5 vjeç."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-002",
+    "question": "Frika dhe tmerret e nates hasen kryesisht tek femijet:",
+    "answers": [
+      "0-12 muajsh.",
+      "2-3 vjec.",
+      "Parashkolloret.",
+      "Adoleshence."
+    ],
+    "correct": 2,
+    "explanation": "Frika dhe tmerret e natës hasen kryesisht te fëmijët parashkollorë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-003",
+    "question": "Fëmija di emrin dhe moshën deri në:",
+    "answers": [
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Rreth 3 vjeç fëmija thotë emrin, moshën dhe gjininë e vet."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-004",
+    "question": "Refleksi Moro zhvillohet në",
+    "answers": [
+      "1 muajsh",
+      "4 muajsh",
+      "8 muajsh",
+      "10 muajsh"
+    ],
+    "correct": 0,
+    "explanation": "Refleksi Moro është refleks primitiv i pranishëm që në lindje (dhe në 1 muaj) dhe zhduket rreth 4–6 muaj; mbetja e tij tregon problem neurologjik."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-005",
+    "question": "Belbezimi është çrregullim:",
+    "answers": [
+      "I perceptimit.",
+      "I rrjedhshmerise ne te folur.",
+      "I konjicionit.",
+      "afektiv."
+    ],
+    "correct": 1,
+    "explanation": "Belbëzimi është çrregullim i rrjedhshmërisë së të folurit: përsëritje, zgjatje dhe blloqe."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-006",
+    "question": "Gjeni pergjigjen e pasakte per autizmin:",
+    "answers": [
+      "Eshte semundje e moshes feminore.",
+      "Eshte crregullim pervaziv i zhvillimit",
+      "Diagnostikohet per here te pare para moshes 3 vjec.",
+      "Mjekim i zgjedhur eshte ai medikamentoz."
+    ],
+    "correct": 3,
+    "explanation": "Autizmi trajtohet kryesisht me ndërhyrje edukative-sjellore e logopedike; barnat përdoren vetëm për simptoma shoqëruese."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-007",
+    "question": "Gjeni pergjigjen e pasakte: Pavemendja e nje femije me crregullim te vemendjes se pamjaftuar konsiston kur shpesh:",
+    "answers": [
+      "nuk u kushton vemendje detajeve ose ben gabime nga pakujdesia.",
+      "ka veshtiresi per tu perqendruar tek detyrat apo tek loja.",
+      "pret me durim rradhen e tij per te vepruar.",
+      "nuk degjon kur i flitet direct."
+    ],
+    "correct": 2,
+    "explanation": "Pritja me durim e radhës nuk është shenjë e ADHD; fëmija me ADHD e ka të vështirë të presë radhën (impulsivitet)."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-008",
+    "question": "Cila nga patologjite e meposhtme mund te jete e shoqeruar edhe me epilepsi?",
+    "answers": [
+      "Autizmi.",
+      "Crregullimi i vemendjes se pamjaftuar me hiperaktivitet.",
+      "Depresioni feminor.",
+      "Psikozat infantile."
+    ],
+    "correct": 0,
+    "explanation": "Rreth 20–30% e personave me autizëm zhvillojnë epilepsi, sidomos në fëmijëri të hershme dhe adoleshencë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-009",
+    "question": "Crregullimet e te nxenit karakterizohen nga:",
+    "answers": [
+      "funksionim akademik i ulur ne krahasim me moshen kronologjike te femijes",
+      "disfunksion semantico- pragmatic",
+      "disfunksion fonologjik",
+      "koordinim motor qe eshte shume poshte asaj te llogaritur per moshen kronologjike dhe inteligjences se matur te personit"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimet e të nxënit karakterizohen nga arritje akademike nën nivelin e pritur për moshën dhe inteligjencën."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-010",
+    "question": "Terapite me te perdorshme ne autizem jane te gjitha pervec njeres:",
+    "answers": [
+      "ABA (Applied Behavioural Analysis)",
+      "Terapia e muzikes",
+      "Floor-Time",
+      "Akupunktura"
+    ],
+    "correct": 3,
+    "explanation": "ABA, terapia e muzikës dhe Floor-Time përdoren në autizëm; akupunktura nuk është terapi e bazuar në evidencë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-011",
+    "question": "Autizmi infantil është nje crregullim pervaziv i zhvillimit i percaktuar nga deficite ne tre fusha kryesore te poshteshenuara pervec njeres:",
+    "answers": [
+      "Aftesite sociale, empatia dhe te kuptuarit e tjetrit",
+      "Aspekte karakteristike fizike",
+      "Komunikimi verbal dhe joverbal si dhe imagjinata",
+      "Fleksibiliteti konjitiv dhe ne sjellje"
+    ],
+    "correct": 1,
+    "explanation": "Tre fushat e autizmit janë: socialja, komunikimi/imagjinata dhe fleksibiliteti i sjelljes; s'ka tipare fizike karakteristike."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-012",
+    "question": "Cila nga shifrat e meposhtme tregon frekuencen e prapambetjes mendore te rende te personat e diagnostikuar me prapambetje mendore?",
+    "answers": [
+      "1%",
+      "7%",
+      "12%",
+      "80%"
+    ],
+    "correct": 1,
+    "explanation": "Shumica e rasteve me prapambetje mendore janë të lehta (~85%); format e rënda përbëjnë një pjesë të vogël, rreth 7%."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-013",
+    "question": "Cili nga raportimet e meposhtme ne lidhje me hasjen e eneurezes nocturnae sipas grupmoshes është i gabuar?",
+    "answers": [
+      "1% e femijeve te moshes 5 vjec",
+      "3% e femijeve deri 8 vjec",
+      "4% e femijeve deri 14 vjec",
+      "10% e femijeve deri 18 vjec"
+    ],
+    "correct": 3,
+    "explanation": "Enureza nokturne ulet me moshën dhe në 18 vjeç prek rreth 1%; 10% në këtë moshë nuk përputhet me evolucionin e saj."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-014",
+    "question": "Fëmijët vërejnë diferencën gjinore rreth moshës deri:",
+    "answers": [
+      "1 vjeç",
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Deri rreth 3 vjeç fëmijët e dallojnë diferencën gjinore dhe e identifikojnë veten si djalë ose vajzë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-015",
+    "question": "Pergjigje statistikisht sinjifikante ne depresionin te adoleshentet marrim gjate:",
+    "answers": [
+      "Farmakoterapise",
+      "Psikoterapise",
+      "Kombinimi i te dyja me siper",
+      "Terapia elektrokonvulsive"
+    ],
+    "correct": 2,
+    "explanation": "Te adoleshentët me depresion përgjigjja më e mirë merret duke kombinuar farmakoterapinë dhe psikoterapinë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-016",
+    "question": "Gjate femijerise simptomat obsessive e compulsive nuk hasen ne:",
+    "answers": [
+      "çrregullimet e ankthit",
+      "çrregullimin depresiv",
+      "sindromin Gilles de la Tourette",
+      "çrregullimet e te nxenit"
+    ],
+    "correct": 3,
+    "explanation": "Simptomat obsesive-kompulsive shoqërojnë ankthin, depresionin dhe sindromin Tourette, por jo çrregullimet e të nxënit."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-017",
+    "question": "Nje prej simptomave te meposhtme te shfaqura para moshes 15 vjec nuk është pararendese e çrregullimeve te personalitetit:",
+    "answers": [
+      "Ankthi nocturnae",
+      "Abuzimi me substance",
+      "Delikuence juvenile.",
+      "Genjeshtra te shpeshta"
+    ],
+    "correct": 0,
+    "explanation": "Abuzimi me substanca, delikuenca dhe gënjeshtrat paraprijnë çrregullimin antisocial të personalitetit; ankthi nokturn jo."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-018",
+    "question": "Sindromi Gilles de la Tourette ndodh per shkak te:",
+    "answers": [
+      "demtimit te traktit kortiko-spinal",
+      "hipersensitivitetit dopaminergjik",
+      "traumes craniale",
+      "tumoreve te lobit frontal"
+    ],
+    "correct": 1,
+    "explanation": "Sindromi Tourette lidhet me hipersensitivitet dopaminergjik në qarqet kortiko-striato-talamike; prandaj trajtohet me antidopaminergjikë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-019",
+    "question": "Cili nga faktoret e meposhtem nuk ndikon ne shfaqjen e crregullimit te vemendjes se pamjaftueshme me hiperaktivitet?",
+    "answers": [
+      "Faktoret gjenetike",
+      "Intoksikacioni me plumb",
+      "Hiperproteksioni prinderor",
+      "Faktoret social"
+    ],
+    "correct": 2,
+    "explanation": "ADHD lidhet me gjenetikën, intoksikimin me plumb dhe faktorë socialë; hiperproteksioni prindëror nuk e shkakton."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-020",
+    "question": "Fëmija shfaq frikë ndaj të huajve:",
+    "answers": [
+      "0 - 1 muajshe",
+      "1 - 3 muajshe",
+      "4 - 8 muajshe",
+      "9 - 12 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Frika ndaj të huajve fillon rreth 6–8 muaj, kur fëmija dallon qartë figurat e njohura nga të panjohurat."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-021",
+    "question": "Trajtimi i crregullimeve te sjelljes perfshin te gjitha pervec njeres:",
+    "answers": [
+      "Keshillim per prinderit",
+      "Terapi behavioriste",
+      "Terapi elektrokonvulsive",
+      "Farmakoterapi"
+    ],
+    "correct": 2,
+    "explanation": "Çrregullimet e sjelljes trajtohen me këshillim prindëror, terapi sjellore dhe barna; terapia elektrokonvulsive nuk indikohet."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-022",
+    "question": "Ne cilen nga patologjite e meposhtme nuk jane prezente halucinacionet?",
+    "answers": [
+      "Çrregullimet e humorit",
+      "Çrregullimet psikotike",
+      "Çrregullimi disociativ",
+      "Çrregullimi i stresit post- trauma"
+    ],
+    "correct": 3,
+    "explanation": "Halucinacionet hasen në çrregullimet e humorit me tipare psikotike, në psikozat dhe në çrregullimin disociativ; në stresin post-traumatik mbizotërojnë rikujtimet intruzive (flashback)."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-023",
+    "question": "Cila nga çrregullimet e meposhtme nuk ben pjese ne çrregullimet e femijeve parashkollore?",
+    "answers": [
+      "Mekja",
+      "Çrregullimet e personalitetit",
+      "Çrregullimet e gjumit",
+      "Shperthimet e inatit."
+    ],
+    "correct": 1,
+    "explanation": "Personaliteti konsolidohet në adoleshencë, ndaj çrregullimet e personalitetit nuk diagnostikohen te parashkollorët."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-024",
+    "question": "Cila nga shenjat e meposhtme nuk ben pjese ne çrregullimet gjuhesore?",
+    "answers": [
+      "Paaftesi per te ndjekur udhezimet",
+      "Veshtiresi ne ritmin, volumin ose cilesine e zerit",
+      "Reduktimi i fjalorit",
+      "Modele gramatikore te papershtatshme"
+    ],
+    "correct": 1,
+    "explanation": "Problemet e ritmit, volumit ose cilësisë së zërit janë çrregullime të zërit, jo të gjuhës."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-025",
+    "question": "Regresi gjuhesor mund te ndodhe ne:",
+    "answers": [
+      "çrregullimin disintegrative te femijerise",
+      "Epilepsi farmakorezistente",
+      "çrregullimin obsesiv- kompulsiv",
+      "çrregullimet fonologjike"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimi dezintegrativ i fëmijërisë karakterizohet nga humbja e aftësive gjuhësore të fituara pas një zhvillimi normal deri 2 vjeç."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-026",
+    "question": "Sindromi i ADHD është sëmundje:",
+    "answers": [
+      "Genetike.",
+      "Çrregullim metabolik.",
+      "Çrregullim biokimik.",
+      "hormonal."
+    ],
+    "correct": 0,
+    "explanation": "ADHD ka komponent të fortë gjenetik (trashëgueshmëri rreth 70–80%), që ndikon në rrugët dopaminergjike frontostriatale."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-027",
+    "question": "IQ tek fëmijët me vështirësi në të nxënë është:",
+    "answers": [
+      "Poshtë 59.",
+      "60-80.",
+      "Mbi 80.",
+      "nuk ka njesi matje."
+    ],
+    "correct": 2,
+    "explanation": "Te vështirësitë specifike në të nxënë inteligjenca është normale (IQ mbi 80)."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-028",
+    "question": "Vështirësia në të nxënë kërkon:",
+    "answers": [
+      "Edukim në qëndra rezidenciale.",
+      "Integrim në shkollë normale.",
+      "Strategji bypass.",
+      "Edukim ne izolim."
+    ],
+    "correct": 1,
+    "explanation": "Fëmija me vështirësi në të nxënë integrohet në shkollën e zakonshme, me mbështetje dhe përshtatje individuale."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-029",
+    "question": "Testi i Denver është:",
+    "answers": [
+      "Depistues.",
+      "Vlerësues.",
+      "Përcaktues i IQ.",
+      "Mjekues."
+    ],
+    "correct": 0,
+    "explanation": "Testi Denver është test depistues (screening) i zhvillimit 0–6 vjeç; identifikon fëmijët që duhen vlerësuar më thellë, nuk mat IQ."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-030",
+    "question": "Sindromi Down është çrregullim:",
+    "answers": [
+      "Kromozomik",
+      "I trashëguar",
+      "I fituar",
+      "Sëmundje infektive"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Down është çrregullim kromozomik: trizomia 21 (zakonisht nga mosndarja e kromozomeve)."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-031",
+    "question": "Fëmija kap objekte në formë pincete në moshën:",
+    "answers": [
+      "0 - 4 muajshe",
+      "4 - 7 muajshe",
+      "8 - 9 muajshe",
+      "10 - 12 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Kapja me pincetë (gishti i madh + tregues) zhvillohet rreth 8–9 muaj."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-032",
+    "question": "Ekipi multidisiplinar gjeneron:",
+    "answers": [
+      "Konflikt",
+      "Konkurencë",
+      "Bashkëpunim",
+      "Pavarësi në punë"
+    ],
+    "correct": 2,
+    "explanation": "Ekipi multidisiplinar bashkon profesionistë të ndryshëm për një qëllim të përbashkët, ndaj gjeneron bashkëpunim."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-033",
+    "question": "Paraliza cerebrale e tipit atetoze karakterizohet nga:",
+    "answers": [
+      "lëvizje të pavullnetshme",
+      "lëvizje normale",
+      "lëvizje të vullnetëshme",
+      "mungesë e lëvizje."
+    ],
+    "correct": 0,
+    "explanation": "Forma atetozike (diskinetike) e paralizës cerebrale karakterizohet nga lëvizje të pavullnetshme, të ngadalta e gjarpëruese, nga dëmtimi i ganglioneve bazale."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-034",
+    "question": "Zhvillimi është proces vetëm:",
+    "answers": [
+      "Biologjik+ Kognitiv",
+      "Kognitiv+ Socio-emocional",
+      "Socio-emocional+ kognitiv",
+      "Biologjik+ Kognitiv+ Socio-emocional"
+    ],
+    "correct": 3,
+    "explanation": "Zhvillimi është proces i integruar biologjik, kognitiv dhe socio-emocional; asnjë komponent nuk mjafton i vetëm."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-035",
+    "question": "Proceset biologjike përfshijnë vetëm:",
+    "answers": [
+      "Bilancin antropometerik +Aftësitë genetike",
+      "Bilancin hormonal+ Aftësitë motorike",
+      "Aftësitë motorike +Aftësitë genetike",
+      "Aftësitë genetike+ motorike+ Bilancin hormonal+ antropometerik"
+    ],
+    "correct": 3,
+    "explanation": "Proceset biologjike përfshijnë trashëgiminë gjenetike, aftësitë motore, ekuilibrin hormonal dhe rritjen antropometrike."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-036",
+    "question": "Qeshja sociale ndodh në moshën:",
+    "answers": [
+      "0 - 1 muaj",
+      "1 - 4 muaj",
+      "5 - 6 muaj",
+      "7-12 muaj"
+    ],
+    "correct": 1,
+    "explanation": "Buzëqeshja sociale (si përgjigje ndaj fytyrës njerëzore) shfaqet rreth 6–8 javë, pra në periudhën 1–4 muaj."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-037",
+    "question": "Fëmija sjell duart në vijën e mesit në moshën:",
+    "answers": [
+      "0 - 1 muajshe",
+      "1 - 4 muajshe",
+      "5 - 8 muajshe",
+      "9-12 muajshe"
+    ],
+    "correct": 1,
+    "explanation": "Rreth 3–4 muaj foshnja i sjell duart në vijën e mesit dhe i luan ato, shenjë e zhvillimit të simetrisë."
+  },
+  {
+    "id": "fizioterapi-neuropsikiatri-infantile-038",
+    "question": "Fëmija kërkon objektin e fshehur në moshën:",
+    "answers": [
+      "0 - 1 muajshe",
+      "2 - 3 muajshe",
+      "4 - 8 muajshe",
+      "9 - 12 muajsh"
+    ],
+    "correct": 3,
+    "explanation": "Kërkimi i objektit të fshehur (permanenca e objektit) shfaqet rreth 9 muajsh dhe konsolidohet deri në 12 muaj."
+  }
+]

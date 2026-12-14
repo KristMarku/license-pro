@@ -1,0 +1,578 @@
+[
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-001",
+    "question": "Komunikimi verbal është:",
+    "answers": [
+      "Të thuash çfarë ke ndërmend",
+      "Të jesh i tërthortë",
+      "Të thuash vetëm të vërtetën",
+      "Të shkruash mendimin"
+    ],
+    "correct": 0,
+    "explanation": "Komunikimi verbal është shprehja me fjalë e asaj që ke ndërmend; mesazhi kalon përmes gjuhës së folur."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-002",
+    "question": "Komunikimi jo verbal është :",
+    "answers": [
+      "Të thuash atë që ke ndërmend",
+      "Shfaqja e jashtme e asaj që ke ndërmend",
+      "Është komunikim terapeutik",
+      "Të thuash të kundërtën e asaj që mendon"
+    ],
+    "correct": 1,
+    "explanation": "Komunikimi joverbal është shfaqja e jashtme e mendimeve dhe emocioneve përmes mimikës, gjesteve, qëndrimit dhe tonit, pa fjalë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-003",
+    "question": "Komunikimi terapeutik është :",
+    "answers": [
+      "Infermier-Infermier",
+      "Mjek-Mjek",
+      "Infermier-Mjek",
+      "Infermier-Pacient"
+    ],
+    "correct": 3,
+    "explanation": "Komunikimi terapeutik zhvillohet mes profesionistit shëndetësor dhe pacientit, me qëllim ndihmën dhe mirëqenien e pacientit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-004",
+    "question": "Komunikimi terapeutik është më i rehatshëm kur infermieri dhe pacienti janë larg njeri tjetrit:",
+    "answers": [
+      "15m",
+      "45m",
+      "25m",
+      "45cm"
+    ],
+    "correct": 3,
+    "explanation": "Distanca personale (rreth 45 cm deri 1.2 m) është më e rehatshme për bisedë terapeutike; metrat i përkasin distancës publike."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-005",
+    "question": "Është në komunikimim jo terapeutik:",
+    "answers": [
+      "Pranimi",
+      "Kundërshtimi",
+      "Miratimi",
+      "Rënia dakord"
+    ],
+    "correct": 1,
+    "explanation": "Kundërshtimi/debatimi e vë pacientin në mbrojtje dhe e pengon të shprehet, ndaj është teknikë joterapeutike."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-006",
+    "question": "Rehabilitimi psikiatrik përfshin:",
+    "answers": [
+      "Institucionalizimin",
+      "Trajtimin me preparate",
+      "Paikoterapitë",
+      "Trajtimin biologjik"
+    ],
+    "correct": 2,
+    "explanation": "Rehabilitimi psikiatrik mbështetet te psikoterapitë dhe ndërhyrjet psikosociale; barnat dhe trajtimi biologjik janë pjesë e mjekimit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-007",
+    "question": "Psikoterapitë përdorin teknikat:",
+    "answers": [
+      "Biologjike",
+      "Psikologjike",
+      "Sociale",
+      "Kirurgjikale"
+    ],
+    "correct": 1,
+    "explanation": "Psikoterapitë përdorin teknika psikologjike (bisedë, teknika kognitive-sjellore, mbështetëse), jo biologjike ose kirurgjikale."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-008",
+    "question": "Psikoterapitë trajtojnë:",
+    "answers": [
+      "Probleme të rënda shëndetësore",
+      "Probleme të sjelljes dhe emocioneve",
+      "Parandalim dhe profilaksi",
+      "Probleme kozmetike"
+    ],
+    "correct": 1,
+    "explanation": "Psikoterapia trajton problemet emocionale dhe të sjelljes (ankth, depresion, konflikte, sjellje të papërshtatshme)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-009",
+    "question": "Psikoterapia ndihmon për:",
+    "answers": [
+      "Reduktimin e varfërisë",
+      "Të mëson të flasësh",
+      "Të mëson të punosh me profesonializëm",
+      "Të mëson mënyra të reja sjelljeje"
+    ],
+    "correct": 3,
+    "explanation": "Psikoterapia e ndihmon personin të kuptojë problemin dhe të mësojë mënyra të reja, më funksionale, sjelljeje."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-010",
+    "question": "Çfarë nuk është qëllim i rehabilitimit psikiatrik:",
+    "answers": [
+      "Përmirësimi i sëmundjes mendore",
+      "Punësimi",
+      "Riintegrimi në komunitet",
+      "Rritja e pavarësisë"
+    ],
+    "correct": 0,
+    "explanation": "Rehabilitimi psikiatrik synon funksionimin: punësim, riintegrim në komunitet dhe pavarësi. Përmirësimi i vetë sëmundjes është objektiv i mjekimit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-011",
+    "question": "Seanca e rehabilitimit tek i sëmuri me Parkinson duhet të fillojë:",
+    "answers": [
+      "Gjysëm ore pas terapisë medikamentose",
+      "Një orë pas terapisë medikanentose",
+      "Dy orë pas terapisë medikamentose",
+      "Tre orë pas terapisë medikamentose"
+    ],
+    "correct": 1,
+    "explanation": "Seanca bëhet rreth një orë pas levodopës, kur bari arrin efektin maksimal (faza \"on\") dhe pacienti lëviz më mirë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-012",
+    "question": "Sipas Meckenzie pacientit me hernie diskale posteriore L5-S1 i duhet përdorur:",
+    "answers": [
+      "Parimi i ekstensionit të shtyllës kurrizore",
+      "Parimi i fleksionit të shtyllës kurrizore",
+      "Parimi i inklinimit lateral të shtyllës kurrizore",
+      "Parimi i rrotullimit të shtyllës kurrizore"
+    ],
+    "correct": 0,
+    "explanation": "Metoda McKenzie te hernia diskale posteriore përdor ekstensionin, që e shtyn materialin diskal përpara dhe centralizon dhimbjen."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-013",
+    "question": "Në hemiplegjinë e djathtë tek i rrituri është e rëndësishme:",
+    "answers": [
+      "Forcimi i muskujve të gjymtyrëve të poshtme",
+      "Korrigjimi i skemës patologjike",
+      "Linfodrenazhi i gjymtyrës së sipërme",
+      "Ecja drejt e pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Te hemiplegjia prioritet është frenimi dhe korrigjimi i skemës patologjike të spasticitetit (fleksion i krahut, ekstension i këmbës)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-014",
+    "question": "Për përmirësimin e levizshmërisë tek i sëmuri me Parkinson duhen përdorur:",
+    "answers": [
+      "Ushtrime me rezistencë",
+      "Ushtrime të lira pa rezistencë por me ritëm",
+      "Skema ushtrimesh mbyllëse pa ritem",
+      "Stimuj proprioceptive"
+    ],
+    "correct": 1,
+    "explanation": "Te Parkinsoni lëvizja përmirësohet me ushtrime të lira, të gjera dhe me ritëm (muzikë, numërim), që kapërcejnë bradikinezinë dhe ngrirjen."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-015",
+    "question": "Në fazën e avancuar të miastenesë grave ka shumë rëndësi:",
+    "answers": [
+      "Gjimnastika respiratore",
+      "Ruajtja e performancës së muskujve skeletikë",
+      "Bashkëpunimi me psikologun",
+      "Vlerësimi postural i pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Në miastenin e avancuar rrezikun më të madh e paraqet dobësimi i muskujve respiratorë, prandaj gjimnastika respiratore ka përparësi."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-016",
+    "question": "Levizja si rrotë e dhëmbëzuar e parakrahut është pasojë e:",
+    "answers": [
+      "Hipertonisë piramidale",
+      "Hipertonisë ekstrapiramidale",
+      "Çrregullimeve te ekuilibrit",
+      "Pozicionimit të keq"
+    ],
+    "correct": 1,
+    "explanation": "Shenja e rrotës së dhëmbëzuar është rigiditet ekstrapiramidal i ndërprerë nga tremori, tipik në Parkinson."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-017",
+    "question": "Tek pacienti paraplegjik kanë rëndësi të madhe për t'i dhënë automi:",
+    "answers": [
+      "Ushtrimet e ekuilibrit",
+      "Forcimi i gjymtyrëve të sipërme",
+      "Forcimi i gjymtyrëve të poshtme",
+      "Ushtrimet e kombinuara"
+    ],
+    "correct": 1,
+    "explanation": "Paraplegjiku lëviz, transferohet dhe përdor karrocën me krahë, ndaj forcimi i gjymtyrëve të sipërme i jep autonomi."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-018",
+    "question": "Në fazën akute të paralizës periferike të nervit facial nuk duhet përdorur:",
+    "answers": [
+      "Termoterapia nga faqja e paralizuar",
+      "Termoterapia nga faqja e shëndoshë",
+      "Linfodrenazhi sipas Leduk",
+      "Trajtimi i përditshëm"
+    ],
+    "correct": 0,
+    "explanation": "Në fazën akute nuk aplikohet nxehtësi në anën e paralizuar: ndjeshmëria është ulur dhe rritet edema e nervit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-019",
+    "question": "Parimi kryesor në rehabilitimin e neuropatisë periferike është:",
+    "answers": [
+      "Rifitimi i forcës muskulare",
+      "Ulja e tonusit muskular",
+      "Parandalimi i iperrefleksisë",
+      "Modifikimi i ROM-it artikular"
+    ],
+    "correct": 0,
+    "explanation": "Neuropatia periferike shkakton dobësi dhe atrofi, prandaj synimi kryesor është rifitimi i forcës muskulare."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-020",
+    "question": "Fizioterapia në distrofinë muskulare Duchenne ka si qëllim:",
+    "answers": [
+      "Të sforcojë pacientin për t`i ruajtur masën muskulare",
+      "Të shtojë performancën e pacientit",
+      "Të ruajë sa më gjatë autonominë e pacientit",
+      "Të përmirësojë lëvizshmërinë artikulare"
+    ],
+    "correct": 2,
+    "explanation": "Duchenne është progresive; mbingarkesa dëmton muskujt, ndaj fizioterapia synon ruajtjen sa më gjatë të autonomisë dhe parandalimin e kontrakturave."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-021",
+    "question": "Hipertonusi i tipit piramidal ulet me:",
+    "answers": [
+      "Termoterapi direkte dhe indirekte",
+      "Krioterapi",
+      "Rinforcim muskular të gjymtyrëve",
+      "Terapi posturale"
+    ],
+    "correct": 1,
+    "explanation": "Krioterapia ul përkohësisht ngacmueshmërinë e fusit muskular dhe reflekset, duke ulur spasticitetin piramidal."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-022",
+    "question": "Ndërhyrja kirurgjikale për lirimin e nervit median në sindromin e tunelit karpal indikohet vetëm kur:",
+    "answers": [
+      "Pacienti ka alergji nga medikamentet",
+      "Pacienti refuzon terapitë e tjera",
+      "Trajtimi konservativ ka falimentuar",
+      "Pacienti vazhdon të ketë temperaturë të dorës"
+    ],
+    "correct": 2,
+    "explanation": "Lirimi kirurgjikal i nervit median indikohet kur trajtimi konservativ (atelë, infiltrim, fizioterapi) nuk jep rezultat ose ka atrofi të tenarit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-023",
+    "question": "Fizioterapisti përpara fillimit të një seance rehabilitimi tek pacienti komatoz duhet:",
+    "answers": [
+      "T`i bëjë terapinë medikamentoze pacientit",
+      "Të ketë bërë kateterizimin e pacientit",
+      "Të informohet mbi gjendjen e pacientit",
+      "Ta ftojë pacientin për bashkëpunim"
+    ],
+    "correct": 2,
+    "explanation": "Para seancës me pacient komatoz fizioterapisti duhet të njihet me gjendjen klinike, stabilitetin dhe kufizimet; barnat e kateterizimi janë detyra të tjera."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-024",
+    "question": "Tek pacientët me patologji cerebelare kanë rëndësi të vecantë:",
+    "answers": [
+      "Ushtrimet e ekuilibrit",
+      "Ushtrimet e forcës",
+      "Ushtrimet e rezistencës",
+      "Ushtrimet e zgjatjes"
+    ],
+    "correct": 0,
+    "explanation": "Cerebelumi rregullon koordinimin dhe ekuilibrin, prandaj te ataksia cerebelare kanë përparësi ushtrimet e ekuilibrit dhe të koordinimit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-025",
+    "question": "Në sëmundjen e Parkinsonit ka:",
+    "answers": [
+      "Ulje të serotoninës",
+      "Rritje të serotoninës",
+      "Rritje të dopaminës",
+      "Ulje të dopaminës"
+    ],
+    "correct": 3,
+    "explanation": "Parkinsoni shkaktohet nga degjenerimi i neuroneve dopaminergjike të substancës nigra, pra nga ulja e dopaminës."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-026",
+    "question": "Distonia është çrregullim:",
+    "answers": [
+      "Piramidal",
+      "Extrapiramidal",
+      "Cerebelar",
+      "Midolar"
+    ],
+    "correct": 1,
+    "explanation": "Distonia (kontraksione të gjata që japin qëndrime anormale) është çrregullim i sistemit ekstrapiramidal (ganglionet bazale)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-027",
+    "question": "Diplegjia intereson:",
+    "answers": [
+      "Gjymtyrët e sipërme",
+      "Gjymtyrët e poshtme",
+      "Te kater gjymtyrët ne menyre asimetrike",
+      "Te kater gjymtyrët ne menyre simetrike"
+    ],
+    "correct": 1,
+    "explanation": "Diplegjia (forma spastike e PC) prek kryesisht gjymtyrët e poshtme, ndërsa ato të sipërme janë pak të prekura."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-028",
+    "question": "Në ditët e para pas insultit cerebral fizioterapisti duhet:",
+    "answers": [
+      "Të ruajë forcën e anës plegjike",
+      "Të pozicionojë mirë anën plegjike që të parandalojë ekuinizmin e këmbës",
+      "Të stimulojë reflekset e anës plegjike",
+      "Të stimulojë rritjen e tonusit muskular"
+    ],
+    "correct": 1,
+    "explanation": "Në ditët e para pas insultit kujdesi kryesor është pozicionimi i saktë i anës plegjike për të parandaluar ekuinizmin dhe kontrakturat."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-029",
+    "question": "Ndërhyrja kirurgjikale për lirimin e nervit median në sindromin e tunelit karpal indikohet vetëm kur:",
+    "answers": [
+      "Pacienti ka alergji nga medikamentet",
+      "Pacienti refuzon terapitë e tjera",
+      "Kur trajtimi konservativ ka falimentuar",
+      "Kur pacienti vazhdon të ketë temperaturë të dorës"
+    ],
+    "correct": 2,
+    "explanation": "Kirurgjia për tunelin karpal indikohet kur trajtimi konservativ ka dështuar ose ka deficit motor progresiv."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-030",
+    "question": "Fizioterapisti përpara fillimit të një seance rehabilitimi tek pacienti komatoz duhet:",
+    "answers": [
+      "T’i bëjë terapinë medikamentoze pacientit",
+      "Të ketë bërë kateterizimin e pacientit",
+      "Të informohet mbi gjendjen e pacientit",
+      "Ta ftojë pacientin për bashkëpunim"
+    ],
+    "correct": 2,
+    "explanation": "Para çdo seance me pacient komatoz duhet marrë informacion për gjendjen e tij (parametrat vitalë, kufizimet, pajisjet)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-031",
+    "question": "Pacienti me hipertonus piramidal quhet ndryshe:",
+    "answers": [
+      "Tonik",
+      "Spastik",
+      "Hemiplegjik",
+      "Paraplegjik"
+    ],
+    "correct": 1,
+    "explanation": "Hipertonusi piramidal quhet spasticitet dhe pacienti spastik; rritet me shpejtësinë e lëvizjes pasive."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-032",
+    "question": "Pacientët që kanë rigiditet:",
+    "answers": [
+      "Kanë dhe hypotoni",
+      "Kanë reaksione ekuilibri shumë skadente",
+      "Nuk kanë problem me ekuilibrin por janë pak të ngurtësuar",
+      "Kanë gjithmonë një tendencë për të korrigjuar pozicionin e trupit"
+    ],
+    "correct": 1,
+    "explanation": "Rigiditeti (p.sh. Parkinsoni) shoqërohet me reaksione ekuilibri shumë të dobëta, ndaj pacienti rrëzohet lehtë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-033",
+    "question": "Plani jo stabël përdoret tek pacientët me:",
+    "answers": [
+      "Spina bifida",
+      "Tetraplegji",
+      "Distoni",
+      "Çrregullime ekuilibri"
+    ],
+    "correct": 3,
+    "explanation": "Plani i paqëndrueshëm (dërrasë lëkundëse, top) përdoret për stimulimin e reaksioneve të ekuilibrit dhe proprioceptivitetit."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-034",
+    "question": "Fizioterapia tek pacienti neurologjik ka si qëllim:",
+    "answers": [
+      "Ngritjen në këmbë të pacientit",
+      "Përmirësimin e cilësisë së jetës së pacientit",
+      "Rritjen e motivimit te macientit",
+      "Moskeqesimin e gjendjes se pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Synimi i fizioterapisë neurologjike është përmirësimi i cilësisë së jetës: sa më shumë autonomi në jetën e përditshme."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-035",
+    "question": "Skemat diagonale Kabat nuk përdoren:",
+    "answers": [
+      "Në tortikolin spastik",
+      "Në hemiplegjine e majtë",
+      "Në hemiplegjine e djathtë",
+      "Komen cerebrale"
+    ],
+    "correct": 3,
+    "explanation": "Skemat Kabat (PNF) kërkojnë bashkëpunim aktiv të pacientit, ndaj nuk zbatohen te pacienti në komë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-036",
+    "question": "Në patologjitë e sistemit nervor qëndror nuk bën pjesë:",
+    "answers": [
+      "Skleroza me plaka",
+      "Aksidenti vaskulo cerebral",
+      "Tumori i crebelumit",
+      "Nevralgjia e nervit trigeminal"
+    ],
+    "correct": 3,
+    "explanation": "Nevralgjia e trigeminit prek nervin kranial (sistem periferik); skleroza multiple, insulti dhe tumori cerebelar janë patologji të SNQ."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-037",
+    "question": "Përmirësimi i ROM-it artikular tek pacienti hemiplegjik duhet të fillojë:",
+    "answers": [
+      "Nga pjesa proksimale e gjymtyrës",
+      "Nga pjesa distale e gjymtyrës",
+      "Nga pjesa mediale e gjymtyrës",
+      "Nga pjesa laterale e gjymtyrës"
+    ],
+    "correct": 0,
+    "explanation": "Te hemiplegjiku ROM-i punohet nga proksimalja në distale: stabiliteti i shpatullës/legenit i paraprin kontrollit të dorës e këmbës."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-038",
+    "question": "Distonia është çrregullim i sistemi :",
+    "answers": [
+      "Piramidal",
+      "Ektrapiramidal",
+      "Cerebelar",
+      "Bulbar"
+    ],
+    "correct": 1,
+    "explanation": "Distonia i përket sistemit ekstrapiramidal (ganglionet bazale), si edhe korea, atetoza dhe parkinsonizmi."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-039",
+    "question": "Atetoza karakterizohet nga:",
+    "answers": [
+      "Lëvizje të ngadalta dhe jo ritmike të pjesëve proksimale të gjymtyrëve",
+      "Lëvizje të ngadalta dhe jo ritmike të pjesëve distal të gjymtyrëve",
+      "Lëvizje të shpejta dhe jo ritmike të pjesëve proksimale të gjymtyrëve",
+      "Lëvizje të shpejta dhe jo ritmike të pjesëve distal të gjymtyrëve"
+    ],
+    "correct": 1,
+    "explanation": "Atetoza është lëvizje e ngadaltë, gjarpëruese, joritmike, kryesisht në pjesët distale (gishta, dorë)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-040",
+    "question": "Nuk bën pjesë ne shkaqet e sindromit cerebelar:",
+    "answers": [
+      "Neoplazite",
+      "Traumat Kranio-Encefalike",
+      "Alkoolizmi Kronik",
+      "Hiperkolesterolemia"
+    ],
+    "correct": 3,
+    "explanation": "Sindromi cerebelar shkaktohet nga tumore, trauma kraniocerebrale, alkoolizëm kronik etj.; hiperkolesterolemia nuk e prek drejtpërdrejt cerebelumin."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-041",
+    "question": "Objektivat rehabilituese në javët e para pas nje traume midolare jane:",
+    "answers": [
+      "Parandalimi i dukubituseve kontrakturave pneumonisë",
+      "Rikuperimi funksional e palcës së kurrizit",
+      "Rifitimi i ndërgjegjes së pacientit",
+      "Riedukimi i ecjes së pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Në javët e para pas traumës medulare synohet parandalimi i komplikacioneve: dekubitus, kontraktura dhe pneumoni."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-042",
+    "question": "Pacienti me hernie diskale duhet t`i nenshtrohet nderhyrjes kirurgjikale vetëm kur:",
+    "answers": [
+      "Hernia është L5-S1",
+      "Hernia është ne me shume se nje disk intervertebral",
+      "Klinika e pacientit vazhdon te rendohet dhe pas 4 javësh trajtim konservati",
+      "Klinika e pacientit vazhdon te rendohet dhe pas 8 javësh trajtim konservati"
+    ],
+    "correct": 2,
+    "explanation": "Kirurgjia indikohet kur, pas rreth 4 javësh trajtim konservativ, klinika vazhdon të rëndohet (dhimbje e pashërueshme, deficit neurologjik në rritje)."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-043",
+    "question": "Afazia është :",
+    "answers": [
+      "Çrregullim i të folurit me origjine periferike",
+      "Çrregullim i të folurit me origjine qëndrore",
+      "Dëmtim i muskujve fonatore",
+      "I kordave të zërit"
+    ],
+    "correct": 1,
+    "explanation": "Afazia është çrregullim i gjuhës nga dëmtim qendror (kortikal) i zonave të gjuhës; dëmtimet periferike/muskulore japin dizartri ose disfoni."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-044",
+    "question": "Rikuperimi funksional maksimal i pacientëve me iskemi cerebrale ndodh brenda:",
+    "answers": [
+      "2 muajve të parë",
+      "4 muajve të parë",
+      "6 muajve të parë",
+      "8 muajve të parë"
+    ],
+    "correct": 2,
+    "explanation": "Pas iskemisë cerebrale rikuperimi më i madh funksional ndodh në 6 muajt e parë (sidomos 3 të parët), më pas ritmi ngadalësohet shumë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-045",
+    "question": "Encefaliti është:",
+    "answers": [
+      "Patologji degjenerative e SNQ",
+      "Patologji infiamotore e SNQ",
+      "Patologji traumatike e SNQ",
+      "Patologji hereditare e SNQ"
+    ],
+    "correct": 1,
+    "explanation": "Encefaliti është inflamacion i parenkimës së trurit, shpesh me origjinë virale."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-046",
+    "question": "Atrofia muskulare spinale është:",
+    "answers": [
+      "Patologji degjenerative e SNQ me bazë karencen e vitamins B1",
+      "Patologji degjenerative e SNQ me bazë gjenetike",
+      "Patologji infiamatore e muskujve",
+      "Patologji degjenerative e muskujve"
+    ],
+    "correct": 1,
+    "explanation": "Atrofia muskulare spinale është sëmundje gjenetike (gjeni SMN1) me degjenerim të neuroneve motore të brirëve të përparmë të palcës."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-047",
+    "question": "Nuk është teknikë e rehabilitimit neuromuskular:",
+    "answers": [
+      "Teknika Bobath",
+      "Teknika Vojta",
+      "Teknika Kabat",
+      "Teknika Mezieres"
+    ],
+    "correct": 3,
+    "explanation": "Bobath, Vojta dhe Kabat janë teknika neuromotore; Mézières është metodë posturale për zgjatjen e zinxhirëve muskulorë."
+  },
+  {
+    "id": "logopedi-rehabilitim-neurologjik-psikiatrik-048",
+    "question": "Delirium tremens është patologji :",
+    "answers": [
+      "Pasojë alkolizmit kronik se bashku polineuropatine alkolike me",
+      "Pasojë e alkolizmit kronik se bashku me hipertonine muskulare",
+      "Është çrregullim humori bipolar",
+      "Është çrregullim i ideve tek pacienti skizofrenik"
+    ],
+    "correct": 0,
+    "explanation": "Delirium tremens është sindrom i tërheqjes nga alkooli te alkoolisti kronik, shpesh me polineuropati alkoolike shoqëruese."
+  }
+]

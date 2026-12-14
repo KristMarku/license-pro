@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-001",
+    "question": "Të komunikosh do të thotë:",
+    "answers": [
+      "të përdorësh gjuhën e nënës",
+      "të japësh një informacion për të tjerët",
+      "të pyesim dikë për dicka",
+      "te dish te flasesh"
+    ],
+    "correct": 1,
+    "explanation": "Të komunikosh do të thotë të transmetosh informacion te tjetri; gjuha dhe e folura janë mjete."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-002",
+    "question": "Në cilën moshë fëmija e bën të tijën gjuhën?",
+    "answers": [
+      "12 muajsh",
+      "3 vjec",
+      "6 vjec",
+      "8 vjec"
+    ],
+    "correct": 1,
+    "explanation": "Rreth 3 vjeç fëmija e ka përvetësuar bazën e gjuhës dhe e përdor si mjet të vetin."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-003",
+    "question": "Etapa paragjuhësore mbulon moshën:",
+    "answers": [
+      "0-5 muaj",
+      "0-18 muaj",
+      "2-3 vjec",
+      "mbi 6 vjec"
+    ],
+    "correct": 1,
+    "explanation": "Etapa paragjuhësore zgjat nga lindja deri afërsisht 12–18 muaj, para se fjalët e para të përdoren në mënyrë sistematike."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-004",
+    "question": "Logopedistët janë specialistë:",
+    "answers": [
+      "klinik",
+      "Biologjik",
+      "social",
+      "para-klinik"
+    ],
+    "correct": 3,
+    "explanation": "Logopedi është profesionist paramjekësor (para-klinik): vlerëson dhe rehabiliton në bashkëpunim me mjekun, pa vendosur diagnozë mjekësore."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-005",
+    "question": "Disfazia motore është:",
+    "answers": [
+      "vështirësi në të kuptuar",
+      "crregullim i shprehjes verbale",
+      "belbëzim",
+      "mutizëm"
+    ],
+    "correct": 1,
+    "explanation": "Disfazia motore (shprehëse) është çrregullim i shprehjes verbale, ndërsa të kuptuarit është relativisht i ruajtur."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-006",
+    "question": "Vonesa e lehtë e gjuhës është:",
+    "answers": [
+      "gërmëzimi",
+      "surdomutizëm",
+      "mutizëm selektiv",
+      "vonesa e fjalës së parë"
+    ],
+    "correct": 3,
+    "explanation": "Vonesa e lehtë e gjuhës shfaqet kryesisht me vonesë të fjalës së parë, pa patologji tjetër shoqëruese."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-007",
+    "question": "Vonesa e gjuhës është:",
+    "answers": [
+      "belbëzim",
+      "paaftësia për të vargëzuar tingujt në fjalë",
+      "mutizëm selektiv",
+      "defekt i dëgjimit"
+    ],
+    "correct": 1,
+    "explanation": "Vonesa e gjuhës (e të folurit) është vështirësi për të vargëzuar tingujt në fjalë, ndërkohë që tingujt e veçuar mund të prodhohen."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-008",
+    "question": "Dislalia është:",
+    "answers": [
+      "vonesë në fjalën e parë",
+      "defekt në shqiptimin e tingullit",
+      "surdomutizëm",
+      "paaftësia për të vargëzuar tingujt në fjalë"
+    ],
+    "correct": 1,
+    "explanation": "Dislalia është defekt në shqiptimin e një ose disa tingujve (zëvendësim, shtrembërim, mungesë), me origjinë funksionale."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-009",
+    "question": "Cilat nga crregullimet gjuhësore është prezent në prapambetjen mendore të moderuar?",
+    "answers": [
+      "vonesa e fjalës së parë",
+      "logorea",
+      "disfazia",
+      "belbëzimi"
+    ],
+    "correct": 0,
+    "explanation": "Në prapambetjen mendore të moderuar tipike është vonesa e madhe e fjalës së parë dhe e gjithë zhvillimit gjuhësor."
+  },
+  {
+    "id": "fizioterapi-neurolinguistike-rehabilitim-folurit-010",
+    "question": "Cili organ është quajtur 'gjenerator i zërit'?",
+    "answers": [
+      "truri",
+      "laringu",
+      "mushkëritë",
+      "diafragma"
+    ],
+    "correct": 1,
+    "explanation": "Laringu, me kordat vokale, është \"gjeneratori i zërit\": dridhja e kordave prodhon tingullin; mushkëritë japin rrymën e ajrit."
+  }
+]

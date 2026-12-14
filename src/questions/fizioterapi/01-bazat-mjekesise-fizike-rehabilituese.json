@@ -1,0 +1,434 @@
+[
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-001",
+    "question": "Mjekësia fizike dhe rehabilituese filloi të ngrihej si shkence e mirëfilltë:",
+    "answers": [
+      "që në kohën e Hipokratit",
+      "pas luftës së parë botërore",
+      "pas luftës së dytë botërore",
+      "pas luftës së ftohtë"
+    ],
+    "correct": 2,
+    "explanation": "Mjekësia fizike dhe rehabilituese u zhvillua si specialitet më vete pas Luftës së Dytë Botërore, për shkak të numrit të madh të të plagosurve me paaftësi."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-002",
+    "question": "Fjala deficence në rehabilitim do të thotë:",
+    "answers": [
+      "mungesë të një gjymtyre",
+      "prapambetje mendore",
+      "prapambetje në zhvillim psikomotor",
+      "mungesë të një strukture anatomike apo funksioni"
+    ],
+    "correct": 3,
+    "explanation": "Deficienca (dëmtimi) është humbje ose anomali e një strukture anatomike ose e një funksioni fiziologjik/psikologjik."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-003",
+    "question": "Dokumentimi në rehabilitim:",
+    "answers": [
+      "ruhet vetëm në raste të veçanta",
+      "ka vlera etike dhe morale",
+      "ka rëndësi në shumë aspekte dhe është detyrueshëm",
+      "nuk ka vlera ligjore të mirefillta"
+    ],
+    "correct": 2,
+    "explanation": "Dokumentimi në rehabilitim është i detyrueshëm dhe ka vlerë klinike, ligjore, etike dhe administrative."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-004",
+    "question": "Handicap në rehabilitim do të thotë:",
+    "answers": [
+      "person me defiçencë trupore",
+      "person me defiçencë mendore",
+      "person me vështirësi në inserimin social",
+      "person i kartelizuar"
+    ],
+    "correct": 2,
+    "explanation": "Handikapi është disavantazhi social që e pengon personin të integrohet në rolin e tij shoqëror."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-005",
+    "question": "Klasifikimi ndërkombetar që përdoret sot në rehabilitim është:",
+    "answers": [
+      "I.C.F",
+      "U.C.F",
+      "I.C.D.I",
+      "I.C.D"
+    ],
+    "correct": 0,
+    "explanation": "Sot përdoret ICF (Klasifikimi Ndërkombëtar i Funksionimit, Paaftësisë dhe Shëndetit) i OBSH-së."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-006",
+    "question": "Objektivat e proçesit të fizioterapisë duhet të jenë:",
+    "answers": [
+      "reale, funksionale, të pandryshueshme",
+      "reale, funksionale, të ndryshueshme",
+      "madhore, sekondare, reale",
+      "madhore, sekondare, të pandryshueshme"
+    ],
+    "correct": 1,
+    "explanation": "Objektivat duhet të jenë realë, funksionalë dhe të ndryshueshëm sipas progresit të pacientit."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-007",
+    "question": "Mjeksia fizike dhe rehabilituese gjen aplikim:",
+    "answers": [
+      "në nivel parësor, ambulatorial dhe kumunitar të shërbimeve mjekësore",
+      "në nivel dytëror, spitalor dhe komunitar të shërbimeve mjeksore",
+      "në nivel parësor, dytësor dhe tercial të shërbimeve mjeksore",
+      "në nivel dytësor, tercial dhe territorial të shërbimeve mjeksore"
+    ],
+    "correct": 2,
+    "explanation": "Rehabilitimi zbatohet në të tri nivelet e kujdesit: parësor, dytësor dhe terciar."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-008",
+    "question": "Nje paraplegjiku nuk i është ofruar një karrocë me rrota, kjo është:",
+    "answers": [
+      "një handicap",
+      "një pengese",
+      "një defiçit ligjor",
+      "një diskriminim racial"
+    ],
+    "correct": 0,
+    "explanation": "Paaftësia është e njëjtë, por mungesa e karrocës e pengon pjesëmarrjen sociale: kjo përbën handikap."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-009",
+    "question": "Fizioterapisti në ushtrimin e profesionit të tij nuk mund të:",
+    "answers": [
+      "kryej ndërhyrje invazive",
+      "përdori modalitetet fizike",
+      "trajtoj pacient onkologjik",
+      "të bëj rehabilitim postkirurgjikal"
+    ],
+    "correct": 0,
+    "explanation": "Fizioterapisti nuk kryen ndërhyrje invazive; ai përdor ushtrime, terapi manuale dhe modalitete fizike."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-010",
+    "question": "Fizioterapisti gjatë programimin të një protokolli rehabilitimi duhet të bazohet në radhë të parë:",
+    "answers": [
+      "në eksperiencen personale",
+      "në studimet shkencore mbi atë sëmundje",
+      "në guide lines",
+      "tek terapia mjekesore"
+    ],
+    "correct": 2,
+    "explanation": "Protokolli bazohet kryesisht në udhëzuesit klinikë (guidelines), që përmbledhin evidencën shkencore."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-011",
+    "question": "Proçesi i fizioterapisë fillon gjithmonë me:",
+    "answers": [
+      "trajtimin e pacientit",
+      "vlerësimin e pacientit",
+      "përcaktimin e objektivave",
+      "vendosjen e djagnozës"
+    ],
+    "correct": 1,
+    "explanation": "Procesi i fizioterapisë fillon gjithmonë me vlerësimin e pacientit, mbi të cilin vendosen objektivat dhe trajtimi."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-012",
+    "question": "Gjatë trajtimit fizioterapisti duhet gjithmonë:",
+    "answers": [
+      "të mos ta lodhi pacientin",
+      "të mos tejkalojë asnjëherë orarin e trajtimit",
+      "ta bëjë pjesë aktive të trajtimit pacientin sa herë që është e mundur",
+      "të ketë parasysh që pacienti është një objekt"
+    ],
+    "correct": 2,
+    "explanation": "Pacienti duhet të jetë pjesëmarrës aktiv sa herë që është e mundur, sepse kjo rrit efektivitetin e rehabilitimit."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-013",
+    "question": "Rehabilitimi i pacientit është:",
+    "answers": [
+      "është punë individuale e fizioterapistit",
+      "është proçes pasiv",
+      "është pjesë e riaftësimit të pacientit",
+      "është punë ekipore"
+    ],
+    "correct": 3,
+    "explanation": "Rehabilitimi është punë ekipore: mjek fiziatër, fizioterapist, logoped, terapist okupacional, psikolog etj."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-014",
+    "question": "Mjeksia fizike dhe rehabilituese i bën pacientit një qasje:",
+    "answers": [
+      "biomjekësore pacientit",
+      "individuale",
+      "olistike",
+      "mjekesore"
+    ],
+    "correct": 2,
+    "explanation": "Mjekësia rehabilituese e sheh pacientin në mënyrë holistike: fizikisht, psikologjikisht dhe socialisht."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-015",
+    "question": "Mjekësia fizike dhe rehabilituese ka si objektiv:",
+    "answers": [
+      "integrimin e pacientit",
+      "protezimin e pacientit",
+      "izolimin e pacientit",
+      "heqjen e barrierave arkitektonike"
+    ],
+    "correct": 0,
+    "explanation": "Objektivi përfundimtar i rehabilitimit është integrimi i pacientit në familje, punë dhe shoqëri."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-016",
+    "question": "Tek një i sëmurë me astem pulmonare fizioterapisti mat frekuencën respiratore:",
+    "answers": [
+      "në fillim të trajtimit rehabilitues",
+      "në fund të trajtimit rehabilitues",
+      "përpara dhe pas çdo trajtimi",
+      "varet nga gjendja e pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Te pacienti astmatik frekuenca respiratore matet para dhe pas çdo trajtimi për të vlerësuar tolerancën dhe efektin."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-017",
+    "question": "Në gradën 3 të testingur muskular muskuli është në gjëndje:",
+    "answers": [
+      "të mundi rezistencën e terapistit dhe gravitetin",
+      "të mundi vetëm resistencën",
+      "të mundi vetëm gravitetit",
+      "thjesht të kontraktohet"
+    ],
+    "correct": 2,
+    "explanation": "Grada 3 (MRC): muskuli kryen gjithë lëvizjen kundër gravitetit, por pa rezistencë shtesë."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-018",
+    "question": "Shkalla E.V.A përdoret:",
+    "answers": [
+      "për vlerësimin e amplitudes artukulare",
+      "për vlerësimin subjektiv të dhimbjes",
+      "për vlerësimin objektiv të dhimbjes",
+      "për vlerësimin e parametrave vitale"
+    ],
+    "correct": 1,
+    "explanation": "Shkalla VAS (EVA) është vlerësim subjektiv i intensitetit të dhimbjes nga vetë pacienti (0–10)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-019",
+    "question": "Forca muskulare e muskulit gluteal maximus vlerësohet:",
+    "answers": [
+      "në pozicion ulur",
+      "në pozicion dekubitur lateral",
+      "në pozicion pron",
+      "në pozicion supin"
+    ],
+    "correct": 2,
+    "explanation": "Gluteus maximus testohet në pozicion prone, me ekstension të kofshës dhe gju të përkulur."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-020",
+    "question": "Vlerësimi postural i pacientit bëhet:",
+    "answers": [
+      "në tre plane",
+      "në katër plane",
+      "në pesë plane",
+      "në gjashtë plane"
+    ],
+    "correct": 0,
+    "explanation": "Vlerësimi postural bëhet në tri plane: frontal, sagital dhe horizontal (transversal)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-021",
+    "question": "Valgjizmi patologjik i gjurit është devijim në planin:",
+    "answers": [
+      "frontal",
+      "sagital",
+      "horizontal",
+      "perpendicular"
+    ],
+    "correct": 0,
+    "explanation": "Valgusi i gjurit është devijim në planin frontal (gjunjët drejt vijës së mesit)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-022",
+    "question": "Goniometri shërben për të matur",
+    "answers": [
+      "R.O.M artikular",
+      "presionin e gjakut",
+      "forcën e muskujve",
+      "indin dhjamor subkutan"
+    ],
+    "correct": 0,
+    "explanation": "Goniometri mat amplitudën e lëvizjes artikulare (ROM)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-023",
+    "question": "Gjatësia e muskujve matet me:",
+    "answers": [
+      "metër shirit",
+      "goniometër",
+      "me gradë artikulare",
+      "me sy të lirë"
+    ],
+    "correct": 1,
+    "explanation": "Gjatësia e muskujve vlerësohet në mënyrë indirekte duke matur me goniometër këndin artikular ku muskuli e kufizon lëvizjen."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-024",
+    "question": "Forca muskulare matet me testingun muscular që ka:",
+    "answers": [
+      "2 grade",
+      "3 grade",
+      "4 grade",
+      "5 grade"
+    ],
+    "correct": 3,
+    "explanation": "Testi muskulor manual vlerëson forcën me shkallë deri në 5 (0–5 sipas MRC)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-025",
+    "question": "Vlerësimi postural i pacientit:",
+    "answers": [
+      "realizohet vetëm me sy të lirë",
+      "realizohet vetëm i kompiuterizuar",
+      "me sy të lirë dhe i kompiuterizuar",
+      "nuk ka standarte e zgjedh vet pacienti"
+    ],
+    "correct": 2,
+    "explanation": "Vlerësimi postural bëhet me sy të lirë (vëzhgim klinik) dhe me sisteme të kompjuterizuara."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-026",
+    "question": "Biometria studion:",
+    "answers": [
+      "ndërtimin morfostatik të trupit të njeriut",
+      "ndërtimin morfodinamik të trupit të njeriut",
+      "ndërtimin strukturor të trupit të njeriut",
+      "ndërtimin muskolor të trupit të njeriut"
+    ],
+    "correct": 0,
+    "explanation": "Biometria studion ndërtimin morfostatik të trupit (përmasat dhe raportet e segmenteve)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-027",
+    "question": "Kineziterapia është terapi:",
+    "answers": [
+      "e zbuluar nga kinezet që në mesjetë",
+      "e lëvizjes",
+      "zëvendësuese e masoterapisë",
+      "qe ka shumë kundërindikime në reumatologji"
+    ],
+    "correct": 1,
+    "explanation": "Kinezioterapia është terapi përmes lëvizjes (gr. kinesis = lëvizje)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-028",
+    "question": "Zgjatja muskulare:",
+    "answers": [
+      "duhet bërë gjithmonë në fund të seancës së rehabilitimit",
+      "mund të çojë në këputje të fibrave muskulare gjithmone",
+      "është teknike rehabilitimi",
+      "duhet të zgjasë të paktën 30 min"
+    ],
+    "correct": 2,
+    "explanation": "Zgjatja muskulare (stretching) është teknikë rehabilitimi që rrit fleksibilitetin dhe amplitudën."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-029",
+    "question": "KABAT është teknike:",
+    "answers": [
+      "korrigjimi postural",
+      "rehabilitimi kardiak",
+      "që nuk përdoret më në rehabilitim",
+      "qe përdor gjithmonë skema djagonale"
+    ],
+    "correct": 3,
+    "explanation": "Metoda Kabat (PNF) përdor gjithmonë skema lëvizjeje diagonale-spirale."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-030",
+    "question": "Bobath është teknike:",
+    "answers": [
+      "respiratore",
+      "korrigjimi postural",
+      "neurorehabilitimi",
+      "kirugjikale"
+    ],
+    "correct": 2,
+    "explanation": "Bobath është teknikë neurorehabilitimi, sidomos për hemiplegjinë dhe paralizën cerebrale."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-031",
+    "question": "Frymëmarja me diafragmë është teknike:",
+    "answers": [
+      "drenimi",
+      "masazhi",
+      "relaksimi",
+      "rinforcimi"
+    ],
+    "correct": 2,
+    "explanation": "Frymëmarrja diafragmatike është teknikë relaksimi që ul tensionin dhe ankthin."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-032",
+    "question": "Masazhi klasik ka:",
+    "answers": [
+      "5 teknika bazë",
+      "7 teknika bazë",
+      "8 teknika bazë",
+      "9 ternika bazë"
+    ],
+    "correct": 0,
+    "explanation": "Masazhi klasik ka 5 teknika bazë: fërkim i lehtë (effleurage), shtypje-gatim, fërkim i thellë, goditje dhe vibrim."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-033",
+    "question": "Drenimi postural është:",
+    "answers": [
+      "teknik vlerësimi postural",
+      "pjesë e fizioterapise respiratore",
+      "teknik trajtimi postural",
+      "pjesë e posturalogjise"
+    ],
+    "correct": 1,
+    "explanation": "Drenimi postural është pjesë e fizioterapisë respiratore: pozicionohet trupi që graviteti të ndihmojë daljen e sekrecioneve."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-034",
+    "question": "Bëjnë pjesë në teknikat e trajtimit të pacientit:",
+    "answers": [
+      "testing muskular",
+      "prova e efortit",
+      "frymemarja me diafragme",
+      "ROM-I artikular"
+    ],
+    "correct": 2,
+    "explanation": "Frymëmarrja diafragmatike është teknikë trajtimi; testi muskulor, prova e efortit dhe matja e ROM janë teknika vlerësimi."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-035",
+    "question": "Trajtimi i linfedemes bëhet me:",
+    "answers": [
+      "diuretikë",
+      "me masazh klasik",
+      "me linfoderazh",
+      "me linfadenektomi"
+    ],
+    "correct": 2,
+    "explanation": "Limfedema trajtohet me drenazh limfatik manual (shoqëruar me kompresion dhe ushtrime)."
+  },
+  {
+    "id": "fizioterapi-bazat-mjekesise-fizike-rehabilituese-036",
+    "question": "Fizioterapist nuk e trajton dhimbjen:",
+    "answers": [
+      "me terapi manuale",
+      "me kineziterapi",
+      "medikamente",
+      "me teknika speciale"
+    ],
+    "correct": 2,
+    "explanation": "Fizioterapisti nuk përshkruan medikamente; dhimbjen e trajton me terapi manuale, kinezioterapi dhe teknika speciale."
+  }
+]

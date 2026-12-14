@@ -3,7 +3,9 @@ import UserMenu from "../components/UserMenu";
 
 const fields = [
   { id: "infermieri", title: "Infermieri", tone: "blue" },
+  { id: "fizioterapi", title: "Fizioterapi", tone: "green" },
   { id: "mami", title: "Mami", tone: "rose" },
+  { id: "logopedi", title: "Logopedi", tone: "teal" },
   { id: "teknik-laboratori", title: "Teknik Laboratori", tone: "amber" },
   { id: "imazheri", title: "Teknik Imazherie", tone: "violet" },
 ];

@@ -1,0 +1,566 @@
+[
+  {
+    "id": "logopedi-teknikat-rehabilitimit-001",
+    "question": "Terapia me rreze ultraviolet përdoret në pacientët me:",
+    "answers": [
+      "Tendinit të muskulit biceps në fazën acute",
+      "Në traumat e freskëta",
+      "Në limfedemat e komplikuara",
+      "Në patologjitë degjenerative në fazën kronike"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet UV kanë efekt biostimulues dhe trofik, ndaj përdoren në patologjitë degjenerative në fazë kronike; në fazë akute dhe trauma të freskëta shmangen."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-002",
+    "question": "Pas nje aksidenti në shtëpi një fëmijë ka pësuar një traum koduzive në rregonin gluteal Cfarë modaliteti duhet të përdoret menjëhere pas traumës:",
+    "answers": [
+      "Termoterapi endogjene",
+      "Terapi me ultratinguj",
+      "Krioterapi",
+      "Markoniterapi"
+    ],
+    "correct": 2,
+    "explanation": "Pas traumës kontuzive aplikohet menjëherë krioterapia: shkakton vazokonstriksion, ul hematomën, edemën dhe dhimbjen. Nxehtësia e shton gjakderdhjen."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-003",
+    "question": "Cila frequencë e ultratingujve është më penetruese në inde:",
+    "answers": [
+      "1 MHz",
+      "2 MHz",
+      "3 MHz",
+      "4 MHz"
+    ],
+    "correct": 0,
+    "explanation": "Sa më e ulët frekuenca e ultratingujve, aq më thellë depërtojnë: 1 MHz arrin inde të thella, 3 MHz mbetet sipërfaqësor."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-004",
+    "question": "Manjeto terapia është:",
+    "answers": [
+      "Elektroterapi e kombinuar",
+      "Elektroterapi direkte",
+      "Elektroterapi indirekte",
+      "Elektroterapi me fushë të gjerë"
+    ],
+    "correct": 2,
+    "explanation": "Magnetoterapia vepron me fushë magnetike që indukton rryma në inde pa kontakt elektrik direkt, pra është elektroterapi indirekte."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-005",
+    "question": "Terapi me mikrovalë quhet ndryshe:",
+    "answers": [
+      "Markoniterapi",
+      "Terapi në furrë të nxehtë",
+      "Tekarterapi",
+      "Radarterapi"
+    ],
+    "correct": 3,
+    "explanation": "Terapia me mikrovalë quhet edhe radarterapi, sepse përdor valë elektromagnetike si ato të radarit."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-006",
+    "question": "Modalitetet e terapisë fizike:",
+    "answers": [
+      "Janë pjesë e kineziterapisë",
+      "Janë pjesë e hidrokineziterapisë",
+      "Janë terapi hyrëse në rehabilitim",
+      "Janë terapi zëvendësuese të kineziterapisë"
+    ],
+    "correct": 2,
+    "explanation": "Modalitetet fizike (nxehtësi, rrymë, ultratinguj) përgatitin indet (ulin dhimbjen e spazmën), prandaj janë terapi hyrëse para kinezioterapisë."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-007",
+    "question": "Elektrostimulime është terapi fizike që përdoret për të stimuluar:",
+    "answers": [
+      "Muskulin e inervuar dhe nervat periferike",
+      "Muskulin e denervuar dhe nervat periferike",
+      "Muskulin e inervuar dhe muskulin e denervuar",
+      "Nervat periferike dhe palcën e kurrizit"
+    ],
+    "correct": 2,
+    "explanation": "Elektrostimulimi përdoret si për muskulin e inervuar (forcim) ashtu edhe për muskulin e denervuar (ruajtje e trofikës)."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-008",
+    "question": "T.E.N.S është terapi antalgjike që e ul dhimbjen nëpërmjet:",
+    "answers": [
+      "Stimulimit të prodhimit të dopaminës",
+      "Nëpërmjet sistemit të kontrollit të portës në palcën e kurrizit",
+      "Nëpërmjet bllokimit të impulseve në fibrat nervore me kalibër të madh",
+      "Nëpërmjet shtimit të impulseve në fibrat nervore me kalibër të vogël"
+    ],
+    "correct": 1,
+    "explanation": "TENS stimulon fibrat me kalibër të madh, të cilat \"mbyllin portën\" në brirët e pasmë të palcës dhe bllokojnë kalimin e dhimbjes."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-009",
+    "question": "T.E.N.S është terapi antalgjike që gjen përdorim:",
+    "answers": [
+      "Vetëm në fazën akute të shërimit të indeve",
+      "Vetëm në fazën subakute të shërimit të indeve",
+      "Vetëm në fazën kronike të shërimit të indeve",
+      "Në të tre fazat e shërimit të indeve"
+    ],
+    "correct": 3,
+    "explanation": "TENS është i sigurt dhe përdoret për dhimbjen në fazën akute, subakute dhe kronike."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-010",
+    "question": "Sipas parimit të Arkimedit, trupi i zhytur në një teren ujor:",
+    "answers": [
+      "Peshon më shumë",
+      "Peshon më pak",
+      "Nuk i ndryshon pesha",
+      "Pëson deformime të formës"
+    ],
+    "correct": 1,
+    "explanation": "Sipas Arkimedit, ujë ushtron një forcë shtytëse lart, prandaj trupi i zhytur peshon më pak – parimi i hidrokinezioterapisë."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-011",
+    "question": "Në tentinitin e kalcifikuar modaliteti i terapisë fizike me efikas është:",
+    "answers": [
+      "Krioterapia",
+      "Ultratingujt",
+      "Lazerterapia",
+      "T.E.N.S"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt, me efekt mekanik e kavitacional, ndihmojnë shpërbërjen e kalcifikimeve në tendinitin kalcifikues."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-012",
+    "question": "Presoterapia është terapi:",
+    "answers": [
+      "Kundër dhimbjes",
+      "Kundër limfedemës",
+      "Kundër kalcifikimeve",
+      "Kundër hemoragjisë"
+    ],
+    "correct": 1,
+    "explanation": "Presoterapia ushtron presion të shkallëzuar mbi gjymtyrën dhe nxit drenazhin limfatik e venoz, ndaj trajtohet limfedema."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-013",
+    "question": "Hidrokinezi terapia gjen kundërindikacion absolute në:",
+    "answers": [
+      "Hemiplegji",
+      "Paraplegji",
+      "Spondiloartrozë",
+      "Në dermatitin purulent"
+    ],
+    "correct": 3,
+    "explanation": "Infeksionet e lëkurës (dermatiti purulent) kundërindikojnë hidrokinezioterapinë për rrezik përhapjeje e kontaminimi të ujit."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-014",
+    "question": "Thellësia e penetrimit të termoterapiës me kontakt direkt është:",
+    "answers": [
+      "1cm",
+      "3cm",
+      "5cm",
+      "10cm"
+    ],
+    "correct": 0,
+    "explanation": "Nxehtësia me kontakt direkt (përcjellje) depërton sipërfaqësisht, rreth 1 cm."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-015",
+    "question": "Përpara fillimit të seancës së rehabilitimit me një pacient me hemiplegji rekomandohet:",
+    "answers": [
+      "Banjë me ujë të ngrohtë",
+      "Banjë me parafinë",
+      "Banjë me ujë të ftohtë",
+      "Banjë me hidromasazh"
+    ],
+    "correct": 0,
+    "explanation": "Banja e ngrohtë relakson muskujt dhe ul përkohësisht spasticitetin, duke e përgatitur pacientin hemiplegjik për ushtrimet."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-016",
+    "question": "Terapia me rreze utraviolete indikohet në:",
+    "answers": [
+      "Pelagra",
+      "Lupusin eritematoz",
+      "Sarkoidozë",
+      "Akne"
+    ],
+    "correct": 3,
+    "explanation": "Rrezet UV kanë efekt antibakterial dhe keratolitik, ndaj indikohen në akne; lupusi, pelagra dhe sarkoidoza janë fotosensibile."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-017",
+    "question": "Terapia me rreze utravioletë kundërindikohet në:",
+    "answers": [
+      "Mungesën e vitaminës D",
+      "Sinuzit",
+      "Psoriazis",
+      "Hipertiroidizëm"
+    ],
+    "correct": 3,
+    "explanation": "Hipertiroidizmi kundërindikon UV, sepse ato rrisin metabolizmin; mungesa e vitaminës D dhe psoriaza janë indikacione."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-018",
+    "question": "Doza eritematoze minimale mat:",
+    "answers": [
+      "Nxirjen e lëkurës",
+      "Sensibilitetin e lëkurës",
+      "Nivelin e djegies së lekurës",
+      "Thellësinë e penetrimit të rrezeve ultraviolet"
+    ],
+    "correct": 1,
+    "explanation": "Doza eritematoze minimale është doza më e vogël UV që jep skuqje dhe tregon ndjeshmërinë individuale të lëkurës."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-019",
+    "question": "Ultratingujt në rehabilitim përveç efektit antalgjik i përdorim dhe për efektin:",
+    "answers": [
+      "Nxirës të lëkurës",
+      "Termik",
+      "Masazhues",
+      "Stimulim të nervave"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt kanë efekt termik (ngrohje e indeve të thella), krahas efektit mekanik e antalgjik."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-020",
+    "question": "Akulli në qoftë se vendoset direkt në lëkurë jep:",
+    "answers": [
+      "Vazodilatacion",
+      "Rritje të permeabilitetit kapilar",
+      "Zbehje të lekurës",
+      "Djegie"
+    ],
+    "correct": 3,
+    "explanation": "Akulli i vendosur direkt në lëkurë, pa mbrojtje, mund të shkaktojë djegie nga i ftohti."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-021",
+    "question": "Modaliteti më efikas i përdorimit të lazerit në fizioterapi është:",
+    "answers": [
+      "Me kontakt direkt me lëkurën",
+      "20cm larg trupit",
+      "50cm larg trupit",
+      "Me oshilim"
+    ],
+    "correct": 0,
+    "explanation": "Lazeri jep efektin maksimal me kontakt direkt me lëkurën, pa humbje energjie nga reflektimi dhe shpërndarja."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-022",
+    "question": "Në shtatëzani mund të përdoren vetëm këto modalitete:",
+    "answers": [
+      "Laser dhe jonoforezë",
+      "TENS dhe presoterapi",
+      "Manjetoterapi dhe mikrovalë",
+      "Diatermi dhe lazer"
+    ],
+    "correct": 1,
+    "explanation": "Në shtatzëni mund të përdoren vetëm TENS (larg barkut dhe mesit) dhe presoterapia; lazeri, mikrovalët, diatermia dhe magnetoterapia shmangen."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-023",
+    "question": "Terapia me ultratinguj gjen indikacion në:",
+    "answers": [
+      "Tumore",
+      "Osteoporozë",
+      "Limfedemën me fibrozë",
+      "Në bursit të kalcifikuar"
+    ],
+    "correct": 3,
+    "explanation": "Ultratingujt indikohen në bursitin kalcifikues; tumoret janë kundërindikacion."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-024",
+    "question": "T.E.N.S është shkurtimi i fjalës:",
+    "answers": [
+      "Stimuli nervor elektrik transkutan",
+      "Stimuli nervor elektrik me energji",
+      "Terapi e nervave sipërfaqesor",
+      "Terapi e nën sipërfaqshme"
+    ],
+    "correct": 0,
+    "explanation": "TENS = Transcutaneous Electrical Nerve Stimulation: stimulim elektrik transkutan i nervave."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-025",
+    "question": "Llampat me rreze ultraviolet bëjnë pjesë në:",
+    "answers": [
+      "Termo terapinë me kunduksion",
+      "Termoterapinë me konveksion",
+      "Termoterapinë me skanim",
+      "Termoterapinë me rrezatim"
+    ],
+    "correct": 3,
+    "explanation": "Llambat UV (si ato infra të kuqe) veprojnë përmes rrezatimit elektromagnetik."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-026",
+    "question": "Banjot kontraste gjejnë indikacion:",
+    "answers": [
+      "Në distrofinë muskulare",
+      "Në infarktin e miokardit",
+      "Në vaskulopatitë periferike",
+      "Artritin rheumatoid"
+    ],
+    "correct": 2,
+    "explanation": "Banjat me kontrast (ngrohtë–ftohtë) shkaktojnë vazodilatacion e vazokonstriksion të alternuar, si \"gjimnastikë\" e enëve në vaskulopatitë periferike."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-027",
+    "question": "Jonoforeza është modalitet terapeutik që realizon:",
+    "answers": [
+      "Përshpejtimin e medikamenteve më anë të fushës manjetike",
+      "Përshpejtimin e medikamenteve më anë të rrymës elektrike të alternative",
+      "Përshpejtimin medikamenteve me anë të vibrimeve akustike",
+      "Përshpejtimin e medikamenteve me anë të rrymës elektrike të vazhduar"
+    ],
+    "correct": 3,
+    "explanation": "Jonoforeza fut barin e jonizuar në inde përmes lëkurës duke përdorur rrymë të vazhduar (galvanike)."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-028",
+    "question": "Lazerterapi nuk gjen kundëridikacion absolute në:",
+    "answers": [
+      "Në tre muajt e parë të shtatzanisë",
+      "Në karcinomën mamare",
+      "Në zonën hemoragjike",
+      "Në plagët e shtratit"
+    ],
+    "correct": 3,
+    "explanation": "Lazeri nxit shërimin e plagëve, ndaj përdoret në plagët e shtratit; shtatzënia, kanceri dhe zonat hemorragjike janë kundërindikacione."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-029",
+    "question": "Tufa e rrezeve lazer ka këto karakteristika:",
+    "answers": [
+      "Një ngjyrëshe, paralele, koherente",
+      "Një ngjyrëshe, paralele, jokoherente",
+      "Shumë ngjyrëshe, paralele, koherente",
+      "Shumë ngjyrëshe, paralele, jokoherente"
+    ],
+    "correct": 0,
+    "explanation": "Rrezja lazer është monokromatike (një ngjyrë), paralele (kolimuar) dhe koherente (valë në fazë)."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-030",
+    "question": "Drita Lazer nuk përdoret në:",
+    "answers": [
+      "Kirurgji",
+      "Dermatologji",
+      "Fizioterapi",
+      "Gjinekologji"
+    ],
+    "correct": 3,
+    "explanation": "Lazeri ka zbatim të gjerë në kirurgji, dermatologji dhe fizioterapi, që janë fushat ku përmendet rëndom si mjet terapeutik."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-031",
+    "question": "Aparatet e lazerterapisë që përdoren në rehabilitim përdorin si mjet aktiv:",
+    "answers": [
+      "Argonin",
+      "Dioksid karbonin",
+      "Kriptonin",
+      "Rubinin"
+    ],
+    "correct": 1,
+    "explanation": "Lazerët me dioksid karboni (CO₂) janë ndër më të përdorurit në rehabilitim (lazer me fuqi të lartë)."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-032",
+    "question": "Ultratingujt janë vibrime akustike të pa perceptueshme nga veshi i njeriut me frekuencë:",
+    "answers": [
+      "Nën 16.000 Hz",
+      "Mbi 16.000 Hz",
+      "Nën 26.000 Hz",
+      "Mbi 26.000 Hz"
+    ],
+    "correct": 1,
+    "explanation": "Ultratingujt janë vibracione akustike mbi pragun e dëgjimit njerëzor, që është rreth 16 000 Hz."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-033",
+    "question": "Efektet e terapisë me ultratinguj në rehabilitim mund t`i përmbledhin në:",
+    "answers": [
+      "Mekanik, Infiamator, Termik, Kavitar",
+      "Termik, Kavitar, Shkrirës, Antiedematoz",
+      "Mekanik, Termik, Kimik, Kavitar",
+      "Antiedematoz, Kimik, Termik, Mekanik"
+    ],
+    "correct": 2,
+    "explanation": "Efektet e ultratingujve janë: mekanik (mikromasazh), termik, kimik dhe kavitacional."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-034",
+    "question": "Modaliteti më i përdorur dhe efikas i terapiës me ultratinguj është:",
+    "answers": [
+      "Me kontakt direkt",
+      "Me lëvizje rrotulluese të kokës",
+      "Me lëvizje perpendikulare",
+      "Me lëvizje gjatësore të kokës"
+    ],
+    "correct": 1,
+    "explanation": "Koka e ultratingujve lëvizet me lëvizje të vogla rrotulluese, që energjia të shpërndahet njëtrajtshëm dhe të mos krijohen pika nxehtësie."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-035",
+    "question": "Terapia me ultratinguj kundërindikohet në:",
+    "answers": [
+      "Çrregullime të sensibilitetit",
+      "Kalcifikime",
+      "Tendinite",
+      "Borsite"
+    ],
+    "correct": 0,
+    "explanation": "Te çrregullimet e ndjeshmërisë pacienti nuk e ndien mbinxehjen, ndaj rritet rreziku për djegie."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-036",
+    "question": "Sonoforeza është:",
+    "answers": [
+      "Terapi përshpejtimi medikamentesh me anë të rrymës elektrike",
+      "Terapi përshpejtimi medikamentesh me anë të mikrovalëve",
+      "Terapi përshpejtimi medikamentesh me anë të ultratingujve",
+      "Terapi përshpejtimi medikamentesh me anë të lazerit"
+    ],
+    "correct": 2,
+    "explanation": "Sonoforeza fut barin në inde përmes lëkurës me ndihmën e ultratingujve."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-037",
+    "question": "Inflamacioni karakterizohet nga këto shenja:",
+    "answers": [
+      "Dolor, Kalor, Tumor, Rubor, Funksioneza",
+      "Dolor, Rubor, Kalor, Tumor, Nekroza",
+      "Kalor, Tumor, Dolor, Hiperplazia, Nekroza",
+      "Hiperplazia, Nekroza, Dolor, Funksioneza"
+    ],
+    "correct": 0,
+    "explanation": "Shenjat klasike të inflamacionit: dolor, calor, tumor, rubor dhe functio laesa."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-038",
+    "question": "Terapia antalgjike me korente interferenciale gjen indikacion të gjerë:",
+    "answers": [
+      "Në dhimbjen sipërfaqsore",
+      "Në dhimbjen e fantazëm",
+      "Në dhimbjen e thellë",
+      "Në dhimbjen e mprehtë"
+    ],
+    "correct": 2,
+    "explanation": "Rrymat interferenciale krijojnë frekuencë të ulët efektive në thellësi, ndaj janë të përshtatshme për dhimbjen e thellë."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-039",
+    "question": "Në dhimbjen e artikulacionit tempo-mandibular modalitet terapeutike që përdoren janë:",
+    "answers": [
+      "Mikrovalët, Lazeri, Ultratingujt",
+      "T.E.N.S, Radarterapi, Korente interferenciale",
+      "Presoterapi, Radarterapi, Korente interferenciale",
+      "Ultratingujt, T.E.N.S, Lazer"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja e ATM trajtohet me ultratinguj, TENS dhe lazer, që janë të sigurta afër fytyrës; mikrovalët/radarterapia shmangen pranë syve."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-040",
+    "question": "Trigger point:",
+    "answers": [
+      "Janë pika të padhimbshme te trupit",
+      "Janë pika të agopunturës",
+      "Janë pika shumë të dhimbshme",
+      "Janë pika ku vendosen elektrodat e T.E.N.S"
+    ],
+    "correct": 2,
+    "explanation": "Trigger point-et janë pika hiperiritabile, shumë të dhimbshme, në brezat muskulorë të tensionuar, që japin dhimbje të reflektuar."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-041",
+    "question": "Rrymat diadinamike janë:",
+    "answers": [
+      "Rryma galvanike",
+      "Rryma alternative retangolare",
+      "Rryma sinusoidale me frekuencë të ulët",
+      "Rryma te kombinuara"
+    ],
+    "correct": 2,
+    "explanation": "Rrymat diadinamike (Bernard) janë rryma sinusoidale me frekuencë të ulët (50–100 Hz), të drejtuara në një kah."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-042",
+    "question": "Efektet fiziologjike të rrymave diadinamike nuk lidhen me:",
+    "answers": [
+      "Shtimin e vazokonstriksionit",
+      "Shtimin e vazodilatacionit",
+      "Rritjen e permeabilitetit të membranës qelizore",
+      "Rritjen e ngacmueshmërisë së fibrave nervore me kalibër të madh"
+    ],
+    "correct": 0,
+    "explanation": "Rrymat diadinamike shkaktojnë vazodilatacion, rritje të përshkueshmërisë së membranës dhe stimulim të fibrave të mëdha; jo vazokonstriksion."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-043",
+    "question": "Rrymat diadinamike nuk kundërindikohen:",
+    "answers": [
+      "Në hemoragji",
+      "Frakturat e pakonsoliduara",
+      "Shtatëzani",
+      "Gonartrozë"
+    ],
+    "correct": 3,
+    "explanation": "Gonartroza është indikacion për rrymat diadinamike (efekt antalgjik); hemorragjia, frakturat e pakonsoliduara dhe shtatzënia janë kundërindikacione."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-044",
+    "question": "Reobaza është:",
+    "answers": [
+      "Zona e muskulit ku intensiteti është maksimal",
+      "Intensiteti minimal i impulsit i aftë të shkaktoj kontraktim muskular",
+      "Intensiteti maksimal i impulsit i aftë të shkaktoj kontraktim muskular",
+      "Pjesë e placës neuromotore"
+    ],
+    "correct": 1,
+    "explanation": "Reobaza është intensiteti minimal i rrymës (me kohë të gjatë) që shkakton kontraksion muskulor."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-045",
+    "question": "Elektrodat më komode në përdorim gjatë elektroterapisë janë:",
+    "answers": [
+      "Plastike",
+      "Metalike",
+      "Sfungjerore",
+      "Autoaderente"
+    ],
+    "correct": 3,
+    "explanation": "Elektrodat vetëngjitëse janë më komode: ngjiten lehtë, mbeten në vend dhe nuk kërkojnë fiksim."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-046",
+    "question": "Manjeto terapia indikohet:",
+    "answers": [
+      "Osteoporozë",
+      "Hemiplegji",
+      "Paraplegji",
+      "Hypotonic"
+    ],
+    "correct": 0,
+    "explanation": "Magnetoterapia nxit osteogjenezën dhe përdoret në osteoporozë dhe frakturat me konsolidim të vonuar."
+  },
+  {
+    "id": "logopedi-teknikat-rehabilitimit-047",
+    "question": "Llampat ultraviolet nuk japin:",
+    "answers": [
+      "Djersitje",
+      "Vazodilatacion",
+      "Vazokustruksion",
+      "Të gjitha"
+    ],
+    "correct": 2,
+    "explanation": "Llambat UV shkaktojnë vazodilatacion lokal (eritemë) dhe djersitje, jo vazokonstriksion."
+  }
+]

@@ -1,0 +1,1750 @@
+[
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-001",
+    "question": "Dhëmbët e qumështit zëvendësohen me dhëmbët e përhershëm:",
+    "answers": [
+      "Rreth moshës 3-4 vjeç",
+      "Rreth moshës 4-5 vjeç",
+      "Rreth moshës 6-7 vjeç",
+      "Rreth moshës 8-9 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët e qumështit nisin të zëvendësohen rreth 6–7 vjeç, me daljen e molarit të parë të përhershëm dhe ndërrimin e incizivëve."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-002",
+    "question": "Quhet fëmijë prematur:",
+    "answers": [
+      "Fëmija i lindur para 37 javësh moshë shtatzënie",
+      "Fëmija që lind para 37 javësh moshë shtatzënie dhe me peshë nën 2500 g",
+      "Fëmija i lindur pas 42 javësh moshë shtatzënie",
+      "Fëmija që lind ndërmjet 37 dhe 42 javësh moshë shtatzënie"
+    ],
+    "correct": 0,
+    "explanation": "Prematur është çdo fëmijë i lindur para 37 javësh shtatzënie, pavarësisht peshës; pesha <2500 g përkufizon peshën e ulët në lindje."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-003",
+    "question": "Faktorë të jashtëm që nuk ndikojnë në rritje e zhvillim janë:",
+    "answers": [
+      "Kushtet social-ekonomike",
+      "Klima tropikale",
+      "Sëmundjet kronike pas lindjes",
+      "Faktorët gjenetikë"
+    ],
+    "correct": 3,
+    "explanation": "Faktorët gjenetikë janë faktorë të brendshëm; kushtet social-ekonomike, klima dhe sëmundjet pas lindjes janë faktorë të jashtëm."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-004",
+    "question": "Fëmija e dyfishon peshën e lindjes në moshën:",
+    "answers": [
+      "1 vjeç",
+      "8 muaj",
+      "10 muaj",
+      "5 muaj"
+    ],
+    "correct": 3,
+    "explanation": "Foshnja e dyfishon peshën e lindjes rreth 5 muaj."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-005",
+    "question": "Vitamina D merr pjesë në:",
+    "answers": [
+      "Mineralizimin e kockës",
+      "Aktivitetin nervor",
+      "Pjekurinë seksuale",
+      "Hematopoezë"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina D rrit thithjen intestinale të kalciumit e fosforit dhe lejon mineralizimin e kockës; mungesa e saj shkakton rakit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-006",
+    "question": "Fëmija e trefishon peshën e tij në moshën:",
+    "answers": [
+      "15 vjeç",
+      "2 vjeç",
+      "12 muaj",
+      "18 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Pesha e lindjes trefishohet rreth moshës 1 vjeç (12 muaj)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-007",
+    "question": "Për vaksinimin sipas kalendarit të vaksinimit janë të vërteta të gjitha me përjashtim të:",
+    "answers": [
+      "Eshtë i detyrueshëm për të gjithë fëmijët",
+      "Nuk këshillohet të bëhet për fëmijët e lindur para kohe",
+      "Ndihmon në krijimin e imunitetit të fëmijës",
+      "Për aplikimin e vaksinave duhen respektuar afatet kohore sipas këtij kalendari"
+    ],
+    "correct": 1,
+    "explanation": "Fëmijët prematurë vaksinohen sipas moshës kronologjike si gjithë të tjerët; prematuriteti nuk është arsye për të shtyrë kalendarin."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-008",
+    "question": "Faktorë të brendshëm që nuk ndikojnë në rritje e zhvillim janë:",
+    "answers": [
+      "Hormonet seksuale",
+      "Kushtet social-ekonomike",
+      "Hormonet e tiroides",
+      "Faktorët gjenetikë"
+    ],
+    "correct": 1,
+    "explanation": "Kushtet social-ekonomike janë faktor i jashtëm; hormonet seksuale e tiroidiene dhe gjenetika janë faktorë të brendshëm."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-009",
+    "question": "Encefalopatia bilirubinike tek një fëmijë në term shfaqet kur vlera e bilirubinës serike arrin në:",
+    "answers": [
+      ">= 10 mg/dl",
+      ">= 15 mg/dl",
+      ">= 18 mg/dl",
+      ">= 20 mg/dl"
+    ],
+    "correct": 3,
+    "explanation": "Te i porsalinduri në term rreziku për encefalopati bilirubinike bëhet serioz kur bilirubina serike arrin/kalon 20 mg/dl."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-010",
+    "question": "Për kulloshtrën janë të vërteta të gjitha me përjashtim të:",
+    "answers": [
+      "Prodhohet nga gjendrat mamare ditët e para pas lindjes",
+      "Përmban shumë yndyrma e sheqerna dhe pak proteina",
+      "Përmban antikorpe të nënës",
+      "Mbron fëmijën nga infeksionet"
+    ],
+    "correct": 1,
+    "explanation": "Kulloshtra është e pasur me proteina dhe antikorpe (IgA) dhe ka më pak yndyrë e sheqer se qumështi i pjekur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-011",
+    "question": "Për infeksionin nga Rubeola Kongenitale janë të vërteta të gjitha me përjashtim të:",
+    "answers": [
+      "Prek fetusin me rrugë transplacentare",
+      "Shkakton vonesë në rritjen intrauterine dhe anemi tek bebi",
+      "Nuk kemi në përdorim asnjë mënyrë parandalimi",
+      "Është një nga shkaqet e prematurancës"
+    ],
+    "correct": 2,
+    "explanation": "Rubeola kongjenitale parandalohet me vaksinimin MMR të vajzave/grave para shtatzënisë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-012",
+    "question": "Infeksioni neonatal nuk ka:",
+    "answers": [
+      "Hipotermi",
+      "Hipoglicemi",
+      "Hipobilirubinemi",
+      "Ulje të frekuencës kardiake"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni neonatal shoqërohet shpesh me ikter (hiperbilirubinemi), jo me ulje të bilirubinës."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-013",
+    "question": "Apgari është:",
+    "answers": [
+      "Sëmundje ngjitëse e neonatit",
+      "Sëmundje e sistemit kardiorespirator",
+      "Sistem vlerësues i shenjave jetësore të neonatit",
+      "Refleks arkaik"
+    ],
+    "correct": 2,
+    "explanation": "Pikët Apgar vlerësojnë gjendjen e të porsalindurit në minutën 1 dhe 5: frekuenca kardiake, frymëmarrja, tonusi, reflekset dhe ngjyra."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-014",
+    "question": "Përbëjnë kundërindikacion absolut për ushqyerjen me gji të gjitha me përjashtim të:",
+    "answers": [
+      "HIV i nënës",
+      "Insuficiencë kardiake e dekompesuar e nënës",
+      "TBC aktiv i nënës",
+      "Përdorimi i drogave nga nëna",
+      "Ragadet e gjirit të nënës"
+    ],
+    "correct": 4,
+    "explanation": "Ragadet e thithkës nuk e ndalojnë ushqyerjen me gji; trajtohen duke korrigjuar teknikën e gjidhënies."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-015",
+    "question": "Fëmija katërfishon peshën e lindjes në moshën:",
+    "answers": [
+      "1 vjeç",
+      "15 vjeç",
+      "2 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Pesha e lindjes katërfishohet rreth moshës 2 vjeç."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-016",
+    "question": "Proteina C reaktive është e rritur në të gjitha rastet me përjashtim të:",
+    "answers": [
+      "Meningitit",
+      "Sepsisit",
+      "Pneumonisë",
+      "Hipoksisë nga një lindje e vështirë"
+    ],
+    "correct": 3,
+    "explanation": "CRP rritet në infeksione bakteriale (meningit, sepsis, pneumoni); hipoksia nga lindja e vështirë nuk jep rritje tipike të CRP."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-017",
+    "question": "Për tetanosin neonatal nuk është e vërtetë që:",
+    "answers": [
+      "Shkakton kontraktura muskulare",
+      "Shkakton fraktura të kockave",
+      "Shkakton sepsis",
+      "Shkakton çrregullime të frymëmarrjes"
+    ],
+    "correct": 1,
+    "explanation": "Tetanozi neonatal jep kontraktura e spazma, çrregullime të frymëmarrjes dhe mund të komplikohet me sepsis, por jo me fraktura kockore."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-018",
+    "question": "Për fototerapinë nuk është e vërtetë që:",
+    "answers": [
+      "Vepron duke zbërthyer bilirubinën kutane",
+      "Ndihmon në uljen e nivelit të bilirubinës së palidhur",
+      "Nuk ekziston një vlerë e përcaktuar e nivelit të bilirubinës tek të gjithë neonatët për fillimin e fototerapisë",
+      "Përdorimi i saj nuk e parandalon shfaqjen e encefalopatisë bilirubinike"
+    ],
+    "correct": 3,
+    "explanation": "Fototerapia ul bilirubinën e palidhur në lëkurë dhe, duke e mbajtur nën pragun toksik, parandalon encefalopatinë bilirubinike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-019",
+    "question": "Quhet fëmijë postmatur:",
+    "answers": [
+      "Fëmija i lindur me peshë nën 2500 g",
+      "Fëmija i lindur përpara 37 javësh moshë shtatzënie",
+      "Fëmija i lindur pas javës 42 të shtatzënisë",
+      "Fëmija i lindur nga 37 në 42 javë moshë shtatzënie"
+    ],
+    "correct": 2,
+    "explanation": "Postmatur është i porsalinduri pas 42 javësh shtatzënie."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-020",
+    "question": "Fëmija i moshës 2 vjeç flet:",
+    "answers": [
+      "Rreth 50 fjalë",
+      "Rreth 100 fjalë",
+      "Rreth 300 fjalë",
+      "Rreth 500 fjalë"
+    ],
+    "correct": 2,
+    "explanation": "Në 2 vjeç fëmija ka zakonisht një fjalor prej rreth 300 fjalësh dhe bashkon 2 fjalë në fjali."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-021",
+    "question": "Infeksioni neonatal ka të gjitha shenjat klinike të mëposhtme me përjashtim të:",
+    "answers": [
+      "Temperaturë e lartë",
+      "Rash kutan (njolla të kuqe në lëkurë)",
+      "Ikter",
+      "Hiperglicemi"
+    ],
+    "correct": 3,
+    "explanation": "Infeksioni neonatal jep më shpesh hipoglicemi; ethet, rashi dhe ikteri janë shenja të mundshme të infeksionit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-022",
+    "question": "Mekonium quhet:",
+    "answers": [
+      "Qumështi i ditëve të para pas lindjes",
+      "Një keqformim i lindur i traktit gastrointestinal",
+      "Një sëmundje ngjitëse e transmetuar nga nëna",
+      "Jashtëqitja e parë e bebit"
+    ],
+    "correct": 3,
+    "explanation": "Mekoniumi është jashtëqitja e parë e të porsalindurit, e gjelbër e errët dhe ngjitëse."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-023",
+    "question": "Vlerësimi i Apgarit nuk përfshin:",
+    "answers": [
+      "Frekuencën kardiake",
+      "Tonusin muskular",
+      "Frekuencën respiratore",
+      "Reflexet primare"
+    ],
+    "correct": 3,
+    "explanation": "Apgar vlerëson rrahjet e zemrës, frymëmarrjen, tonusin, reaktivitetin dhe ngjyrën; reflekset primare/arkaike nuk janë pjesë e tij."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-024",
+    "question": "Shkaktojnë keqformime të lindura të gjitha me përjashtim të:",
+    "answers": [
+      "Rubeola kongenitale",
+      "Toksoplazmoza kongenitale",
+      "CMV kongenital",
+      "Hepatiti B kongenital"
+    ],
+    "correct": 3,
+    "explanation": "Rubeola, toksoplazma dhe CMV kongjenitale janë teratogjene; hepatiti B transmetohet zakonisht gjatë lindjes dhe nuk shkakton keqformime."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-025",
+    "question": "Mund të jenë shenja klinike të një infeksioni neonatal të gjitha me Përjashtim të:",
+    "answers": [
+      "Hipotermisë",
+      "Hiperglicemisë",
+      "Hepatosplenomegalisë",
+      "Bombimi i fontanelës",
+      "Rashi kutan (skuqje)"
+    ],
+    "correct": 1,
+    "explanation": "Infeksioni neonatal jep hipotermi, hepatosplenomegali, fontanelë të bombuar (meningit) e rash; çrregullimi glicemik tipik është hipoglicemia."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-026",
+    "question": "Kern ikteri shkaktohet nga:",
+    "answers": [
+      "Fiksimi i bilirubinës së palidhur në bërthamat trunore",
+      "Fillimi i parakohshëm i ablaktacionit",
+      "Anemia nga mungesa e hekurit",
+      "Ikteri nga qumështi i gjirit"
+    ],
+    "correct": 0,
+    "explanation": "Kernikterusi lind nga fiksimi i bilirubinës së palidhur, liposolubile, në bërthamat bazale dhe të trungut të trurit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-027",
+    "question": "Ikteri tek neonati bëhet i dukshëm në lëkurë kur niveli serik i bilirubinës është:",
+    "answers": [
+      "2-4 mg/dl",
+      "5-7 mg/dl",
+      "8-9 mg/dl",
+      "10 mg/dl"
+    ],
+    "correct": 1,
+    "explanation": "Te i porsalinduri ikteri bëhet i dukshëm kur bilirubina serike kalon rreth 5–7 mg/dl (te i rrituri ~2–3 mg/dl)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-028",
+    "question": "Terapia rehidruese orale është trajtim i zgjedhur për të gjithë fëmijët e dehidruar me përjashtim të:",
+    "answers": [
+      "Të vjellave dhe temperaturës së lartë",
+      "Komas ose shokut",
+      "Shigelozës",
+      "Helmimit ushqimor"
+    ],
+    "correct": 1,
+    "explanation": "Në komë ose shok fëmija nuk mund të pijë dhe ka nevojë për rimbushje të shpejtë, ndaj rehidrimi bëhet intravenoz."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-029",
+    "question": "Favorizojnë malnutricionin të gjitha me përjashtim të:",
+    "answers": [
+      "Infeksioneve kronike",
+      "Përdorimit pa kriter të antibiotikëve",
+      "Rrezatimit të tepruar nga rrezet e diellit",
+      "Kushteve të këqija social-ekonomike"
+    ],
+    "correct": 2,
+    "explanation": "Infeksionet kronike, antibiotikët pa kriter dhe varfëria nxisin malnutricionin; ekspozimi ndaj diellit nuk e shkakton atë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-030",
+    "question": "Ndërlikimi më i shpeshtë i Salmonelozës është:",
+    "answers": [
+      "Prolapsi rektal",
+      "Anemia",
+      "Dehidrimet e tipeve të ndryshme",
+      "Meningitis"
+    ],
+    "correct": 2,
+    "explanation": "Komplikacioni më i shpeshtë i salmonelozës (gastroenteritit) është dehidrimi."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-031",
+    "question": "Cili nga ekzaminimet e mëposhtme nuk ka vlerë në shigelozë:",
+    "answers": [
+      "Koprokultura",
+      "Hemokultura",
+      "Kërkimi për pus e gjak në feçe",
+      "Urinë komplet"
+    ],
+    "correct": 3,
+    "explanation": "Shigeloza diagnostikohet me koprokulturë, gjetje pusi/gjaku në feçe dhe ndonjëherë hemokulturë; urina komplet nuk ndihmon."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-032",
+    "question": "Cila nga masat e mëposhtme duhet marrë në një fëmijë me shok anafilaktik të rëndë:",
+    "answers": [
+      "Veshja e tij që të mos ketë ftohtë",
+      "Ushqyerja",
+      "Rehidrimi",
+      "Përdorimi i adrenalinës"
+    ],
+    "correct": 3,
+    "explanation": "Adrenalina është mjekimi i parë dhe jetëshpëtues në shokun anafilaktik."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-033",
+    "question": "Në dehidrimin hiperton vuan më shumë:",
+    "answers": [
+      "Sistemi kardiovaskular",
+      "Sistemi nervor",
+      "Trakti tretës",
+      "Sistemi hemopoetik"
+    ],
+    "correct": 1,
+    "explanation": "Në dehidrimin hiperton qelizat e trurit humbasin ujë, ndaj vuan më shumë sistemi nervor (irritabilitet, konvulsione, hemorragji)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-034",
+    "question": "Doza e Acetaminofenit (Paracetamol) në fëmijë është:",
+    "answers": [
+      "1 mg/kg për çdo marrje",
+      "2 mg/kg për çdo marrje",
+      "5 mg/kg për çdo marrje",
+      "15 mg/kg për çdo marrje"
+    ],
+    "correct": 3,
+    "explanation": "Paracetamoli te fëmijët jepet 10–15 mg/kg për marrje, çdo 4–6 orë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-035",
+    "question": "Infiltrati eozinofilik Löffler në pulmone mund të haset në:",
+    "answers": [
+      "Enterobiozë (oksiuriazë)",
+      "Teniazë",
+      "Askaridozë",
+      "Sepsis nga Salmonella"
+    ],
+    "correct": 2,
+    "explanation": "Larvat e Ascaris kalojnë nëpër mushkëri dhe shkaktojnë infiltrat eozinofilik kalimtar (sindromi Löffler)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-036",
+    "question": "Cili nga pohimet e mëposhtme është i vërtetë për stenozën hipertrofike të pilorit:",
+    "answers": [
+      "Të vjella që në lindje",
+      "Ekziston një interval pa shenja klinike ndërmjet lindjes dhe",
+      "Çrregullimeve të para",
+      "Ka prani të bilës në të vjella",
+      "Ka humbje të oreksit"
+    ],
+    "correct": 1,
+    "explanation": "Stenoza hipertrofike e pilorit ka interval të lirë pas lindjes: të vjellat nisin zakonisht në javët 2–6, nuk janë biliare dhe oreksi ruhet."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-037",
+    "question": "Nuk shkakton çrregullime malabsorbtive:",
+    "answers": [
+      "Alergjia nga proteinat e qumështit të lopës",
+      "Dermatiti atopik",
+      "Malnutricioni proteino-kalorik",
+      "Lambliaza"
+    ],
+    "correct": 1,
+    "explanation": "Dermatiti atopik është sëmundje e lëkurës dhe nuk dëmton thithjen intestinale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-038",
+    "question": "Sa është sasia e Tresolit që përdoret për rehidrim oral në dehidrimin e lehtë:",
+    "answers": [
+      "10 mg/kg peshë",
+      "20 mg/kg peshë",
+      "50 mg/kg peshë",
+      "100 mg/kg peshë"
+    ],
+    "correct": 2,
+    "explanation": "Në dehidrimin e lehtë ORS jepet rreth 50 ml/kg në 4 orë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-039",
+    "question": "Tetania në fëmijët e vegjël është pasojë e:",
+    "answers": [
+      "Rritjes së glicemisë",
+      "Uljes së kalciumit të jonizuar në gjak",
+      "Uljes së glicemisë",
+      "Rritjes së kalcemisë",
+      "Rritjes së transaminazave"
+    ],
+    "correct": 1,
+    "explanation": "Tetania shkaktohet nga ulja e kalciumit të jonizuar, që rrit ngacmueshmërinë neuromuskulare."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-040",
+    "question": "Shkaku më i shpeshtë i urtikarieve është:",
+    "answers": [
+      "Alergjia ushqimore",
+      "Infeksionet virale",
+      "Alergjia medikamentoze",
+      "Idiopatik- i pa njohur"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmijët shkaku më i shpeshtë i identifikueshëm i urtikarieve akute janë infeksionet virale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-041",
+    "question": "Prania e leukociteve në feçe vihet re në diarrenë nga:",
+    "answers": [
+      "Shigella",
+      "Viruset",
+      "Gabimet në ushqyerje",
+      "Helmimet ushqimore"
+    ],
+    "correct": 0,
+    "explanation": "Shigella invadon mukozën e kolonit, ndaj feçet përmbajnë leukocite (pus), mukus e gjak."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-042",
+    "question": "Provokimi i të vjellave ka kundërindikacion absolut në helmimet:",
+    "answers": [
+      "Ushqimore",
+      "Nga marrja e lëndëve kaustike",
+      "Nga paracetamoli",
+      "Nga valiumi"
+    ],
+    "correct": 1,
+    "explanation": "Me kaustikë të vjellat kundërindikohen, sepse substanca djeg përsëri ezofagun dhe rrit rrezikun e perforimit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-043",
+    "question": "Forma e dehidrimit (i lehtë-i mesëm-i rëndë) tek fëmija nuk vlerësohet me:",
+    "answers": [
+      "Matjen e presionit arterial",
+      "Thellimin e syve",
+      "Dhimbjen e kokës",
+      "Nivelin e fontanelës së madhe",
+      "Diurezën"
+    ],
+    "correct": 2,
+    "explanation": "Shkalla e dehidrimit vlerësohet me presionin arterial, sytë e thelluar, fontanelën dhe diurezën; dhimbja e kokës është subjektive."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-044",
+    "question": "Teniat janë:",
+    "answers": [
+      "Viruse",
+      "Baktere",
+      "Krimba",
+      "Myke"
+    ],
+    "correct": 2,
+    "explanation": "Teniat janë krimba (cestode), parazitë intestinalë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-045",
+    "question": "Shenja Trousseau lidhet me:",
+    "answers": [
+      "Hipokalceminë",
+      "Hipovitaminozën A",
+      "Hipovitaminozën K",
+      "Shokun anafilaktik",
+      "Dermatitin atopic"
+    ],
+    "correct": 0,
+    "explanation": "Shenja Trousseau (spazma e dorës \"dora e obstetrit\" pas fryrjes së manshetës) tregon hipokalcemi."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-046",
+    "question": "Doza e Adrenalinës subkutan për trajtimin e shokut anafilaktik është:",
+    "answers": [
+      "01 mg për çdo 10 kg peshë",
+      "05 mg për çdo 10 kg peshë",
+      "1 mg për çdo 10 kg peshë",
+      "10 mg për çdo 10 kg peshë"
+    ],
+    "correct": 0,
+    "explanation": "Adrenalina në anafilaksi jepet 0.01 mg/kg, pra 0.1 mg për çdo 10 kg peshë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-047",
+    "question": "Vlerësimi i moshës kockore bëhet më mirë me radiografinë e:",
+    "answers": [
+      "Gjurit",
+      "Artikulacionit radiokarpal",
+      "Kaviljes",
+      "Bërrylit",
+      "Artikulacionit koksofemoral"
+    ],
+    "correct": 1,
+    "explanation": "Mosha kockore vlerësohet me grafi të dorës dhe kyçit (radiokarpal) të majtë, ku ka shumë bërthama osifikimi."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-048",
+    "question": "Për hipotiroidizmin kongenital janë karakteristike të gjitha me përjashtim të:",
+    "answers": [
+      "Fontanela anteriore e posteriore shumë të mëdha",
+      "Vonesë në pjekurinë skeletike",
+      "Ikter",
+      "Hipertension arterial"
+    ],
+    "correct": 3,
+    "explanation": "Hipotiroidizmi kongjenital jep fontanela të mëdha, vonesë të pjekurisë kockore dhe ikter të zgjatur; hipertensioni arterial nuk është tipik."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-049",
+    "question": "Problemi nutricional më kritik i moshës parashkollore në të gjithë botën është:",
+    "answers": [
+      "Malnutricioni i karbohidrateve",
+      "Malnutricioni i yndyrnave",
+      "Malnutricioni proteinik",
+      "Malnutricioni i mineraleve",
+      "Obeziteti"
+    ],
+    "correct": 2,
+    "explanation": "Problemi më kritik ushqyes në moshën parashkollore në botë është malnutricioni proteinik/protein-energjetik."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-050",
+    "question": "Lavazhi gastrik është i kundërindikuar në marrjen e:",
+    "answers": [
+      "Aspirinës",
+      "Valiumit",
+      "Lëndëve acide",
+      "Vitaminave",
+      "Medikamenteve antihypertensive"
+    ],
+    "correct": 2,
+    "explanation": "Lavazhi gastrik kundërindikohet me acide/baza kaustike, sepse sonda mund të perforojë ezofagun e djegur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-051",
+    "question": "Në dehidrimin e rëndë në 2-3 orët e para të rehidrimit nuk jepet:",
+    "answers": [
+      "Solucion Ringer Lactat",
+      "Solucion bikarbonat natriumi [NAHCO3]",
+      "Valium",
+      "Solucion fiziologjik NACL 09% + solucion klorur kaliumi KCL 75%"
+    ],
+    "correct": 2,
+    "explanation": "Rehidrimi i rëndë bëhet me Ringer laktat ose fiziologjik (+ elektrolite); diazepami nuk është pjesë e rehidrimit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-052",
+    "question": "Thithja e kalciumit në zorrë varet nga:",
+    "answers": [
+      "Hormonet e tiroides",
+      "Insulina",
+      "Vitamina D",
+      "Përqëndrimi në gjak i vitaminës C",
+      "Testosteroni"
+    ],
+    "correct": 2,
+    "explanation": "Vitamina D (kalcitrioli) nxit sintezën e proteinave transportuese të kalciumit në zorrë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-053",
+    "question": "Cili nga pohimet është i vërtetë për dermatitin atopik:",
+    "answers": [
+      "Është sëmundje me predipozitë të qartë trashëguese",
+      "Lidhet me praninë e parazitëve intestinalë",
+      "Prek kryesisht adoleshentët",
+      "Mjekohet me barna anti mykotikë",
+      "Lë imunitet të përjetshëm"
+    ],
+    "correct": 0,
+    "explanation": "Dermatiti atopik ka predispozitë të qartë familjare (atopi: astmë, rinit, ekzemë) dhe fillon zakonisht te foshnjat."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-054",
+    "question": "Cila nga shenjat e mëposhtme dëshmon për stenozë hipertrofike të pilorit:",
+    "answers": [
+      "Të vjella biliare",
+      "Anoreksia",
+      "Diarrea",
+      "Të vjella ushqimore pas ushqyerjes",
+      "Acidoza metabolike"
+    ],
+    "correct": 3,
+    "explanation": "Stenoza e pilorit jep të vjella ushqimore me presion menjëherë pas ushqyerjes; alkaloza metabolike hipokloremike, jo acidoza."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-055",
+    "question": "Çfarë vë në dukje koprokultura:",
+    "answers": [
+      "Viruset",
+      "Myket",
+      "Parazitet",
+      "Protozoarët"
+    ],
+    "correct": 1,
+    "explanation": "Koprokultura rrit mikroorganizma në terrene kulture: baktere dhe myke (Candida); viruset dhe parazitët kërkojnë metoda të tjera."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-056",
+    "question": "Kwashiorkor:",
+    "answers": [
+      "Është sëmundje infektive bakteriale",
+      "Shkaktohet nga marrja e pamjaftueshme e yndyrnave",
+      "Shkaktohet nga krimbat e rrumbullakët intestinalë",
+      "Shkaktohet nga marrja e pamjaftueshme e proteinave e shoqëruar me marrje disi të mjaftueshme të kalorive"
+    ],
+    "correct": 3,
+    "explanation": "Kwashiorkor është mungesë e rëndë proteinash me kalori relativisht të mjaftueshme; jep edema dhe hepatomegali."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-057",
+    "question": "Në diarrenë akute me mukus e gjak përdoren:",
+    "answers": [
+      "Antidiarreikët",
+      "Antiemetikët",
+      "Antibiotikët",
+      "Opiatet",
+      "Mukolitikët"
+    ],
+    "correct": 2,
+    "explanation": "Diarreja me mukus e gjak (dizenteri) ka shkak bakterial invaziv, ndaj trajtohet me antibiotikë; antidiarreikët e opiatet kundërindikohen."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-058",
+    "question": "Dhënia e vitaminës K tek i porsalinduri duhet të jetë:",
+    "answers": [
+      "Sistemike për cdo të porsalindur",
+      "E këshillueshme",
+      "E panevojshme tek fëmija që ushqehet me gji",
+      "Vetëm në rast hemorragjie të jashtme",
+      "Vetëm kur fëmija lind prematur"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina K jepet profilaktikisht çdo të porsalinduri për të parandaluar sëmundjen hemorragjike nga mungesa e saj."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-059",
+    "question": "Në rakit është karakteristike:",
+    "answers": [
+      "Hipokalcemia",
+      "Proteinuria",
+      "Anemia",
+      "Hiperglicemia",
+      "Hiperkalcemia"
+    ],
+    "correct": 0,
+    "explanation": "Në rakit mungesa e vitaminës D ul thithjen e kalciumit, ndaj hipokalcemia (me hipofosfatemi) është karakteristike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-060",
+    "question": "Sa është sasia e likideve për mbushjen e shtratit vaskular në dehidrimin e mesëm:",
+    "answers": [
+      "10 ml/kg peshë",
+      "20 ml/kg peshë",
+      "50 ml/kg peshë",
+      "90 ml/kg peshë"
+    ],
+    "correct": 1,
+    "explanation": "Shtrati vaskular mbushet me bolus kristaloidësh 20 ml/kg, që përsëritet sipas nevojës."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-061",
+    "question": "Hipotiroidizmi kongenital mjekohet me:",
+    "answers": [
+      "Hormonin e rritjes",
+      "L-tyroksine",
+      "Kortizonikë",
+      "Insulinë",
+      "Nuk ka mjekim"
+    ],
+    "correct": 1,
+    "explanation": "Hipotiroidizmi kongjenital mjekohet me L-tiroksinë sa më herët, për të parandaluar prapambetjen mendore."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-062",
+    "question": "Për stenozën hipertrofike të pilorit janë të vërteta të gjitha përveç:",
+    "answers": [
+      "Është më e shpeshtë në meshkuj",
+      "Fillimisht të vjellat janë gojë-gojë pastaj presioni shtohet",
+      "Të vjellat janë biliare",
+      "Rritja e fëmijës dëmtohet nga kjo patologji",
+      "Zakonisht shfaqet në muajt e parë të jetës"
+    ],
+    "correct": 2,
+    "explanation": "Në stenozën e pilorit obstruksioni është para duodenit, ndaj të vjellat nuk përmbajnë bilë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-063",
+    "question": "Cili nga çrregullimet e mëposhtme është i pranishëm në shokun hipovolemik:",
+    "answers": [
+      "Edema të shprehura",
+      "Hiperglicemi",
+      "Hiperalbuminemi",
+      "Acidozë metabolike"
+    ],
+    "correct": 3,
+    "explanation": "Në shokun hipovolemik perfuzioni i dobët çon në metabolizëm anaerob dhe acidozë metabolike laktike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-064",
+    "question": "Janë shenja të rakitit të gjitha me përjashtim të:",
+    "answers": [
+      "Kraniotabes",
+      "Ngadalësimit të rritjes",
+      "Sulkusit të Harrisonit",
+      "Skorbutit",
+      "Tespiet rakitike"
+    ],
+    "correct": 3,
+    "explanation": "Kraniotabesi, vonesa e rritjes, brazda Harrison dhe \"rruazat rakitike\" janë shenja të rakitit; skorbuti vjen nga mungesa e vitaminës C."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-065",
+    "question": "Çrregullimet alergjike mund të mjekohen me sukses me të gjitha mënyrat e mëposhtme me përjashtim të:",
+    "answers": [
+      "Mënjanimit të kontaktit me alergjenin",
+      "Mjekimit adekuat farmakologjik [adrenalinë anihistaminikë]",
+      "Përdorimit të barnave antimikrobike",
+      "Përdorimit të bronkodilatatorëve"
+    ],
+    "correct": 2,
+    "explanation": "Alergjitë trajtohen duke shmangur alergjenin, me adrenalinë, antihistaminikë e bronkodilatatorë; antimikrobikët nuk veprojnë mbi mekanizmin alergjik."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-066",
+    "question": "Karboni aktiv përdoret për trajtimin e:",
+    "answers": [
+      "Intoksikacioneve në fëmijë",
+      "Hipokalcemisë",
+      "Diarresë dhe/ose të vjellave",
+      "Hipokalcemisë",
+      "Hipotiroidizmit"
+    ],
+    "correct": 0,
+    "explanation": "Karboni aktiv thith toksinat në lumenin intestinal dhe përdoret në intoksikime."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-067",
+    "question": "Sindromi Reye lidhet me përdorimin e:",
+    "answers": [
+      "Aspirinës",
+      "Aminofilinës",
+      "Amfetaminës",
+      "Antibiotikëve",
+      "Antimykotikëve"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina te fëmijët me infeksione virale (grip, varicelë) lidhet me sindromin Reye (encefalopati + steatozë hepatike)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-068",
+    "question": "Doza e paracetamolit për uljen e temperaturës në fëmijë është:",
+    "answers": [
+      "5 mg/kg në një marrje",
+      "10 mg/kg në një marrje",
+      "15 mg/kg në një marrje",
+      "20 mg/kg në një marrje"
+    ],
+    "correct": 2,
+    "explanation": "Doza antipiretike e paracetamolit është 10–15 mg/kg për marrje; 15 mg/kg është doza efektive standarde."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-069",
+    "question": "Për paralizat e poliomielitit nuk është e vërtetë që:",
+    "answers": [
+      "Janë flakside",
+      "Janë simetrike",
+      "Janë të përherëshme",
+      "Janë proksimale",
+      "Janë ascendente"
+    ],
+    "correct": 1,
+    "explanation": "Paralizat e poliomielitit janë flakside, asimetrike, kryesisht proksimale dhe shpesh me pasoja të përhershme."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-070",
+    "question": "Njëra nga shenjat e mëposhtme nuk bën pjesë në kriteret madhore të Ethes Reumatizmale Akute:",
+    "answers": [
+      "Carditis",
+      "Poliarthritis",
+      "Bradikardia",
+      "Chorea minor",
+      "Eritema nodoze"
+    ],
+    "correct": 2,
+    "explanation": "Kriteret madhore Jones: kardit, poliartrit, kore minor, eritemë margjinata dhe nodula subkutane. Bradikardia nuk është kriter."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-071",
+    "question": "Shkakton anemi ferriprive:",
+    "answers": [
+      "Hemofilia",
+      "Talasemia",
+      "Papajtueshmëria nga faktori Rh",
+      "Nënushqyerja",
+      "Pneumonia"
+    ],
+    "correct": 3,
+    "explanation": "Anemia ferriprive vjen nga mungesa e hekurit, shpesh nga ushqyerja e pamjaftueshme; talasemia dhe hemofilia kanë mekanizma të tjerë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-072",
+    "question": "Në cilën moshë hasen më shpesh konvulsionet febrile:",
+    "answers": [
+      "Tek i porsalinduri",
+      "Nga muaji i parë në muajin e pestë të jetës",
+      "6 muaj - 5 vjeç",
+      "Nga 6 në 12 vjeç",
+      "Pas moshës 12 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Konvulsionet febrile shfaqen më shpesh në moshën 6 muaj – 5 vjeç."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-073",
+    "question": "Nuk është e vërtetë për Bronkiolitin:",
+    "answers": [
+      "Takipne",
+      "Cianozë",
+      "Tirazh",
+      "Wheezing",
+      "Dispne inspiratore"
+    ],
+    "correct": 4,
+    "explanation": "Bronkioliti prek rrugët e vogla dhe jep dispne ekspiratore me fishkëllimë; dispneja inspiratore është tipike për obstruksionin e sipërm (krup)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-074",
+    "question": "Shoku anafilaktik nuk trajtohet me :",
+    "answers": [
+      "Adrenalinë",
+      "Inhalacion me bronkodilatatorë",
+      "Kortizonikë",
+      "Antihistaminikë",
+      "Antibiotikë"
+    ],
+    "correct": 4,
+    "explanation": "Antibiotikët nuk kanë rol në anafilaksi; trajtimi bëhet me adrenalinë, bronkodilatatorë, kortikosteroidë dhe antihistaminikë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-075",
+    "question": "Diagnoza etiologjike e faringotonsilitit streptokoksik β–hemolitik të grupit A bëhet me:",
+    "answers": [
+      "Hemokulturë",
+      "Kulturë fyti",
+      "Urokulturë",
+      "Gjak komplet"
+    ],
+    "correct": 1,
+    "explanation": "Diagnoza etiologjike e faringotonsilitit me streptokok β-hemolitik grupi A bëhet me kulturë fyti (ose test i shpejtë antigjenik)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-076",
+    "question": "Karakteristika klinike të infeksionit nga Hepatiti A janë të gjitha përveç:",
+    "answers": [
+      "Periudha e inkubacionit është 15-50 ditë",
+      "Klinika ka manifestime të shumta ekstrahepatike",
+      "Transmetimi është fekal-oral",
+      "Infeksioni manifestohet me rritje të transaminazave dhe të",
+      "Infeksioni nuk ka asnjëherë prirje për t'u kronicizuar"
+    ],
+    "correct": 1,
+    "explanation": "Hepatiti A ka inkubacion 15–50 ditë, transmetim fekal-oral, rritje të transaminazave dhe nuk kronicizohet; manifestimet ekstrahepatike janë të rralla."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-077",
+    "question": "Doza e diazepamit për trajtimin e një krize konvulsive është:",
+    "answers": [
+      "01 mg/kg në një marrje",
+      "03 mg/kg në një marrje",
+      "05 mg/kg në një marrje",
+      "5 mg/kg në një marrje",
+      "10 mg/kg në një marrje"
+    ],
+    "correct": 1,
+    "explanation": "Diazepami në krizë konvulsive jepet 0.3 mg/kg IV (rektal 0.5 mg/kg)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-078",
+    "question": "Kolla lehëse është karakteristikë e:",
+    "answers": [
+      "Tonsilitit",
+      "Pertusit",
+      "Astmës bronkiale",
+      "Laringitit",
+      "Bronkiolitit"
+    ],
+    "correct": 3,
+    "explanation": "Kolla \"lehëse\" me stridor është tipike e laringitit/laringotrakeitit (krupit), nga edema subglotike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-079",
+    "question": "Rash rozë temperaturë subfebrile limfadenopati cervikale - flet për:",
+    "answers": [
+      "Skarlatinë",
+      "Rubeolë",
+      "Fruth",
+      "Varicelë",
+      "Parotid"
+    ],
+    "correct": 1,
+    "explanation": "Rubeola jep rash rozë që përhapet nga fytyra, temperaturë të lehtë dhe limfadenopati retroaurikulare/cervikale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-080",
+    "question": "Herpes zoster shkaktohet nga:",
+    "answers": [
+      "Virusi herpes simplex",
+      "Virusi i varicelës",
+      "Virusi i hepatitit",
+      "Virusi HIV",
+      "Vaksinimi"
+    ],
+    "correct": 1,
+    "explanation": "Herpes zoster vjen nga riaktivizimi i virusit varicela-zoster që mbetet latent në ganglionet sensoriale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-081",
+    "question": "Nuk transmetohen me rrugë fekal-orale:",
+    "answers": [
+      "Poliomieliti",
+      "Hepatiti viral B",
+      "Hepatiti viral A",
+      "Hepatiti viral E"
+    ],
+    "correct": 1,
+    "explanation": "Hepatiti B transmetohet me gjak, rrugë seksuale dhe nga nëna te fëmija; polio, HAV dhe HEV kalojnë fekal-oral."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-082",
+    "question": "Doza e ibuprofenit për trajtimin ethes në fëmijë është:",
+    "answers": [
+      "01 mg/kg në një marrje",
+      "05 mg/kg në një marrje",
+      "1 mg/kg në një marrje",
+      "10 mg/kg në një marrje",
+      "20 mg/kg në një marrje"
+    ],
+    "correct": 3,
+    "explanation": "Ibuprofeni antipiretik te fëmijët jepet 5–10 mg/kg për marrje, çdo 6–8 orë; 10 mg/kg është doza efektive."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-083",
+    "question": "Cili nga pohimet e mëposhtme nuk është i vërtetë për shokun anafilaktik:",
+    "answers": [
+      "Klinika varet nga rruga e futjes së antigjenit",
+      "Eshtë situatë urgjente që prek shumë organe e sisteme",
+      "Trajtimi i zgjedhur është ultrakorteni ose prednisoloni iv ose im",
+      "Seksi femër preket më tepër",
+      "Shmangia e kontaktit me antigjenin shkaktar është e rëndësishme"
+    ],
+    "correct": 2,
+    "explanation": "Mjekimi i zgjedhur dhe i parë i shokut anafilaktik është adrenalina IM; kortikosteroidët janë ndihmës dhe veprojnë ngadalë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-084",
+    "question": "Forma më e rëndë e difterisë është:",
+    "answers": [
+      "Difteria faringeale",
+      "Difteria nazale",
+      "Difteria e konjuktivës",
+      "Difteria laringeale",
+      "Difteria kutane"
+    ],
+    "correct": 3,
+    "explanation": "Difteria laringeale është më e rrezikshmja, sepse membrana mund të bllokojë rrugët e frymëmarrjes dhe të shkaktojë asfiksi."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-085",
+    "question": "Talasemia major nuk ka:",
+    "answers": [
+      "Splenomegali",
+      "Qeliza me shenjë",
+      "HBF të rritur",
+      "Pakësim të nivelit të hekurit në gjak",
+      "Rritje të nivelit të bilirubinës në gjak"
+    ],
+    "correct": 3,
+    "explanation": "Te talasemia major hekuri është i rritur (hemoliza dhe transfuzionet çojnë në mbingarkesë), jo i ulur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-086",
+    "question": "Meningiti bakterial nuk ka karakteristike në LCS:",
+    "answers": [
+      "Rritjen e neutrofileve",
+      "Rritjen e numrit të qelizave",
+      "Uljen e glukozës",
+      "Uljen e proteinave",
+      "Shtimin e presionit të likuorit"
+    ],
+    "correct": 3,
+    "explanation": "Në meningitin bakterial proteinat në LCS rriten, glukoza ulet, ka neutrofili dhe presion të rritur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-087",
+    "question": "Për Hemofilinë A nuk është vërtetë:",
+    "answers": [
+      "Vjen nga mungesa e faktorit VIII",
+      "Karakterizohet nga hemartroza",
+      "Eshtë sëmundje autozomale recesive",
+      "Mund të ketë hemorragji intrakraniale",
+      "Mund të shkaktojë anemizim të thellë të pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Hemofilia A trashëgohet e lidhur me kromozomin X (recesive), ndaj prek kryesisht meshkujt."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-088",
+    "question": "Nuk është shenjë e insuficiencës kardiake:",
+    "answers": [
+      "Takipnea",
+      "Kardiomegalia",
+      "Hepatomegalia",
+      "Poliuria",
+      "Ekstremitetet e ftohta"
+    ],
+    "correct": 3,
+    "explanation": "Insuficienca kardiake jep oligurí nga perfuzioni i ulët renal, jo poliuri."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-089",
+    "question": "Cila nga enzimat e mëposhtme rritet në parotit:",
+    "answers": [
+      "Fosfataza alkaline",
+      "Transaminazat",
+      "Amilaza",
+      "Lipaza"
+    ],
+    "correct": 2,
+    "explanation": "Parotiti (shytat) prek gjëndrat e pështymës, ndaj rritet amilaza serike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-090",
+    "question": "Janë të vërteta për Hemofilinë B të gjitha me përjashtim të:",
+    "answers": [
+      "Nuk dallohet klinikisht nga hemofilia A",
+      "Niveli i faktorit IX është i ulur",
+      "Shfaqet klinikisht vetëm tek vajzat",
+      "Trashëgohet në mënyrë autozomale recesive"
+    ],
+    "correct": 2,
+    "explanation": "Hemofilia B trashëgohet e lidhur me kromozomin X, ndaj shfaqet klinikisht te djemtë, ndërsa vajzat zakonisht janë bartëse."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-091",
+    "question": "Në rastin e epiglotitit duhet shmangur:",
+    "answers": [
+      "Matja e temperaturës",
+      "Oksigjenimi",
+      "Shikimi i fytit me spatul",
+      "Aerozoloterapia me adrenalinë",
+      "Thithja e avujve nga një enë me ujë që vlon"
+    ],
+    "correct": 2,
+    "explanation": "Te epiglotiti shikimi i fytit me spatul mund të provokojë laringospazmë dhe bllokim total të rrugëve ajrore."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-092",
+    "question": "Hb që gjendet në sasi më të madhe tek i porsalinduri është:",
+    "answers": [
+      "Hba",
+      "Hba2",
+      "Hbf",
+      "Hbs"
+    ],
+    "correct": 2,
+    "explanation": "Te i porsalinduri mbizotëron hemoglobina fetale (HbF), që zëvendësohet gradualisht nga HbA në muajt e parë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-093",
+    "question": "Mjekimet e mëposhtme janë të dobishme në laringotrakeobronkitin akut me përjashtim të:",
+    "answers": [
+      "Rritja e lagështisë së mjedisit",
+      "Aerozoloterapia me adrenalinë",
+      "Oksigjenoterapia",
+      "Antitusivët (frenuesit e kollës)"
+    ],
+    "correct": 3,
+    "explanation": "Në krup trajtimi bëhet me lagështi, adrenalinë inhalatore, oksigjen (dhe kortikosteroid); antitusivët nuk kanë vlerë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-094",
+    "question": "Shkaktarë të anginës purulente janë:",
+    "answers": [
+      "Viruset",
+      "Streptokoku",
+      "Mykoplazma",
+      "Ndotësit ambientalë",
+      "Lamblia"
+    ],
+    "correct": 1,
+    "explanation": "Angina purulente (eksudative) bakteriale shkaktohet kryesisht nga streptokoku β-hemolitik grupi A."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-095",
+    "question": "Ethja në fëmijë trajtohet me të gjitha mënyrat e mëposhtme me përjashtim të:",
+    "answers": [
+      "Ibuprofen",
+      "Paracetamol",
+      "Aspirinë",
+      "Kompresa",
+      "Banja me ujë në temperaturë 3 gradë C më të ulët se ajo trupore"
+    ],
+    "correct": 2,
+    "explanation": "Aspirina nuk përdoret për ethe te fëmijët për shkak të rrezikut të sindromit Reye."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-096",
+    "question": "Në trajtimin e bronkiolitit akut kanë vlerë të gjitha me përjashtim të:",
+    "answers": [
+      "Inhalacionit me bronkodilatatorë",
+      "Mjekimit me antibiotikë",
+      "Oksigjenoterapisë",
+      "Trajtimit të ethes me antipiretikë",
+      "Mjekimit me kortikosteroidë"
+    ],
+    "correct": 1,
+    "explanation": "Bronkioliti është viral (RSV), ndaj antibiotikët nuk kanë vlerë pa infeksion bakterial shoqërues."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-097",
+    "question": "Orkiti është komplikacion i:",
+    "answers": [
+      "Skarlatinës",
+      "Parotitit",
+      "Varicelës",
+      "Fruthit",
+      "Pertusit"
+    ],
+    "correct": 1,
+    "explanation": "Orkiti është komplikacion tipik i parotitit epidemik, sidomos pas pubertetit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-098",
+    "question": "Në cilën moshë hasen më shpesh konvulsionet febrile:",
+    "answers": [
+      "Tek i porsalinduri",
+      "Nga 6 muaj në 5 vjeç",
+      "Nga 6 në 12 vjeç",
+      "Pas moshës 12 vjeçare"
+    ],
+    "correct": 1,
+    "explanation": "Konvulsionet febrile shfaqen më shpesh në moshën 6 muaj – 5 vjeç."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-099",
+    "question": "Shenja Brudzinski është pozitive në:",
+    "answers": [
+      "Parotit",
+      "Miokardit",
+      "Meningit",
+      "Insuficiencë renale",
+      "Hepatit"
+    ],
+    "correct": 2,
+    "explanation": "Shenja Brudzinski (fleksioni i qafës shkakton fleksion të këmbëve) tregon irritim meningeal, si në meningit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-100",
+    "question": "Fëmijet që lindin në javën e 32-të të shtatëzanisë:",
+    "answers": [
+      "Kanë peshë të madhe trupore",
+      "Lindin pa flokë",
+      "Janë fëmijë prematurë",
+      "Organet janë të pa zhvilluara plotësisht"
+    ],
+    "correct": 2,
+    "explanation": "Lindja në javën e 32 është para 37 javësh, prandaj fëmija është prematur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-101",
+    "question": "Paraliza obstetrikale e të porsalindurit nënkupton:",
+    "answers": [
+      "Prekje të pleksusit brakial",
+      "Zvogëlim të sensibilitetit në gjysmën e trupit",
+      "Paralizë të gjymtyrëve të poshtme",
+      "Dobësi muskulare në gjymtyrët e poshtme"
+    ],
+    "correct": 0,
+    "explanation": "Paraliza obstetrikale është dëmtim i pleksusit brakial gjatë lindjes (Erb-Duchenne, Klumpke)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-102",
+    "question": "Një fëmijë distonik karakterizohet nga:",
+    "answers": [
+      "Ndryshime të mëdha të tonusit muskular",
+      "Ndryshime në gjatësi të gjymtyrëve të poshtme",
+      "Ç'rregullime të sensibilitetit",
+      "Vështirësi në komunikim"
+    ],
+    "correct": 0,
+    "explanation": "Fëmija distonik ka luhatje të mëdha dhe të pavullnetshme të tonusit muskular, me qëndrime anormale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-103",
+    "question": "Qëllimi kryesor i trajtimit fizioterapeutik të fëmijes me prekje të pleksusit brakial është:",
+    "answers": [
+      "Funksionaliteti në ecje",
+      "Përmirësimi i ekuilibrit në statik dhe dinamik",
+      "Funksionaliteti i gjymtyrës së sipërme të prekur",
+      "Përforcimi i muskujve të trungut"
+    ],
+    "correct": 2,
+    "explanation": "Pleksusi brakial inervon gjymtyrën e sipërme, ndaj synimi është rikthimi i funksionit të krahut të prekur."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-104",
+    "question": "Në deformimin e shputës \"pied bot equino varus\" kemi:",
+    "answers": [
+      "Fleksion dorsal të theksuar dhe ekstension të gishtave",
+      "Fleksion plantar inversion dhe adduksion të parashputë",
+      "Sheshim të harkut intern të këmbës",
+      "Ana e prekur ka numër më të madh se tjetra"
+    ],
+    "correct": 1,
+    "explanation": "Këmba ekuino-varus ka fleksion plantar (ekuinizëm), inversion të thembrës (varus) dhe adduksion të parakëmbës."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-105",
+    "question": "Në një fëmije spastik qëllimi kryesor i trajtimit është:",
+    "answers": [
+      "Rritja e tonusit muskulor",
+      "Zvogëlimi i tonusit muskulor",
+      "Përforcimi muskular",
+      "Puna me ekuilibrin dhe propriocepsionin"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmija spastik qëllimi kryesor është ulja e tonusit për të lejuar lëvizje më funksionale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-106",
+    "question": "Në rastin e një tortikolis kongenital mund të kemi:",
+    "answers": [
+      "Deformim të shputës ekuino varus",
+      "Spasticitet",
+      "Prapambetje mendore",
+      "Prezencën e plagiocefalisë"
+    ],
+    "correct": 3,
+    "explanation": "Te tortikolisi kongjenital foshnja mban kokën gjithmonë në të njëjtin drejtim, gjë që shkakton plagiocefali pozicionale."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-107",
+    "question": "Një nga rolet e fizioterapistit në një fëmijë me tortikolis kongenital është:",
+    "answers": [
+      "Të këshillojë prindërit për mënyrën e mbajtjes dhe kujdesjen e",
+      "Të ndërhyje në politikat qeverisëse",
+      "Të shoqëroje fëmijën cdo ditë në shtëpi",
+      "Të kërkojë përkrahje sociale"
+    ],
+    "correct": 0,
+    "explanation": "Fizioterapisti i mëson prindërit si ta mbajnë, pozicionojnë dhe stimulojnë fëmijën nga ana e kufizuar."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-108",
+    "question": "Testi më i shpeshtë që realizohet në fëmijët me luksacion kongenital të kokso-femoralit është:",
+    "answers": [
+      "Testi i \"Ortolanit \"",
+      "Shkalla \"Aushworth \"",
+      "Testi \"Up and GO\"",
+      "Testi i \"14 metrave\""
+    ],
+    "correct": 0,
+    "explanation": "Testi Ortolani (dhe Barlow) përdoret për depistimin e displazisë/luksacionit kongjenital të kofshës te foshnjat."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-109",
+    "question": "Në rastin e një luksacioni kongenital të kokso-femoralit \"pozicioni i stabilitetit\" ose pozicioni i korrigjimit është:",
+    "answers": [
+      "Ektension",
+      "Fleksion abduksion rrotacion ekstern",
+      "Rrotacion intern",
+      "Fleksion i gjurit"
+    ],
+    "correct": 1,
+    "explanation": "Pozicioni i stabilitetit është fleksion, abduksion dhe rrotacion ekstern i kofshës, që e qendërzon kokën femorale në acetabul (si me jastëkun Pavlik)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-110",
+    "question": "Hipotonia është:",
+    "answers": [
+      "Ulje të tonusit muskular",
+      "Rritje të tonusit muskular",
+      "Lëvizje të pavullnetshme",
+      "Vështirësi respiratore"
+    ],
+    "correct": 0,
+    "explanation": "Hipotonia është ulje e tonusit muskular (foshnja \"kukull lecke\")."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-111",
+    "question": "Gjatë një seance të fizioterapisë stimulimi me lodra i fëmijës:",
+    "answers": [
+      "Bëhet në kuadër të terapisë",
+      "Bëhet që fëmija të mos qajë",
+      "Bëhet për të kënaqur prindërit",
+      "Nuk duhet të bëhet"
+    ],
+    "correct": 0,
+    "explanation": "Lodrat janë mjet terapeutik: motivojnë fëmijën dhe nxisin lëvizjet e synuara në seancë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-112",
+    "question": "Një fëmijë hiperaktiv prezanton:",
+    "answers": [
+      "Vështirësi në ecje",
+      "Deficiencë auditive",
+      "Deficit të vëmëndjes dhe impulsivitet motorik",
+      "Probleme të aparatit tretës"
+    ],
+    "correct": 2,
+    "explanation": "Fëmija me ADHD ka deficit të vëmendjes, hiperaktivitet dhe impulsivitet."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-113",
+    "question": "Në një rast me Spina Bifida mielomeningocele:",
+    "answers": [
+      "Shpesh është asimptomatike",
+      "Nuk ka nevojë për trajtim vetëm mbikqyrje",
+      "Nuk prezanton probleme neurologjike",
+      "Prezanton probleme neurologjike të rënda"
+    ],
+    "correct": 3,
+    "explanation": "Mielomeningocela është forma më e rëndë e spina bifidës, me paralizë, çrregullime sfinkteriale dhe shpesh hidrocefali."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-114",
+    "question": "Frika dhe tmerret e natës hasen kryesisht tek fëmijet:",
+    "answers": [
+      "0-12 muajsh",
+      "2-3 vjeç",
+      "Parashkollorët",
+      "Adoleshentët"
+    ],
+    "correct": 2,
+    "explanation": "Frika dhe tmerret e natës hasen kryesisht te fëmijët parashkollorë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-115",
+    "question": "Cila nga patologjitë e mëposhtme është multifaktoriale:",
+    "answers": [
+      "Autizmi",
+      "Prapambetja mendore",
+      "Çrregullim i vëmendjes së pamjaftuar me hiperaktivitet",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Autizmi, prapambetja mendore dhe ADHD kanë shkaqe multifaktoriale (gjenetike, mjedisore, perinatale)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-116",
+    "question": "Depresioni tek fëmijet mund të shfaqet si rezultat i:",
+    "answers": [
+      "Imbalancës së disa përbërësve kimike në regjione të caktuara",
+      "Infeksioneve të shpeshta virale",
+      "Përdorimit të vaksinave",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Depresioni lidhet me çekuilibër të neurotransmetuesve (serotoninë, noradrenalinë) në rajone të caktuara të trurit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-117",
+    "question": "Belbëzimi është:",
+    "answers": [
+      "Çrregullim i perceptimit",
+      "Çrregullim i rrjedhshmërisë në të folur",
+      "Çrregullim i konjicionit",
+      "Çrregullim afektiv"
+    ],
+    "correct": 1,
+    "explanation": "Belbëzimi është çrregullim i rrjedhshmërisë së të folurit: përsëritje, zgjatje dhe blloqe."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-118",
+    "question": "Gjeni përgjigjen e pasaktë për autizmin:",
+    "answers": [
+      "Sëmundje e moshës fëminore",
+      "C'rregullim pervaziv i zhvillimit",
+      "Diagnostikohet për herë të parë para moshës 3 vjeç",
+      "Mjekimi i zgjedhur është ai medikamentoz"
+    ],
+    "correct": 3,
+    "explanation": "Autizmi trajtohet kryesisht me ndërhyrje edukative-sjellore e logopedike; barnat përdoren vetëm për simptoma shoqëruese."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-119",
+    "question": "Gjeni përgjigjen e pasaktë: Pavëmendja e një fëmije me çrregullim të vëmendjes së pamjaftuar konsiston kur:",
+    "answers": [
+      "Shpesh nuk u kushton vëmendje detajeve ose bën gabime nga pakujdesia",
+      "Shpesh ka vështirësi për t'u përqëndruar tek detyrat apo tek loja",
+      "Shpesh pret me durim rradhën e tij për të vepruar",
+      "Shpesh nuk dëgjon kur i flitet direkt"
+    ],
+    "correct": 2,
+    "explanation": "Pritja me durim e radhës nuk është shenjë e ADHD; fëmija me ADHD e ka të vështirë të presë radhën (impulsivitet)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-120",
+    "question": "Cila nga patologjitë e mëposhtme mund të jetë e shoqëruar edhe me epilepsi:",
+    "answers": [
+      "Autizmi",
+      "Çrregullimi i vëmendjes së pamjaftuar me hiperaktivitet",
+      "Depresioni fëminor",
+      "Psikozat infantile"
+    ],
+    "correct": 0,
+    "explanation": "Rreth 20–30% e personave me autizëm zhvillojnë epilepsi, sidomos në fëmijëri të hershme dhe adoleshencë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-121",
+    "question": "Çrregullimet e të nxënit karakterizohen nga:",
+    "answers": [
+      "Funksionim akademik i ulur në krahasim me moshën kronologjike të fëmijës",
+      "Disfunksion semantico - pragmatic",
+      "Disfunksion fonologjik",
+      "Koordinim motor që është shumë poshtë asaj të llogaritur për moshën kronologjike dhe inteligjencës së matur të personit"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimet e të nxënit karakterizohen nga arritje akademike nën nivelin e pritur për moshën dhe inteligjencën."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-122",
+    "question": "Terapitë më të përdorshme në autizëm janë të gjitha përveç:",
+    "answers": [
+      "ABA (Applied Behavioural Analysis)",
+      "Terapia e muzikës",
+      "Floor-Time",
+      "Akupunktura"
+    ],
+    "correct": 3,
+    "explanation": "ABA, terapia e muzikës dhe Floor-Time përdoren në autizëm; akupunktura nuk është terapi e bazuar në evidencë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-123",
+    "question": "Autizmi infantil është një çrregullim pervaziv i zhvillimit i përcaktuar nga deficite në tre fusha kryesore përveç njërës:",
+    "answers": [
+      "Aftësitë sociale empatia dhe të kuptuarit e tjetrit",
+      "Aspekte karakteristike fizike",
+      "Komunikimi verbal dhe joverbal si dhe imagjinata",
+      "Fleksibiliteti konjitiv dhe në sjellje"
+    ],
+    "correct": 1,
+    "explanation": "Tre fushat e autizmit janë: socialja, komunikimi/imagjinata dhe fleksibiliteti i sjelljes; s'ka tipare fizike karakteristike."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-124",
+    "question": "Cila nga shifrat e mëposhtme tregon frekuencën e prapambetjes mendore të rëndë te personat e diagnostikuar me prapambetje mendore:",
+    "answers": [
+      "1%",
+      "7%",
+      "12%",
+      "80%"
+    ],
+    "correct": 1,
+    "explanation": "Shumica e rasteve me prapambetje mendore janë të lehta (~85%); format e rënda përbëjnë një pjesë të vogël, rreth 7%."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-125",
+    "question": "Cila nga raportimet e mëposhtme në lidhje me hasjen e eneurezës nocturnae sipas grupmoshës është i gabuar:",
+    "answers": [
+      "1% e fëmijëve te moshes 5 vjeç",
+      "3% e fëmijëve deri 8 vjeç",
+      "4% e fëmijëve deri 14 vjeç",
+      "10% e fëmijëve deri 18 vjeç"
+    ],
+    "correct": 3,
+    "explanation": "Enureza nokturne ulet me moshën dhe në 18 vjeç prek rreth 1%; 10% në këtë moshë nuk përputhet me evolucionin e saj."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-126",
+    "question": "Çrregullimi i vëmendjes së pamjaftueshme me hiperaktivitet mund të shoqërohet me:",
+    "answers": [
+      "Neuropati sensoromotore hereditare",
+      "Sindromi i këmbëve të shqetësuara",
+      "Myopati e tipit Duchenne",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "ADHD shoqërohet më shpesh me sindromin e këmbëve të shqetësuara, të lidhur me rrugët dopaminergjike dhe mungesën e hekurit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-127",
+    "question": "Përgjigje statistikisht sinjifikante në depresionin te adoleshentet marrim gjatë:",
+    "answers": [
+      "Farmakoterapisë",
+      "Psikoterapisë",
+      "Kombinimit të Farmakoterapisë dhe Psikoterapisë",
+      "Terapisë elektrokonvulsive"
+    ],
+    "correct": 2,
+    "explanation": "Te adoleshentët me depresion përgjigjja më e mirë merret duke kombinuar farmakoterapinë (SSRI) me psikoterapinë (KBT)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-128",
+    "question": "Gjatë fëmijërisë simptomat obsessive e compulsive nuk hasen në:",
+    "answers": [
+      "Çrregullimet e ankthit",
+      "Çrregullimin depresiv",
+      "Sindromin Gilles de la Tourette",
+      "Çrregullimet e të nxënit"
+    ],
+    "correct": 3,
+    "explanation": "Simptomat obsesive-kompulsive shoqërojnë ankthin, depresionin dhe sindromin Tourette, por jo çrregullimet e të nxënit."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-129",
+    "question": "Nje prej simptomave të mëposhtme të shfaqura para moshës 15 vjeç nuk është pararëndëse e çrregullimeve të personalitetit:",
+    "answers": [
+      "Ankthi nocturnae",
+      "Abuzimi me substancë",
+      "Delikuencë juvenile",
+      "Gënjeshtra të shpeshta"
+    ],
+    "correct": 0,
+    "explanation": "Abuzimi me substanca, delikuenca dhe gënjeshtrat paraprijnë çrregullimin antisocial të personalitetit; ankthi nokturn jo."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-130",
+    "question": "Sindromi Gilles de la Tourette ndodh për shkak të:",
+    "answers": [
+      "Dëmtimit të traktit kortiko-spinal",
+      "Hipersensitivitetit dopaminergjik",
+      "Traumës craniale",
+      "Tumoreve të lobit frontal"
+    ],
+    "correct": 1,
+    "explanation": "Sindromi Tourette lidhet me hipersensitivitet dopaminergjik në qarqet kortiko-striato-talamike; prandaj trajtohet me antidopaminergjikë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-131",
+    "question": "Cili nga faktorët e mëposhtëm nuk ndikon në shfaqjen e çrregullimit të vëmendjes së pamjaftueshme me hiperaktivitet:",
+    "answers": [
+      "Faktorët gjenetike",
+      "Intoksikacioni me plumb",
+      "Hiperproteksioni prindëror",
+      "Faktorët social"
+    ],
+    "correct": 2,
+    "explanation": "ADHD lidhet me gjenetikën, intoksikimin me plumb dhe faktorë socialë; hiperproteksioni prindëror nuk e shkakton."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-132",
+    "question": "Cili nga formacionet e mëposhtme anatomike është i lidhur me agresivitetin:",
+    "answers": [
+      "Hypotalamusi",
+      "Corpora mamillaria",
+      "Hypocampus",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Hipotalamusi, trupat mamilarë dhe hipokampusi janë pjesë e sistemit limbik që rregullon emocionet dhe agresivitetin."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-133",
+    "question": "Trajtimi i çrregullimeve të sjelljes përfshin të gjitha përveç:",
+    "answers": [
+      "Këshillimit për prindërit",
+      "Terapisë behavioriste",
+      "Terapisë elektrokonvulsive",
+      "Farmakoterapisë"
+    ],
+    "correct": 2,
+    "explanation": "Çrregullimet e sjelljes trajtohen me këshillim prindëror, terapi sjellore dhe barna; terapia elektrokonvulsive nuk indikohet."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-134",
+    "question": "Në cilën nga patologjitë e mëposhtme nuk janë prezente halucinacionet:",
+    "answers": [
+      "Çrregullimet e humorit",
+      "Çrregullimet psikotike",
+      "Çrregullimi disociativ",
+      "Çrregullimi i stresit post- trauma"
+    ],
+    "correct": 3,
+    "explanation": "Halucinacionet hasen në çrregullimet e humorit me tipare psikotike, në psikozat dhe në çrregullimin disociativ; në stresin post-traumatik mbizotërojnë rikujtimet intruzive (flashback)."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-135",
+    "question": "Cili nga çrregullimet e mëposhtme nuk bën pjesë në çrregullimet e fëmijëve parashkollorë:",
+    "answers": [
+      "Mekja",
+      "Çrregullimet e personalitetit",
+      "Çrregullimet e gjumit",
+      "Shpërthimet e inatit"
+    ],
+    "correct": 1,
+    "explanation": "Personaliteti konsolidohet në adoleshencë, ndaj çrregullimet e personalitetit nuk diagnostikohen te parashkollorët."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-136",
+    "question": "Cila nga patologjitë e mëposhtme mund të japë prapambetje mendore:",
+    "answers": [
+      "Hidrocefalia",
+      "Agenezite e corpusit callos",
+      "Traumat cranial",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Hidrocefalia, ageneza e trupit kallos dhe traumat kraniale mund të dëmtojnë trurin dhe të japin prapambetje mendore."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-137",
+    "question": "Cili prej pohimeve është i sakte:",
+    "answers": [
+      "Anoreksia nervore është pasojë e nervozizmit gjatë ushqyerjes",
+      "Pacientët me anoreksi nervore kanë perceptim të keq të trupit të tyre",
+      "Anoreksia nervore është më frekuente tek meshkujt",
+      "Anoreksia nervore shoqërohet me polidipsi"
+    ],
+    "correct": 1,
+    "explanation": "Anoreksia nervore karakterizohet nga perceptim i shtrembëruar i imazhit trupor; prek kryesisht vajzat adoleshente."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-138",
+    "question": "Në shenjat trupore të ankthit bën pjesë:",
+    "answers": [
+      "Reagimi i tepruar ndaj stimujve të mjedisit",
+      "Vështirësi në gëlltitje",
+      "Urinim i shpeshtë",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Ankthi jep shenja trupore: reaktivitet i tepruar, vështirësi në gëlltitje (\"nyje në fyt\") dhe urinim i shpeshtë."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-139",
+    "question": "Cila nga shenjat e mëposhtme mund të orientojë për fillimin e një çrregullimi të komunikimit te fëmijët:",
+    "answers": [
+      "Nuk gugat nga 12- 15 muaj",
+      "Nuk kupton komanda të thjeshta në 18 muajsh",
+      "Nuk bisedon në dy vjeç",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Mungesa e gugatjes deri 12–15 muaj, moskuptimi i komandave të thjeshta në 18 muaj dhe mungesa e bisedës në 2 vjeç janë shenja alarmi."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-140",
+    "question": "Cila nga shenjat e mëposhtme nuk bën pjesë në çrregullimet gjuhësore:",
+    "answers": [
+      "Paaftësi për të ndjekur udhëzimet",
+      "Vështirësi në ritmin volumin ose cilësinë e zërit",
+      "Reduktim i fjalorit",
+      "Modele gramatikore të papërshtatshme"
+    ],
+    "correct": 1,
+    "explanation": "Problemet e ritmit, volumit ose cilësisë së zërit janë çrregullime të zërit, jo të gjuhës."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-141",
+    "question": "Cili nga pohimet e mëposhtme nuk është prezent tek fëmijet me mutizëm:",
+    "answers": [
+      "Këta fëmijë janë negativistë, të ndrojtur, timidë e të tërhequr",
+      "Simptoma të përshtatjes së varfër dhe marrëdhënie të varfra me moshatarët",
+      "Kërkojnë vëmendje ose vihen në siklet për një deficit të foluri",
+      "Pjesa më e madhe nuk e kuptojnë vështirësinë që kanë"
+    ],
+    "correct": 3,
+    "explanation": "Fëmijët me mutizëm janë të ndrojtur, negativistë, me marrëdhënie të varfra dhe të vetëdijshëm për vështirësinë e tyre, ndaj ndihen në siklet."
+  },
+  {
+    "id": "logopedi-pediatri-psikiatri-femijeve-142",
+    "question": "Regresi gjuhësor mund të ndodhë në:",
+    "answers": [
+      "Çrregullimin disintegrativ të fëmijerisë",
+      "Epilepsinë farmakorezistente",
+      "Çrregullimin obsesiv- kompulsiv",
+      "Çrrgullimet fonologjike"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimi dezintegrativ i fëmijërisë karakterizohet nga humbja e aftësive gjuhësore të fituara pas një zhvillimi normal deri 2 vjeç."
+  }
+]

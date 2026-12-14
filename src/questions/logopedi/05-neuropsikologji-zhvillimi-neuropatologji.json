@@ -1,0 +1,771 @@
+[
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-001",
+    "question": "Sa karakteristika sipas DSM IV përcaktojnë sindromën e autizmit?",
+    "answers": [
+      "2",
+      "3",
+      "6",
+      "9"
+    ],
+    "correct": 1,
+    "explanation": "DSM-IV e përkufizon autizmin me një triadë: dëmtim i ndërveprimit social, dëmtim i komunikimit dhe sjellje/interesa të kufizuara e përsëritëse."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-002",
+    "question": "Sindromi i ADHD është sëmundje:",
+    "answers": [
+      "Genetike",
+      "Çrregullim metabolik",
+      "Çrregullim biokimik",
+      "Hormonal"
+    ],
+    "correct": 0,
+    "explanation": "ADHD ka komponent të fortë gjenetik (trashëgueshmëri rreth 70–80%), që ndikon në rrugët dopaminergjike frontostriatale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-003",
+    "question": "IQ tek fëmijët me vështirësi në të nxënë është:",
+    "answers": [
+      "Nën 59",
+      "60-80",
+      "Mbi 80",
+      "Nuk ka njësi matje"
+    ],
+    "correct": 2,
+    "explanation": "Te vështirësitë specifike në të nxënë inteligjenca është normale (IQ mbi 80); problemi kufizohet te leximi, shkrimi ose llogaritja."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-004",
+    "question": "Vështirësia në të nxënë kërkon:",
+    "answers": [
+      "Edukim në qëndra rezidenciale",
+      "Integrim në shkollë normale",
+      "Strategji bypass",
+      "Edukim në izolim"
+    ],
+    "correct": 1,
+    "explanation": "Fëmija me vështirësi në të nxënë integrohet në shkollën e zakonshme, me mbështetje dhe përshtatje individuale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-005",
+    "question": "Testi i Denver është test:",
+    "answers": [
+      "Depistues",
+      "Vlerësues",
+      "Përcaktues i IQ",
+      "Mjekues"
+    ],
+    "correct": 0,
+    "explanation": "Testi Denver është test depistues (screening) i zhvillimit 0–6 vjeç; identifikon fëmijët që duhen vlerësuar më thellë, nuk mat IQ."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-006",
+    "question": "Sindromi Down është çrregullim:",
+    "answers": [
+      "Kromozomik",
+      "I trashëguar",
+      "I fituar",
+      "Sëmundje infektive"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Down është çrregullim kromozomik: trizomia 21 (zakonisht nga mosndarja e kromozomeve)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-007",
+    "question": "Intervista kërkon:",
+    "answers": [
+      "Eksperiencë+kohë",
+      "Formim profesional+eksperiencë",
+      "Kohë+eksperiencë+formim profesional",
+      "Asnjërën"
+    ],
+    "correct": 2,
+    "explanation": "Një intervistë e mirë klinike kërkon kohë të mjaftueshme, eksperiencë dhe formim profesional njëkohësisht."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-008",
+    "question": "Ekipi multidisiplinar gjeneron:",
+    "answers": [
+      "Konflikt",
+      "Konkurencë",
+      "Bashkëpunim",
+      "Pavarësi në punë"
+    ],
+    "correct": 2,
+    "explanation": "Ekipi multidisiplinar bashkon profesionistë të ndryshëm për një qëllim të përbashkët, ndaj gjeneron bashkëpunim."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-009",
+    "question": "Paraliza cerebrale e tipit atetoze karakterizohet nga:",
+    "answers": [
+      "Lëvizje të pavullnetshme",
+      "Lëvizje normale",
+      "Lëvizje të vullnetshme",
+      "Mungesë e lëvizjes"
+    ],
+    "correct": 0,
+    "explanation": "Forma atetozike (diskinetike) e paralizës cerebrale karakterizohet nga lëvizje të pavullnetshme, të ngadalta e gjarpëruese, nga dëmtimi i ganglioneve bazale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-010",
+    "question": "Zhvillimi është proçes vetëm:",
+    "answers": [
+      "Biologjik + Kognitiv",
+      "Kognitiv + Socio-Emocional",
+      "Socio-Emocional + Kognitiv",
+      "Biologjik + Kognitiv + Socio-Emocional"
+    ],
+    "correct": 3,
+    "explanation": "Zhvillimi është proces i integruar biologjik, kognitiv dhe socio-emocional; asnjë komponent nuk mjafton i vetëm."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-011",
+    "question": "Proçeset biologjike përfshijnë vetëm:",
+    "answers": [
+      "Bilancin antropometerik+Aftësitë genetike",
+      "Bilancin hormonal+Aftësitë motorike",
+      "Aftësitë motorike+Aftësitë genetike",
+      "Aftësitë Genetike+Motorike+Bilancin Hormonal+Antropometerik"
+    ],
+    "correct": 3,
+    "explanation": "Proceset biologjike përfshijnë trashëgiminë gjenetike, aftësitë motore, ekuilibrin hormonal dhe rritjen antropometrike."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-012",
+    "question": "Qeshja sociale ndodh në moshën:",
+    "answers": [
+      "0-1 muaj",
+      "1-4 muaj",
+      "5-6 muaj",
+      "7-12 muaj"
+    ],
+    "correct": 1,
+    "explanation": "Buzëqeshja sociale (si përgjigje ndaj fytyrës njerëzore) shfaqet rreth 6–8 javë, pra në periudhën 1–4 muaj."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-013",
+    "question": "Fëmija sjell duart në vijën e mesit në moshën:",
+    "answers": [
+      "0-1 muajshe",
+      "1-4 muajshe",
+      "5-8 muajshe",
+      "9-12 muajshe"
+    ],
+    "correct": 1,
+    "explanation": "Rreth 3–4 muaj foshnja i sjell duart në vijën e mesit dhe i luan ato, shenjë e zhvillimit të simetrisë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-014",
+    "question": "Fëmija kërkon objektin e fshehur në moshën:",
+    "answers": [
+      "0-1 muajshe",
+      "2-3 muajshe",
+      "4-8 muajshe",
+      "9-12 muajsh"
+    ],
+    "correct": 3,
+    "explanation": "Kërkimi i objektit të fshehur (permanenca e objektit) shfaqet rreth 9 muajsh dhe konsolidohet deri në 12 muaj."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-015",
+    "question": "Fëmija kap objekte në formë pincete në moshën:",
+    "answers": [
+      "0-4 muajshe",
+      "4-7 muajshe",
+      "8-9 muajshe",
+      "10-12 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Kapja me pincetë (gishti i madh + tregues) zhvillohet rreth 8–9 muaj."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-016",
+    "question": "Fëmija shfaq frikë ndaj të huajve",
+    "answers": [
+      "0-1 muajsh",
+      "1-3 muajsh",
+      "4-8 muajsh",
+      "9-12 muajsh"
+    ],
+    "correct": 2,
+    "explanation": "Frika ndaj të huajve fillon rreth 6–8 muaj, kur fëmija dallon qartë figurat e njohura nga të panjohurat."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-017",
+    "question": "Fëmijët vërejnë diferencën gjinore rreth moshës deri:",
+    "answers": [
+      "1 vjeç",
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Deri rreth 3 vjeç fëmijët e dallojnë diferencën gjinore dhe e identifikojnë veten si djalë ose vajzë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-018",
+    "question": "Fëmija di emrin dhe moshën deri në:",
+    "answers": [
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 1,
+    "explanation": "Rreth 3 vjeç fëmija thotë emrin, moshën dhe gjininë e vet."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-019",
+    "question": "Refleksi Moro zhvillohet në:",
+    "answers": [
+      "1 muajsh",
+      "4 muajsh",
+      "8 muajsh",
+      "10 muajsh"
+    ],
+    "correct": 0,
+    "explanation": "Refleksi Moro është refleks primitiv i pranishëm që në lindje (dhe në 1 muaj) dhe zhduket rreth 4–6 muaj; mbetja e tij tregon problem neurologjik."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-020",
+    "question": "Cirkumferenca e kokës deri në 2 muaj rritet:",
+    "answers": [
+      "19 cm",
+      "2 cm",
+      "21 cm",
+      "25 cm"
+    ],
+    "correct": 1,
+    "explanation": "Në muajt e parë perimetri i kokës rritet me rreth 2 cm në muaj, ritmi më i shpejtë i jetës, që pasqyron rritjen e trurit."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-021",
+    "question": "Cirkumferenca e kokës deri në 4 muaj rritet me:",
+    "answers": [
+      "14 cm",
+      "16 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "correct": 0,
+    "explanation": "Në 4 muajt e parë koka rritet me ritmin më të shpejtë të jetës; vlera më e ulët mes opsioneve (14 cm) i përgjigjet kësaj periudhe."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-022",
+    "question": "Fëmija ka kontroll të posturës në:",
+    "answers": [
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç",
+      "6 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Kontrolli i mirë postural (ekuilibri në një këmbë, qëndrimi i drejtë) maturohet rreth 5 vjeç."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-023",
+    "question": "Fëmija nuk mbërthen zinxhirin apo kopsat pa ndihmë deri në:",
+    "answers": [
+      "2 vjeç",
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Fëmija arrin të mbërthejë kopsat ose zinxhirin vetë rreth 4 vjeç, kur motorika fine është mjaftueshëm e zhvilluar."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-024",
+    "question": "Fëmija nuk pret me gërshërë deri në moshën:",
+    "answers": [
+      "3 vjeç",
+      "4 vjeç",
+      "5 vjeç",
+      "6 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Përdorimi i gërshërëve fillon rreth 3 vjeç; para kësaj moshe fëmija nuk ka koordinim të mjaftueshëm sy–dorë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-025",
+    "question": "Abuzimi fizik mund të jetë:",
+    "answers": [
+      "I vetëm",
+      "I shoqëruar me abuzim emocional",
+      "I shoqëruar me abuzim seksual",
+      "I shoqëruar me abuzim shëndetësor"
+    ],
+    "correct": 1,
+    "explanation": "Abuzimi fizik pothuajse gjithmonë shoqërohet me abuzim emocional (frikë, poshtërim, kërcënim)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-026",
+    "question": "Neuronet e kanë origjinën në:",
+    "answers": [
+      "Epitelin e tubit neural",
+      "Kavitetin e tubit neural",
+      "Ektoderme",
+      "Endodermë"
+    ],
+    "correct": 0,
+    "explanation": "Neuronet e SNQ e kanë origjinën nga epiteli neural (neuroepiteli) i tubit neural, me origjinë ektodermale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-027",
+    "question": "Rrjeta dendritike e një neuroni është:",
+    "answers": [
+      "Pjesa dalëse e informacioneve",
+      "Pjesa receptive e neuronit",
+      "Pjesa ku kryhen proceset metabolike të nevojshme për mbijetesën e Neuronit",
+      "Pjesa e përpunimit të informacionit të ardhur në neuron"
+    ],
+    "correct": 1,
+    "explanation": "Dendritet janë pjesa receptive e neuronit: marrin sinjalet nga neuronet e tjera; aksoni i përcjell sinjalet jashtë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-028",
+    "question": "Neuronet më të mëdha të SNQ janë:",
+    "answers": [
+      "Neuronet e korteksit cerebellar",
+      "Neuronet e mesencefalonit",
+      "Neuronet e medullës oblongata",
+      "Neuronet motore të zonës primare motore"
+    ],
+    "correct": 3,
+    "explanation": "Neuronet më të mëdha janë qelizat piramidale gjigante të Betz-it në korteksin motor primar."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-029",
+    "question": "Deficencat enzimatike lizozomale të transmetuara gjenetikisht shkaktojnë:",
+    "answers": [
+      "Patologjitë degjenerative",
+      "Patologjitë demielinizante",
+      "Patologjitë e depozitimit lizozomal",
+      "Patologjitë vaskulare"
+    ],
+    "correct": 2,
+    "explanation": "Mungesa e trashëguar e enzimave lizozomale bën që substratet të akumulohen në lizozome: sëmundje të depozitimit lizozomal."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-030",
+    "question": "Degjenerimi i korteksit apo sistemeve të tjera neuronale nënkupton:",
+    "answers": [
+      "Atrofi graduale neuronale që con në humbje neuronale",
+      "Humbje të qelizave gliale",
+      "Humbje dhe pakësim të zgjatimeve aksonale",
+      "Humbje të mbështjellës mielinike"
+    ],
+    "correct": 0,
+    "explanation": "Degjenerimi neuronal është atrofi graduale dhe progresive e neuroneve që çon në humbjen e tyre."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-031",
+    "question": "Barriera hemato-encefalike është:",
+    "answers": [
+      "Një system i transportit të substancave nga gjaku në likuorin cerebro-spinal",
+      "Një system që pengon kalimin e substancave nga gjaku në likuor cerebrospinal",
+      "Një system që nuk lidhet me kalimin e substancave nga gjaku në likuorin cerebrospinal",
+      "Një sistem Ikontrollit të transportit transkapilar i cili ruan homeostazën në SNQ"
+    ],
+    "correct": 3,
+    "explanation": "Barriera hematoencefalike (endotel me lidhje të ngushta + astrocite) kontrollon transportin transkapilar dhe ruan homeostazën e SNQ."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-032",
+    "question": "Edema cerebrale vazogjenike shkaktohet nga:",
+    "answers": [
+      "Dalja e gjakut nga vazat cerebrale në hapësirat përreth tyre",
+      "Humbja e lëngut në hapësirën intersticiale për shkak të prishjes së integritetit të barrierës endoteliale",
+      "Dalja e gjakut në hapësirat qarkulluese të likuorit cerebrospinal",
+      "Dalja e gjakut në hapësirën subaraknoidale"
+    ],
+    "correct": 1,
+    "explanation": "Edema vazogjenike lind nga prishja e barrierës endoteliale, me rrjedhje lëngu në hapësirën intersticiale (p.sh. rreth tumoreve)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-033",
+    "question": "Edema citotoksike shkaktohet nga:",
+    "answers": [
+      "Dalja e gjakut në hapësirën subaraknoidale",
+      "Dalja e gjakut në hapësirat qarkulluese të likuorit cerebrospinal",
+      "Akumulimi intraqelizor I likuorit",
+      "Dalja e gjakut nga vazat cerebrale në hapësirat përreth tyre"
+    ],
+    "correct": 2,
+    "explanation": "Edema citotoksike është akumulim intraqelizor i lëngut nga dështimi i pompës Na/K (p.sh. në iskemi)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-034",
+    "question": "Edema citotoksike është më e shprehur në:",
+    "answers": [
+      "Korteksin cerebral",
+      "Substancën e bardhë cerebrale",
+      "Ganglionet bazale",
+      "Cerebellum"
+    ],
+    "correct": 0,
+    "explanation": "Edema citotoksike prek më shumë substancën gri (korteksin), ku metabolizmi qelizor është më i lartë; vazogjenikja prek substancën e bardhë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-035",
+    "question": "Leukomalacia periventrikulare është:",
+    "answers": [
+      "Humbje e korteksit frontal",
+      "Humbje e korteksit temporal",
+      "Humbje e substancës së bardhë përreth ventrikujve lateral",
+      "Humbje e korteksit parietal"
+    ],
+    "correct": 2,
+    "explanation": "Leukomalacia periventrikulare është nekrozë dhe humbje e substancës së bardhë rreth ventrikujve lateralë, tipike te i parakohshmi."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-036",
+    "question": "Amnezia Korsakoff është një çrregullim i shkaktuar nga:",
+    "answers": [
+      "Lezionet bilaterale frontale",
+      "Lezionet bilaterale të hypokampusit",
+      "Lezionet bilaterale mezencefalike",
+      "Lezionet bilaterale oksipitale"
+    ],
+    "correct": 1,
+    "explanation": "Sindromi Korsakoff vjen nga mungesa e tiaminës dhe prek strukturat bilaterale të memories (hipokampus, trupat mamilarë, talamus), me amnezi dhe konfabulim."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-037",
+    "question": "Shkaku më i shpeshtë i leukomalacisë periventrikulare është:",
+    "answers": [
+      "Hemorragjia cerebellare",
+      "Iskemia neonatale",
+      "Traumat e lindjes",
+      "Hypoksia perinatale"
+    ],
+    "correct": 1,
+    "explanation": "Substanca e bardhë periventrikulare e të parakohshmit është zonë \"kufitare\" vaskulare, shumë e ndjeshme ndaj iskemisë neonatale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-038",
+    "question": "Encefalopatia bilirubinike është:",
+    "answers": [
+      "Encefalopati metabolike e fituar e periudhës neonatale",
+      "Encefalopati metabolike e të rriturit",
+      "Encefalopati hypoksike-iskemike",
+      "Encefalopati metabolike e trashëguar"
+    ],
+    "correct": 0,
+    "explanation": "Encefalopatia bilirubinike (kernikterusi) është encefalopati metabolike e fituar neonatale nga bilirubina e lirë që kalon barrierën."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-039",
+    "question": "Termi porencefali përshkruan:",
+    "answers": [
+      "Një lesion gliotik cerebral",
+      "Një lesion iskemik kortikal cerebral",
+      "Një kavitet të mbushur me lëng në trurin fetal apo neonatal",
+      "Një hemorragji intraventrikulare cerebrale"
+    ],
+    "correct": 2,
+    "explanation": "Porencefalia është kavitet i mbushur me lëng në trurin fetal ose neonatal, zakonisht pas dëmtimi iskemik ose hemorragjik."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-040",
+    "question": "Severiteti i semundjeve të depozitimit lizozomal varet nga:",
+    "answers": [
+      "Mosha e shfaqjes",
+      "Mënyra e trashëgimisë",
+      "Sëmundjet shoqëruese",
+      "Aktiviteti residual i enzimës lizozomale"
+    ],
+    "correct": 3,
+    "explanation": "Sa më e ulët aktiviteti rezidual i enzimës, aq më e hershme dhe më e rëndë është sëmundja."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-041",
+    "question": "Klasifikimi i sëmundjeve të depozitimit lizozmal bazohet në:",
+    "answers": [
+      "Enzimën deficitare dhe përbërjen kimike të akumuluar",
+      "Zonën më të prekur nga akumulimi i substancës kimike",
+      "Kohën e shfaqjes",
+      "Mënyrën e trashëgimisë"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundjet lizozomale klasifikohen sipas enzimës që mungon dhe substancës që akumulohet (sfingolipidoza, mukopolisakaridoza etj.)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-042",
+    "question": "Shenjat klinike të Leukodistrofisë metakromatike shfaqen në fëmijët:",
+    "answers": [
+      "E porsalindur",
+      "0-1 vjeç",
+      "1-2 vjeç",
+      ">2 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Forma më e shpeshtë, ajo infantile e vonë e leukodistrofisë metakromatike, shfaqet në 1–2 vjeç me regres motor."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-043",
+    "question": "Fëmijët me Sëmundjen Krabbe zakonisht jetojnë:",
+    "answers": [
+      "3-4 vjeç",
+      "2- 3 vjeç",
+      "1- 2 vjeç",
+      "6-12 muaj"
+    ],
+    "correct": 2,
+    "explanation": "Forma infantile e sëmundjes Krabbe ecën shpejt dhe fëmijët zakonisht nuk e kalojnë moshën 1–2 vjeç."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-044",
+    "question": "Në sëmundjen Gaucher janë përcaktuar:",
+    "answers": [
+      "1 fenotip klinik",
+      "2 fenotipe klinike",
+      "3 fenotipe klinike",
+      "4 fenotipe klinike"
+    ],
+    "correct": 2,
+    "explanation": "Sëmundja Gaucher ka 3 fenotipe: tipi 1 (jo-neuronopatik), tipi 2 (neuronopatik akut infantil) dhe tipi 3 (neuronopatik kronik)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-045",
+    "question": "Lipofuscinozat ceroide neuronale ndahen në katër grupe në bazë të:",
+    "answers": [
+      "Indeve më frekuente të depozitimit",
+      "Kohës së shfaqjes",
+      "Mënyrës së trashëgimisë",
+      "Formave klinike"
+    ],
+    "correct": 1,
+    "explanation": "Lipofuscinozat ceroide neuronale ndahen sipas moshës së shfaqjes: infantile, infantile e vonë, juvenile dhe e të rriturit."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-046",
+    "question": "Në sëmundjen Niemann-Pick të tipit C në lizozome kemi depozitim të:",
+    "answers": [
+      "Kolesterolit",
+      "Sfingomielinës",
+      "Triglicerideve",
+      "Sfingolipideve"
+    ],
+    "correct": 0,
+    "explanation": "Niemann-Pick tipi C vjen nga defekti i transportit të kolesterolit (NPC1/NPC2), me akumulim kolesteroli në lizozome."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-047",
+    "question": "Proceset kryesore të përfshira në formimin e sistemit nervor qëndror janë:",
+    "answers": [
+      "Formimi i tubit neural proliferimi i qelizave neuronale migrimi",
+      "Lidhjet sinaptike dhe mielinizimi",
+      "Diferencimi i ektodermës dhe endodermës",
+      "Formimi i kaviteteve të mbushura me likuor cerebrospinal",
+      "Ndarja e kateve të veçanta të SNQ"
+    ],
+    "correct": 0,
+    "explanation": "Formimi i SNQ fillon me formimin e tubit neural (neurulacioni), vazhdon me proliferimin e qelizave dhe migrimin e neuroneve."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-048",
+    "question": "Empiema subdurale është:",
+    "answers": [
+      "Lezion supurativ multifocal kortikal",
+      "Lezion supurativ difuz kortikal",
+      "Lezion supurativ difuz i substancës së bardhë cerebrale",
+      "Lezion supurativ i lokalizuar i kufizuar në hapësirën subdurale"
+    ],
+    "correct": 3,
+    "explanation": "Empiema subdurale është koleksion purulent i lokalizuar në hapësirën mes durës dhe araknoidesë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-049",
+    "question": "Infeksionet perinatale dhe kongenitale të SNQ kanë shkaktarët më të shpeshtë:",
+    "answers": [
+      "Infeksionet bakteriale",
+      "Infeksionet mykotike",
+      "Infeksionet virale parazitare dhe spiroketale",
+      "Infeksionet tuberkulare"
+    ],
+    "correct": 2,
+    "explanation": "Infeksionet kongjenitale/perinatale të SNQ shkaktohen kryesisht nga TORCH: toksoplazma (parazit), rubeola, CMV, herpes (virale) dhe sifilizi (spiroketë)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-050",
+    "question": "Shenjat dhe simptomat e tumoreve cerebrale përcaktohen nga:",
+    "answers": [
+      "Mosha e pacientit",
+      "Lloji i qelizave përbërëse të masës tumorale",
+      "Faktorët sistemikë të individit",
+      "Lokalizimi i rritjes së tumorit dhe efekti sekondar i edemës vazogjenike"
+    ],
+    "correct": 3,
+    "explanation": "Simptomat e tumoreve cerebrale varen nga vendndodhja (shenja fokale) dhe nga efekti i masës e edemës vazogjenike (hipertension endokranial)."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-051",
+    "question": "Sëmundja Von Hippel - Lindau sipas trashëgimisë është:",
+    "answers": [
+      "Sëmundje autosomale dominante",
+      "Sëmundje autosomale recesive",
+      "Sëmundje e fituar",
+      "Sëmundje me trashëgimi të lidhur mekromozomin X"
+    ],
+    "correct": 0,
+    "explanation": "Von Hippel-Lindau është sëmundje autosomale dominante (gjeni VHL) me hemangioblastoma, karcinomë renale dhe feokromocitoma."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-052",
+    "question": "Leukoencefalopatia hemorragjike acute ka bazë:",
+    "answers": [
+      "Hereditare",
+      "Demielinizante",
+      "Cerebro-vaskulare",
+      "Traumatike"
+    ],
+    "correct": 1,
+    "explanation": "Leukoencefalopatia hemorragjike akute (Hurst) është formë hiperakute e encefalomielitit demielinizant postinfektiv."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-053",
+    "question": "Skleroza tuberose është:",
+    "answers": [
+      "Sëmundje e lokalizuar",
+      "Sëmundje sistemike me prekje më të shpeshtë të heparit",
+      "Sëmundje sistemike me prekje më të shpeshtë të trurit",
+      "Sëmundje sistemike me prekje më të shpeshtë të organeve"
+    ],
+    "correct": 2,
+    "explanation": "Skleroza tuberoze është sëmundje sistemike (lëkurë, veshka, zemër, mushkëri), por truri preket më shpesh: tubera, epilepsi, prapambetje."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-054",
+    "question": "Anencefalia është:",
+    "answers": [
+      "Mungesë e septum pellucidum",
+      "Mungesë e korpusit callos",
+      "Mungesë e cerebellumit",
+      "Mungesë e plotë e hemisferave cerebrale apo reduktim i shprehur i përmasave të tyre"
+    ],
+    "correct": 3,
+    "explanation": "Anencefalia është defekt i mbylljes së tubit neural kranial, me mungesë të hemisferave cerebrale dhe të kalvarisë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-055",
+    "question": "Angiopatia amiloide cerebrale:",
+    "answers": [
+      "Lidhet me çrregullimin e metabolizmit enzimatik në indin cerebral",
+      "Lidhet me depozitimin e amiloidit në paretet e vazave cerebrale",
+      "Lidhet me deficiencat enzimatike lizozomiale",
+      "Lidhet me çrregullimet e qarkullimit të likuorit cerebrospinal"
+    ],
+    "correct": 1,
+    "explanation": "Angiopatia amiloide cerebrale është depozitim i amiloidit β në paretet e arterieve të vogla e të mesme kortikale e meningeale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-056",
+    "question": "Angiopatia amiloide cerebrale:",
+    "answers": [
+      "Shkak shumë i shpeshtë i hemorragjive cerebrale",
+      "Shkak shumë i shpeshtë i patologjive hereditare",
+      "Shkak shumë i shpeshtë i deficiteve motore",
+      "Shkak shumë i shpeshtë i dëmtimeve spinale"
+    ],
+    "correct": 0,
+    "explanation": "Amiloidi i dobëson paretet e enëve, ndaj angiopatia amiloide është shkak i shpeshtë i hemorragjive lobare te të moshuarit."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-057",
+    "question": "Mielinoliza central pontine është:",
+    "answers": [
+      "Patologji neonatal hereditare",
+      "Patologji post-traumatike",
+      "Patologji acute demielinizante që haset tek alkoolistët kronikë e në shumicën e rasteve shoqërohet me hyponatremi",
+      "Patologji cerebro-vaskulare"
+    ],
+    "correct": 2,
+    "explanation": "Mielinoliza pontine centrale është demielinizim akut i ponsit, tipik te alkoolistët dhe zakonisht nga korrigjimi i shpejtë i hiponatremisë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-058",
+    "question": "Sindroma Leigh është një encefalopati mitokondriale e fëmijërisë që prek:",
+    "answers": [
+      "Cerebellumin",
+      "Korteksin cerebral",
+      "Substancën e bardhë cerebrale",
+      "Trunkusin e trurit dhe ganglionet bazale"
+    ],
+    "correct": 3,
+    "explanation": "Sindroma Leigh (encefalopati nekrotizuese subakute) prek bilateralisht trungun e trurit dhe ganglionet bazale."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-059",
+    "question": "Sëmundja Alexandër është një leukodistrofi e rrallë e karakterizuar nga:",
+    "answers": [
+      "Grumbullimi aminoacideve anormale në fibrat nervore",
+      "Grumbullimi në astrocite i fibrave të Rosental-it",
+      "Grumbullimi i lipideve në astrocite",
+      "Grumbullimi i lizozomeve në astrocite"
+    ],
+    "correct": 1,
+    "explanation": "Sëmundja Alexander (mutacioni GFAP) karakterizohet nga akumulimi i fibrave Rosenthal në astrocite."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-060",
+    "question": "Sindroma Kearns-Sayre është një mitokondropati që:",
+    "answers": [
+      "Prek kryesisht substancën gri cerebrale",
+      "Prek kryesisht medullen spinale",
+      "Prek kryesisht substancën e bardhë cerebrale",
+      "Prek kryesisht ganglionet bazale"
+    ],
+    "correct": 2,
+    "explanation": "Kearns-Sayre (delecion i ADN mitokondriale) jep ndryshime spongioze kryesisht në substancën e bardhë cerebrale, me oftalmoplegji dhe retinopati."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-061",
+    "question": "Adrenoleukodistrofia e lidhur me kromozomin X i shfaq shenjat klinike në moshën:",
+    "answers": [
+      "Neonatale",
+      "2 - 4 vjeç",
+      "4- 8 vjeç",
+      "8 - 12 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Forma cerebrale e fëmijërisë e adrenoleukodistrofisë X shfaqet zakonisht në 4–8 vjeç te djemtë që deri atëherë kanë qenë normalë."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-062",
+    "question": "Adrenoleukodistrofia e lidhur me kromozomin X ka:",
+    "answers": [
+      "Çrregullime kortikale të dëgjimit dhe shikimit",
+      "Çrregullime të sensibilitetit",
+      "Deficite motore",
+      "Atake epileptike"
+    ],
+    "correct": 0,
+    "explanation": "Demielinizimi nis zakonisht në zonat parieto-okcipitale, prandaj shfaqen herët çrregullime kortikale të shikimit dhe dëgjimit, krahas atyre të sjelljes."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-063",
+    "question": "Sindroma Zellweger ka:",
+    "answers": [
+      "Trashëgimi autosomale recesive",
+      "Trashëgimi autosomale dominante",
+      "Trashëgimi të lidhur me kromozomin X",
+      "Është sëmundje e fituar"
+    ],
+    "correct": 0,
+    "explanation": "Sindroma Zellweger (çrregullim i biogjenezës së peroksizomeve) trashëgohet në mënyrë autosomale recesive."
+  },
+  {
+    "id": "logopedi-neuropsikologji-zhvillimi-neuropatologji-064",
+    "question": "Sindroma Zellweger i shfaq shenjat klinike:",
+    "answers": [
+      "Në periudhën neonatal",
+      "Në moshën 2 - 4 vjeç",
+      "Në moshën 4 - 8 vjeç",
+      "Në moshën 8 - 10 vjeç"
+    ],
+    "correct": 0,
+    "explanation": "Zellweger shfaqet që në periudhën neonatale me hipotoni të rëndë, konvulsione, dismorfizëm dhe hepatomegali."
+  }
+]

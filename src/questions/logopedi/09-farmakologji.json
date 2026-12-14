@@ -1,0 +1,483 @@
+[
+  {
+    "id": "logopedi-farmakologji-001",
+    "question": "Adrenomimetiket shkaktojnë:",
+    "answers": [
+      "Miozë",
+      "Ngushtim të bronkeve",
+      "Rritje të lëvizshmerisë së zorrëve",
+      "Nxitje të sistemit nervor qëndror"
+    ],
+    "correct": 3,
+    "explanation": "Adrenomimetikët stimulojnë SNQ, japin midriazë, bronkodilatacion dhe ulin motilitetin intestinal."
+  },
+  {
+    "id": "logopedi-farmakologji-002",
+    "question": "Adrenomimetiket nuk duhen dhënë në të sëmurët:",
+    "answers": [
+      "Astmatike",
+      "Bradikardike",
+      "Me arrest kardiak",
+      "Hipertonike"
+    ],
+    "correct": 3,
+    "explanation": "Adrenomimetikët rrisin presionin arterial (vazokonstriksion α), ndaj shmangen te hipertensivët; te astma dhe arresti kardiak janë indikacione."
+  },
+  {
+    "id": "logopedi-farmakologji-003",
+    "question": "Adrenalina nuk duhet kombinuar me:",
+    "answers": [
+      "Betablokuesit",
+      "Analgjeziket opioide",
+      "Benzodiazepinat",
+      "Barbituratet"
+    ],
+    "correct": 0,
+    "explanation": "Me beta-bllokuesit adrenalina vepron vetëm mbi receptorët α, duke shkaktuar vazokonstriksion të fortë, hipertension dhe bradikardi refleksive."
+  },
+  {
+    "id": "logopedi-farmakologji-004",
+    "question": "Alfa-adrenobllokuesit përdoren për mjekimin e:",
+    "answers": [
+      "Hipotensionit",
+      "Takikardise",
+      "Isuficiences kardiake",
+      "Depresionit"
+    ],
+    "correct": 2,
+    "explanation": "Alfa-bllokuesit (p.sh. prazosina) shkaktojnë vazodilatacion arterial e venoz dhe ulin parangarkesën e pasngarkesën në insuficiencën kardiake."
+  },
+  {
+    "id": "logopedi-farmakologji-005",
+    "question": "Efekti anësor kryesor i alfa-adrenobllokuesve është:",
+    "answers": [
+      "Hypotensioni i theksuar postural",
+      "Retensioni urinar",
+      "Diareja",
+      "Dhimbje artikulare"
+    ],
+    "correct": 0,
+    "explanation": "Efekti anësor kryesor i alfa-bllokuesve është hipotensioni ortostatik, sidomos me dozën e parë."
+  },
+  {
+    "id": "logopedi-farmakologji-006",
+    "question": "Beta-bllokuesit përdoren për mjekimin e:",
+    "answers": [
+      "Podagres",
+      "Diabetit",
+      "Takiaritmive",
+      "Bronkitit kronik"
+    ],
+    "correct": 2,
+    "explanation": "Beta-bllokuesit ulin frekuencën dhe përçueshmërinë AV, ndaj përdoren në takiaritmi."
+  },
+  {
+    "id": "logopedi-farmakologji-007",
+    "question": "Beta-bllokuesit kundërindikohen në:",
+    "answers": [
+      "Insuficiencen kardiake",
+      "Hypertension",
+      "Takikardi",
+      "Në sëmundjen migrenoze"
+    ],
+    "correct": 0,
+    "explanation": "Në insuficiencën kardiake të dekompensuar beta-bllokuesit e ulin më tej kontraktilitetin, ndaj kundërindikohen."
+  },
+  {
+    "id": "logopedi-farmakologji-008",
+    "question": "Kolinomimetikët shkaktojnë:",
+    "answers": [
+      "Midriazë",
+      "Ulin djersitjen",
+      "Bradikardi",
+      "Bronkodilatacion"
+    ],
+    "correct": 2,
+    "explanation": "Kolinomimetikët stimulojnë receptorët muskarinikë: bradikardi, mioza, djersitje e shtuar dhe bronkokonstriksion."
+  },
+  {
+    "id": "logopedi-farmakologji-009",
+    "question": "Kolinomimetikët përdoren për mjekimin e:",
+    "answers": [
+      "Glaukomës",
+      "Astmës bronkiale",
+      "Bradikardive",
+      "Diareve acute"
+    ],
+    "correct": 0,
+    "explanation": "Kolinomimetikët (pilokarpina) japin miozë dhe lehtësojnë daljen e humorit ujor, duke ulur presionin intraokular në glaukomë."
+  },
+  {
+    "id": "logopedi-farmakologji-010",
+    "question": "Kolinomimetiket kundërindikohen në:",
+    "answers": [
+      "Bradikardi",
+      "Retensionin urinar",
+      "Hipertireoze",
+      "Artritin rheumatoid"
+    ],
+    "correct": 0,
+    "explanation": "Kolinomimetikët ulin frekuencën kardiake, ndaj kundërindikohen në bradikardi."
+  },
+  {
+    "id": "logopedi-farmakologji-011",
+    "question": "M-kolinobllokuesit shkaktojnë:",
+    "answers": [
+      "Miozë",
+      "Shtim të sekrecioneve bronkiale",
+      "Bronkodilatacion",
+      "Bradikardi"
+    ],
+    "correct": 2,
+    "explanation": "M-kolinobllokuesit (atropina) japin bronkodilatacion, midriazë, takikardi dhe ulje të sekrecioneve."
+  },
+  {
+    "id": "logopedi-farmakologji-012",
+    "question": "M-kolinobllokuesit përdoren për mjekimin e:",
+    "answers": [
+      "Kolikës renale",
+      "Glaukomës",
+      "Hipertrofisë së prostatës",
+      "Hipertermisë"
+    ],
+    "correct": 0,
+    "explanation": "M-kolinobllokuesit relaksojnë muskulaturën e lëmuar të rrugëve urinare dhe biliare, ndaj përdoren në kolikë renale."
+  },
+  {
+    "id": "logopedi-farmakologji-013",
+    "question": "M-kolinobllokuesit kundërindikohen në:",
+    "answers": [
+      "Ulcerën peptike",
+      "Parkinson",
+      "Bradikardi",
+      "Atonitë intenstinale"
+    ],
+    "correct": 3,
+    "explanation": "M-kolinobllokuesit ulin peristaltikën, ndaj kundërindikohen në atoninë intestinale (si edhe në glaukomë dhe hipertrofinë e prostatës)."
+  },
+  {
+    "id": "logopedi-farmakologji-014",
+    "question": "Efekti anësor kryesor që vihet re gjatë përdorimit të miorelaksanteve është:",
+    "answers": [
+      "Apnea",
+      "Hipertensioni",
+      "Hipernatremia",
+      "Hipotermia"
+    ],
+    "correct": 0,
+    "explanation": "Miorelaksantët paralizojnë edhe muskujt respiratorë, ndaj rreziku kryesor është apnea."
+  },
+  {
+    "id": "logopedi-farmakologji-015",
+    "question": "Morfina shkakton:",
+    "answers": [
+      "Midriaze",
+      "Frenim të qendrës së frymëmarrjes",
+      "Shton oreksin",
+      "Diare"
+    ],
+    "correct": 1,
+    "explanation": "Morfina frenon qendrën e frymëmarrjes; jep gjithashtu miozë dhe kapsllëk."
+  },
+  {
+    "id": "logopedi-farmakologji-016",
+    "question": "Aspirina përdoret për mjekimin e:",
+    "answers": [
+      "Ethes reumatizmale",
+      "Për uljen e temperaturës në moshat pediatrike",
+      "Insuficiencës renale",
+      "Parkinsonit"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina në doza të larta anti-inflamatore është klasike për ethen reumatizmale; te fëmijët me ethe nga virusi shmanget (sindromi Reye)."
+  },
+  {
+    "id": "logopedi-farmakologji-017",
+    "question": "Aspirina kunderindikohet në:",
+    "answers": [
+      "Hipertension",
+      "Uljen e temperaturës",
+      "Dhimbjet e kokës",
+      "Ulceren gastro-duodenale"
+    ],
+    "correct": 3,
+    "explanation": "Aspirina frenon prostaglandinat mbrojtëse të mukozës gastrike, ndaj kundërindikohet në ulçerën gastro-duodenale."
+  },
+  {
+    "id": "logopedi-farmakologji-018",
+    "question": "Bari i zgjedhur për mjekimin e atakut gutoz është:",
+    "answers": [
+      "Allopurinoli",
+      "Probenicidi",
+      "Sulfipirazoni",
+      "Kolkicina"
+    ],
+    "correct": 3,
+    "explanation": "Në atakun akut të podagrës zgjidhet kolkicina (ose AINS); allopurinoli dhe uricozurikët përdoren në periudhën ndërmjet atakeve."
+  },
+  {
+    "id": "logopedi-farmakologji-019",
+    "question": "Cili nga këto barna anestezik jep rritje të tensionit arterial:",
+    "answers": [
+      "Tiopentali",
+      "Midazolami",
+      "Ketamina",
+      "Fentanyli"
+    ],
+    "correct": 2,
+    "explanation": "Ketamina stimulon sistemin simpatik dhe rrit presionin arterial e frekuencën kardiake."
+  },
+  {
+    "id": "logopedi-farmakologji-020",
+    "question": "Benzodiazepinat shfaqin efekt:",
+    "answers": [
+      "Eksitues",
+      "Hipertensiv",
+      "Myorelaksant",
+      "Anksioz"
+    ],
+    "correct": 2,
+    "explanation": "Benzodiazepinat kanë efekt anksiolitik, sedativ, antikonvulsiv dhe miorelaksant."
+  },
+  {
+    "id": "logopedi-farmakologji-021",
+    "question": "Barbituratet kundërindikohen në:",
+    "answers": [
+      "Epilepsi",
+      "Porfiri",
+      "Hypertension",
+      "Takikardi"
+    ],
+    "correct": 1,
+    "explanation": "Barbituratet induktojnë sintezën e porfirinave dhe mund të shkaktojnë krizë akute te porfiria."
+  },
+  {
+    "id": "logopedi-farmakologji-022",
+    "question": "Bari i zgjedhur për mjekimin e statusit epileptik është:",
+    "answers": [
+      "Acidi Valproik",
+      "Karbamazepina",
+      "Diazepami",
+      "Trimetadioni"
+    ],
+    "correct": 2,
+    "explanation": "Në statusin epileptik bari i zgjedhur fillestar është benzodiazepina IV (diazepam/lorazepam)."
+  },
+  {
+    "id": "logopedi-farmakologji-023",
+    "question": "Antipsikotikët kundërindikohen në:",
+    "answers": [
+      "Parkinson",
+      "Alzheimer",
+      "Skizofreni",
+      "Në pacientët me të vjella"
+    ],
+    "correct": 0,
+    "explanation": "Antipsikotikët bllokojnë receptorët e dopaminës dhe e rëndojnë Parkinsonin."
+  },
+  {
+    "id": "logopedi-farmakologji-024",
+    "question": "Kripërat e litiumit përdoren për mjekimin e:",
+    "answers": [
+      "Epilepsisë",
+      "Parkinsonit",
+      "Gjendjes maniakale",
+      "Miastenisë grave"
+    ],
+    "correct": 2,
+    "explanation": "Litiumi është stabilizues humori dhe përdoret për gjendjet maniakale dhe çrregullimin bipolar."
+  },
+  {
+    "id": "logopedi-farmakologji-025",
+    "question": "Kofeina përdoret për mjekimin e:",
+    "answers": [
+      "Insuficiences acute cirkulatore",
+      "Hipertensionit",
+      "Takikardisë",
+      "Hipertireoze"
+    ],
+    "correct": 0,
+    "explanation": "Kofeina stimulon qendrat vazomotore e respiratore dhe zemrën, ndaj është përdorur në insuficiencën akute cirkulatore."
+  },
+  {
+    "id": "logopedi-farmakologji-026",
+    "question": "Glukozidet kardiake përdoren për mjekimin e:",
+    "answers": [
+      "Hipertensionit",
+      "Insuficiences kardiake",
+      "Fibrilacionit ventricular",
+      "Perikarditit adeziv"
+    ],
+    "correct": 1,
+    "explanation": "Glikozidet kardiake (digoksina) rrisin kontraktilitetin e miokardit dhe përdoren në insuficiencën kardiake."
+  },
+  {
+    "id": "logopedi-farmakologji-027",
+    "question": "Glukozidet kardiake kunderindikohen në:",
+    "answers": [
+      "Flaterin atrial",
+      "Fibrilacionin atrial",
+      "Infarktin e miokardit",
+      "Takikardinë paroksizmale supraventrikulare"
+    ],
+    "correct": 2,
+    "explanation": "Në infarktin e miokardit digitalikët rrisin konsumin e oksigjenit dhe rrezikun e aritmive ventrikulare."
+  },
+  {
+    "id": "logopedi-farmakologji-028",
+    "question": "Kinidina përdoret për mjekimin e:",
+    "answers": [
+      "Aritmive atriale",
+      "Astmës bronkiale",
+      "Parkinsonit",
+      "Epilepsisë"
+    ],
+    "correct": 0,
+    "explanation": "Kinidina (antiaritmik klasa IA) përdoret për aritmitë atriale, si fibrilacioni atrial."
+  },
+  {
+    "id": "logopedi-farmakologji-029",
+    "question": "Bari që preferohet në aritmitë e shkaktuara nga helmimi me digitalikë është:",
+    "answers": [
+      "Verapamili",
+      "Amidaroni",
+      "Difedani",
+      "Lidokaina"
+    ],
+    "correct": 2,
+    "explanation": "Fenitoina (difedani) preferohet në aritmitë nga helmimi me digitalikë, sepse shtyp automatizmin ektopik pa rënduar përçueshmërinë AV."
+  },
+  {
+    "id": "logopedi-farmakologji-030",
+    "question": "Bari që preferohet në mjekimin e krizës anginoze është:",
+    "answers": [
+      "Propanololi",
+      "Kinidina",
+      "Digoksina",
+      "Trinitrina"
+    ],
+    "correct": 3,
+    "explanation": "Në krizën anginoze zgjidhet trinitrina sublinguale, që vepron brenda minutash me vazodilatacion."
+  },
+  {
+    "id": "logopedi-farmakologji-031",
+    "question": "Cili nga barnat kalcibllokues mund të përdoret edhe si antiaritmik:",
+    "answers": [
+      "Nifedipina",
+      "Verapamili",
+      "Amlodipina",
+      "Nikardipina"
+    ],
+    "correct": 1,
+    "explanation": "Verapamili ngadalëson përçueshmërinë AV dhe përdoret si antiaritmik (klasa IV); dihidropiridinat veprojnë kryesisht mbi enët."
+  },
+  {
+    "id": "logopedi-farmakologji-032",
+    "question": "A është e vërtetë se diuretikët osmotikë përdoren për mjekimin e:",
+    "answers": [
+      "Hipertensionit",
+      "Edemave cerebrale",
+      "Sindromit nefrotik",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Diuretikët osmotikë (manitoli) tërheqin ujin nga indi cerebral dhe ulin presionin intrakranial në edemën cerebrale."
+  },
+  {
+    "id": "logopedi-farmakologji-033",
+    "question": "A është e vërtetë se diuretikët tiazidike kundërindikohen në:",
+    "answers": [
+      "Hipertoni",
+      "Insuficiencën renale",
+      "Edemën kardiake",
+      "Edemën hepatike"
+    ],
+    "correct": 1,
+    "explanation": "Në insuficiencën renale të avancuar tiazidet janë joefikase dhe mund ta rëndojnë funksionin renal."
+  },
+  {
+    "id": "logopedi-farmakologji-034",
+    "question": "A është e vërtetë se A.C.E inhibitorët kundërindikohen në :",
+    "answers": [
+      "Hipertension",
+      "Diabet",
+      "Hiperkalemi",
+      "Insuficiencë kardiake"
+    ],
+    "correct": 2,
+    "explanation": "ACE-inhibitorët ulin aldosteronin dhe mbajnë kaliumin, ndaj kundërindikohen në hiperkalemi."
+  },
+  {
+    "id": "logopedi-farmakologji-035",
+    "question": "A është e vërtetë se tabletat janë:",
+    "answers": [
+      "Ekstrakte alkolike",
+      "Pluhura të komprimuara në makineri të posaçme",
+      "Forma farmaceutike të buta që përdoren për lyerjen e lëkurës",
+      "Tretësira ujore që përdoren me anë të aparateve të posaçme"
+    ],
+    "correct": 1,
+    "explanation": "Tabletat janë forma farmaceutike të ngurta që përgatiten duke kompresuar pluhurat me makineri të posaçme."
+  },
+  {
+    "id": "logopedi-farmakologji-036",
+    "question": "Rruga natyrale e marrjes së barit është:",
+    "answers": [
+      "Subkutane",
+      "Intramuskulare",
+      "Intravenoze",
+      "Inhalatore"
+    ],
+    "correct": 3,
+    "explanation": "Midis opsioneve, rruga inhalatore është e vetmja \"natyrale\", sepse bari hyn përmes frymëmarrjes pa thyer barrierat e trupit; të tjerat janë parenterale."
+  },
+  {
+    "id": "logopedi-farmakologji-037",
+    "question": "Gjatë administrimit të barit me rrugë intravenoze:",
+    "answers": [
+      "Efekti i barit është i ngadaltë",
+      "Efekti i barit është i kontrollueshëm",
+      "Nuk mund të japim sasi të madhe bari",
+      "Reaksionët anafilaktike janë me të lehta"
+    ],
+    "correct": 1,
+    "explanation": "Rruga intravenoze jep efekt të menjëhershëm dhe të kontrollueshëm, sepse doza dhe shpejtësia rregullohen direkt."
+  },
+  {
+    "id": "logopedi-farmakologji-038",
+    "question": "Gjatë administrimit të barit me rrugë intramuskulare vendi më i shpeshtë i aplikimit të injeksionit në femijët e vegjël është muskuli:",
+    "answers": [
+      "Deltoid",
+      "Ventrogluteal",
+      "Dorsogluteal",
+      "Vastus Lateralis"
+    ],
+    "correct": 3,
+    "explanation": "Te fëmijët e vegjël injeksioni IM bëhet në vastus lateralis, sepse është muskul i zhvilluar dhe larg nervave e enëve të mëdha."
+  },
+  {
+    "id": "logopedi-farmakologji-039",
+    "question": "Potencimi realizohet midis dy barnave:",
+    "answers": [
+      "Që kanë veprim në të njëjtin drejtim",
+      "Me efekte kualitativisht të ndryshme",
+      "Që kanë efekte të kundërta",
+      "Të gjitha",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Potencimi ndodh kur një bar rrit efektin e një bari tjetër me veprim të ndryshëm, duke dhënë efekt më të madh se shuma e tyre."
+  },
+  {
+    "id": "logopedi-farmakologji-040",
+    "question": "Takifilaksia është :",
+    "answers": [
+      "Intolerancë e lindur e organizmit ndaj një bari të caktuar",
+      "Fenomeni i mbarimit të shpejtë të efektit të një bari ndonëse administrimi i tij vazhdon",
+      "Formë e veçantë e ambientimit",
+      "Ndjeshmeria e rritur e fituar e organizmit nga marrja e përsëritur e barnave"
+    ],
+    "correct": 1,
+    "explanation": "Takifilaksia është humbja e shpejtë e efektit të barit pas dozave të përsëritura në kohë të shkurtër."
+  }
+]

@@ -1,0 +1,4107 @@
+[
+  {
+    "id": "fizioterapi-klinike-001",
+    "question": "Lupusi Eritematoz Sistemik prek me teper:",
+    "answers": [
+      "femrat me moshen e riprodhimit",
+      "meshkujt",
+      "grate ne menopauze",
+      "meshkujt ne pubertet"
+    ],
+    "correct": 0,
+    "explanation": "LES prek kryesisht femrat në moshë riprodhuese (raport rreth 9:1), për shkak të ndikimit të estrogjeneve."
+  },
+  {
+    "id": "fizioterapi-klinike-002",
+    "question": "Lupusi Eritematoz Sistemik prek me teper:",
+    "answers": [
+      "Femrat e bardha",
+      "Femrat me ngjyre",
+      "Meshkujt e bardhe",
+      "Meshkujt me ngjyre"
+    ],
+    "correct": 1,
+    "explanation": "LES është më i shpeshtë dhe më i rëndë te femrat me ngjyrë (afrikane, aziatike, hispanike)."
+  },
+  {
+    "id": "fizioterapi-klinike-003",
+    "question": "Per Lupusin Eritematoz Sistemik jane te gjitha te verteta pervec:",
+    "answers": [
+      "Semundja mund te preki cdo organ apo sistem",
+      "Fillon me shenja te pergjithshme: dobesi, temperature subfebrile, lodhje",
+      "Semundja ka shfaqje ne lekure",
+      "Nuk shoqerohet me alterime hematologjike"
+    ],
+    "correct": 3,
+    "explanation": "LES shoqërohet shpesh me çrregullime hematologjike: anemi hemolitike, leukopeni, limfopeni, trombocitopeni."
+  },
+  {
+    "id": "fizioterapi-klinike-004",
+    "question": "Lupusi Medikamentoz nuk:",
+    "answers": [
+      "Eshte nje sindrome me shfaqje klinike dhe imunologjike te ngjashme me LES",
+      "Shkaktohet nga prokainamidi, hidralazina, izoniazidi, metildopa, klorpromazina",
+      "Jane te rralla prekja e SNQ dhe demtimet renale",
+      "Demtimet ne organet e brendeshme jane te parikthyeshme"
+    ],
+    "correct": 3,
+    "explanation": "Te lupusi medikamentoz dëmtimet janë të kthyeshme: zhduken pas ndërprerjes së barit shkaktar."
+  },
+  {
+    "id": "fizioterapi-klinike-005",
+    "question": "Antikorpet antinuklear:",
+    "answers": [
+      "Perbejne nje shenje laboratorike kryesore ndonese jo specifike per LES",
+      "Nuk jane pozitive ne patologji te tjera",
+      "Shikohen ne mikroskop te zakonshem",
+      "Nuk perbehet nga nentipa antikorpesh"
+    ],
+    "correct": 0,
+    "explanation": "ANA janë shenjë laboratorike kryesore e LES (pozitive >95%), por jo specifike, sepse hasen edhe në sëmundje të tjera."
+  },
+  {
+    "id": "fizioterapi-klinike-006",
+    "question": "Per mjekimin e LES perdoren te gjitha preparatet e meposhtme pervec:",
+    "answers": [
+      "Preparate AIJS",
+      "Antimalarike te sintezes",
+      "Preparate citotoksike",
+      "Levotiroksine"
+    ],
+    "correct": 3,
+    "explanation": "LES mjekohet me AINS, antimalarikë, kortikosteroidë dhe citotoksikë; levotiroksina përdoret për hipotiroidizmin."
+  },
+  {
+    "id": "fizioterapi-klinike-007",
+    "question": "Artriti Reumatoid eshte nje semundje per te cilen jane te verteta te gjitha pervec:",
+    "answers": [
+      "Prek afersisht 0.8% te popullates",
+      "Femrat preken me shume se meshkujt",
+      "Semundja eshte me shpeshte ne dekaden e pare dhe te dyte te jetes",
+      "Karakterizohet nga prania e sinoviteve inflamatore persistentete"
+    ],
+    "correct": 2,
+    "explanation": "Artriti reumatoid shfaqet më shpesh në dekadat 4–6 të jetës, jo në dy dekadat e para."
+  },
+  {
+    "id": "fizioterapi-klinike-008",
+    "question": "Artralgjia ne Artritin Reumatoid eshte:",
+    "answers": [
+      "Jo simetrike",
+      "Pa rritje te ndjeshmerise gjate palpimit dhe enjtje te artikulacioneve te prekura",
+      "Preken me shume artikulacionet e vogla te gishtave",
+      "Inflamacioni per kohe te gjate nuk shkakton deformim artikulacionesh"
+    ],
+    "correct": 2,
+    "explanation": "Te artriti reumatoid preken simetrikisht artikulacionet e vogla të duarve (MCP, IFP), me ënjtje e dhimbje në palpim, që çojnë në deformime."
+  },
+  {
+    "id": "fizioterapi-klinike-009",
+    "question": "Shfaqet ekstrartikulare te AR perfshijne te gjitha pervec:",
+    "answers": [
+      "Prekjen pulmonare",
+      "Crregullimet hematologjike",
+      "Crregullimet okulare",
+      "Pranine e hiperkeratozes dhe atrofise se lekures"
+    ],
+    "correct": 3,
+    "explanation": "Shfaqjet ekstraartikulare të AR përfshijnë mushkëritë, gjakun dhe sytë; hiperkeratoza dhe atrofia e lëkurës nuk janë tipike."
+  },
+  {
+    "id": "fizioterapi-klinike-010",
+    "question": "Sklerodermia:",
+    "answers": [
+      "Patogjeneza e semundjes eshte e sqaruar plotesisht",
+      "Nuk eshte e lidhur me faktore nderveprues gjenetik dhe mjedisor",
+      "Karakteristike per semundjen eshte prania e fibrozes se lekures",
+      "Semundja prek me teper meshkujt se femrat"
+    ],
+    "correct": 2,
+    "explanation": "Tipike për sklerodermën është fibroza e lëkurës (dhe e organeve të brendshme)."
+  },
+  {
+    "id": "fizioterapi-klinike-011",
+    "question": "Dermatomioziti dhe polimioziti:",
+    "answers": [
+      "Nuk jane semundje autoimune",
+      "Te semuret nuk ankohen per dobesi dhe dhimbje muskujsh",
+      "Keta te semure kane alterime te cpk, sgot, sgpt, cpk",
+      "Keta te semure nuk kane autoantikorpe"
+    ],
+    "correct": 2,
+    "explanation": "Te dermatomioziti/polimioziti enzimat muskulore (CPK, transaminazat) janë të rritura nga dëmtimi i muskujve."
+  },
+  {
+    "id": "fizioterapi-klinike-012",
+    "question": "Rashi ngjyre lejla rreth syve eshte tipik per:",
+    "answers": [
+      "Dermatomiozitin",
+      "Polimiozitin",
+      "Sindromin sjogren",
+      "Sklerodermine"
+    ],
+    "correct": 0,
+    "explanation": "Rashi heliotrop (ngjyrë jargavani) rreth syve është tipik për dermatomiozitin."
+  },
+  {
+    "id": "fizioterapi-klinike-013",
+    "question": "Te semuret me miopati kane:",
+    "answers": [
+      "Dobesi te muskujve distale",
+      "Dobesi te muskujve proksimale",
+      "Dobesi te qafes",
+      "Nuk kane shqetesime te lokalizuara"
+    ],
+    "correct": 1,
+    "explanation": "Miopatitë inflamatore japin dobësi të muskujve proksimalë (supi, kofsha): vështirësi për t'u ngritur ose për të ngritur krahët."
+  },
+  {
+    "id": "fizioterapi-klinike-014",
+    "question": "Ne polimiozit jane te pranishme antikorpet:",
+    "answers": [
+      "ANA",
+      "Anti-dsadn",
+      "FR",
+      "Jo-1"
+    ],
+    "correct": 3,
+    "explanation": "Antitrupat anti-Jo-1 janë karakteristikë e polimiozitit (sidomos me prekje pulmonare intersticiale)."
+  },
+  {
+    "id": "fizioterapi-klinike-015",
+    "question": "Mjekimi ne dermatomiozit:",
+    "answers": [
+      "Efekti i tij vleresohet permes ndryshimit te vlerave te CPK",
+      "Perdoret metformina dhe AIJS",
+      "Mjekohet me ACE inhibitor dhe beta bllokues",
+      "Semundja eshte e perkoheshme dhe nuk ka nevoje per mjekim"
+    ],
+    "correct": 0,
+    "explanation": "Efekti i mjekimit në dermatomiozit ndiqet me ndryshimin e vlerave të CPK, krahas forcës muskulare."
+  },
+  {
+    "id": "fizioterapi-klinike-016",
+    "question": "Klasifikimi i vaskuliteve paresore bazohet ne:",
+    "answers": [
+      "Agresivitetin e semundjes",
+      "Permasat e vazave te prekura",
+      "Ekzistojne dy klasa vaskulitesh",
+      "Nuk ka ndryshuar gjate viteve"
+    ],
+    "correct": 1,
+    "explanation": "Vaskulitet parësore klasifikohen sipas madhësisë së enëve të prekura: të mëdha, të mesme dhe të vogla."
+  },
+  {
+    "id": "fizioterapi-klinike-017",
+    "question": "Granulomatoza Wegener eshte:",
+    "answers": [
+      "Vaskulit i vazave te medha",
+      "Eshte vaskulit granulomatoz i aparatit respirator i shoqeruar dhe me glomerulonefrit",
+      "Te semuret nuk kane demtime otojatrike",
+      "Eshe vaskulit i vazave mesatare"
+    ],
+    "correct": 1,
+    "explanation": "Granulomatoza Wegener është vaskulit granulomatoz i rrugëve respiratore të shoqëruar me glomerulonefrit."
+  },
+  {
+    "id": "fizioterapi-klinike-018",
+    "question": "Spondiliti ankilozant eshte semundje:",
+    "answers": [
+      "e femrave ne dhjetevjecarin e katert te peste te jetes",
+      "e meshkujve ne dhjetevjecarin e dyte dhe te trete te jetes",
+      "e grave ne menopauze",
+      "infektive"
+    ],
+    "correct": 1,
+    "explanation": "Spondiliti ankilozant prek kryesisht meshkujt e rinj, në dekadën e dytë dhe të tretë."
+  },
+  {
+    "id": "fizioterapi-klinike-019",
+    "question": "Spondiliti ankilozant eshte semundje inflamatore qe prek:",
+    "answers": [
+      "Kryesisht artikulacionet e anesive",
+      "Nuk fillon me shenjat e sakroileitit",
+      "Prek zakonisht shtyllen kurrizore dhe artikulacionet sakroiliake",
+      "Dekursi natyror i semundjes nuk perfundon ne invalidizim te plote"
+    ],
+    "correct": 2,
+    "explanation": "Spondiliti ankilozant prek shtyllën kurrizore dhe artikulacionet sakroiliake; fillon me sakroiliit."
+  },
+  {
+    "id": "fizioterapi-klinike-020",
+    "question": "Ne spondilitin ankilozant FR dhe ANA:",
+    "answers": [
+      "jane negative",
+      "eshte pozitive",
+      "jane pozitive",
+      "eshte pozitive ANA eshte negative"
+    ],
+    "correct": 0,
+    "explanation": "Spondiliti ankilozant është spondiloartropati seronegative: FR dhe ANA janë negative (HLA-B27 shpesh pozitiv)."
+  },
+  {
+    "id": "fizioterapi-klinike-021",
+    "question": "Ankesat e te semurit me spondilit ankilozant:",
+    "answers": [
+      "Rendohen nga aktiviteti fizik",
+      "Nuk ndikohen nga aktiviteti fizik",
+      "Ngurtesimi mengjezor zgjat 15 min",
+      "Ankesat e te semurit rendohen ne mengjes dhe permiresohen gjate aktivitetit fizik"
+    ],
+    "correct": 3,
+    "explanation": "Dhimbja inflamatore e shpinës rëndohet në mëngjes dhe me pushim, dhe përmirësohet me aktivitetin fizik."
+  },
+  {
+    "id": "fizioterapi-klinike-022",
+    "question": "Spondiliti ankilozant mjekohet:",
+    "answers": [
+      "Me terapi medikamentoze dhe terapi fizike",
+      "Vetem me terapi medikamentoze",
+      "Vetem me terapi fizike",
+      "Nuk ka nevoje per mjekim shume te gjate pothuajse gjithe jeten"
+    ],
+    "correct": 0,
+    "explanation": "Spondiliti ankilozant trajtohet me barna dhe me fizioterapi, që ruan lëvizshmërinë dhe posturën."
+  },
+  {
+    "id": "fizioterapi-klinike-023",
+    "question": "Acidi urik:",
+    "answers": [
+      "Prodhimi i tij nuk lidhet ngushte me metabolizmin e purinave",
+      "Hiperuricemia eshte karakteristike e goutes",
+      "Ne goutacidi urik ne plazem dhe lengun jashte qelizor eshte ne vlera normale",
+      "Hiperuricemia eshte rezultat i vetem nje crregullimi"
+    ],
+    "correct": 1,
+    "explanation": "Hiperuricemia është karakteristike për podagrën (goutën)."
+  },
+  {
+    "id": "fizioterapi-klinike-024",
+    "question": "Podagra fillon zakonisht ne:",
+    "answers": [
+      "Artikulacionin e gjurit",
+      "Artkulacionet e gishtave te duarve",
+      "Artikulacionin e qafes",
+      "Gishtin e madh te kembes"
+    ],
+    "correct": 3,
+    "explanation": "Ataku i parë i podagrës prek zakonisht artikulacionin metatarsofalangeal të gishtit të madh të këmbës."
+  },
+  {
+    "id": "fizioterapi-klinike-025",
+    "question": "Faktore risku per krijimin e infeksioneve te rrugev urinare jane te gjitha pervec:",
+    "answers": [
+      "Shtatezania",
+      "Diabeti",
+      "Aktiviteti seksual",
+      "Prania e osteoartritit bashkeshoqerues."
+    ],
+    "correct": 3,
+    "explanation": "Shtatzënia, diabeti dhe aktiviteti seksual rrisin rrezikun për infeksione urinare; osteoartriti nuk ka lidhje."
+  },
+  {
+    "id": "fizioterapi-klinike-026",
+    "question": "Pamja radiologjike e shkopit te bambuse eshte tipike per cilen patologji:",
+    "answers": [
+      "LES",
+      "AR",
+      "Polimiozit",
+      "Morbus Bekteriev"
+    ],
+    "correct": 3,
+    "explanation": "Pamja \"shkop bambuje\" (sindesmofite) është tipike për spondilitin ankilozant (Morbus Bechterew)."
+  },
+  {
+    "id": "fizioterapi-klinike-027",
+    "question": "Sakroileiti eshte shenje fillestare e ciles prej ketyre patologjive:",
+    "answers": [
+      "Sklerodermi",
+      "Artrit reumatoid",
+      "Osteoartrit",
+      "Morbus Bekteriev"
+    ],
+    "correct": 3,
+    "explanation": "Sakroiliiti është shenja fillestare e spondilitit ankilozant."
+  },
+  {
+    "id": "fizioterapi-klinike-028",
+    "question": "Aspirina nuk ka efekt:",
+    "answers": [
+      "analgjezik",
+      "antinflamator",
+      "antipiretik",
+      "sedativ"
+    ],
+    "correct": 3,
+    "explanation": "Aspirina ka efekt analgjezik, anti-inflamator, antipiretik dhe antiagregant, jo sedativ."
+  },
+  {
+    "id": "fizioterapi-klinike-029",
+    "question": "Guret ne veshka:",
+    "answers": [
+      "Nuk shkaktohen nga hiperkalciuria apo hiperoksaluria",
+      "Levizja e gurit ne sistemin ekskretor nuk shkakton dhimbje",
+      "Guret e pelvisit renal mund te jene asimptomatike apo te shkaktojne vetem hematuri",
+      "Shume pak prej gureve perbehen nga oksalatet e kalciumit"
+    ],
+    "correct": 2,
+    "explanation": "Gurët e pelvisit renal mund të jenë asimptomatikë ose të japin vetëm hematuri; dhimbja shfaqet kur gurët lëvizin."
+  },
+  {
+    "id": "fizioterapi-klinike-030",
+    "question": "Me ane te bronkoskopise realizohen te gjitha pervec:",
+    "answers": [
+      "Vleresimit te anomalive",
+      "Vleresimit te rrugeve percjellese te ajrit",
+      "Marrjen e biopsise",
+      "Ndihmes ne venien e diagnozes se embolise pulmonare"
+    ],
+    "correct": 3,
+    "explanation": "Bronkoskopia vlerëson rrugët ajrore, anomalitë dhe merr biopsi; embolia pulmonare diagnostikohet me angio-CT ose shintigrafi."
+  },
+  {
+    "id": "fizioterapi-klinike-031",
+    "question": "Etiopatogjeneza e bronkitit kronik mendohet te lidhet me shkaktaret e meposhtem pervec:",
+    "answers": [
+      "Me tymin e duhanit",
+      "Ekspozimi ndaj pluhurave profesionale",
+      "Infeksione te shkaktuara nga mykoplazma pneumonie",
+      "Ndotja atmosferike"
+    ],
+    "correct": 2,
+    "explanation": "Bronkiti kronik lidhet me duhanin, pluhurat profesionale dhe ndotjen; mykoplazma shkakton infeksione akute."
+  },
+  {
+    "id": "fizioterapi-klinike-032",
+    "question": "Pneumoni shkaktojne te tera pervec:",
+    "answers": [
+      "Shigella dysanteriae",
+      "Klamidia",
+      "Rikeciet",
+      "Mykoplazma"
+    ],
+    "correct": 0,
+    "explanation": "Shigella shkakton dizenteri, jo pneumoni; klamidia, rikeciet dhe mykoplazma japin pneumoni atipike."
+  },
+  {
+    "id": "fizioterapi-klinike-033",
+    "question": "Rol te rendesishem ne vendosjen e diagnozes se pneumonise ka:",
+    "answers": [
+      "Radiografia pulmonare",
+      "Torakocenteza dhe biopsia e pleures",
+      "Shintigrafia",
+      "Testet kutane"
+    ],
+    "correct": 0,
+    "explanation": "Radiografia e mushkërive është ekzaminimi kyç për diagnozën e pneumonisë."
+  },
+  {
+    "id": "fizioterapi-klinike-034",
+    "question": "Mjekimi i cirrozes alkolike perfshin te gjitha pervec:",
+    "answers": [
+      "Diete",
+      "Nderprerje te marrjes e alkolit",
+      "Vitamin terapi",
+      "Voltaren ne doze te larte"
+    ],
+    "correct": 3,
+    "explanation": "Cirroza alkoolike trajtohet me ndërprerje të alkoolit, dietë dhe vitamina; AINS (Voltaren) në doza të larta janë të dëmshme."
+  },
+  {
+    "id": "fizioterapi-klinike-035",
+    "question": "Faktor madhor rrisku per SAK jane te tere pervec:",
+    "answers": [
+      "Dislipidemia",
+      "Niveli i larte i kolesterolit",
+      "Inaktiviteti fizik",
+      "Anamneza familjare"
+    ],
+    "correct": 2,
+    "explanation": "Faktorët madhorë të rrezikut për SKA janë dislipidemia, kolesteroli i lartë, anamneza familjare, duhani, hipertensioni dhe diabeti; inaktiviteti fizik klasifikohet si faktor kontribues."
+  },
+  {
+    "id": "fizioterapi-klinike-036",
+    "question": "Faktor risku per Sak jane te gjithe pervec:",
+    "answers": [
+      "Anamneza familjare",
+      "Perdorimi i alkolit",
+      "Gjendja social ekonomike",
+      "Perdorimi i substancave kozmetike"
+    ],
+    "correct": 3,
+    "explanation": "Substancat kozmetike nuk janë faktor rreziku për SKA."
+  },
+  {
+    "id": "fizioterapi-klinike-037",
+    "question": "Ne IRA prerenale demtimi renal eshte rezulat i te gjitha pervec:",
+    "answers": [
+      "Humbje e volumit nga trakti gastrointestinal",
+      "Humbje kutaneale e volumit (djegjet)",
+      "Humbje e volumit si rezultat i hemoragjise interne dhe ekstrene",
+      "Demtimit strukturor i nefroneve"
+    ],
+    "correct": 3,
+    "explanation": "Dëmtimi strukturor i nefroneve është insuficiencë renale renale (intrinseke), jo prerenale."
+  },
+  {
+    "id": "fizioterapi-klinike-038",
+    "question": "Oliguria percaktohet si sekretimi i:",
+    "answers": [
+      "me pak se 400 ml/ urine ne dite",
+      "me pak se 200 ml/ urine ne dite",
+      "me shume se 3 l/ urine ne dite",
+      "me pak se 100 ml/urine ne dite"
+    ],
+    "correct": 0,
+    "explanation": "Oliguria është diurezë më e vogël se 400 ml në ditë."
+  },
+  {
+    "id": "fizioterapi-klinike-039",
+    "question": "Anuria percaktohet si sekretimi i:",
+    "answers": [
+      "me pak se 300 ml/ urine ne dite",
+      "me pak se 400 ml/ urine ne dite",
+      "me shume se 2 l/ urine ne dite",
+      "me pak se 100 ml/urine ne dite"
+    ],
+    "correct": 3,
+    "explanation": "Anuria është diurezë më e vogël se 100 ml në ditë."
+  },
+  {
+    "id": "fizioterapi-klinike-040",
+    "question": "Ne crregullimet e ritmit nuk bën pjesë:",
+    "answers": [
+      "Takikardia sinusale",
+      "Bradikardia sinusale",
+      "Flateri atrial",
+      "Infarkti i miokardit"
+    ],
+    "correct": 3,
+    "explanation": "Infarkti i miokardit është nekrozë iskemike, jo çrregullim ritmi (edhe pse mund të shkaktojë aritmi)."
+  },
+  {
+    "id": "fizioterapi-klinike-041",
+    "question": "Crregullimet e ritmit sinusal perfshijne te gjitha pervec:",
+    "answers": [
+      "Takikardia sinusal",
+      "Bradikardia sinusale",
+      "Fibrilacioni atrial",
+      "Aritmia sinusale dhe disfunksioni i nyjes sinusale."
+    ],
+    "correct": 2,
+    "explanation": "Fibrilacioni atrial është aritmi atriale, jo çrregullim i ritmit sinusal."
+  },
+  {
+    "id": "fizioterapi-klinike-042",
+    "question": "Polakiuria eshte urinim:",
+    "answers": [
+      "naten",
+      "me djegje",
+      "i shpeshte",
+      "i dhimbshem"
+    ],
+    "correct": 2,
+    "explanation": "Polakiuria është urinim i shpeshtë me sasi të vogla."
+  },
+  {
+    "id": "fizioterapi-klinike-043",
+    "question": "Enuresis nocturna eshte urinim:",
+    "answers": [
+      "i dhimbshem",
+      "me djegje",
+      "i shtuar",
+      "naten"
+    ],
+    "correct": 3,
+    "explanation": "Enureza nokturne është urinim i pavullnetshëm gjatë natës."
+  },
+  {
+    "id": "fizioterapi-klinike-044",
+    "question": "Lupusi eritematoz sistemik eshte semundje qe prek:",
+    "answers": [
+      "meshkujt me shpesh se femrat",
+      "femrat e bardha me shpesh se ato me ngjyre",
+      "me shpesh femrat dhe ka incidence me te madhe ne grate me ngjyre",
+      "njelloj si meshkujt dhe femrat"
+    ],
+    "correct": 2,
+    "explanation": "LES prek më shpesh femrat dhe ka incidencë më të lartë te gratë me ngjyrë."
+  },
+  {
+    "id": "fizioterapi-klinike-045",
+    "question": "Tiroidja normale:",
+    "answers": [
+      "Eshte e palpueshme",
+      "Nuk eshte e palpueshme",
+      "Eshte e palpueshme vetem tek meshkujt",
+      "Eshte e palpueshme vetem tek femrat"
+    ],
+    "correct": 1,
+    "explanation": "Tiroidja normale zakonisht nuk palpohet."
+  },
+  {
+    "id": "fizioterapi-klinike-046",
+    "question": "Per mjekimin e morbus Graves perdoren te gjitha pervec:",
+    "answers": [
+      "Karbimazoli",
+      "Metimazoli",
+      "Indometacina",
+      "Propiltiuracili"
+    ],
+    "correct": 2,
+    "explanation": "Graves mjekohet me antitiroidienë (karbimazol, metimazol, propiltiouracil); indometacina është AINS."
+  },
+  {
+    "id": "fizioterapi-klinike-047",
+    "question": "Shkaktare te hipertiroidizmit jane te gjitha pervec:",
+    "answers": [
+      "Semundjet autoimune",
+      "Patologji tumorale",
+      "Patologji inflamatore",
+      "Atireoza"
+    ],
+    "correct": 3,
+    "explanation": "Atireoza (mungesa e tiroides) shkakton hipotiroidizëm, jo hipertiroidizëm."
+  },
+  {
+    "id": "fizioterapi-klinike-048",
+    "question": "Morbus Bazedov:",
+    "answers": [
+      "Prek me shpesh femrat e moshes 30 deri ne 50 vjec",
+      "Mungon ekzoftalmia",
+      "Funksioni kardiak eshte normal",
+      "Mungon osteoporoza"
+    ],
+    "correct": 0,
+    "explanation": "Sëmundja Basedow-Graves prek më shpesh femrat 30–50 vjeç; jep ekzoftalmi, takikardi dhe osteoporozë."
+  },
+  {
+    "id": "fizioterapi-klinike-049",
+    "question": "Rreziqet e hipotiroidizmit jane te gjitha pervec:",
+    "answers": [
+      "Koma miksedematoze",
+      "Aksidentet kardiake",
+      "Prania e astenise",
+      "Nervoziteti"
+    ],
+    "correct": 3,
+    "explanation": "Hipotiroidizmi jep astheni, komë miksedematoze dhe probleme kardiake; nervoziteti është tipik për hipertiroidizmin."
+  },
+  {
+    "id": "fizioterapi-klinike-050",
+    "question": "Eshte i pranishem diabeti kur Glicemia esell ne dy dozime eshte me e larte se:",
+    "answers": [
+      "1.40 g/l",
+      "2.40 g/l",
+      "0.20 g/l",
+      "0.10 g/l"
+    ],
+    "correct": 0,
+    "explanation": "Diabeti diagnostikohet kur glicemia esëll është e lartë në dy matje; kufiri i vjetër ishte 1.40 g/l (sot 1.26 g/l)."
+  },
+  {
+    "id": "fizioterapi-klinike-051",
+    "question": "Ne komplikacionet metabolike akute te diabetit hyjen te gjitha pervec:",
+    "answers": [
+      "Acidoketoza",
+      "Koma hiperosmolare",
+      "Mikroangiopatia diabetike",
+      "Hipoglicemite"
+    ],
+    "correct": 2,
+    "explanation": "Mikroangiopatia diabetike është komplikacion kronik; acidoketoza, koma hiperosmolare dhe hipoglicemia janë akute."
+  },
+  {
+    "id": "fizioterapi-klinike-052",
+    "question": "Diabeti i tipit te pare mjekohet me:",
+    "answers": [
+      "Daonil",
+      "Metformine",
+      "Insuline",
+      "Diete hiperkalorike"
+    ],
+    "correct": 2,
+    "explanation": "Diabeti tip 1 mjekohet me insulinë, sepse qelizat beta janë shkatërruar."
+  },
+  {
+    "id": "fizioterapi-klinike-053",
+    "question": "Diabeti i tipit te dyte mjekohet me:",
+    "answers": [
+      "Daonil, metformine",
+      "Insuline",
+      "Diete hiperkalorike",
+      "Kufizim i aktivitetit fizik"
+    ],
+    "correct": 0,
+    "explanation": "Diabeti tip 2 mjekohet me antidiabetikë oralë (glibenklamid/Daonil, metformin), dietë dhe aktivitet fizik."
+  },
+  {
+    "id": "fizioterapi-klinike-054",
+    "question": "Tension arterial normal konsiderohen vlerat e meposhtme:",
+    "answers": [
+      "Sistoliku me i vogel se 140 mmhg dhe diastoliku me i vogel se 90",
+      "Sistoliku me i madh se 140 mmhg dhe diastolike me i madhe se 90 mmhg",
+      "Sistoliku ndermjet 160-180 mmhg dhe diastolike 90-120 mmhg",
+      "Sistoliku me i madh se 190 mmhg dhe diastoliku me i madh se 100 mmhg"
+    ],
+    "correct": 0,
+    "explanation": "Tension normal konsiderohet sistolik <140 dhe diastolik <90 mmHg."
+  },
+  {
+    "id": "fizioterapi-klinike-055",
+    "question": "Hipertension pragu konsiderohet:",
+    "answers": [
+      "Me shume se 180 mmhg dhe ose me shume se 105",
+      "Sistolike 140-180 mmhg dhe ose diastolike 90-105",
+      "Sistoliku 140-180 mmhg dhe ose diastoliku 90-95",
+      "Sistoliku me i vogel se 140 mmhg dhe diastoliku me i vogel se 90"
+    ],
+    "correct": 2,
+    "explanation": "Hipertensioni \"kufitar\" (pragu) sipas klasifikimit të vjetër është sistolik 140–180 dhe/ose diastolik 90–95 mmHg."
+  },
+  {
+    "id": "fizioterapi-klinike-056",
+    "question": "Faktore ambiental qe favorizojne krijimin e HTA jane te gjitha pervec:",
+    "answers": [
+      "Perdorimi i natriumit",
+      "Perdorimi i pakte i kaliumit",
+      "Aktiviteti fizik",
+      "Obeziteti"
+    ],
+    "correct": 2,
+    "explanation": "Aktiviteti fizik e ul presionin; natriumi, kaliumi i pakët dhe obeziteti e favorizojnë hipertensionin."
+  },
+  {
+    "id": "fizioterapi-klinike-057",
+    "question": "Faktore ambientale qe favorizojne krijimin e HTA jane te gjitha pervec:",
+    "answers": [
+      "Alkoli",
+      "Obeziteti",
+      "Dieta e pasur me kalcium",
+      "Aktiviteti fizik"
+    ],
+    "correct": 2,
+    "explanation": "Dieta e pasur me kalcium ka efekt mbrojtës ndaj hipertensionit; alkooli dhe obeziteti e favorizojnë."
+  },
+  {
+    "id": "fizioterapi-klinike-058",
+    "question": "Mjekimi i HTA perfshin te gjitha pervec:",
+    "answers": [
+      "Aktivitetin fizik",
+      "Shtimi ne peshe",
+      "Kufizimi i kripes",
+      "Lenia e alkoolit"
+    ],
+    "correct": 1,
+    "explanation": "Shtimi në peshë e rëndon hipertensionin; trajtimi përfshin rënie në peshë, aktivitet, pak kripë dhe heqjen e alkoolit."
+  },
+  {
+    "id": "fizioterapi-klinike-059",
+    "question": "Panusi eshte strukture hitologjike qe vihet re tek te semuret me:",
+    "answers": [
+      "Lupus Eritematoz Sistemik",
+      "Sklerodermi difuze",
+      "Artrit reumatoid",
+      "Dermatomiozit"
+    ],
+    "correct": 2,
+    "explanation": "Panusi (indi granulacioni sinovial invaziv) është tipik për artritin reumatoid dhe shkatërron kërcin e kockën."
+  },
+  {
+    "id": "fizioterapi-klinike-060",
+    "question": "Nje pacient 53 vjecar i cili mjekohet me ibuprofen 400mg dy here ne dite per te kururar dhimbjen kronike te mesit krijon edeme te poshtme. Infermierja qe kujdeset per te mendon se edema eshte rezultat i:",
+    "answers": [
+      "Uljes se funksionit renal",
+      "Uljes se nivelit te kreatinines",
+      "Rritje te filtrimit glomerular",
+      "Rritje te nivelit te protienave plazmatike"
+    ],
+    "correct": 0,
+    "explanation": "AINS frenojnë prostaglandinat renale, ulin perfuzionin renal dhe shkaktojnë mbajtje natriumi e uji, pra edema."
+  },
+  {
+    "id": "fizioterapi-klinike-061",
+    "question": "Cila prej semundjve muskulo-skeletike karakterizohet nga prania e nyjeve te Heberdenit?",
+    "answers": [
+      "Lupusi eritematoz sistemik",
+      "Artriti reumatoid",
+      "Sklerodermia",
+      "Osteoporoza"
+    ],
+    "correct": 1,
+    "explanation": "Nodulat e Heberden-it janë ënjtje kockore të artikulacioneve të gishtave të duarve; ndër opsionet, artriti i duarve (artriti reumatoid) është patologjia që prek këto artikulacione."
+  },
+  {
+    "id": "fizioterapi-klinike-062",
+    "question": "Terapia e spondilitit ankilozant perfshin:",
+    "answers": [
+      "Vetem terapi medikamentoze",
+      "Terapi medikamentoze dhe fizike",
+      "Levotiroskine dhe deksametazon",
+      "Desmopresine dhe indometacine"
+    ],
+    "correct": 1,
+    "explanation": "Spondiliti ankilozant trajtohet me barna (AINS, biologjikë) dhe fizioterapi."
+  },
+  {
+    "id": "fizioterapi-klinike-063",
+    "question": "Ne sklerodermine e lokalizuar ka demtime:",
+    "answers": [
+      "Te miokardit",
+      "Renale",
+      "Gastrointestinale",
+      "Anesive"
+    ],
+    "correct": 3,
+    "explanation": "Sklerodermia e lokalizuar (morfea) prek lëkurën e gjymtyrëve/trupit pa prekje të organeve të brendshme."
+  },
+  {
+    "id": "fizioterapi-klinike-064",
+    "question": "Cirroza e melcise mund te shkaktohet nga faktoret e meposhtem pervec:",
+    "answers": [
+      "Hepatiti B",
+      "Hepatiti C",
+      "Alkool",
+      "Hepatiti A"
+    ],
+    "correct": 3,
+    "explanation": "Hepatiti A nuk kronicizohet, ndaj nuk shkakton cirrozë."
+  },
+  {
+    "id": "fizioterapi-klinike-065",
+    "question": "Osteoporoza mjekohet me:",
+    "answers": [
+      "Bifosfonate",
+      "Kripra te arit",
+      "D-peniciline",
+      "Azotioprine"
+    ],
+    "correct": 0,
+    "explanation": "Osteoporoza mjekohet me bifosfonate (me kalcium dhe vitaminë D)."
+  },
+  {
+    "id": "fizioterapi-klinike-066",
+    "question": "Steoartriti eshte semundje:",
+    "answers": [
+      "Inflamatore muskuloskeletike",
+      "Degjenerative muskuloskeletike",
+      "Endokrine",
+      "Genetike"
+    ],
+    "correct": 1,
+    "explanation": "Osteoartriti është sëmundje degjenerative e kërcit artikular."
+  },
+  {
+    "id": "fizioterapi-klinike-067",
+    "question": "Pneumonia atipike karakterizohet nga keto shenja pervec:",
+    "answers": [
+      "Dobesi trupore",
+      "Dhimbje koke",
+      "Kolle e thate",
+      "Melena"
+    ],
+    "correct": 3,
+    "explanation": "Pneumonia atipike jep dobësi, dhimbje koke dhe kollë të thatë; melena (feçe të zeza) është shenjë e gjakderdhjes gastrointestinale."
+  },
+  {
+    "id": "fizioterapi-klinike-068",
+    "question": "Termi adenopati i referohet:",
+    "answers": [
+      "Ënjtjes (zmadhimit) të nyjave limfatike",
+      "Ënjtjes së zorrëve të mëdha",
+      "Ënjtjes së fshikëzës së tëmthit",
+      "Ënjtjes së stomakut"
+    ],
+    "correct": 0,
+    "explanation": "Adenopati do të thotë zmadhim i nyjeve limfatike."
+  },
+  {
+    "id": "fizioterapi-klinike-069",
+    "question": "Defekimi me feçe të gjakosura njihet si:",
+    "answers": [
+      "Gingivitis",
+      "Fissurë anale",
+      "Hematokezia",
+      "Hemorroide"
+    ],
+    "correct": 2,
+    "explanation": "Hematokezia është dalja e gjakut të kuq të freskët me feçe."
+  },
+  {
+    "id": "fizioterapi-klinike-070",
+    "question": "Vjellja e gjakut është i njohur si:",
+    "answers": [
+      "Hemorroide",
+      "Hemostasis",
+      "Hematemesis",
+      "Melena"
+    ],
+    "correct": 2,
+    "explanation": "Hematemeza është vjellja e gjakut."
+  },
+  {
+    "id": "fizioterapi-klinike-071",
+    "question": "Inflamacioni i mëlcisë njihet si:",
+    "answers": [
+      "Cirrhozë",
+      "Hepatit",
+      "Bulimi",
+      "Fistul"
+    ],
+    "correct": 1,
+    "explanation": "Hepatiti është inflamacion i mëlçisë."
+  },
+  {
+    "id": "fizioterapi-klinike-072",
+    "question": "Ndjesia e djegies retrosternale njihet si:",
+    "answers": [
+      "Cardiosis",
+      "Pyrosis",
+      "Mostretje",
+      "Meteorizëm"
+    ],
+    "correct": 1,
+    "explanation": "Pirozis (urthi) është djegia retrosternale nga refluksi gastroezofageal."
+  },
+  {
+    "id": "fizioterapi-klinike-073",
+    "question": "Të vjellat e shtuara njihen si:",
+    "answers": [
+      "Hyperpepsia",
+      "Hyperemesis",
+      "Hyperamnesia",
+      "Hyperfagia"
+    ],
+    "correct": 1,
+    "explanation": "Hiperemeza është vjellje e tepruar (p.sh. hyperemesis gravidarum)."
+  },
+  {
+    "id": "fizioterapi-klinike-074",
+    "question": "Defekimi me feçe në ngjyrë të zezë quhet:",
+    "answers": [
+      "Diarre",
+      "Karcinozë",
+      "Konstipacion",
+      "Melena"
+    ],
+    "correct": 3,
+    "explanation": "Melena është feçe e zezë, si katran, nga gjakderdhja e pjesës së sipërme të traktit tretës."
+  },
+  {
+    "id": "fizioterapi-klinike-075",
+    "question": "Inspektimi instrumental i pjesës fundore të zorrës së trashë është i njohur si:",
+    "answers": [
+      "Colostomi",
+      "Trakeostomi",
+      "Sigmoidoskopi",
+      "Tonsilektomi"
+    ],
+    "correct": 2,
+    "explanation": "Sigmoidoskopia është ekzaminimi endoskopik i rektumit dhe kolonit sigmoid."
+  },
+  {
+    "id": "fizioterapi-klinike-076",
+    "question": "Cila nga të mëposhtmet nuk është patologji e pankreasit?",
+    "answers": [
+      "Pancreatiti akut",
+      "Kolecititi akut",
+      "Fibroza cistike",
+      "Kanceri pankreatik"
+    ],
+    "correct": 1,
+    "explanation": "Kolecistiti akut është patologji e fshikëzës së tëmthit, jo e pankreasit."
+  },
+  {
+    "id": "fizioterapi-klinike-077",
+    "question": "Disfagia është:",
+    "answers": [
+      "Vështirësi në gëlltitje",
+      "Vështirësi në tretje",
+      "Pamundësi për të përtypur",
+      "Vështirësi në defekim"
+    ],
+    "correct": 0,
+    "explanation": "Disfagia është vështirësi në gëlltitje."
+  },
+  {
+    "id": "fizioterapi-klinike-078",
+    "question": "Stenoza e lindur e pilorit:",
+    "answers": [
+      "Zakonisht paraqitet që në ditët e para të jetës",
+      "Ndodh më shpesh në meshkuj se femra",
+      "Paraqitet me të vjella me gjak",
+      "Trajtohet me FPP"
+    ],
+    "correct": 1,
+    "explanation": "Stenoza hipertrofike e pilorit është rreth 4 herë më e shpeshtë te meshkujt."
+  },
+  {
+    "id": "fizioterapi-klinike-079",
+    "question": "Cirroza është:",
+    "answers": [
+      "Sëmundje kronike degjenerative e mëlçisë",
+      "Tumor i gojës",
+      "Tumor i stomakut",
+      "Prania e gurëve në fshikëzën e tëmthit"
+    ],
+    "correct": 0,
+    "explanation": "Cirroza është sëmundje kronike e mëlçisë me fibrozë dhe nyje regjenerimi që zëvendësojnë indin normal."
+  },
+  {
+    "id": "fizioterapi-klinike-080",
+    "question": "Një pacient diagnoztikuar me hbs Ag (+), propabikish ka:",
+    "answers": [
+      "Një Hepatit B",
+      "Koledokolitiazë",
+      "Cirrozë biliare primare",
+      "Kolangit sklerotizant primar"
+    ],
+    "correct": 0,
+    "explanation": "HBsAg pozitiv tregon infeksion me virusin e hepatitit B."
+  },
+  {
+    "id": "fizioterapi-klinike-081",
+    "question": "Cili ekzaminim gjaku do të ishte më i dobishem për të konfirmuar diagnozën e Cirrhozës biliare primare?",
+    "answers": [
+      "Antitrupa Antigliadinë",
+      "Antitrupa Antimitokondrial (AMA)",
+      "Antitrupa Antinuclear",
+      "Niveli i amilazes ne gjak"
+    ],
+    "correct": 1,
+    "explanation": "Antitrupat antimitokondrialë (AMA) janë markeri diagnostik i cirrozës biliare primare."
+  },
+  {
+    "id": "fizioterapi-klinike-082",
+    "question": "Për cilin nga viruset e hepatitit ekziston vaksina?",
+    "answers": [
+      "Për virusin A",
+      "Për virusin B",
+      "Për virusin C",
+      "Për virusin D"
+    ],
+    "correct": 1,
+    "explanation": "Vaksina e hepatitit B është pjesë e kalendarit të vaksinimit dhe mbron njëkohësisht edhe nga hepatiti D."
+  },
+  {
+    "id": "fizioterapi-klinike-083",
+    "question": "Neuronet e kanë origjinën në:",
+    "answers": [
+      "Epitelin e tubit neural",
+      "Kavitetin e tubit neural",
+      "Ektoderme",
+      "Endodermë"
+    ],
+    "correct": 0,
+    "explanation": "Neuronet e SNQ e kanë origjinën nga epiteli neural (neuroepiteli) i tubit neural, me origjinë ektodermale."
+  },
+  {
+    "id": "fizioterapi-klinike-084",
+    "question": "Rrjeta dendritike e një neuroni është:",
+    "answers": [
+      "Pjesa dalëse e informacioneve;",
+      "Pjesa receptive e neuronit;",
+      "Pjesa ku kryhen proceset metabolike të nevojshme për mbijetesën e neuronit;",
+      "Pjesa e përpunimit të informacionit të ardhur në neuron."
+    ],
+    "correct": 1,
+    "explanation": "Dendritet janë pjesa receptive e neuronit: marrin sinjalet nga neuronet e tjera; aksoni i përcjell sinjalet jashtë."
+  },
+  {
+    "id": "fizioterapi-klinike-085",
+    "question": "Neuronet më të mëdha të SNQ janë:",
+    "answers": [
+      "Neuronet e korteksit cerebellar;",
+      "Neuronet e mesencefalonit;",
+      "Neuronet e medullës oblongata;",
+      "Neuronet motore të zonës primare motore."
+    ],
+    "correct": 3,
+    "explanation": "Neuronet më të mëdha janë qelizat piramidale gjigante të Betz-it në korteksin motor primar."
+  },
+  {
+    "id": "fizioterapi-klinike-086",
+    "question": "Degjenerimi i korteksit apo sistemeve të tjera neuronale, nënkupton:",
+    "answers": [
+      "Atrofi graduale neuronale që con në humbje neuronale;",
+      "Humbje të qelizave gliale;",
+      "Humbje dhe pakësim të zgjatimeve aksonale;",
+      "Humbje të mbështjellës mielinike."
+    ],
+    "correct": 0,
+    "explanation": "Degjenerimi neuronal është atrofi graduale dhe progresive e neuroneve që çon në humbjen e tyre."
+  },
+  {
+    "id": "fizioterapi-klinike-087",
+    "question": "Edema cerebrale vazogjenike shkaktohet nga:",
+    "answers": [
+      "Dalja e gjakut nga vazat cerebrale në hapësirat përreth tyre;",
+      "Humbja e lëngut në hapësirën intersticiale për shkak të prishjes së integritetit të barrierës endoteliale;",
+      "Dalja e gjakut në hapësirat qarkulluese të likuorit cerebrospinal;",
+      "Dalja e gjakut në hapësirën subaraknoidale."
+    ],
+    "correct": 1,
+    "explanation": "Edema vazogjenike lind nga prishja e barrierës endoteliale, me rrjedhje lëngu në hapësirën intersticiale (p.sh. rreth tumoreve)."
+  },
+  {
+    "id": "fizioterapi-klinike-088",
+    "question": "Encefalopatia bilirubinike është:",
+    "answers": [
+      "metabolike e fituar e periudhës neonatale;",
+      "metabolike e të rriturit;",
+      "hypoksike-iskemike;",
+      "metabolike e trashëguar."
+    ],
+    "correct": 0,
+    "explanation": "Kernikterusi është encefalopati metabolike e fituar neonatale nga bilirubina e palidhur."
+  },
+  {
+    "id": "fizioterapi-klinike-089",
+    "question": "Severiteti i semundjeve të depozitimit lizozomal varet nga:",
+    "answers": [
+      "Mosha e shfaqjes;",
+      "Mënyra e trashëgimisë;",
+      "Sëmundjet shoqëruese;",
+      "Aktiviteti residual I enzimës lizozomale."
+    ],
+    "correct": 3,
+    "explanation": "Sa më e ulët aktiviteti rezidual i enzimës, aq më e hershme dhe më e rëndë është sëmundja."
+  },
+  {
+    "id": "fizioterapi-klinike-090",
+    "question": "Shenjat klinike të Leukodistrofisë metakromatike shfaqen në fëmijët:",
+    "answers": [
+      "E porsalindur;",
+      "0 - 1 vjec;",
+      "1 - 2 vjec;",
+      "> 2 vjec."
+    ],
+    "correct": 2,
+    "explanation": "Forma infantile e vonë e leukodistrofisë metakromatike shfaqet në 1–2 vjeç."
+  },
+  {
+    "id": "fizioterapi-klinike-091",
+    "question": "Infeksionet perinatale dhe kongenitale të SNQ kanë shkaktarët më të shpeshtë:",
+    "answers": [
+      "Infeksionet bakteriale;",
+      "Infeksionet mykotike",
+      "Infeksionet virale, parazitare dhe spiroketale;",
+      "Infeksionet tuberkulare."
+    ],
+    "correct": 2,
+    "explanation": "Infeksionet kongjenitale/perinatale të SNQ shkaktohen kryesisht nga TORCH: toksoplazma (parazit), rubeola, CMV, herpes (virale) dhe sifilizi (spiroketë)."
+  },
+  {
+    "id": "fizioterapi-klinike-092",
+    "question": "Shenjat dhe simptomat e tumoreve cerebrale përcaktohen nga:",
+    "answers": [
+      "Mosha e pacientit.",
+      "Lloji I qelizave përbërëse të masës tumorale;",
+      "Faktorët sistemikë të individit;",
+      "Lokalizimi I rritjes së tumorit dhe efekti sekondar e edemës"
+    ],
+    "correct": 3,
+    "explanation": "Simptomat e tumoreve cerebrale varen nga vendndodhja (shenja fokale) dhe nga efekti i masës e edemës vazogjenike (hipertension endokranial)."
+  },
+  {
+    "id": "fizioterapi-klinike-093",
+    "question": "Anencefalia është mungesë e:",
+    "answers": [
+      "septum pellucidum;",
+      "korpusit callos;",
+      "cerebellumit;",
+      "plotë e hemisferave cerebrale apo reduktim i shprehur i përmasave të tyre."
+    ],
+    "correct": 3,
+    "explanation": "Anencefalia është mungesë e plotë ose reduktim i madh i hemisferave cerebrale."
+  },
+  {
+    "id": "fizioterapi-klinike-094",
+    "question": "Hemisferat cerebrale janë:",
+    "answers": [
+      "Identike me njëra-tjetrën;",
+      "Thuajse identike me njëra-tjetrën",
+      "Plotësisht të ndryshme nga njëra-tjetra",
+      "Të pakrahasueshme"
+    ],
+    "correct": 1,
+    "explanation": "Hemisferat janë thuajse identike nga ana anatomike, por kanë asimetri të vogla strukturore dhe funksionale."
+  },
+  {
+    "id": "fizioterapi-klinike-095",
+    "question": "Hemisferat dallojnë nga njëra-tjetra nga:",
+    "answers": [
+      "Përmasat e lobit frontal;",
+      "Përmasat e lobit temporal;",
+      "Lokalizimi I zonës së të folurës;",
+      "Përmasat e lobit oksipital"
+    ],
+    "correct": 2,
+    "explanation": "Dallimi kryesor funksional mes hemisferave është lateralizimi i gjuhës: zonat e të folurit janë zakonisht në hemisferën e majtë."
+  },
+  {
+    "id": "fizioterapi-klinike-096",
+    "question": "Ndarja e hemisferave për arsye didaktike bëhet në:",
+    "answers": [
+      "2 lobe;",
+      "3 lobe;",
+      "4 lobe;",
+      "5 lobe."
+    ],
+    "correct": 2,
+    "explanation": "Për qëllime didaktike çdo hemisferë ndahet në 4 lobe: frontal, parietal, temporal dhe okcipital."
+  },
+  {
+    "id": "fizioterapi-klinike-097",
+    "question": "Korteksi cerebral përbëhet nga:",
+    "answers": [
+      "Kryesisht trupa qelizash nervore;",
+      "Kryesisht zgjatimet e qelizave nervore;",
+      "Kryesisht qeliza mbështetëse (jo neurone);",
+      "Trupa qelizore dhe zgjatime të qelizave nervore në sasi thuajse të barabarta."
+    ],
+    "correct": 0,
+    "explanation": "Korteksi cerebral është substancë gri, e përbërë kryesisht nga trupa qelizash nervore; zgjatimet e mielinizuara formojnë substancën e bardhë."
+  },
+  {
+    "id": "fizioterapi-klinike-098",
+    "question": "Vlerësimi i funksioneve të larta konjitive është i rëndësishëm, për:",
+    "answers": [
+      "Kontributin semiologjik në lokalizimin e një lezioni;",
+      "Vlerësimin e koeficientit të inteligjencës;",
+      "Vlerësimin e funksionit cerebellar të pacientit",
+      "Vleresimin e aftësive motorike të pacientit."
+    ],
+    "correct": 0,
+    "explanation": "Vlerësimi i funksioneve të larta konjitive ndihmon në lokalizimin e lezionit, sepse çdo funksion lidhet me një rajon të caktuar kortikal."
+  },
+  {
+    "id": "fizioterapi-klinike-099",
+    "question": "Cila nga shenjat e mëposhtme ka të bëjë me çrregullim të vëmendjes?",
+    "answers": [
+      "Afazia;",
+      "Apraksia;",
+      "Aleksia;",
+      "Shpërqëndrimi"
+    ],
+    "correct": 3,
+    "explanation": "Shpërqendrimi është shenjë e çrregullimit të vëmendjes; afazia, apraksia dhe aleksia janë çrregullime të funksioneve të tjera."
+  },
+  {
+    "id": "fizioterapi-klinike-100",
+    "question": "Afazia, është crregullim:",
+    "answers": [
+      "i vëmendjes,",
+      "i të folurit,",
+      "i nuhatjes,",
+      "i shikimit."
+    ],
+    "correct": 1,
+    "explanation": "Afazia është çrregullim i gjuhës (të folurit) nga dëmtimi kortikal."
+  },
+  {
+    "id": "fizioterapi-klinike-101",
+    "question": "C'rregullimet e leximit quhen:",
+    "answers": [
+      "Disleksi;",
+      "Afazi;",
+      "Anosmi;",
+      "Agnozi"
+    ],
+    "correct": 0,
+    "explanation": "Çrregullimet e leximit quhen disleksi; agnozia është çrregullim i njohjes."
+  },
+  {
+    "id": "fizioterapi-klinike-102",
+    "question": "Apraksia është paaftësi për të:",
+    "answers": [
+      "kryer lëvizje të vullnetshme në mungesë të defiçiteve motore;",
+      "folur;",
+      "nuhatur;",
+      "shkruar."
+    ],
+    "correct": 0,
+    "explanation": "Apraksia është paaftësi për lëvizje të vullnetshme të qëllimshme pa deficit motor."
+  },
+  {
+    "id": "fizioterapi-klinike-103",
+    "question": "C'rregullimet e memories quhen:",
+    "answers": [
+      "Afazi;",
+      "Agrafi;",
+      "Amnezi;",
+      "Disfagi"
+    ],
+    "correct": 2,
+    "explanation": "Çrregullimet e memories quhen amnezi."
+  },
+  {
+    "id": "fizioterapi-klinike-104",
+    "question": "Nervi cranial tek I cili mund të ndodhë dëmtim central apo periferik është:",
+    "answers": [
+      "Nervi II;",
+      "Nervi V;",
+      "Nervi IX",
+      "Nervi VII"
+    ],
+    "correct": 3,
+    "explanation": "Nervi facial (VII) mund të dëmtohet qendrorisht (paralizë e gjysmës së poshtme të fytyrës) ose periferikisht (paralizë e gjithë hemifytyrës)."
+  },
+  {
+    "id": "fizioterapi-klinike-105",
+    "question": "Anosmia është shenjë e dëmtimit të:",
+    "answers": [
+      "Nervave olfaktorë;",
+      "Nervave facial;",
+      "Nervave glosofaringealë;",
+      "Nervave trigeminalë"
+    ],
+    "correct": 0,
+    "explanation": "Anosmia (humbja e nuhatjes) tregon dëmtim të nervave olfaktorë (I)."
+  },
+  {
+    "id": "fizioterapi-klinike-106",
+    "question": "Ptoza palpebrale haset në dëmtimet e nervit:",
+    "answers": [
+      "olfaktor;",
+      "okulomotor;",
+      "trigeminal;",
+      "hypogloss."
+    ],
+    "correct": 1,
+    "explanation": "Nervi okulomotor (III) inervon ngritësin e qepallës; dëmtimi i tij jep ptozë."
+  },
+  {
+    "id": "fizioterapi-klinike-107",
+    "question": "Shenja e \"Bell\", haset në:",
+    "answers": [
+      "Neuralginë trigeminale",
+      "Paralizën faciale centrale",
+      "Paralizën faciale periferike;",
+      "Neuralgjinë glosso-faringeale."
+    ],
+    "correct": 2,
+    "explanation": "Shenja Bell (syri rrotullohet lart kur pacienti përpiqet ta mbyllë) haset në paralizën faciale periferike, ku orbicularis oculi nuk funksionon."
+  },
+  {
+    "id": "fizioterapi-klinike-108",
+    "question": "Në dëmtimet e nervit glosso-faringeal kemi humbjen e shijes në:",
+    "answers": [
+      "1/3 e përparme të gjuhës;",
+      "1/3 e mesme të gjuhës;",
+      "1/3 e pasme të gjuhës;",
+      "Gjithë gjuhën."
+    ],
+    "correct": 2,
+    "explanation": "Nervi glosofaringeal (IX) përcjell shijen nga 1/3 e pasme e gjuhës; 2/3 e përparme i përkasin nervit facial."
+  },
+  {
+    "id": "fizioterapi-klinike-109",
+    "question": "Nervi hypogloss është:",
+    "answers": [
+      "Nerv sensitiv;",
+      "Nerv motor;",
+      "Nerv miks (sensitivo-motor);",
+      "Nerv me funksion parasimpatik."
+    ],
+    "correct": 1,
+    "explanation": "Nervi hipoglos (XII) është nerv motor i pastër për muskujt e gjuhës."
+  },
+  {
+    "id": "fizioterapi-klinike-110",
+    "question": "Shenja \"Babinski\", haset në:",
+    "answers": [
+      "Dëmtime të rrugëve ekstrapiramidale;",
+      "Dëmtime të nervave kraniale;",
+      "Dëmtime cerebellare",
+      "Dëmtime të rrugëve piramidale"
+    ],
+    "correct": 3,
+    "explanation": "Shenja Babinski (ekstension i gishtit të madh) tregon dëmtim të rrugës piramidale (neuronit motor të sipërm)."
+  },
+  {
+    "id": "fizioterapi-klinike-111",
+    "question": "Tremori cerebellar është tremor:",
+    "answers": [
+      "Intencional, vecanërisht në fund të lëvizjes;",
+      "Tremor qetësie;",
+      "Me përqëndrim distal;",
+      "Shoqëruar me crrëgullime të të folurit."
+    ],
+    "correct": 0,
+    "explanation": "Tremori cerebelar është intencional: shfaqet gjatë lëvizjes së qëllimshme dhe shtohet kur gishti i afrohet objektivit."
+  },
+  {
+    "id": "fizioterapi-klinike-112",
+    "question": "Hypotonia muskulare është:",
+    "answers": [
+      "Pakësim i rezistencës ndaj lëvizjes passive të anësive;",
+      "Shtim i rezistencës ndaj lëvizjes passive të anësive",
+      "Reziztencë e pandryshuar ndaj lëvizjes passive të anësive",
+      "Mungesë e rezistencës ndaj lëvizjes passive të anësive."
+    ],
+    "correct": 0,
+    "explanation": "Hipotonia është pakësim i rezistencës ndaj lëvizjes pasive të gjymtyrëve."
+  },
+  {
+    "id": "fizioterapi-klinike-113",
+    "question": "Skleroza multiple është patologji:",
+    "answers": [
+      "Dismielinizante hereditare;",
+      "Dismielinizante e fituar;",
+      "Demielinizante;",
+      "Metabolike."
+    ],
+    "correct": 2,
+    "explanation": "Skleroza multiple është sëmundje autoimune demielinizante: shkatërron mielinën e formuar normalisht."
+  },
+  {
+    "id": "fizioterapi-klinike-114",
+    "question": "M. Alz'heimer është sëmundje:",
+    "answers": [
+      "Demielinizante;",
+      "Degjenerative progressive;",
+      "Traumatike;",
+      "Metabolike."
+    ],
+    "correct": 1,
+    "explanation": "Alzheimer është sëmundje neurodegjenerative progresive, shkaku më i shpeshtë i demencës."
+  },
+  {
+    "id": "fizioterapi-klinike-115",
+    "question": "Në morbus Alz'heimer, ndodh:",
+    "answers": [
+      "Humbje progressive neuronale në korteksin e lobeve parietale e temporal;",
+      "Humbje progressive neuronale në korteksin e lobeve oksipitale e frontale;",
+      "Humbje progressive neuronale në korteksin e lobeve frontale e parietale;",
+      "Humbje progressive neuronale në korteksin e lobeve oksipitale e parietale."
+    ],
+    "correct": 0,
+    "explanation": "Në Alzheimer humbja neuronale fillon në lobin temporal medial (hipokampus) dhe prek korteksin temporo-parietal."
+  },
+  {
+    "id": "fizioterapi-klinike-116",
+    "question": "Veteinspektimi e vetekzaminimi behet ne:",
+    "answers": [
+      "Kancerin e qafes se mitres",
+      "Menopauze",
+      "Ne rastin e nje IST",
+      "Kancerin e gjirit"
+    ],
+    "correct": 3,
+    "explanation": "Vetëekzaminimi i gjirit është metodë e rekomanduar për zbulimin e hershëm të kancerit të gjirit."
+  },
+  {
+    "id": "fizioterapi-klinike-117",
+    "question": "Parandalimi paresor ul:",
+    "answers": [
+      "Prevalencen e nje semundjeje",
+      "Incidencen e nje semundjeje",
+      "Prevalencen e nje handikapi",
+      "Incidencen e nje handikapi"
+    ],
+    "correct": 1,
+    "explanation": "Parandalimi parësor shmang shfaqjen e sëmundjes, ndaj ul incidencën (rastet e reja)."
+  },
+  {
+    "id": "fizioterapi-klinike-118",
+    "question": "Per te evituar nje shtatzani abstinohet nga dita:",
+    "answers": [
+      "8 deri ne diten e 14",
+      "6 deri ne diten e 14",
+      "8 deri ne diten e 18",
+      "6 deri ne diten e 12"
+    ],
+    "correct": 2,
+    "explanation": "Me metodën kalendarike, në ciklet e rregullta periudha fertile që duhet shmangur është afërsisht dita 8–18."
+  },
+  {
+    "id": "fizioterapi-klinike-119",
+    "question": "Pilula kontraceptive e urgjences merret ne:",
+    "answers": [
+      "Mes te ciklit",
+      "Fillim te ciklit",
+      "Fund te ciklit",
+      "Nuk ka rendesi ne cfare momenti te ciklit"
+    ],
+    "correct": 3,
+    "explanation": "Kontraceptivi i urgjencës merret sa më shpejt pas marrëdhënies (brenda 72–120 orëve), në çdo moment të ciklit."
+  },
+  {
+    "id": "fizioterapi-klinike-120",
+    "question": "Hormoni luteinizues prodhohet:",
+    "answers": [
+      "Ne hypofize",
+      "Ne ovare",
+      "Ne testikuj",
+      "Ne uterus"
+    ],
+    "correct": 0,
+    "explanation": "LH prodhohet nga hipofiza e përparme."
+  },
+  {
+    "id": "fizioterapi-klinike-121",
+    "question": "Cilat metode kontraceptive mund te mbroje nga IST?",
+    "answers": [
+      "e diteve kalendarike",
+      "barriere",
+      "Injektablet",
+      "orale"
+    ],
+    "correct": 1,
+    "explanation": "Metodat barrierë (prezervativi) mbrojnë nga IST; metodat hormonale e kalendarike jo."
+  },
+  {
+    "id": "fizioterapi-klinike-122",
+    "question": "Nauzea, spotting, shtimi ne peshe, dhimbje koke kane lidhje me:",
+    "answers": [
+      "Pranueshmerine e metodes",
+      "Efikasitetin e metodes",
+      "Sigurine e metodes",
+      "Tolerancen e metodes"
+    ],
+    "correct": 3,
+    "explanation": "Nauzea, spotting-u, shtimi në peshë dhe dhimbja e kokës janë efekte anësore që lidhen me tolerancën ndaj metodës."
+  },
+  {
+    "id": "fizioterapi-klinike-123",
+    "question": "Testosteroni eshte:",
+    "answers": [
+      "Qeliza seksuale mashkullore",
+      "Hormoni seksual femeror",
+      "Hormoni seksual mashkullor",
+      "Qeliza seksuale femerore"
+    ],
+    "correct": 2,
+    "explanation": "Testosteroni është hormoni seksual mashkullor."
+  },
+  {
+    "id": "fizioterapi-klinike-124",
+    "question": "E vetmja metode kontraceptive qe mbron nga HIV/AIDS eshte:",
+    "answers": [
+      "Metoda kirurgjikale",
+      "Spermicidet",
+      "Kondomi",
+      "Metodat hormonale"
+    ],
+    "correct": 2,
+    "explanation": "Prezervativi është e vetmja metodë kontraceptive që mbron nga HIV/AIDS."
+  },
+  {
+    "id": "fizioterapi-klinike-125",
+    "question": "Hormoni folikulo stimulus prodhohet nga:",
+    "answers": [
+      "Hypofiza dhe hypotalamusi",
+      "Ovaret",
+      "Uterusi",
+      "Testikujt"
+    ],
+    "correct": 0,
+    "explanation": "FSH prodhohet nga hipofiza nën kontrollin e GnRH të hipotalamusit."
+  },
+  {
+    "id": "fizioterapi-klinike-126",
+    "question": "Depoproverat bejne pjese ne metodat:",
+    "answers": [
+      "Orale",
+      "Kirurgjikale",
+      "Subdermale",
+      "Injektabel"
+    ],
+    "correct": 3,
+    "explanation": "Depo-Provera (medroksiprogesteron) është metodë injektabël."
+  },
+  {
+    "id": "fizioterapi-klinike-127",
+    "question": "Pneumotoraksi nuk shkaktohet nga:",
+    "answers": [
+      "Traumat;",
+      "Nga nje patologji neoplazike e pulmonit;",
+      "Nga aplikimi i sistemeve totalisht te qendrueshme;",
+      "Nga hipertensioni."
+    ],
+    "correct": 3,
+    "explanation": "Pneumotoraksi shkaktohet nga traumat, patologjitë pulmonare (p.sh. neoplazitë) ose procedurat; hipertensioni arterial nuk e shkakton."
+  },
+  {
+    "id": "fizioterapi-klinike-128",
+    "question": "Ka kapsul piogjene:",
+    "answers": [
+      "Abcesi",
+      "Flegmona",
+      "Celuliti",
+      "Forunkula"
+    ],
+    "correct": 0,
+    "explanation": "Abscesi është koleksion pusi i kufizuar nga një kapsulë piogjene; flegmona dhe celuliti janë difuze."
+  },
+  {
+    "id": "fizioterapi-klinike-129",
+    "question": "Perben urgjence kirurgjikale:",
+    "answers": [
+      "Kalkuloza e kolecistes;",
+      "Akalazia e ezofagut;",
+      "Hernia strangulative;",
+      "Noduli i ftohte i tiroides;"
+    ],
+    "correct": 2,
+    "explanation": "Hernia e strangoluar është urgjencë kirurgjikale, sepse rrezikon nekrozën e zorrës."
+  },
+  {
+    "id": "fizioterapi-klinike-130",
+    "question": "Kanceri i gjirit prek me shpesh kuadratin:",
+    "answers": [
+      "medial te siperm;",
+      "medial te poshtem;",
+      "lateral te poshtem;",
+      "lateral te siperm;"
+    ],
+    "correct": 3,
+    "explanation": "Kanceri i gjirit shfaqet më shpesh në kuadrantin e sipërm lateral, ku ka më shumë ind gjëndror."
+  },
+  {
+    "id": "fizioterapi-klinike-131",
+    "question": "Ileusi akut i zorres se holle nuk ka orirgjine nga:",
+    "answers": [
+      "Herniet interne",
+      "Briljet",
+      "Tumoret rektale beninje",
+      "Ileusi biliar"
+    ],
+    "correct": 2,
+    "explanation": "Tumoret rektale lokalizohen në zorrën e trashë dhe shkaktojnë ileus të kolonit, jo të zorrës së hollë."
+  },
+  {
+    "id": "fizioterapi-klinike-132",
+    "question": "Nuk eshte okluzion nga shtrengimi ai i shkaktuar nga:",
+    "answers": [
+      "Brilja",
+      "Volvusi",
+      "Invaginacioni",
+      "Ileusi biliar"
+    ],
+    "correct": 3,
+    "explanation": "Ileusi biliar është obstruksion nga bllokimi i lumenit me gur, jo nga shtrëngimi (strangulimi)."
+  },
+  {
+    "id": "fizioterapi-klinike-133",
+    "question": "Kolecistiti akut kalkuloz nuk eshte urgjence absolute kirurgjikale:",
+    "answers": [
+      "Ne perionitin biliar,",
+      "Piokolecistit;",
+      "Kolecistopankreatit,",
+      "Gangrene te kolecistes"
+    ],
+    "correct": 2,
+    "explanation": "Kolecisto-pankreatiti trajtohet fillimisht në mënyrë konservative; peritoniti biliar, piokolecisti dhe gangrena kërkojnë kirurgji urgjente."
+  },
+  {
+    "id": "fizioterapi-klinike-134",
+    "question": "Kolecistiti akut nuk konsiderohet rast i \"keq\" kirurgjikal ne:",
+    "answers": [
+      "Pacientet geriartrik",
+      "Insuficience renale,",
+      "Ne obezitet,",
+      "Ne lehoni"
+    ],
+    "correct": 3,
+    "explanation": "Lehona nuk konsiderohet rast me rrezik të lartë kirurgjikal; të moshuarit, insuficienca renale dhe obeziteti po."
+  },
+  {
+    "id": "fizioterapi-klinike-135",
+    "question": "Hemorragjia nga barra ekstrauterine eshte:",
+    "answers": [
+      "Hemorragji digjestive e larte,",
+      "Hemorragji digjestive e poshtme,",
+      "Hemorragji retroperitoneale",
+      "Hemoperitoneum"
+    ],
+    "correct": 3,
+    "explanation": "Ruptura e shtatzënisë ektopike jep gjakderdhje në kavitetin peritoneal: hemoperitoneum."
+  },
+  {
+    "id": "fizioterapi-klinike-136",
+    "question": "Salla operatore eshte vendi ku:",
+    "answers": [
+      "Trajtohen kirurgjikalisht te semuret;",
+      "Ku shtrohen per trajtim pacientet;",
+      "Ku shtrohen per trajtim pacientet kirurgjikal;",
+      "Ku trajtohen intensivisht te semuret kirurgjikal;"
+    ],
+    "correct": 0,
+    "explanation": "Salla e operacionit është vendi ku pacientët trajtohen kirurgjikalisht."
+  },
+  {
+    "id": "fizioterapi-klinike-137",
+    "question": "Nuk eshte karakterisitke ne ileusin mekanik:",
+    "answers": [
+      "Stop i feceve dhe gazrave;",
+      "Nauze e te vjella;",
+      "Dhimbja abdominale;",
+      "Mungesa e hidroniveleve ne ro-grafi;"
+    ],
+    "correct": 3,
+    "explanation": "Në ileusin mekanik grafia tregon nivele hidroajrore; mungesa e tyre nuk është karakteristike."
+  },
+  {
+    "id": "fizioterapi-klinike-138",
+    "question": "Agjenti me i vlefshem i perdorur si sterilizues te autoklavi eshte:",
+    "answers": [
+      "Ajri ujor nenpresion;",
+      "Forma e autoklavit;",
+      "Koha;",
+      "Nxehtesia;"
+    ],
+    "correct": 0,
+    "explanation": "Autoklavi sterilizon me avull uji nën presion."
+  },
+  {
+    "id": "fizioterapi-klinike-139",
+    "question": "Nuk eshte karakteristike e fazes akute te infeksionit:",
+    "answers": [
+      "Dhimbja;",
+      "Temperatura;",
+      "Leukopenia;",
+      "Hiperemia;"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni akut jep zakonisht leukocitozë, jo leukopeni."
+  },
+  {
+    "id": "fizioterapi-klinike-140",
+    "question": "Eshte inflamacion i gjendrave limfatike:",
+    "answers": [
+      "Adeniti;",
+      "Celuliti;",
+      "Furunkuli;",
+      "Limfangoidi;"
+    ],
+    "correct": 0,
+    "explanation": "Adeniti është inflamacion i nyjeve (gjëndrave) limfatike."
+  },
+  {
+    "id": "fizioterapi-klinike-141",
+    "question": "Nuk eshte parameter kryesor ne vleresimin e gjendjes se te ushqyerit:",
+    "answers": [
+      "Klinik;",
+      "Imunologjik;",
+      "Dietetik;",
+      "Bioumoral;"
+    ],
+    "correct": 2,
+    "explanation": "Gjendja ushqyese vlerësohet kryesisht me parametra klinikë/antropometrikë, biohumoralë dhe imunologjikë."
+  },
+  {
+    "id": "fizioterapi-klinike-142",
+    "question": "Nuk eshte e vertete per ushiqimin parenteral:",
+    "answers": [
+      "Eshte ushqim artificial i pacientit kirurgjikal;",
+      "Merret me rruge venoze;",
+      "Merret me rruge arteriale;",
+      "Merret kur ushqimi oral ose enteral jane te pamundura;"
+    ],
+    "correct": 2,
+    "explanation": "Ushqimi parenteral jepet me rrugë venoze, jo arteriale."
+  },
+  {
+    "id": "fizioterapi-klinike-143",
+    "question": "Portagia eshte instrument kirurgjikal qe perdoret per:",
+    "answers": [
+      "Te suturuar;",
+      "Per te diveriguar;",
+      "Per te mbajtur agen",
+      "Per te mbajtur lamen;"
+    ],
+    "correct": 2,
+    "explanation": "Portagu (mbajtësi i gjilpërës) përdoret për të mbajtur gjilpërën gjatë suturimit."
+  },
+  {
+    "id": "fizioterapi-klinike-144",
+    "question": "Nuk eshte urgjence kirurgjikale:",
+    "answers": [
+      "Hemorragjia digjestive;",
+      "Ulcer bulbi duodeni e perforuar;",
+      "Kalkuloza e kolecistes;",
+      "Apendiciti akut;"
+    ],
+    "correct": 2,
+    "explanation": "Kalkuloza e kolecistës pa komplikacione trajtohet në mënyrë të planifikuar, jo urgjente."
+  },
+  {
+    "id": "fizioterapi-klinike-145",
+    "question": "Fibrogastroskopia mund te jete mjet trajtimi per:",
+    "answers": [
+      "Hemorragjine digjestive;",
+      "Perforacionin e ulcers duodenale;",
+      "Stenozen pylorike;",
+      "Peritonitin post ulcers se perforuar;"
+    ],
+    "correct": 0,
+    "explanation": "Fibrogastroskopia mund të ndalojë gjakderdhjen digjestive (sklerozim, klipse, koagulim)."
+  },
+  {
+    "id": "fizioterapi-klinike-146",
+    "question": "Nuk ndodh ne hemorragjine gastro intestinale:",
+    "answers": [
+      "Melene;",
+      "Hemoptizi;",
+      "Hematemeza;",
+      "Anemia;"
+    ],
+    "correct": 1,
+    "explanation": "Hemoptizia është gjak nga rrugët respiratore, jo nga trakti gastrointestinal."
+  },
+  {
+    "id": "fizioterapi-klinike-147",
+    "question": "Nuk eshte komplikacion i nderhryjeve venoze qendrore:",
+    "answers": [
+      "Pneumotoraksi;",
+      "Nenushqyerja;",
+      "Limforrea;",
+      "Embolia;"
+    ],
+    "correct": 1,
+    "explanation": "Kateterat venozë qendrorë mund të japin pneumotoraks, embolli, limforre; nënushqyerja nuk është komplikacion i tyre."
+  },
+  {
+    "id": "fizioterapi-klinike-148",
+    "question": "Eshte inflamacion i gjendrave te djerses:",
+    "answers": [
+      "Adeniti;",
+      "Celuliti;",
+      "Hidroadeniti;",
+      "Furunkuli;"
+    ],
+    "correct": 2,
+    "explanation": "Hidradeniti është inflamacion i gjëndrave të djersës (apokrine)."
+  },
+  {
+    "id": "fizioterapi-klinike-149",
+    "question": "Nuk eshte parameter kryesor ne vleresimin e gjendjes se te ushqyerit:",
+    "answers": [
+      "Klinik;",
+      "Imunologjik;",
+      "Dietetik;",
+      "Bioumoral;"
+    ],
+    "correct": 2,
+    "explanation": "Gjendja ushqyese vlerësohet kryesisht me parametra klinikë/antropometrikë, biohumoralë dhe imunologjikë."
+  },
+  {
+    "id": "fizioterapi-klinike-150",
+    "question": "Eshte urgjenca me e shpeshte kirurgjikale:",
+    "answers": [
+      "Hemorragjia digjestive;",
+      "Ulcer bulbi duodeni e perforuar;",
+      "Apendiciti akut;",
+      "Kalkuloza e kolecistes;"
+    ],
+    "correct": 2,
+    "explanation": "Apendiciti akut është urgjenca kirurgjikale më e shpeshtë."
+  },
+  {
+    "id": "fizioterapi-klinike-151",
+    "question": "Cili incision lejon nje nderhyrje ne te njejten kohe ne kavitetin torakal dhe abdominal?",
+    "answers": [
+      "Sternotomia",
+      "Toraco-freno-laparotomik",
+      "Median",
+      "Bisubcostal"
+    ],
+    "correct": 1,
+    "explanation": "Incizioni toraco-freno-laparotomik lejon qasje njëkohësisht në toraks dhe abdomen."
+  },
+  {
+    "id": "fizioterapi-klinike-152",
+    "question": "Fijet e polipropilenit jane fije:",
+    "answers": [
+      "Natyrale",
+      "Artificiale",
+      "Sintetike",
+      "Vegjetale"
+    ],
+    "correct": 2,
+    "explanation": "Polipropileni është fije sintetike, jo e thithshme."
+  },
+  {
+    "id": "fizioterapi-klinike-153",
+    "question": "Dreni Kehr perdoret per drenimin e:",
+    "answers": [
+      "Rrugeve biliare/biles",
+      "Kolonit/duodenit",
+      "Toraksit",
+      "Kolecites"
+    ],
+    "correct": 0,
+    "explanation": "Dreni Kehr (në formë T) vendoset në koledok për drenimin e rrugëve biliare."
+  },
+  {
+    "id": "fizioterapi-klinike-154",
+    "question": "Skleroterapia ne endoskopi perdoret ne:",
+    "answers": [
+      "Heqjen e trupave te huaj",
+      "Zgjerimin e stenozave te aparatit tretes",
+      "Hemostazen endoskopike",
+      "Polipektomine"
+    ],
+    "correct": 2,
+    "explanation": "Skleroterapia endoskopike përdoret për hemostazë (p.sh. variçet ezofageale)."
+  },
+  {
+    "id": "fizioterapi-klinike-155",
+    "question": "Cila nuk eshte komplikacion i menjehershem pas operacionit?",
+    "answers": [
+      "Obstruksioni i rrugeve te ajrit",
+      "Nauze dhe te vjella",
+      "Infeksioni i plage",
+      "Hipotermia"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni i plagës shfaqet disa ditë pas operacionit, jo menjëherë."
+  },
+  {
+    "id": "fizioterapi-klinike-156",
+    "question": "Ne reaksionin e alarmit, pergjigja neuronale realizohet nga:",
+    "answers": [
+      "Hormonet",
+      "Riekuilibri hidro-elektrolitik",
+      "Katekolaminat",
+      "Reaksionet hemodinamike"
+    ],
+    "correct": 2,
+    "explanation": "Në reaksionin e alarmit përgjigjja neuronale realizohet nga katekolaminat (sistemi simpatik)."
+  },
+  {
+    "id": "fizioterapi-klinike-157",
+    "question": "Cila nuk eshte shenje klinike e embolise me gaz?",
+    "answers": [
+      "Insuficienca kardicirkulatore/cianoze",
+      "Polipne",
+      "Hiperglicemi",
+      "Hipertension i larte"
+    ],
+    "correct": 2,
+    "explanation": "Embolia gazore jep insuficiencë kardiocirkulatore, cianozë dhe polipne; hiperglicemia nuk është shenjë e saj."
+  },
+  {
+    "id": "fizioterapi-klinike-158",
+    "question": "Cila nuk eshte komplikacion i mevonshem i nderhyrjeve venoze qendrore?",
+    "answers": [
+      "Infeksioni",
+      "Thyerja e kateterit",
+      "Hematoma locale",
+      "Mbylla kateterit"
+    ],
+    "correct": 2,
+    "explanation": "Hematoma lokale është komplikacion i menjëhershëm gjatë punksionit; infeksioni, thyerja dhe bllokimi janë të vonshme."
+  },
+  {
+    "id": "fizioterapi-klinike-159",
+    "question": "Sindromat e imobilizimit kane te bejne me ulcerat:",
+    "answers": [
+      "Nga dekubituset",
+      "Arteriale",
+      "Diabetike",
+      "Neuropatike"
+    ],
+    "correct": 0,
+    "explanation": "Imobilizimi i zgjatur shkakton ulçera dekubitale (plagë shtrati)."
+  },
+  {
+    "id": "fizioterapi-klinike-160",
+    "question": "Nderprerja e antibiotikeve pa zhdukjes se shenjave te infeksionit keshillohet pas:",
+    "answers": [
+      "8 oreve",
+      "16 oreve",
+      "1-2 dite",
+      "2-4 dite"
+    ],
+    "correct": 2,
+    "explanation": "Antibiotiku zakonisht ndërpritet 1–2 ditë pas zhdukjes së shenjave të infeksionit."
+  },
+  {
+    "id": "fizioterapi-klinike-161",
+    "question": "Plaga quhet e kontaminuar kur kalojne se paku:",
+    "answers": [
+      "1-2 ore",
+      "4 ore",
+      "8 ore",
+      "16 ore"
+    ],
+    "correct": 2,
+    "explanation": "Plaga konsiderohet e kontaminuar pas rreth 6–8 orësh, kur bakteret fillojnë të shumohen."
+  },
+  {
+    "id": "fizioterapi-klinike-162",
+    "question": "Cila nga keto nuk eshte patologji e menjehershme dhe fillestare e stomive te aparatit tretes?",
+    "answers": [
+      "Pezmatimi i lekures",
+      "Fistula",
+      "Hemoragjia",
+      "Edema"
+    ],
+    "correct": 1,
+    "explanation": "Fistula është komplikacion i vonshëm i stomës; irritimi i lëkurës, hemorragjia dhe edema janë të hershme."
+  },
+  {
+    "id": "fizioterapi-klinike-163",
+    "question": "Dhëmbët e qumështit zëvendësohen me dhëmbët e përhershëm:",
+    "answers": [
+      "Rreth moshës 3-4 vjeç",
+      "Rreth moshës 4-5 vjeç",
+      "Rreth moshës 6-7 vjeç",
+      "Rreth moshës 8-9 vjeç"
+    ],
+    "correct": 2,
+    "explanation": "Dhëmbët e qumështit nisin të zëvendësohen rreth 6–7 vjeç, me daljen e molarit të parë të përhershëm dhe ndërrimin e incizivëve."
+  },
+  {
+    "id": "fizioterapi-klinike-164",
+    "question": "Faktorët e jashtëm që ndikojnë në rritje e zhvillim janë të gjithë me përjashtim të:",
+    "answers": [
+      "Kushtet social-ekonomike",
+      "Klima tropikale",
+      "Sëmundjet kronike pas lindjes",
+      "Faktorët gjenetikë"
+    ],
+    "correct": 3,
+    "explanation": "Faktorët gjenetikë janë faktorë të brendshëm, jo të jashtëm."
+  },
+  {
+    "id": "fizioterapi-klinike-165",
+    "question": "Fëmija e dyfishon peshën e lindjes në moshën:",
+    "answers": [
+      "1 vjeç",
+      "8 muaj",
+      "10 muaj",
+      "5 muaj"
+    ],
+    "correct": 3,
+    "explanation": "Foshnja e dyfishon peshën e lindjes rreth 5 muaj."
+  },
+  {
+    "id": "fizioterapi-klinike-166",
+    "question": "Vitamina D merr pjesë në:",
+    "answers": [
+      "mineralizimin e kockës",
+      "aktivitetin nervor",
+      "pjekurinë seksuale",
+      "ematopoezë"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina D rrit thithjen intestinale të kalciumit e fosforit dhe lejon mineralizimin e kockës; mungesa e saj shkakton rakit."
+  },
+  {
+    "id": "fizioterapi-klinike-167",
+    "question": "Fëmija e trefishon peshën e tij në moshën:",
+    "answers": [
+      "8 muaj",
+      "1.5 vjeç",
+      "2 vjeç",
+      "12 muaj"
+    ],
+    "correct": 3,
+    "explanation": "Pesha e lindjes trefishohet rreth 12 muajsh."
+  },
+  {
+    "id": "fizioterapi-klinike-168",
+    "question": "Për vaksinimin sipas kalendarit të vaksinimit janë të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "Eshtë i detyrueshëm për të gjithë fëmijët",
+      "Nuk këshillohet të bëhet për fëmijët e lindur para kohe",
+      "Ndihmon në krijimin e imunitetit të fëmijës",
+      "Për aplikimin e vaksinave duhen respektuar afatet kohore sipas këtij kalendari"
+    ],
+    "correct": 1,
+    "explanation": "Fëmijët prematurë vaksinohen sipas moshës kronologjike si gjithë të tjerët; prematuriteti nuk është arsye për të shtyrë kalendarin."
+  },
+  {
+    "id": "fizioterapi-klinike-169",
+    "question": "Gjatësia e fëmijës në lindje është rreth:",
+    "answers": [
+      "50 cm",
+      "40 cm",
+      "30 cm",
+      "60 cm"
+    ],
+    "correct": 0,
+    "explanation": "Gjatësia e të porsalindurit në term është rreth 50 cm."
+  },
+  {
+    "id": "fizioterapi-klinike-170",
+    "question": "Faktorët e brendshëm që ndikojnë në rritje e zhvillim janë të gjithë me përjashtim të:",
+    "answers": [
+      "hormoneve seksuale",
+      "kushteve social-ekonomike",
+      "hormoneve e tiroides",
+      "hormoni somatotrop"
+    ],
+    "correct": 1,
+    "explanation": "Kushtet social-ekonomike janë faktor i jashtëm; hormonet janë faktorë të brendshëm."
+  },
+  {
+    "id": "fizioterapi-klinike-171",
+    "question": "Kulloshtra:",
+    "answers": [
+      "prodhohet nga gjendrat mamare ditët e para pas lindjes",
+      "përmban shumë yndyrma e sheqerna dhe pak proteina",
+      "përmban antikorpe të nënës",
+      "mbron fëmijën nga infeksionet"
+    ],
+    "correct": 2,
+    "explanation": "Kulloshtra përmban antikorpe të nënës (sidomos IgA), që mbrojnë foshnjën nga infeksionet."
+  },
+  {
+    "id": "fizioterapi-klinike-172",
+    "question": "Infeksioni nga Rubeola Kongenitale:",
+    "answers": [
+      "prek fetusin me rrugë transplacentare",
+      "shkakton vonesë në rritjen intrauterine dhe anemi tek bebi",
+      "nuk kemi në përdorim asnjë mënyrë parandalimi",
+      "është një nga shkaqet e prematurancës"
+    ],
+    "correct": 0,
+    "explanation": "Rubeola kongjenitale kalon te fetusi me rrugë transplacentare."
+  },
+  {
+    "id": "fizioterapi-klinike-173",
+    "question": "Infeksioni neonatal nuk ka të vërtetë:",
+    "answers": [
+      "hipotermi",
+      "hipoglicemi",
+      "hipobilirubinemi",
+      "ulje të frekuencës kardiake"
+    ],
+    "correct": 2,
+    "explanation": "Infeksioni neonatal shoqërohet shpesh me ikter, jo me ulje të bilirubinës."
+  },
+  {
+    "id": "fizioterapi-klinike-174",
+    "question": "Vlerësimi i Apgarit nuk përfshin:",
+    "answers": [
+      "frekuencën kardiake",
+      "tonusin muskular",
+      "frekuencën respiratore",
+      "reflekset primare"
+    ],
+    "correct": 3,
+    "explanation": "Apgar vlerëson rrahjet e zemrës, frymëmarrjen, tonusin, reaktivitetin dhe ngjyrën; reflekset primare/arkaike nuk janë pjesë e tij."
+  },
+  {
+    "id": "fizioterapi-klinike-175",
+    "question": "Shkaktojnë keqformime të lindura të gjitha, me përjashtim të:",
+    "answers": [
+      "rubeola kongenitale",
+      "toksoplazmoza kongenitale",
+      "CMV kongenital",
+      "hepatiti B kongenital"
+    ],
+    "correct": 3,
+    "explanation": "Rubeola, toksoplazma dhe CMV kongjenitale janë teratogjene; hepatiti B transmetohet zakonisht gjatë lindjes dhe nuk shkakton keqformime."
+  },
+  {
+    "id": "fizioterapi-klinike-176",
+    "question": "Mund të jenë shenja klinike të një infeksioni neonatal të gjitha, me përjashtim të:",
+    "answers": [
+      "hipotermi",
+      "hiperglicemi",
+      "hepatosplenomegali",
+      "bombim i fontanelës"
+    ],
+    "correct": 1,
+    "explanation": "Infeksioni neonatal jep zakonisht hipoglicemi; hipotermia, hepatosplenomegalia dhe fontanela e bombuar janë shenja të mundshme."
+  },
+  {
+    "id": "fizioterapi-klinike-177",
+    "question": "Kern ikteri shkaktohet nga:",
+    "answers": [
+      "fiksimi i bilirubinës së palidhur në bërthamat trunore",
+      "fillimi i parakohshëm i ablaktacionit",
+      "anemia nga mungesa e hekurit",
+      "ikteri nga qumështi i gjirit"
+    ],
+    "correct": 0,
+    "explanation": "Kernikterusi lind nga fiksimi i bilirubinës së palidhur, liposolubile, në bërthamat bazale dhe të trungut të trurit."
+  },
+  {
+    "id": "fizioterapi-klinike-178",
+    "question": "Terapia rehidruese orale është trajtim i zgjedhur për të gjithë fëmijët e dehidruar, me përjashtim të:",
+    "answers": [
+      "të vjella dhe temperaturë e lartë,",
+      "koma ose shok,",
+      "shigelozë,",
+      "helmim ushqimor"
+    ],
+    "correct": 1,
+    "explanation": "Në komë ose shok fëmija nuk mund të pijë dhe ka nevojë për rimbushje të shpejtë, ndaj rehidrimi bëhet intravenoz."
+  },
+  {
+    "id": "fizioterapi-klinike-179",
+    "question": "Ndërlikimi më i shpeshtë i Salmonelozës është:",
+    "answers": [
+      "prolapsi rektal",
+      "anemia",
+      "dehidrimet e tipeve të ndryshme",
+      "meningiti"
+    ],
+    "correct": 2,
+    "explanation": "Komplikacioni më i shpeshtë i salmonelozës (gastroenteritit) është dehidrimi."
+  },
+  {
+    "id": "fizioterapi-klinike-180",
+    "question": "Cili nga ekzaminimet e mëposhtme nuk ka vlerë në shigelozë?",
+    "answers": [
+      "koprokultura",
+      "hemokultura",
+      "kërkimi për pus e gjak në feçe",
+      "gjak komplet"
+    ],
+    "correct": 3,
+    "explanation": "Gjaku komplet nuk ka vlerë diagnostike specifike në shigelozë; diagnoza bëhet me koprokulturë, pus/gjak në feçe dhe ndonjëherë hemokulturë."
+  },
+  {
+    "id": "fizioterapi-klinike-181",
+    "question": "Në dehidrimin hiperton vuan më shumë:",
+    "answers": [
+      "sistemi kardiovaskular",
+      "sistemi nervor",
+      "trakti tretës",
+      "sistemi limfatik"
+    ],
+    "correct": 1,
+    "explanation": "Në dehidrimin hiperton qelizat nervore humbasin ujë, ndaj vuan më shumë sistemi nervor."
+  },
+  {
+    "id": "fizioterapi-klinike-182",
+    "question": "Tetanosi neonatal ka të vërteta të gjitha, me përjashtim të:",
+    "answers": [
+      "shkakton sepsis",
+      "shkakton kontraktura muskulare",
+      "shkakton fraktura të kockave",
+      "shkakton trismus"
+    ],
+    "correct": 2,
+    "explanation": "Tetanozi neonatal jep trizmus, kontraktura dhe mund të komplikohet me sepsis, por jo me fraktura."
+  },
+  {
+    "id": "fizioterapi-klinike-183",
+    "question": "Fëmija postmatur eshte i lindur:",
+    "answers": [
+      "përpara 37 javësh moshë shtatzënie",
+      "me peshë nën 2500 g",
+      "pas javës 42 të shtatzënisë",
+      "nga 37 në 42 javë moshë shtatzënie"
+    ],
+    "correct": 2,
+    "explanation": "Postmatur është i porsalinduri pas javës së 42 të shtatzënisë."
+  },
+  {
+    "id": "fizioterapi-klinike-184",
+    "question": "Mekonium quhet:",
+    "answers": [
+      "qumështi i ditëve të para pas lindjes",
+      "një keqformim i lindur i traktit gastrointestinal",
+      "një sëmundje ngjitëse e transmetuar nga nëna",
+      "jashtëqitja e parë e bebit"
+    ],
+    "correct": 3,
+    "explanation": "Mekoniumi është jashtëqitja e parë e të porsalindurit, e gjelbër e errët dhe ngjitëse."
+  },
+  {
+    "id": "fizioterapi-klinike-185",
+    "question": "Doza e Acetaminofenit (Paracetamol) në fëmijë është:",
+    "answers": [
+      "2 mg/kg për çdo marrje,",
+      "5 mg/kg për çdo marrje,",
+      "15 mg/kg për çdo marrje,",
+      "50 mg/kg për çdo marrje"
+    ],
+    "correct": 3,
+    "explanation": "Paracetamoli te fëmijët jepet 10–15 mg/kg për marrje, çdo 4–6 orë."
+  },
+  {
+    "id": "fizioterapi-klinike-186",
+    "question": "Cili nga pohimet e mëposhtme është i vërtetë për stenozën hipertrofike të pilorit:",
+    "answers": [
+      "të vjella që në lindje",
+      "fillon reth muajit te pare",
+      "ka prani të bilës në të vjella",
+      "ka humbje të oreksit"
+    ],
+    "correct": 1,
+    "explanation": "Stenoza e pilorit shfaqet zakonisht rreth muajit të parë (javët 2–6), pas një intervali pa simptoma."
+  },
+  {
+    "id": "fizioterapi-klinike-187",
+    "question": "Sa është sasia e Tresolit që përdoret për rehidrim oral në dehidrimin e lehtë?",
+    "answers": [
+      "10 mg/kg peshë",
+      "20 mg/kg peshë,",
+      "50 mg/kg peshë,",
+      "100 mg/kg peshë"
+    ],
+    "correct": 2,
+    "explanation": "Në dehidrimin e lehtë ORS jepet rreth 50 ml/kg në 4 orë."
+  },
+  {
+    "id": "fizioterapi-klinike-188",
+    "question": "Forma e dehidrimit (i lehtë-i mesëm-i rëndë) tek fëmija vlerësohet me të gjitha, me përjashtim të:",
+    "answers": [
+      "matja e presionit arterial,",
+      "thellimi i syve,",
+      "dhimbja e kokës,",
+      "niveli i fontanelës së madhe"
+    ],
+    "correct": 2,
+    "explanation": "Dhimbja e kokës nuk përdoret për të vlerësuar dehidrimin te fëmija."
+  },
+  {
+    "id": "fizioterapi-klinike-189",
+    "question": "Shkaktarët më të shpeshtë të diarresë në fëmijë (rreth 70% e diarreve) janë:",
+    "answers": [
+      "viruset",
+      "bakteret",
+      "mykrat",
+      "asnjeri"
+    ],
+    "correct": 0,
+    "explanation": "Rreth 70% e diarreve te fëmijët shkaktohen nga viruset (rotavirus, norovirus, adenovirus)."
+  },
+  {
+    "id": "fizioterapi-klinike-190",
+    "question": "Doza e Adrenalinës subkutan për trajtimin e shokut anafilaktik është:",
+    "answers": [
+      "1 mg për çdo 10 kg peshë,",
+      "0.5 mg për çdo 10 kg peshë,",
+      "0.1 mg për çdo 10 kg peshë,",
+      "10 mg për çdo 10 kg peshë"
+    ],
+    "correct": 0,
+    "explanation": "Adrenalina në anafilaksi jepet 0.01 mg/kg, pra 0.1 mg për çdo 10 kg peshë."
+  },
+  {
+    "id": "fizioterapi-klinike-191",
+    "question": "Dhënia e vitaminës K tek i porsalinduri duhet të jetë:",
+    "answers": [
+      "sistematike-e detyrueshme për çdo të porsalindur",
+      "e këshillueshme,",
+      "e panevojshme tek fëmija që ushqehet me gji,",
+      "vetëm në rast hemorragjie të jashtme"
+    ],
+    "correct": 0,
+    "explanation": "Vitamina K jepet sistematikisht çdo të porsalinduri për të parandaluar sëmundjen hemorragjike."
+  },
+  {
+    "id": "fizioterapi-klinike-192",
+    "question": "Sindromi Reye lidhet me përdorimin e:",
+    "answers": [
+      "Aspirinës",
+      "Aminofilinës",
+      "Amfetaminës",
+      "Antibiotikëve"
+    ],
+    "correct": 0,
+    "explanation": "Aspirina te fëmijët me infeksione virale lidhet me sindromin Reye."
+  },
+  {
+    "id": "fizioterapi-klinike-193",
+    "question": "Njollat e Koplik-ut janë karakteristikë e:",
+    "answers": [
+      "Rubeolës",
+      "Varicelës",
+      "Fruthit",
+      "Skabiesit"
+    ],
+    "correct": 2,
+    "explanation": "Njollat e Koplik-ut (pika të bardha në mukozën bukale) janë patognomonike për fruthin."
+  },
+  {
+    "id": "fizioterapi-klinike-194",
+    "question": "Ekzantema që shfaqet edhe në lëkurën me flokë flet për:",
+    "answers": [
+      "Rubeolë",
+      "Varicelë",
+      "Fruth",
+      "Skarlatinë"
+    ],
+    "correct": 1,
+    "explanation": "Varicela prek edhe lëkurën me flokë."
+  },
+  {
+    "id": "fizioterapi-klinike-195",
+    "question": "Rashi kutan makulo-papulo-vezikular, i shoqëruar me temperaturë të lartë dhe prurit flet për:",
+    "answers": [
+      "Rubeolë",
+      "Varicelë",
+      "Fruth",
+      "Skarlatinë"
+    ],
+    "correct": 1,
+    "explanation": "Rashi polimorf makulo-papulo-vezikular me kruajtje dhe ethe është tipik për varicelën."
+  },
+  {
+    "id": "fizioterapi-klinike-196",
+    "question": "Janë komplikacione të varicelës të gjitha, me përjashtim të:",
+    "answers": [
+      "Qelbëzimi i elementeve kutane",
+      "Sindromi Reye",
+      "Glomerulonefriti",
+      "Herpes Zoster"
+    ],
+    "correct": 3,
+    "explanation": "Herpes zoster është riaktivizim i virusit vite më vonë, jo komplikacion i infeksionit akut të varicelës."
+  },
+  {
+    "id": "fizioterapi-klinike-197",
+    "question": "Shenja madhore e glomerulonefritit akut është:",
+    "answers": [
+      "Proteinuria",
+      "Hematuria",
+      "Hipertensioni arterial",
+      "Anemia"
+    ],
+    "correct": 1,
+    "explanation": "Shenja madhore e glomerulonefritit akut është hematuria."
+  },
+  {
+    "id": "fizioterapi-klinike-198",
+    "question": "Tiroidja prodhon:",
+    "answers": [
+      "Serotonine",
+      "Kalcitonine",
+      "Histamine",
+      "Glukagon"
+    ],
+    "correct": 1,
+    "explanation": "Tiroidja (qelizat C parafolikulare) prodhon kalcitoninë, krahas T3 e T4."
+  },
+  {
+    "id": "fizioterapi-klinike-199",
+    "question": "Kalcitonina ben:",
+    "answers": [
+      "Uljen e Kalciumit ne lengun jashteqelizor",
+      "Rritjen e kalciumit ne lengun jashteqelizor",
+      "Uljen e depozitimit te kalciumit ne kocka",
+      "Rritjen e kalciumit ne urine"
+    ],
+    "correct": 0,
+    "explanation": "Kalcitonina ul kalciumin jashtëqelizor duke frenuar osteoklastet."
+  },
+  {
+    "id": "fizioterapi-klinike-200",
+    "question": "Origjina etiologjike e tiroiditit akut eshte:",
+    "answers": [
+      "Virale",
+      "I panjohur",
+      "Infektive",
+      "Autoimmune"
+    ],
+    "correct": 2,
+    "explanation": "Tiroiditi akut (supurativ) ka origjinë infektive, zakonisht bakteriale."
+  },
+  {
+    "id": "fizioterapi-klinike-201",
+    "question": "Tiroiditi kronik sklerotik Riedel jep keto shenja klinike pervec:",
+    "answers": [
+      "Dispne",
+      "Disfoni",
+      "Hipotiroidizem",
+      "Tetani"
+    ],
+    "correct": 3,
+    "explanation": "Tiroiditi Riedel shkakton fibrozë që shtyp strukturat e qafës (dispne, disfoni) dhe hipotiroidizëm; tetania nuk është tipike."
+  },
+  {
+    "id": "fizioterapi-klinike-202",
+    "question": "Cila nga keto nuk eshte komplikacion i kirurgjise se tiroideve (tiroidektomise)?",
+    "answers": [
+      "Disfoni",
+      "Tetani",
+      "Infeksion, sepsis",
+      "Krize tirotoksike"
+    ],
+    "correct": 2,
+    "explanation": "Komplikacionet specifike të tiroidektomisë janë disfonia (nervi rekurent), tetania (paratiroidet) dhe kriza tirotoksike."
+  },
+  {
+    "id": "fizioterapi-klinike-203",
+    "question": "Karakteristikat klinike te morbus Bazedow jane keto pervec:",
+    "answers": [
+      "Takikardi",
+      "Ekzoftalmi",
+      "Shqetesime/pagjumesi",
+      "Shtim ne peshe"
+    ],
+    "correct": 3,
+    "explanation": "Basedow jep takikardi, ekzoftalmi dhe shqetësim; pesha bie, nuk shtohet."
+  },
+  {
+    "id": "fizioterapi-klinike-204",
+    "question": "Hemotoraksi shkaktohet nga keto gjendje pervec:",
+    "answers": [
+      "Infarkt pulmonary",
+      "Infeksion",
+      "Trauma",
+      "Neoplazi",
+      "Koagulopati"
+    ],
+    "correct": 1,
+    "explanation": "Hemotoraksi shkaktohet nga traumat, neoplazitë, koagulopatitë dhe infarkti pulmonar; infeksioni jep empiemë (pus)."
+  },
+  {
+    "id": "fizioterapi-klinike-205",
+    "question": "Cila nga keto nuk eshte shenje e nje mediastiniti akut?",
+    "answers": [
+      "Dhimbje",
+      "Hemotoraks",
+      "Kolle",
+      "Disfagi"
+    ],
+    "correct": 1,
+    "explanation": "Mediastiniti akut jep dhimbje, kollë dhe disfagi; hemotoraksi nuk është shenjë e tij."
+  },
+  {
+    "id": "fizioterapi-klinike-206",
+    "question": "Mezotelioma eshte tumor i:",
+    "answers": [
+      "Bronkeve",
+      "Parenkimes pulmonare",
+      "Mediastinit",
+      "Pleures"
+    ],
+    "correct": 3,
+    "explanation": "Mezotelioma është tumor i pleurës, i lidhur me ekspozimin ndaj asbestit."
+  },
+  {
+    "id": "fizioterapi-klinike-207",
+    "question": "Sipas stadifikimit te tumoreve cili nga te meposhtmet eshte me i avancuar? I radhisni ato",
+    "answers": [
+      "T1 n1 m0",
+      "T2 n2 m0",
+      "T2 n1 m1",
+      "T3 n2 m0"
+    ],
+    "correct": 2,
+    "explanation": "Prania e metastazave në distancë (M1) e bën tumorin stadin më të avancuar (stadi IV), pavarësisht T dhe N."
+  },
+  {
+    "id": "fizioterapi-klinike-208",
+    "question": "Cila metode diagnostike konsiston ne vizualizimin e vazave mushkerore me ane te kontrasit?",
+    "answers": [
+      "Radioskopia",
+      "Bronkografia",
+      "Angiopneumografia",
+      "Tomografia e kompjuterizuar"
+    ],
+    "correct": 2,
+    "explanation": "Angiopneumografia vizualizon enët pulmonare me kontrast."
+  },
+  {
+    "id": "fizioterapi-klinike-209",
+    "question": "Cili nga llojet e pneumotoraksit shkakton me teper ngjeshje te pulmonit?",
+    "answers": [
+      "i mbyllur",
+      "i hapur",
+      "i hapur me natyre traumatike",
+      "valvular"
+    ],
+    "correct": 3,
+    "explanation": "Pneumotoraksi valvular (me tension) fut ajër në çdo frymëmarrje pa e lënë të dalë, duke shtypur mushkërinë dhe mediastinin."
+  },
+  {
+    "id": "fizioterapi-klinike-210",
+    "question": "Karcinoma spinocelulare eshte tumor i:",
+    "answers": [
+      "Tiroides",
+      "Paratiroides",
+      "Ezofagut",
+      "Pulmonit"
+    ],
+    "correct": 2,
+    "explanation": "Karcinoma spinocelulare (skuamoze) zhvillohet nga epiteli shumështresor i sheshtë i ezofagut."
+  },
+  {
+    "id": "fizioterapi-klinike-211",
+    "question": "Mastopatia fibrocistike prek grate e moshes:",
+    "answers": [
+      "20-35 vjec",
+      "25-45 vjec",
+      "40-50 vjec",
+      "50-60 vjec"
+    ],
+    "correct": 1,
+    "explanation": "Mastopatia fibrocistike prek kryesisht gratë 25–45 vjeç, në moshë riprodhuese."
+  },
+  {
+    "id": "fizioterapi-klinike-212",
+    "question": "Mbas cilit stad kanceri i gjirit eshte inoperabel/i paoperueshem?",
+    "answers": [
+      "2a",
+      "2b",
+      "3a",
+      "3b"
+    ],
+    "correct": 2,
+    "explanation": "Pas stadit IIIA tumori bëhet lokalisht i avancuar (IIIB) dhe zakonisht nuk operohet fillimisht."
+  },
+  {
+    "id": "fizioterapi-klinike-213",
+    "question": "Krahu i fryre (limfedema) eshte pasoje e kirurgjise se:",
+    "answers": [
+      "Toraksit",
+      "Gjirit",
+      "Pulmonit",
+      "Stomakut"
+    ],
+    "correct": 1,
+    "explanation": "Limfedema e krahut është pasojë e kirurgjisë së gjirit me heqje të nyjeve aksilare."
+  },
+  {
+    "id": "fizioterapi-klinike-214",
+    "question": "Krahu i fryre (limfedema) shfaqet pas:",
+    "answers": [
+      "3 ditesh",
+      "1-2 javesh",
+      "4-6 javesh",
+      "6-12 javesh"
+    ],
+    "correct": 3,
+    "explanation": "Limfedema e krahut shfaqet zakonisht disa javë deri muaj pas operacionit (6–12 javë), por mund të dalë edhe më vonë."
+  },
+  {
+    "id": "fizioterapi-klinike-215",
+    "question": "Cila nga te meposhtmet nuk eshte karakteristike per fibroadenomen e gjirit?",
+    "answers": [
+      "Ka konsistence te forte",
+      "Siperfaqe te lemuar ose e lobuluar",
+      "Prek grate e moshes nen 30 vjec",
+      "Paraqet dhimbje"
+    ],
+    "correct": 3,
+    "explanation": "Fibroadenoma është nyje e fortë, e lëmuar, e lëvizshme dhe zakonisht pa dhimbje, te gratë e reja."
+  },
+  {
+    "id": "fizioterapi-klinike-216",
+    "question": "Cila nga llojet e displazise ne mastopatine fibrocistike ka me teper tendenca malinjiteti?",
+    "answers": [
+      "Displazia qe nuk perhapet",
+      "Displazia qe perhapet pa atipi",
+      "Displazia fibroze mikrocistike",
+      "Dizplazia qe perhapet me atipi"
+    ],
+    "correct": 3,
+    "explanation": "Hiperplazia proliferative me atipi ka rrezikun më të lartë për malinjitet."
+  },
+  {
+    "id": "fizioterapi-klinike-217",
+    "question": "Akalazia e ezofagut eshte:",
+    "answers": [
+      "Zgjerim i ezofagut ne forme trastezash",
+      "Mungesa e lirimit te sfinkterit te poshtem ezofageal",
+      "Zhvendosja e stomakut ne kraharor nepermjet hiatusit diafragmatik",
+      "Mungesa e lirimit te sfinkterit te siperm ezofageal"
+    ],
+    "correct": 1,
+    "explanation": "Akalazia është mungesa e relaksimit të sfinkterit të poshtëm ezofageal, me humbje të peristaltikës."
+  },
+  {
+    "id": "fizioterapi-klinike-218",
+    "question": "Divertikuli i Zenkerit ka te beje me:",
+    "answers": [
+      "Zgjerimin ne piken e bashkimit te faringut me ezofagun",
+      "Zgjerim ne bifurkacionin e trakese",
+      "Zgjerim ne pjesen fundore te ezofagut",
+      "Mungese e lirimit te sfinkterit te poshtem ezofageal"
+    ],
+    "correct": 0,
+    "explanation": "Divertikuli Zenker është hernie e mukozës në bashkimin faringo-ezofageal (trekëndëshi Killian)."
+  },
+  {
+    "id": "fizioterapi-klinike-219",
+    "question": "Karcinoma gastrike gjendet ne me shume se 50% te rasteve ne:",
+    "answers": [
+      "Kurvatura major",
+      "Kurvatura minor",
+      "Korpusi gastric",
+      "Kardiasi i stomakut"
+    ],
+    "correct": 1,
+    "explanation": "Karcinoma gastrike lokalizohet më shpesh në kurvaturën e vogël (antrum)."
+  },
+  {
+    "id": "fizioterapi-klinike-220",
+    "question": "Sindromi Dumping eshte komplikacion i kirurgjise se:",
+    "answers": [
+      "Duodenit",
+      "Stomakut",
+      "Kolecistes",
+      "Heparit"
+    ],
+    "correct": 1,
+    "explanation": "Sindromi dumping është komplikacion i kirurgjisë së stomakut (gastrektomi), nga zbrazja e shpejtë e ushqimit në zorrë."
+  },
+  {
+    "id": "fizioterapi-klinike-221",
+    "question": "Cila nga keto nuk eshte shkak i refluksit gastroezofageal?",
+    "answers": [
+      "Akalazia e ezofagut",
+      "Mbipesha",
+      "Shtatzania",
+      "Ndryshimet ne kendin e hisit"
+    ],
+    "correct": 0,
+    "explanation": "Akalazia është sfinkter që nuk relaksohet, ndaj nuk shkakton refluks; mbipesha, shtatzënia dhe ndryshimi i këndit të His-it e favorizojnë."
+  },
+  {
+    "id": "fizioterapi-klinike-222",
+    "question": "Cila nga keto nuk eshte komplikacion i kirurgjise se stomakut?",
+    "answers": [
+      "Keqperthithje",
+      "Sindromi dumping",
+      "Hemoragji",
+      "Stenoze anastomotike"
+    ],
+    "correct": 0,
+    "explanation": "Komplikacionet direkte të kirurgjisë gastrike janë dumping-u, hemorragjia dhe stenoza e anastomozës."
+  },
+  {
+    "id": "fizioterapi-klinike-223",
+    "question": "Keto jane shkaqet e abcesit hepatik pervec:",
+    "answers": [
+      "Stenoza biliare",
+      "Hipertensioni portal",
+      "Kalkuloza biliare",
+      "Infeksion i pergjithshem"
+    ],
+    "correct": 1,
+    "explanation": "Abscesi hepatik shkaktohet nga stenoza e kalkuloza biliare dhe infeksionet; hipertensioni portal nuk e shkakton."
+  },
+  {
+    "id": "fizioterapi-klinike-224",
+    "question": "Biliomat jane pasoja te traumes se:",
+    "answers": [
+      "Stomakut",
+      "Duodenit",
+      "Heparit",
+      "Rrugeve biliare te jashtme"
+    ],
+    "correct": 2,
+    "explanation": "Biliomat (koleksione biliare) janë pasojë e traumave të mëlçisë."
+  },
+  {
+    "id": "fizioterapi-klinike-225",
+    "question": "Nderhyrja kirurgjikale ne adenomen hepatike eshte e keshillueshme te kryhet kur adenoma eshte:",
+    "answers": [
+      "> 1 cm",
+      "> 2 cm",
+      "> 4 cm",
+      "> 6 cm"
+    ],
+    "correct": 2,
+    "explanation": "Adenoma hepatike operohet kur është e madhe (rreth >4–5 cm), për rrezikun e hemorragjisë dhe malinjizimit."
+  },
+  {
+    "id": "fizioterapi-klinike-226",
+    "question": "Karcinoma kolangioqelizore mund te krijohet nga keto shkaqe pervec njerit:",
+    "answers": [
+      "Litiaza intrahepatike",
+      "Infeksionet",
+      "Semundjet inflamatore te zorres",
+      "Cirroza"
+    ],
+    "correct": 3,
+    "explanation": "Kolangiokarcinoma lidhet me litiazën intrahepatike, infeksionet (parazitët hepatikë) dhe sëmundjet inflamatore të zorrës (kolangiti sklerotizues)."
+  },
+  {
+    "id": "fizioterapi-klinike-227",
+    "question": "Guret ne kalkulozen intrahepatike jane:",
+    "answers": [
+      "Kolesterol te perzier",
+      "Kolesterol te paster",
+      "Me pigmente biliare, te zinj",
+      "Me pigmente biliare, te murme"
+    ],
+    "correct": 3,
+    "explanation": "Gurët intrahepatikë janë zakonisht me pigment biliar, ngjyrë kafe."
+  },
+  {
+    "id": "fizioterapi-klinike-228",
+    "question": "Cili nga keto nuk eshte faktor etiologjik i kolangitit sklerotizues?",
+    "answers": [
+      "Infeksioni",
+      "Cirroza",
+      "Autoimune",
+      "Litiaza"
+    ],
+    "correct": 1,
+    "explanation": "Cirroza është pasojë e kolangitit sklerotizues, jo shkak i tij."
+  },
+  {
+    "id": "fizioterapi-klinike-229",
+    "question": "Pasojat e kolangitit sklerotizues jane keto pervec:",
+    "answers": [
+      "Cirroza",
+      "Hipertensioni portal",
+      "Ascitit",
+      "Varicet e ezofagut"
+    ],
+    "correct": 2,
+    "explanation": "Kolangiti sklerotizues çon në cirrozë biliare me hipertension portal dhe variçe; ascitet shfaqen vetëm në fazat fundore."
+  },
+  {
+    "id": "fizioterapi-klinike-230",
+    "question": "Ikteri per shkak te hemolizes akute ka natyre:",
+    "answers": [
+      "Prehepatike",
+      "Hepatike",
+      "Post hepatike",
+      "Te gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Ikteri hemolitik është prehepatik: bilirubina e palidhur prodhohet më shumë nga sa mëlçia mund ta përpunojë."
+  },
+  {
+    "id": "fizioterapi-klinike-231",
+    "question": "Ikteri nga deficitet enzimatike (semundja Crigler-Mayor) ka natyre:",
+    "answers": [
+      "Prehepatike",
+      "Hepatike",
+      "Post hepatike",
+      "Idiopatik"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma Crigler-Najjar (mungesa e glukuronil-transferazës) jep ikter hepatik: mëlçia nuk e konjugon bilirubinën."
+  },
+  {
+    "id": "fizioterapi-klinike-232",
+    "question": "Cila nga keto nuk eshte nderlikim pas kolecistektomise (heqjes kirurgjikale te kolecistes)?",
+    "answers": [
+      "Fistul biliare",
+      "Hemoragji",
+      "Demtim i rrugeve biliare",
+      "Gure ne rruget biliare"
+    ],
+    "correct": 3,
+    "explanation": "Ndërlikimet pas kolecistektomisë janë fistula biliare, hemorragjia dhe dëmtimi i rrugëve biliare; gurët në rrugët biliare zakonisht janë ekzistues para operacionit."
+  },
+  {
+    "id": "fizioterapi-klinike-233",
+    "question": "Cila nga keto nuk eshte nderlikim i litiazes se kolecistes?",
+    "answers": [
+      "Fistula biliare",
+      "Pezmatimi",
+      "Kalkuloza intrahepatike",
+      "Hemobilia"
+    ],
+    "correct": 2,
+    "explanation": "Litiaza e kolecistës ndërlikohet me inflamacion, fistula biliare dhe hemobili; kalkuloza intrahepatike është patologji më vete."
+  },
+  {
+    "id": "fizioterapi-klinike-234",
+    "question": "Ikteri per shkak te kancerit te kokes se pankreasit ka natyre:",
+    "answers": [
+      "Prehepatike",
+      "Hepatike",
+      "Posthepatike",
+      "Idiopatik"
+    ],
+    "correct": 2,
+    "explanation": "Kanceri i kokës së pankreasit shtyp koledokun, ndaj ikteri është posthepatik (obstruktiv)."
+  },
+  {
+    "id": "fizioterapi-klinike-235",
+    "question": "Nuk ben pjese ne shtresat e kornese:",
+    "answers": [
+      "Membrana e Bawmanit",
+      "Stroma",
+      "Konet",
+      "Endoteli"
+    ],
+    "correct": 2,
+    "explanation": "Kornea ka epitel, membranë Bowman, stromë, membranë Descemet dhe endotel; kunjat janë qeliza të retinës."
+  },
+  {
+    "id": "fizioterapi-klinike-236",
+    "question": "Fuqia perthyese e syrit eshte:",
+    "answers": [
+      "60 dioptri",
+      "58 dioptri",
+      "62 dioptri",
+      "50 dioptri"
+    ],
+    "correct": 0,
+    "explanation": "Fuqia totale përthyese e syrit është rreth 60 dioptri (kornea ~43, kristalini ~17–20)."
+  },
+  {
+    "id": "fizioterapi-klinike-237",
+    "question": "Ne keratite dallojme gjithe keto pervec:",
+    "answers": [
+      "Infiltrate korneale",
+      "Hypopion",
+      "Turbullim I vitrozit",
+      "Edeme korneale"
+    ],
+    "correct": 2,
+    "explanation": "Keratiti jep infiltrate, edemë korneale dhe ndonjëherë hipopion; turbullimi i vitrozit lidhet me uveitin posterior."
+  },
+  {
+    "id": "fizioterapi-klinike-238",
+    "question": "Keratokonusi mjekohet me:",
+    "answers": [
+      "Antibiotik",
+      "Syze",
+      "Lente e fort kontakti",
+      "Kortizonike"
+    ],
+    "correct": 2,
+    "explanation": "Keratokonusi korrigjohet me lente kontakti të forta (gaz-përshkuese), që rregullojnë sipërfaqen e parregullt të kornesë."
+  },
+  {
+    "id": "fizioterapi-klinike-239",
+    "question": "Makrokornea eshte:",
+    "answers": [
+      "Semundje inflamatore e kornese",
+      "Diametri I kornese > 12mm",
+      "Dhome e perparme e thelle",
+      "Diameter <10 mm"
+    ],
+    "correct": 1,
+    "explanation": "Makrokornea është kornea me diametër >12 mm."
+  },
+  {
+    "id": "fizioterapi-klinike-240",
+    "question": "Keratokonus eshte:",
+    "answers": [
+      "Anomali e perthyerjes se drites",
+      "Dalje ne forme koni e kristalinit",
+      "Semindje inflamatore",
+      "Ka sekrecione purulente"
+    ],
+    "correct": 0,
+    "explanation": "Keratokonusi është hollim dhe dalje konike e kornesë që shkakton anomali të përthyerjes së dritës (astigmatizëm i parregullt)."
+  },
+  {
+    "id": "fizioterapi-klinike-241",
+    "question": "Cila forme e keratitit shfaqet me heret?",
+    "answers": [
+      "dentritik",
+      "punktat",
+      "vezikular",
+      "stromal"
+    ],
+    "correct": 1,
+    "explanation": "Keratiti punktat (epitelial me pika) është forma më e hershme."
+  },
+  {
+    "id": "fizioterapi-klinike-242",
+    "question": "Keratiti mykotik:",
+    "answers": [
+      "Shfaqet ne dimer",
+      "Ka aftesi te perseritet shpesh",
+      "Shfaqet nga perdorimi i gjate i kortizonikeve",
+      "Mjekohet me antibiotike"
+    ],
+    "correct": 2,
+    "explanation": "Keratiti mykotik favorizohet nga përdorimi i gjatë i kortikosteroideve (si edhe nga traumat me material bimor)."
+  },
+  {
+    "id": "fizioterapi-klinike-243",
+    "question": "Ametropia eshte:",
+    "answers": [
+      "Anomalia e retines",
+      "Anomali e kornese",
+      "Shembellimi bie ne retine",
+      "Anomali e perthyerjes se drites"
+    ],
+    "correct": 3,
+    "explanation": "Ametropia është anomali e përthyerjes së dritës: shëmbëllimi nuk bie në retinë."
+  },
+  {
+    "id": "fizioterapi-klinike-244",
+    "question": "Ne hipermetropi shembellimi bie:",
+    "answers": [
+      "ne retine",
+      "pas retines",
+      "para retine",
+      "ne pika te ndryshme ne retine"
+    ],
+    "correct": 1,
+    "explanation": "Në hipermetropi shëmbëllimi bie pas retinës."
+  },
+  {
+    "id": "fizioterapi-klinike-245",
+    "question": "Keratiti mykotik mjekohet:",
+    "answers": [
+      "Antivirale",
+      "Antibiotike",
+      "Antimykotike",
+      "Kortizonikle"
+    ],
+    "correct": 2,
+    "explanation": "Keratiti mykotik mjekohet me antimykotikë."
+  },
+  {
+    "id": "fizioterapi-klinike-246",
+    "question": "Emetropia eshte:",
+    "answers": [
+      "Anomali e refraksionit",
+      "Anomali e kornese",
+      "Shembellimi bie ne retine",
+      "Shembellimi bie para retines"
+    ],
+    "correct": 2,
+    "explanation": "Emetropia është syri normal: shëmbëllimi bie në retinë."
+  },
+  {
+    "id": "fizioterapi-klinike-247",
+    "question": "Ne miopi shembellimi bie:",
+    "answers": [
+      "ne retine",
+      "para retines",
+      "pas retines",
+      "ne pika te ndryshme te retines"
+    ],
+    "correct": 1,
+    "explanation": "Në miopi shëmbëllimi bie para retinës."
+  },
+  {
+    "id": "fizioterapi-klinike-248",
+    "question": "Astigmatizimi:",
+    "answers": [
+      "Eshte anomali e kornese",
+      "Eshte anomali e kristalinit",
+      "Shembellimi bie ne retine",
+      "Eshte demtim i akomodimit"
+    ],
+    "correct": 0,
+    "explanation": "Astigmatizmi vjen kryesisht nga kurbatura e pabarabartë e kornesë."
+  },
+  {
+    "id": "fizioterapi-klinike-249",
+    "question": "Syzet e lugeta perdoren:",
+    "answers": [
+      "Miopi",
+      "Hipermetropi",
+      "Astigmatizem",
+      "Glaukone"
+    ],
+    "correct": 0,
+    "explanation": "Miopia korrigjohet me lente konkave (të lugëta, divergjente)."
+  },
+  {
+    "id": "fizioterapi-klinike-250",
+    "question": "Shkolitje retinal mund te kemi ne:",
+    "answers": [
+      "Hipermetropi alta",
+      "Astigmatizem",
+      "Miopi alta",
+      "Asnjera"
+    ],
+    "correct": 2,
+    "explanation": "Në miopinë e lartë syri zgjatet dhe retina hollohet, duke rritur rrezikun e shkëputjes."
+  },
+  {
+    "id": "fizioterapi-klinike-251",
+    "question": "Sfinkter dhe dilatators pupile ndodhen ne:",
+    "answers": [
+      "Iris",
+      "Trupin ciliar",
+      "Choroidea",
+      "Retine"
+    ],
+    "correct": 0,
+    "explanation": "Sfinkteri dhe dilatatori i pupilës ndodhen në iris."
+  },
+  {
+    "id": "fizioterapi-klinike-252",
+    "question": "Fenomeni tindal vihet re ne:",
+    "answers": [
+      "Uveite te perparme",
+      "Uveite te pasme",
+      "Konjuktivite",
+      "Glaukome"
+    ],
+    "correct": 0,
+    "explanation": "Fenomeni Tyndall (qeliza e proteina në dhomën e përparme) është shenjë e uveitit anterior."
+  },
+  {
+    "id": "fizioterapi-klinike-253",
+    "question": "Syzet e myseta perdoren:",
+    "answers": [
+      "Miopi",
+      "Hipermetropi",
+      "Astigmatizem",
+      "Glaukome"
+    ],
+    "correct": 1,
+    "explanation": "Hipermetropia korrigjohet me lente konvekse (të mysëta, konvergjente)."
+  },
+  {
+    "id": "fizioterapi-klinike-254",
+    "question": "Akomodimi realizohet nga:",
+    "answers": [
+      "Retina",
+      "Kristalini",
+      "Kornea",
+      "Trupi qelqor"
+    ],
+    "correct": 1,
+    "explanation": "Akomodimi realizohet nga ndryshimi i kurbaturës së kristalinit nën veprimin e muskulit ciliar."
+  },
+  {
+    "id": "fizioterapi-klinike-255",
+    "question": "Fenomeni tindal eshte:",
+    "answers": [
+      "Anomali e perthyerjes se drites",
+      "Anomali e kristalinit",
+      "Turbullim i dhomes se perparme",
+      "Turbullim i vitrozit"
+    ],
+    "correct": 2,
+    "explanation": "Fenomeni Tyndall është turbullim i lëngut të dhomës së përparme nga qelizat dhe proteinat inflamatore."
+  },
+  {
+    "id": "fizioterapi-klinike-256",
+    "question": "Hypopion eshte:",
+    "answers": [
+      "Grumbullim pusi ne dhomen e perparme",
+      "Turbullim i dhomes se perparme",
+      "Turbullim i trupit qelqor",
+      "Inflamacion i konjuktives"
+    ],
+    "correct": 0,
+    "explanation": "Hipopioni është grumbullim pusi në dhomën e përparme."
+  },
+  {
+    "id": "fizioterapi-klinike-257",
+    "question": "Sinecy anterior eshte ngjitje e:",
+    "answers": [
+      "kornese me kristalinin",
+      "irisit me kornene",
+      "irisit me kristalinin",
+      "kristalinit me vitrozin"
+    ],
+    "correct": 1,
+    "explanation": "Sinekia anteriore është ngjitje e irisit me kornenë."
+  },
+  {
+    "id": "fizioterapi-klinike-258",
+    "question": "Cila shenje i perket uveiteve posteriore?",
+    "answers": [
+      "Turbullime te vitrozit",
+      "Turbullime ne kamera anterior",
+      "Skuqje ciliare",
+      "Dhimbje"
+    ],
+    "correct": 0,
+    "explanation": "Uveiti posterior jep turbullim të vitrozit; skuqja ciliare dhe dhimbja janë tipike të uveitit anterior."
+  },
+  {
+    "id": "fizioterapi-klinike-259",
+    "question": "Synecy posterior eshte ngjitje e:",
+    "answers": [
+      "kornese me kristalinin",
+      "irisit me kornene",
+      "irisit me kristalinin",
+      "kristalinit me vitrozin"
+    ],
+    "correct": 2,
+    "explanation": "Sinekia posteriore është ngjitje e irisit me kristalinin."
+  },
+  {
+    "id": "fizioterapi-klinike-260",
+    "question": "Cili mjekim eshte kryesor ne uveite?",
+    "answers": [
+      "Atropina",
+      "Kortizoniket",
+      "Antiviralet",
+      "Antibiotiket"
+    ],
+    "correct": 1,
+    "explanation": "Kortikosteroidet janë mjekimi kryesor i uveitit (me midriatikë si atropina)."
+  },
+  {
+    "id": "fizioterapi-klinike-261",
+    "question": "Glaukome eshte:",
+    "answers": [
+      "Tension i larte i syrit",
+      "Semundje e nervit optic",
+      "Anomali refraksioni",
+      "Shtremberim i syrit"
+    ],
+    "correct": 1,
+    "explanation": "Glaukoma është neuropati optike progresive, shpesh e shoqëruar me tension të rritur intraokular."
+  },
+  {
+    "id": "fizioterapi-klinike-262",
+    "question": "Lengu ujor i syrit eleminohet nga:",
+    "answers": [
+      "Trabekulat",
+      "Trupi qelqor",
+      "Kristalini",
+      "Kornea"
+    ],
+    "correct": 0,
+    "explanation": "Lëngu ujor largohet kryesisht përmes rrjetës trabekulare dhe kanalit të Schlemm-it."
+  },
+  {
+    "id": "fizioterapi-klinike-263",
+    "question": "Tensioni normal i syrit eshte:",
+    "answers": [
+      "10 -20 mmhg",
+      "11-22 mmhg",
+      "11-21 mmhg",
+      "10-22 mmhg"
+    ],
+    "correct": 2,
+    "explanation": "Tensioni normal intraokular është rreth 11–21 mmHg."
+  },
+  {
+    "id": "fizioterapi-klinike-264",
+    "question": "Cili medikament nuk perdoret ne uveite?",
+    "answers": [
+      "Antiviralet",
+      "Kortizoniket",
+      "Antibiotiket",
+      "Atropina"
+    ],
+    "correct": 2,
+    "explanation": "Në uveitin joinfektiv antibiotikët nuk kanë vend; përdoren kortikosteroide, atropinë dhe antivirale kur shkaku është herpetik."
+  },
+  {
+    "id": "fizioterapi-klinike-265",
+    "question": "Strabizmi eshte:",
+    "answers": [
+      "Shtremberim i kapakeve",
+      "Shtremberim i syve",
+      "Rritje e tensionit te syrit",
+      "Turbullim i vitrozit"
+    ],
+    "correct": 1,
+    "explanation": "Strabizmi është devijim i boshteve të syve."
+  },
+  {
+    "id": "fizioterapi-klinike-266",
+    "question": "Lengu ujor nuk eleminohet nga:",
+    "answers": [
+      "Trabekulat",
+      "Kanali i shlemit",
+      "Hapesirat e fontanes",
+      "Kornea"
+    ],
+    "correct": 3,
+    "explanation": "Kornea nuk drenon lëngun ujor; ai largohet nga trabekulat, hapësirat e Fontana-s dhe kanali i Schlemm-it."
+  },
+  {
+    "id": "fizioterapi-klinike-267",
+    "question": "Ne glaukome nuk ndodh:",
+    "answers": [
+      "Rritje e tensionit intraocular",
+      "Demtim i n. Optic",
+      "Ulja e pamjes",
+      "Astigmatizmi"
+    ],
+    "correct": 3,
+    "explanation": "Glaukoma jep rritje të tensionit, dëmtim të nervit optik dhe ulje të shikimit; astigmatizmi është anomali refraksioni."
+  },
+  {
+    "id": "fizioterapi-klinike-268",
+    "question": "Kendi i dhomes se perparme:",
+    "answers": [
+      "Kornea-kristalin-trupi ciliar",
+      "Trupi qelqor- trupi ciliar-kristalini",
+      "Kristalin - trupi qelqor-irisi",
+      "Kornea-irisi-trupi ciliar"
+    ],
+    "correct": 3,
+    "explanation": "Këndi i dhomës së përparme formohet mes kornesë, irisit dhe trupit ciliar."
+  },
+  {
+    "id": "fizioterapi-klinike-269",
+    "question": "Tensioni i syrit matet me",
+    "answers": [
+      "Tonometer",
+      "Ophthalrnoskop",
+      "Gonioskop",
+      "Biomikroskop"
+    ],
+    "correct": 0,
+    "explanation": "Tensioni i syrit matet me tonometër."
+  },
+  {
+    "id": "fizioterapi-klinike-270",
+    "question": "Timololi eshte:",
+    "answers": [
+      "B-bllokues",
+      "A2-Agoniste",
+      "Prostaglandine",
+      "ACE-inhibitor"
+    ],
+    "correct": 0,
+    "explanation": "Timololi është beta-bllokues që ul prodhimin e lëngut ujor."
+  },
+  {
+    "id": "fizioterapi-klinike-271",
+    "question": "Azopti eshte:",
+    "answers": [
+      "B-bllokues",
+      "A2agoniste",
+      "Prostanglandine",
+      "Asmi"
+    ],
+    "correct": 3,
+    "explanation": "Azopt (brinzolamid) është frenues i anhidrazës karbonike."
+  },
+  {
+    "id": "fizioterapi-klinike-272",
+    "question": "Kendi i CA shihet me:",
+    "answers": [
+      "Tonometer",
+      "Biomikroskop",
+      "Ophthalmoskop",
+      "Gonioskop"
+    ],
+    "correct": 3,
+    "explanation": "Këndi i dhomës së përparme shihet me gonioskop."
+  },
+  {
+    "id": "fizioterapi-klinike-273",
+    "question": "Travatani eshte:",
+    "answers": [
+      "B-bllokues",
+      "A2-agoniste",
+      "Prostaglandine",
+      "ACE-inhibitor"
+    ],
+    "correct": 2,
+    "explanation": "Travatani (travoprost) është analog i prostaglandinave që rrit daljen uveosklerale."
+  },
+  {
+    "id": "fizioterapi-klinike-274",
+    "question": "Muskujt e jashtem te syrit jane:",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 3,
+    "explanation": "Syri ka 6 muskuj të jashtëm: 4 të drejtë dhe 2 të pjerrët."
+  },
+  {
+    "id": "fizioterapi-klinike-275",
+    "question": "Cili muskul i jashtem i syrit inervohet nga n. Abducent?",
+    "answers": [
+      "M.rectus extern",
+      "M. Rcctus intern",
+      "M.rectus superior",
+      "M.rectus inferior"
+    ],
+    "correct": 0,
+    "explanation": "Nervi abducens (VI) inervon rectus lateralis (extern)."
+  },
+  {
+    "id": "fizioterapi-klinike-276",
+    "question": "Cila shenje nuk eshte ne krizen glaukomatoze?",
+    "answers": [
+      "Iris bombe",
+      "Sy i forte si gur",
+      "Dhome e perparme e thelle",
+      "Edeme korneale"
+    ],
+    "correct": 2,
+    "explanation": "Në krizën glaukomatoze me kënd të mbyllur dhoma e përparme është e cekët, jo e thellë."
+  },
+  {
+    "id": "fizioterapi-klinike-277",
+    "question": "Cili muskul i jashtem inervohet nga n.troklearis?",
+    "answers": [
+      "M.obliquos inferior",
+      "M. Rectus inferior",
+      "M.obliquos superior",
+      "M.rectus med"
+    ],
+    "correct": 2,
+    "explanation": "Nervi troklear (IV) inervon obliquus superior."
+  },
+  {
+    "id": "fizioterapi-klinike-278",
+    "question": "Ngjitje e tensioni te syrit ne uveite:",
+    "answers": [
+      "Eshte i larte ne fillim, pastaj bie",
+      "Eshte i ulet ne fillim, pastaj rritet",
+      "Nuk ndryshon",
+      "Eshte i larte gjithe kohen"
+    ],
+    "correct": 1,
+    "explanation": "Në uveit tensioni zakonisht ulet në fillim (hiposekretim ciliar) dhe më vonë mund të rritet nga sinekitë dhe bllokimi i trabekulave."
+  },
+  {
+    "id": "fizioterapi-klinike-279",
+    "question": "Elementet qe formojne kallusin e bute e kane prejardhjen nga:",
+    "answers": [
+      "Qelizat mezenkimale te padiferencuara",
+      "Fibrat e kolagenit",
+      "Indi kartilaginoz",
+      "Indi kockor"
+    ],
+    "correct": 0,
+    "explanation": "Kallusi i butë formohet nga qelizat mezenkimale të padiferencuara që diferencohen në kondroblaste dhe osteoblaste."
+  },
+  {
+    "id": "fizioterapi-klinike-280",
+    "question": "Demtimi i nervit ulnar ndodh me shpesh ne:",
+    "answers": [
+      "Fraktura e olekranit",
+      "Fraktura e humerusit",
+      "Fraktura e epikondilit medial humeral",
+      "Fracture e radiusit"
+    ],
+    "correct": 2,
+    "explanation": "Nervi ulnar kalon pas epikondilit medial, ndaj dëmtohet më shpesh në frakturat e tij."
+  },
+  {
+    "id": "fizioterapi-klinike-281",
+    "question": "Cili eshte komplikacioni me i shpeshte i fractures subkapitale te femurit?",
+    "answers": [
+      "Pseudoarthroza",
+      "Nekroze e kokes e pseudoarthrozes",
+      "Rigiditeti nekroza",
+      "Kufizim i rotacionit"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura subkapitale ndërpret furnizimin e kokës femorale, ndaj jep nekrozë avaskulare dhe pseudoartrozë."
+  },
+  {
+    "id": "fizioterapi-klinike-282",
+    "question": "Angiografia eshte:",
+    "answers": [
+      "Futja e sondave ne kavitetin artikular",
+      "Matja e differences se potencialit ndermjet dy pikave te nje muskuli",
+      "Ekzaminimi i spaciumit subaraknoidal me ane te lendeve te kontrastit",
+      "Vizualizimi i eneve te gjakut nepermjet lendeve te kontrastit"
+    ],
+    "correct": 3,
+    "explanation": "Angiografia vizualizon enët e gjakut me lëndë kontrasti."
+  },
+  {
+    "id": "fizioterapi-klinike-283",
+    "question": "Kuadri radiologjik i osteoarthrozave shfaq:",
+    "answers": [
+      "Osteofikate, fraktura patologjike",
+      "Shkopi i bambuse",
+      "Skleroze subhondrale, osteofite, zvogelim i rimes artikulare",
+      "Osteoporoze"
+    ],
+    "correct": 2,
+    "explanation": "Radiologjikisht artroza jep ngushtim të hapësirës artikulare, sklerozë subkondrale dhe osteofite."
+  },
+  {
+    "id": "fizioterapi-klinike-284",
+    "question": "C'eshte fraktura Monteggia?",
+    "answers": [
+      "Frakture e radiusit + fraktur e olekranit",
+      "Frakture suprakondilare + fraktur olekrani",
+      "Frakture e ulnes + fraktur e kokes se radiusit",
+      "Frakture e ulnes + luksacion i kokes se rediusit"
+    ],
+    "correct": 3,
+    "explanation": "Fraktura Monteggia është frakturë e ulnës me luksacion të kokës së radiusit."
+  },
+  {
+    "id": "fizioterapi-klinike-285",
+    "question": "Tumori gjigandocelular (osteoklastoma) prek me shume:",
+    "answers": [
+      "Epifizen",
+      "Diafizen",
+      "Apofizen",
+      "Metafizen"
+    ],
+    "correct": 0,
+    "explanation": "Tumori me qeliza gjigante prek tipikisht epifizën e kockave të gjata te të rriturit e rinj."
+  },
+  {
+    "id": "fizioterapi-klinike-286",
+    "question": "Me cfare shoqerohet me shpesh coxa valga?",
+    "answers": [
+      "Luksacionin congenital kokso femoral",
+      "Luksacion habitual i pateles",
+      "Epifiziolize e kokes femorale",
+      "Anteversionin e shtuar"
+    ],
+    "correct": 0,
+    "explanation": "Coxa valga shoqërohet më shpesh me displazinë/luksacionin kongjenital të kofshës."
+  },
+  {
+    "id": "fizioterapi-klinike-287",
+    "question": "Reparimi dhe zevendesimi i kockes se demtuar ne osteokondrite kerkon:",
+    "answers": [
+      "2 vjet",
+      "3 vjet",
+      "1.5 vjet",
+      "5 vjet"
+    ],
+    "correct": 1,
+    "explanation": "Në osteokondritin e kokës femorale (Perthes) riparimi dhe zëvendësimi i kockës së nekrozuar zgjat rreth 2–4 vjet."
+  },
+  {
+    "id": "fizioterapi-klinike-288",
+    "question": "Cili eshte tipi me i shpeshte ne frakturat suprakondilare te humerusit?",
+    "answers": [
+      "Rotator",
+      "Ekstension",
+      "Perzier",
+      "Fleksion"
+    ],
+    "correct": 1,
+    "explanation": "Te fëmijët fraktura suprakondilare e humerusit është zakonisht e tipit ekstension (rënie mbi dorë të shtrirë)."
+  },
+  {
+    "id": "fizioterapi-klinike-289",
+    "question": "Per trajtimin kirurgjikal te skoliozes vendoset kur:",
+    "answers": [
+      "skolioza fillon ne moshe te vogel",
+      "nuk korrigjohet edhe me korse milloëoki",
+      "ka dhe kifoze",
+      "kendi i deformimit dhe ecuria e tij nuk lejojne trajtimin ortopedi"
+    ],
+    "correct": 3,
+    "explanation": "Kirurgjia indikohet kur këndi dhe ecuria e skoliozës nuk lejojnë më trajtimin ortopedik (zakonisht >40–50°)."
+  },
+  {
+    "id": "fizioterapi-klinike-290",
+    "question": "Osteoporoza shkaktohet nga deficit i:",
+    "answers": [
+      "mases kockore",
+      "fosforit",
+      "proteinave",
+      "kalciumit"
+    ],
+    "correct": 0,
+    "explanation": "Osteoporoza është ulje e masës kockore dhe dëmtim i mikroarkitekturës."
+  },
+  {
+    "id": "fizioterapi-klinike-291",
+    "question": "Si trajtohet zakonisht luksacioni kokso femoral traumatik:",
+    "answers": [
+      "Reponim me anestezi",
+      "Kirurgji",
+      "Terheqje skeletike",
+      "Reponim pa anestezi"
+    ],
+    "correct": 0,
+    "explanation": "Luksacioni traumatik i kofshës reponohet urgjentisht nën anestezi."
+  },
+  {
+    "id": "fizioterapi-klinike-292",
+    "question": "Ne luksacionin skapulohumeral struktura e demtuar eshte:",
+    "answers": [
+      "Indi synovial",
+      "Kartilago artikulare",
+      "Kocka",
+      "Kapsula artikulare"
+    ],
+    "correct": 3,
+    "explanation": "Në luksacionin e supit dëmtohet kapsula artikulare (dhe labrumi)."
+  },
+  {
+    "id": "fizioterapi-klinike-293",
+    "question": "Kur diagnostikohet zakonisht scapula alta?",
+    "answers": [
+      "2-3 vjec",
+      "4-5 vjec",
+      "0-1 vjec",
+      "3-4 vjec"
+    ],
+    "correct": 2,
+    "explanation": "Scapula alta (Sprengel) është kongjenitale dhe vihet re qysh në vitin e parë të jetës."
+  },
+  {
+    "id": "fizioterapi-klinike-294",
+    "question": "Cfare preket ne akondroplazi?",
+    "answers": [
+      "Rritja ne gjeresi e kockes",
+      "Rritja ne gjatesi e kockes",
+      "Zhvillimi indit lidhor",
+      "Zhvillimi i musculatures"
+    ],
+    "correct": 1,
+    "explanation": "Akondroplazia dëmton osifikimin endokondral, pra rritjen në gjatësi të kockave."
+  },
+  {
+    "id": "fizioterapi-klinike-295",
+    "question": "C'eshte arthroskopia?",
+    "answers": [
+      "Futja e sondave ne kavitetin artikular",
+      "Ekzaminimi i spaciumit subaraknoidal me ane te lendeve te kontrastit",
+      "Matja e differences se potencialit ndermjet dy pikave te nje muskuli",
+      "Injektimi i lendeve te kontrastit ne artikulacion e vleresimi radiologjik i tyre"
+    ],
+    "correct": 0,
+    "explanation": "Artroskopia është futja e sondave optike në kavitetin artikular për diagnozë dhe trajtim."
+  },
+  {
+    "id": "fizioterapi-klinike-296",
+    "question": "Cila simptome eshte me e shpeshte ne artrozat?",
+    "answers": [
+      "Kontrakture e pergjithshme",
+      "Rigiditeti mengjesor",
+      "Dhimbje episodike",
+      "Dhimbje e gjeneralizuar"
+    ],
+    "correct": 2,
+    "explanation": "Artroza jep dhimbje mekanike episodike, që shtohet me ngarkesën dhe qetësohet me pushim."
+  },
+  {
+    "id": "fizioterapi-klinike-297",
+    "question": "Myelomeningocela shoqeron:",
+    "answers": [
+      "Spina bifida",
+      "Sakrolizim i vertebres l5",
+      "Sinostaza vertebrale",
+      "Skoliozen kongenitale"
+    ],
+    "correct": 0,
+    "explanation": "Mielomeningocela është forma më e rëndë e spina bifidës."
+  },
+  {
+    "id": "fizioterapi-klinike-298",
+    "question": "Kontraktra Volkman eshte:",
+    "answers": [
+      "Kontrakture e m. Flexore",
+      "Miosit post traumatic",
+      "Shkurtese e kockave te parakrahut",
+      "Paralize e m. Flexore te parakrahut"
+    ],
+    "correct": 0,
+    "explanation": "Kontraktura Volkmann është kontrakturë ishemike e muskujve fleksorë të parakrahut."
+  },
+  {
+    "id": "fizioterapi-klinike-299",
+    "question": "Demtimi i nervit median shoqerohet me:",
+    "answers": [
+      "Demtim te tendineve abduktore",
+      "Frakture te metakarpeve",
+      "Demtim te tendineve flexore",
+      "Frakture colles"
+    ],
+    "correct": 2,
+    "explanation": "Plagët volare të kyçit dëmtojnë njëkohësisht nervin median dhe tendinat fleksore."
+  },
+  {
+    "id": "fizioterapi-klinike-300",
+    "question": "Sindromi Volkman ndodh me shpesh ne frakturat e:",
+    "answers": [
+      "Diafiza e femurit",
+      "Radius e ulna",
+      "Radiusit",
+      "Ulnes"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma Volkmann ndodh pas frakturave të parakrahut (radius e ulna) dhe suprakondilare, nga sindroma e lozhës."
+  },
+  {
+    "id": "fizioterapi-klinike-301",
+    "question": "Per ulceren peptike jane te verteta pohimet e meposhtme pervec:",
+    "answers": [
+      "Etiopatogjeneza e se ciles ka lidhje me prishjen e ekuilibrit ndermjet faktoreve agresive dhe atyre mbrojtes te mukozes",
+      "Ne etiopatogjeneze ka rol helicobacter pilori",
+      "Prek vetem doudenin",
+      "Preparatet AIJS kane rol te rendesishem ne shkaktimin e ulceres"
+    ],
+    "correct": 2,
+    "explanation": "Ulçera peptike prek stomakun dhe duodenin, jo vetëm duodenin."
+  },
+  {
+    "id": "fizioterapi-klinike-302",
+    "question": "Incizioni ne piken Mc Burney kryhet per:",
+    "answers": [
+      "Kolecistektoni",
+      "Apendektomi",
+      "Hernie te paretit abdominal",
+      "Kalkuloze biliare"
+    ],
+    "correct": 1,
+    "explanation": "Incizioni në pikën McBurney bëhet për apendektomi."
+  },
+  {
+    "id": "fizioterapi-klinike-303",
+    "question": "Cila nga keto shenja nuk eshte e Morbus Crohn?",
+    "answers": [
+      "Diarre me gjak",
+      "Temperature",
+      "Dhimbje barku",
+      "Kolangite"
+    ],
+    "correct": 3,
+    "explanation": "Crohn jep diarre (ndonjëherë me gjak), ethe dhe dhimbje barku; kolangiti sklerotizues lidhet më shumë me kolitin ulçeroz."
+  },
+  {
+    "id": "fizioterapi-klinike-304",
+    "question": "Probabiliteti i shnderrimit te polipozes familjare te kolonit ne kancer te kolonit shkon ne 100% ne:",
+    "answers": [
+      "10 vjet",
+      "20 vjet",
+      "30 vjet",
+      "40 vjet"
+    ],
+    "correct": 1,
+    "explanation": "Në polipozën familjare adenomatoze transformimi malinj arrin pothuajse 100% brenda rreth 20 vjetësh nga shfaqja e polipeve."
+  },
+  {
+    "id": "fizioterapi-klinike-305",
+    "question": "Cili nga te meposhtmet nuk eshte komplikacion i hernieve te paretit abdominal?",
+    "answers": [
+      "Perforacioni",
+      "Inkarcerimi (shtrengimi)",
+      "Inflamacioni",
+      "Trauma"
+    ],
+    "correct": 3,
+    "explanation": "Hernia ndërlikohet me inkarcerim, inflamacion dhe perforacion; trauma është shkak i jashtëm, jo komplikacion."
+  },
+  {
+    "id": "fizioterapi-klinike-306",
+    "question": "Cili nga keto nuk eshte nderlikim postoperator i hernies inguinale?",
+    "answers": [
+      "Hematoma e sakusit scrotal",
+      "Atrofi testikulare",
+      "Perforacion i zorreve",
+      "Ileusi (bllokim i zorreve)"
+    ],
+    "correct": 2,
+    "explanation": "Perforacioni i zorrëve nuk është ndërlikim tipik i hernioplastikës inguinale; hematoma, atrofia testikulare dhe ileusi janë."
+  },
+  {
+    "id": "fizioterapi-klinike-307",
+    "question": "Cila nga keto nuk ndikon ne krijimin e hernieve te paretit abdominal?",
+    "answers": [
+      "Rritja e presionit intraabdominal",
+      "Shtendosja e struktures se muskujve",
+      "Incizionet e nderhyrjeve te meparshme kirurgjikale",
+      "Madhesia e pazakonte e vrimave te paretit abdominal"
+    ],
+    "correct": 3,
+    "explanation": "Hernitë favorizohen nga rritja e presionit, dobësimi i muskujve dhe incizionet e mëparshme."
+  },
+  {
+    "id": "fizioterapi-klinike-308",
+    "question": "Cila nga keto nuk eshte patologji retroperitoneale?",
+    "answers": [
+      "Trauma",
+      "Perforacioni",
+      "Abcesi",
+      "Neoplazite"
+    ],
+    "correct": 1,
+    "explanation": "Retroperitoneumi preket nga trauma, abscese dhe neoplazi; perforacioni është patologji e organeve të zgavruara intraperitoneale."
+  },
+  {
+    "id": "fizioterapi-klinike-309",
+    "question": "Cili nga keto nuk klasifikohet ne tumore retroperitoneale?",
+    "answers": [
+      "Tumori renal",
+      "Lipoma",
+      "Leiomioma",
+      "Hemangiosarkoma"
+    ],
+    "correct": 0,
+    "explanation": "Tumori renal është tumor i organit (veshkës), jo tumor primar i indeve të buta retroperitoneale."
+  },
+  {
+    "id": "fizioterapi-klinike-310",
+    "question": "Cila nga keto nuk eshte klinike e fibrozes retroperitoneale?",
+    "answers": [
+      "Ikteri",
+      "Tromboflebitet",
+      "Diarre",
+      "Dhimbje"
+    ],
+    "correct": 2,
+    "explanation": "Fibroza retroperitoneale jep dhimbje, ikter (shtypje biliare) dhe tromboflebit; diarreja nuk është tipike."
+  },
+  {
+    "id": "fizioterapi-klinike-311",
+    "question": "Cila nga keto nuk eshte shenje e neoplazive retroperitoneale?",
+    "answers": [
+      "Hemoragji gastrointestinal",
+      "Ikter",
+      "Tromboze venoze",
+      "Dizuri"
+    ],
+    "correct": 0,
+    "explanation": "Neoplazitë retroperitoneale japin shenja shtypjeje: ikter, trombozë venoze dhe simptoma urinare; hemorragjia gastrointestinale nuk është tipike."
+  },
+  {
+    "id": "fizioterapi-klinike-312",
+    "question": "Leiomioma e rabdomiosarkoma jane tumore retroperitoneale me origjine nga:",
+    "answers": [
+      "Indi lidhor",
+      "Indi nervor",
+      "Mbetjet embrionale",
+      "Indi muskulor"
+    ],
+    "correct": 3,
+    "explanation": "Leiomioma (muskul i lëmuar) dhe rabdomiosarkoma (muskul i strijuar) kanë origjinë nga indi muskulor."
+  },
+  {
+    "id": "fizioterapi-klinike-313",
+    "question": "Cili nga keto tumore nuk ben pjese ne sindromin MEN 2?",
+    "answers": [
+      "Carcinoma medulare",
+      "Feokromacitoma",
+      "Adenoma e hipfizes",
+      "Hiperplazia e paratiroides"
+    ],
+    "correct": 2,
+    "explanation": "MEN 2 përfshin karcinomën medulare të tiroides, feokromocitomën dhe hiperplazinë e paratiroideve; adenoma hipofizare i përket MEN 1."
+  },
+  {
+    "id": "fizioterapi-klinike-314",
+    "question": "Sindromi Zollinger Ellison ka te beje me cilin nga tumoret:",
+    "answers": [
+      "Insulinoma",
+      "Gastrinoma",
+      "Glukagonoma",
+      "Feokromacitoma"
+    ],
+    "correct": 1,
+    "explanation": "Sindroma Zollinger-Ellison shkaktohet nga gastrinoma, me ulçera peptike të shumta."
+  },
+  {
+    "id": "fizioterapi-klinike-315",
+    "question": "Cila nga keto nuk eshte shenje e insulinomes?",
+    "answers": [
+      "Hipoglicemia",
+      "Halucinacione",
+      "Cefale",
+      "Ikter"
+    ],
+    "correct": 3,
+    "explanation": "Insulinoma jep hipoglicemi me simptoma neuroglikopenike (halucinacione, cefale); ikteri nuk është shenjë e saj."
+  },
+  {
+    "id": "fizioterapi-klinike-316",
+    "question": "Vipoma (sekretimi i peptidit vazokativ intestinal) nuk shoqerohet me cilen?",
+    "answers": [
+      "Diarre",
+      "Hipokalemi",
+      "Hipobilirubinemi",
+      "Hipokloremi"
+    ],
+    "correct": 2,
+    "explanation": "VIPoma jep diarre të ujshme, hipokalemi dhe aklorhidri; hipobilirubinemia nuk lidhet me të."
+  },
+  {
+    "id": "fizioterapi-klinike-317",
+    "question": "Cila nga keto tumore neuroendokrine nuk e merr origjinen nga pankreasi?",
+    "answers": [
+      "Glukagonoma",
+      "Feokromacitoma",
+      "Somatostatinoma",
+      "Insulinoma"
+    ],
+    "correct": 1,
+    "explanation": "Feokromocitoma e ka origjinën nga medulla e mbiveshkës, jo nga pankreasi."
+  },
+  {
+    "id": "fizioterapi-klinike-318",
+    "question": "Cila nga keto nuk eshte komplikacion i cistektomise?",
+    "answers": [
+      "Hemoragjia",
+      "Tromboza venoze e thelle",
+      "Laparocela",
+      "Retensioni urinar"
+    ],
+    "correct": 3,
+    "explanation": "Pas cistektomisë fshikëza hiqet, ndaj retensioni urinar nuk është komplikacion."
+  },
+  {
+    "id": "fizioterapi-klinike-319",
+    "question": "Cila nga keto nuk eshte shkak i hidronefrozes ne nivel ureteral?",
+    "answers": [
+      "Litiaza",
+      "Spazma ureterale",
+      "Keqformimet",
+      "Fibroza retroperitoneale"
+    ],
+    "correct": 1,
+    "explanation": "Spazma ureterale është kalimtare dhe nuk shkakton hidronefrozë të qëndrueshme; gurët, keqformimet dhe fibroza po."
+  },
+  {
+    "id": "fizioterapi-klinike-320",
+    "question": "Cili nga keto nuk eshte shkak i hidronefrozes renale?",
+    "answers": [
+      "Inkontinenca e urines",
+      "Anomali te sistemit",
+      "Tumore te parenkimes renale",
+      "Litiaza"
+    ],
+    "correct": 0,
+    "explanation": "Inkontinenca urinare nuk shkakton obstruksion, ndaj nuk jep hidronefrozë."
+  },
+  {
+    "id": "fizioterapi-klinike-321",
+    "question": "Cila nga keto nuk eshte komplikacion i prostatektomise?",
+    "answers": [
+      "Hemoragjia",
+      "Sepsisi abdominal",
+      "Inkontinenca (mosmbajtja e urines)",
+      "Anemia"
+    ],
+    "correct": 1,
+    "explanation": "Komplikacionet e prostatektomisë janë hemorragjia (me anemi) dhe inkontinenca; sepsisi abdominal nuk është tipik."
+  },
+  {
+    "id": "fizioterapi-klinike-322",
+    "question": "Cila nga keto nuk eshte shkak i hidronefrozes?",
+    "answers": [
+      "Litiaza (guret) ne sistemin urinar",
+      "Keqformimet",
+      "Fibroza retroperitonelae",
+      "Dizuria"
+    ],
+    "correct": 3,
+    "explanation": "Dizuria është simptomë, jo shkak i hidronefrozës."
+  },
+  {
+    "id": "fizioterapi-klinike-323",
+    "question": "Deri ne cfare stadi sipas klasifikimit te Leriche-Fontaine te stenozes ateromatoze te pjeses iliako-femorale merret ne considerate terapia medikamnetoze?",
+    "answers": [
+      "Stadi I",
+      "Stadi II a",
+      "Stadi II b",
+      "Stadi III"
+    ],
+    "correct": 1,
+    "explanation": "Sipas Leriche-Fontaine, terapia medikamentoze konsiderohet deri në stadin IIa (klaudikacion >200 m)."
+  },
+  {
+    "id": "fizioterapi-klinike-324",
+    "question": "Simpatektomia ne mjekimin e stenozes ateromatoze lejon permiresimin e trofizimit kutan nepermjet:",
+    "answers": [
+      "Ngushtimin e vazave qendrore",
+      "Zgjerimin e eneve periferike",
+      "Ngushtimin e eneve periferike",
+      "Rritjen e tensionit arterial"
+    ],
+    "correct": 1,
+    "explanation": "Simpatektomia heq tonusin simpatik dhe zgjeron enët periferike, duke përmirësuar trofikën e lëkurës."
+  },
+  {
+    "id": "fizioterapi-klinike-325",
+    "question": "Aneurizem i vertete quhet kur kemi zgjerim te lumenit te enes:",
+    "answers": [
+      "> 20%",
+      "> 30%",
+      "> 40%",
+      "> 50%"
+    ],
+    "correct": 3,
+    "explanation": "Aneurizma e vërtetë është zgjerim i qëndrueshëm >50% i diametrit normal të arteries."
+  },
+  {
+    "id": "fizioterapi-klinike-326",
+    "question": "Cila nga keto nuk eshte komplikacion i aneurizmes se aortes ne evolucionin e saj?",
+    "answers": [
+      "Shkaterrimi (carja)",
+      "Infeksioni",
+      "Embolia",
+      "Disekacioni (ndarja e shtresave te vazes)"
+    ],
+    "correct": 1,
+    "explanation": "Aneurizma e aortës evoluon me çarje, emboli dhe disekcion; infeksioni është shkak i rrallë (aneurizma mikotike)."
+  },
+  {
+    "id": "fizioterapi-klinike-327",
+    "question": "Kirurgjia ne aneurizmen abdominale merret ne konsiderate kur aneurizmi ka diameter:",
+    "answers": [
+      "> 2 cm",
+      ">3 cm",
+      "> 5 cm",
+      "> 7 cm"
+    ],
+    "correct": 2,
+    "explanation": "Aneurizma e aortës abdominale operohet kur diametri kalon 5–5.5 cm."
+  },
+  {
+    "id": "fizioterapi-klinike-328",
+    "question": "Cila nga keto nuk eshte simptome e tromboembolise arteriale?",
+    "answers": [
+      "Dhimbje",
+      "Mungese pulsi",
+      "Zbehtesi",
+      "Hemoragji"
+    ],
+    "correct": 3,
+    "explanation": "Tromboembolia arteriale jep dhimbje, mungesë pulsi dhe zbehje (5P), jo hemorragji."
+  },
+  {
+    "id": "fizioterapi-klinike-329",
+    "question": "Per sa kohe provokohet nekroza ishemike e zones se prekur nga tromboembolia arteriale?",
+    "answers": [
+      "2-3 ore",
+      "6-8 ore",
+      "3-4 ore",
+      "4-6 ore"
+    ],
+    "correct": 1,
+    "explanation": "Nekroza iskemike fillon pas rreth 6–8 orësh pa qarkullim."
+  },
+  {
+    "id": "fizioterapi-klinike-330",
+    "question": "Gjaku rrjedh ne venat e kembes i shtyre nga keto faktore pervec njeres:",
+    "answers": [
+      "Presioni arterial",
+      "Kontraksionet e muskujve te kembes",
+      "Shtyrja nga valvulat e venave",
+      "Aspiracioni kardio torakal"
+    ],
+    "correct": 2,
+    "explanation": "Kthimin venoz e sigurojnë presioni i mbetur arterial, pompa muskulore dhe aspirimi torakal; valvulat vetëm parandalojnë rrjedhjen prapa."
+  },
+  {
+    "id": "fizioterapi-klinike-331",
+    "question": "Cila nga keto nuk eshte shkak i tromboflebiteve sekondare?",
+    "answers": [
+      "Tumorale",
+      "Jo ndonje shkak i dukshem",
+      "Infektive",
+      "Hematologjike"
+    ],
+    "correct": 1,
+    "explanation": "Tromboflebiti sekondar ka gjithmonë shkak (tumoral, infektiv, hematologjik); \"pa shkak të dukshëm\" përkufizon formën idiopatike."
+  },
+  {
+    "id": "fizioterapi-klinike-332",
+    "question": "Aneurizma eshte:",
+    "answers": [
+      "Semundje degjeneruese me grumbullimin e qelizave me prejardhje nga indi lidhor, lipide etj",
+      "Zgjerim i vazhdueshem e i qendrueshem i nje arterie per shkak te ndryshimeve ne muret e saj",
+      "Bllokim akut nje arterie ardhur nga trombet ne arteriet me demtime te shtreses intime",
+      "Carje gjatesore e tunike media te arteries"
+    ],
+    "correct": 1,
+    "explanation": "Aneurizma është zgjerim i përhershëm i një arterie nga dëmtimi i mureve të saj."
+  },
+  {
+    "id": "fizioterapi-klinike-333",
+    "question": "Cila nga keto nuk ben pjese ne etiopatogjenezen e tromboflebiteve sipefaqesore?",
+    "answers": [
+      "Hiperkoagulabiliteti",
+      "Demtimet parietale",
+      "Hipotensioni arteria",
+      "Shtjellat e rrjedhes se gjakut"
+    ],
+    "correct": 2,
+    "explanation": "Tromboflebiti lidhet me triadën Virchow: hiperkoagulabilitet, dëmtim parietal dhe çrregullim i rrjedhjes; hipotensioni arterial nuk është pjesë e saj."
+  },
+  {
+    "id": "fizioterapi-klinike-334",
+    "question": "Per te vleresuar afersisht gravitetin/siperfaqen e djegieve perdoret rregulli i:",
+    "answers": [
+      "30%",
+      "5%",
+      "6%",
+      "9%"
+    ],
+    "correct": 3,
+    "explanation": "Sipërfaqja e djegieve vlerësohet me rregullin e 9-ës (Wallace)."
+  },
+  {
+    "id": "fizioterapi-klinike-335",
+    "question": "Konjuktiviti bakterial:",
+    "answers": [
+      "Shkaktohet nga viruset",
+      "Ka papilla te zmadhuara",
+      "Ka prani te folikujve",
+      "Ka sekrecione mykoide"
+    ],
+    "correct": 1,
+    "explanation": "Konjuktiviti bakterial jep sekrecione purulente dhe papila; folikujt janë tipikë për atë viral."
+  },
+  {
+    "id": "fizioterapi-klinike-336",
+    "question": "Ne ankesat subjektive nuk ben pjese:",
+    "answers": [
+      "Ulja e te parit",
+      "Dhimbja",
+      "Lotimi i shtuar",
+      "Skuqja"
+    ],
+    "correct": 3,
+    "explanation": "Skuqja është shenjë objektive që e vëren mjeku; ankesat subjektive janë ulja e të parit, dhimbja dhe lotimi."
+  },
+  {
+    "id": "fizioterapi-klinike-337",
+    "question": "Ne uvea nuk ben pjese:",
+    "answers": [
+      "Irisi",
+      "Trupi ciliar",
+      "Choroidea",
+      "Retina"
+    ],
+    "correct": 3,
+    "explanation": "Retina nuk është pjesë e uveas; uvea = iris, trup ciliar dhe koroide."
+  },
+  {
+    "id": "fizioterapi-klinike-338",
+    "question": "Trupi qelqor:",
+    "answers": [
+      "Ka mbaresa nervore",
+      "Ka pigment",
+      "I jep formen syrit",
+      "Ushqen retinen"
+    ],
+    "correct": 2,
+    "explanation": "Trupi qelqor është xhel transparent që i jep formën syrit."
+  },
+  {
+    "id": "fizioterapi-klinike-339",
+    "question": "Konjuktivitetet virale:",
+    "answers": [
+      "Jane te shpeshta ne cdo stine",
+      "Kane sekrecione purulente",
+      "Ka folikuj ne konjuktive",
+      "Ka zmadhim te papilave"
+    ],
+    "correct": 2,
+    "explanation": "Konjuktiviti viral jep folikuj në konjuktivë dhe sekrecione seroze."
+  },
+  {
+    "id": "fizioterapi-klinike-340",
+    "question": "Mjekimi i konjuvitit viral:",
+    "answers": [
+      "Antiviral",
+      "Antibiotik",
+      "Antimykotik",
+      "Kalon pa mjekim"
+    ],
+    "correct": 3,
+    "explanation": "Konjuktiviti viral (adenoviral) zakonisht kalon vetë; trajtimi është simptomatik."
+  },
+  {
+    "id": "fizioterapi-klinike-341",
+    "question": "Ne ankesat objektive nuk ben pjese:",
+    "answers": [
+      "Ulja e te parit",
+      "Skuqja",
+      "Crregullimi i pozicionit te syrit",
+      "Tumoret"
+    ],
+    "correct": 0,
+    "explanation": "Ulja e të parit është ankesë subjektive; skuqja, devijimi i syrit dhe tumoret janë shenja objektive."
+  },
+  {
+    "id": "fizioterapi-klinike-342",
+    "question": "Norplanti dhe implanon bëjnë pjesë te metodat:",
+    "answers": [
+      "injektable",
+      "orale",
+      "barriere",
+      "subdermale"
+    ],
+    "correct": 3,
+    "explanation": "Norplant dhe Implanon janë implante subdermale."
+  }
+]

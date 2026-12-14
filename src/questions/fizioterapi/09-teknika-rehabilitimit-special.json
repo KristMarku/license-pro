@@ -1,0 +1,542 @@
+[
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-001",
+    "question": "Rehabilitimi kardiak është nje proçes që realizohet nga:",
+    "answers": [
+      "Kardiologu",
+      "Fizioterapisti",
+      "Psikologu",
+      "Staf multidisiplinar"
+    ],
+    "correct": 3,
+    "explanation": "Rehabilitimi kardiak realizohet nga një staf multidisiplinar: kardiolog, fizioterapist, infermier, dietolog dhe psikolog."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-002",
+    "question": "Programi i rehabilitimit kardiak ndahet në:",
+    "answers": [
+      "4 faza",
+      "5 faza",
+      "6 faza",
+      "2 faza"
+    ],
+    "correct": 0,
+    "explanation": "Programi i rehabilitimit kardiak ndahet zakonisht në 4 faza: spitalore, pas daljes, e mbikëqyrur ambulatore dhe mbajtëse."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-003",
+    "question": "Kundërindikimet për lënien e fizioterapisë gjatë rehabilitimit kardiak është:",
+    "answers": [
+      "Stenoze e aortës",
+      "Gastrit",
+      "Migrenë",
+      "Depresion"
+    ],
+    "correct": 0,
+    "explanation": "Stenoza e rëndë e aortës kundërindikon ushtrimin fizik, sepse zemra nuk e rrit dot debitin dhe rrezikohet sinkopa ose vdekja e papritur."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-004",
+    "question": "Angina Pectoris është:",
+    "answers": [
+      "Nekrozë e miokardit",
+      "Ishemi e miokardit",
+      "Nekrozë endokardit",
+      "Ishemi e endokardit"
+    ],
+    "correct": 1,
+    "explanation": "Angina pectoris është iskemi kalimtare e miokardit pa nekrozë; nekroza përbën infarkt."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-005",
+    "question": "Hipertensioni arterial përkufizohet si rritje e presionit të gjakut në shifrat mbi:",
+    "answers": [
+      "120",
+      "110",
+      "100",
+      "140"
+    ],
+    "correct": 3,
+    "explanation": "Hipertensioni arterial përkufizohet me vlera ≥140/90 mmHg."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-006",
+    "question": "Ushtrimet që rekomandohen në hipertensionin arterial janë:",
+    "answers": [
+      "Ushtrime relaksuese të muskulaturës së përgjithshme",
+      "Ushtrime për riforcim muskular",
+      "Ushtrime për ekuilibrin",
+      "Streçing"
+    ],
+    "correct": 0,
+    "explanation": "Në hipertension rekomandohen ushtrime relaksuese dhe aerobike me intensitet të moderuar; ushtrimet izometrike të rënda shmangen."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-007",
+    "question": "Shkaqet me origjinë jo kardiake të hipotensionit janë:",
+    "answers": [
+      "Qëndrimi i zgjatur në regjim shtrati",
+      "Duhani",
+      "Hiperaktiviteti fizik",
+      "Përdorimi i tepruar i kripës"
+    ],
+    "correct": 0,
+    "explanation": "Qëndrimi i zgjatur në shtrat shkakton hipotension ortostatik, shkak jo kardiak."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-008",
+    "question": "Ena më e madhe e sistemit limfatik është:",
+    "answers": [
+      "Vena femorale",
+      "Vena lienale",
+      "Ductus toracik",
+      "Aorta torakale"
+    ],
+    "correct": 2,
+    "explanation": "Duktusi torakal është ena më e madhe limfatike; derdhet në këndin venoz të majtë."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-009",
+    "question": "Limfonodulat e sistemit limfatik gjenden në:",
+    "answers": [
+      "Fossa poplitea",
+      "Artikulacionin coxo-femoral",
+      "Hapsirat intercostae",
+      "Artikulacionin radio-carpal"
+    ],
+    "correct": 0,
+    "explanation": "Nyjet limfatike gjenden në gropën poplitee, si edhe në sqetull, ijë, qafë etj."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-010",
+    "question": "Vlerësimi kardiovaskular ka të bëjë me:",
+    "answers": [
+      "Testet gjenetike",
+      "Testet laboratorike",
+      "Testimin muskular",
+      "Testimin neurologjik"
+    ],
+    "correct": 1,
+    "explanation": "Vlerësimi kardiovaskular përfshin testet laboratorike (lipidet, enzimat kardiake, glicemia) krahas EKG-së dhe testit të efortit."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-011",
+    "question": "Simptoma tipike për një efort të shtuar gjatë rehabilitimit kardiak është:",
+    "answers": [
+      "Sinkope",
+      "Dhimbje abdominale",
+      "Nauze",
+      "Dispne persistente"
+    ],
+    "correct": 3,
+    "explanation": "Dispneja e vazhdueshme gjatë ushtrimit tregon se eforti është i tepërt dhe duhet ulur intensiteti."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-012",
+    "question": "Faktorë risku në sëmundjet arterosklerotike është:",
+    "answers": [
+      "Dislipidemia",
+      "Hiperaktiviteti fizik",
+      "Hepatiti B",
+      "Cefale"
+    ],
+    "correct": 0,
+    "explanation": "Dislipidemia është faktor rreziku kryesor për aterosklerozën."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-013",
+    "question": "Pas fillimit të episodit të angina pectoris pacientët kërkojnë:",
+    "answers": [
+      "Të shtojnë aktivitetin",
+      "Të ndalojnë aktivitetin",
+      "Të vazhdojnë aktivitetin normalisht",
+      "Të kufizojë aktivitetin"
+    ],
+    "correct": 1,
+    "explanation": "Kur fillon dhimbja anginoze, pacienti ndalon aktivitetin, sepse kështu ulet nevoja e miokardit për oksigjen."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-014",
+    "question": "Anguri tipik i angina pectoris shfaqet klinikisht me dhimbje:",
+    "answers": [
+      "abdominale",
+      "torakale",
+      "retrosternale",
+      "lombare"
+    ],
+    "correct": 2,
+    "explanation": "Dhimbja tipike anginoze është retrosternale, shtrënguese, që mund të përhapet në krahun e majtë ose nofull."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-015",
+    "question": "Mjekimi definitiv i kardiomiopative konsiston në:",
+    "answers": [
+      "Transplant të zemrës",
+      "Mjekimi me antiaritmikë",
+      "Mjekimi me vazodilatatorë",
+      "Mjekimi me diuretikë"
+    ],
+    "correct": 0,
+    "explanation": "Mjekimi definitiv i kardiomiopatisë së avancuar është transplanti i zemrës; barnat kontrollojnë simptomat."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-016",
+    "question": "Komplikacion i hipertensionit arterial mund të jetë:",
+    "answers": [
+      "Sinkope",
+      "Atak kardiak",
+      "Haluçinacione",
+      "Takikardi sinusale"
+    ],
+    "correct": 1,
+    "explanation": "Hipertensioni rrit ngarkesën e zemrës dhe aterosklerozën, ndaj mund të komplikohet me atak kardiak (dhe insult)."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-017",
+    "question": "Sa valvula ka zemra?",
+    "answers": [
+      "7",
+      "5",
+      "2",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "Zemra ka 4 valvula: trikuspidale, pulmonare, mitrale dhe aortale."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-018",
+    "question": "Etiologjia e valvulopative është:",
+    "answers": [
+      "Kongenitale apo e fituar",
+      "Traumatike",
+      "Komplikacion i insufiçencës kardiake",
+      "Komplikacion i kardiomiopative"
+    ],
+    "correct": 0,
+    "explanation": "Valvulopatitë mund të jenë kongjenitale ose të fituara (reumatizmale, degjenerative, infektive)."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-019",
+    "question": "Përgatitja preoperatore në pacientet që i nënshtrohen ndërhyrjeve kirurgjikale konsiston në:",
+    "answers": [
+      "Gjimnastikën respiratore",
+      "Sporte si: futbolli, volejbolli",
+      "Ushtrime për riforcim muscular",
+      "Përdorimi i biçikletës"
+    ],
+    "correct": 0,
+    "explanation": "Para operacionit pacienti mëson gjimnastikë respiratore për të parandaluar komplikacionet pulmonare pas ndërhyrjes."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-020",
+    "question": "Objektivë në fazën e dytë post transplantit kardiak është:",
+    "answers": [
+      "Reduktimi i ankthit",
+      "Përmirësimi i kapacitetit ajror",
+      "Zvogëlim të kapacitetit të efortit",
+      "Zvogëlim të kapacitetit aerobik"
+    ],
+    "correct": 1,
+    "explanation": "Në fazën e dytë pas transplantit synohet përmirësimi i kapacitetit aerob dhe i tolerancës ndaj efortit."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-021",
+    "question": "Insufiçenca kardiake është një patologji, e cila:",
+    "answers": [
+      "prek vetëm zemrën",
+      "është patologji sistemike, përveç zemrës prek edhe sisteme të tjera",
+      "prek vetëm enët e gjakut",
+      "prek aparatin tretës"
+    ],
+    "correct": 1,
+    "explanation": "Insuficienca kardiake është sindrom sistemik: prek veshkat, mushkëritë, muskujt dhe mëlçinë."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-022",
+    "question": "Shenja klinike tipike e insufiçencës kardiake është:",
+    "answers": [
+      "cianoza",
+      "dhimbja e kokës",
+      "nauze",
+      "dispne e tipeve si: ortopne, dispne e efortit, paroksistike."
+    ],
+    "correct": 3,
+    "explanation": "Shenja tipike e insuficiencës kardiake është dispneja: nga eforti, ortopnea dhe dispneja paroksizmale nokturne."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-023",
+    "question": "Dhimbja tipike në infarktin akut të miokardit zgjat:",
+    "answers": [
+      "10 min",
+      "30 min",
+      "20 min",
+      "5 min"
+    ],
+    "correct": 1,
+    "explanation": "Dhimbja e infarktit akut zgjat zakonisht më shumë se 20–30 minuta dhe nuk kalon me pushim apo nitrat."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-024",
+    "question": "Faktorë riskues i modifikueshëm të IAM është:",
+    "answers": [
+      "Arteroskleroza",
+      "Obeziteti",
+      "Vaskuliti",
+      "Embolia koronare"
+    ],
+    "correct": 1,
+    "explanation": "Obeziteti është faktor rreziku i modifikueshëm për infarktin."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-025",
+    "question": "Parandalimi i shfaqjes së venave varikoze realizohet përmes:",
+    "answers": [
+      "përdorimit të corapeve elastike",
+      "qëndrimit për një kohe të gjatë në këmbë",
+      "qëndrimit në dekubitues dorsal, me gjunjët në ekstension",
+      "qëndrimit për një kohë të gjatë ulur"
+    ],
+    "correct": 0,
+    "explanation": "Çorapet elastike kompresive ndihmojnë kthimin venoz dhe parandalojnë venat varikoze."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-026",
+    "question": "Rehabilitimi fizioterapeutik në afeksionet venoze nënkupton:",
+    "answers": [
+      "Lëvizshmërinë pasive dhe aktive të anësive",
+      "Krioterapi",
+      "Hiperaktivitet",
+      "Sporte si vrapi, hedhja e shtizës."
+    ],
+    "correct": 0,
+    "explanation": "Rehabilitimi venoz përfshin lëvizje pasive e aktive të gjymtyrëve, që aktivizojnë pompën muskulare dhe kthimin venoz."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-027",
+    "question": "Tromboflebiti është një patologji në të cilën:",
+    "answers": [
+      "Trombet shkaktojnë afeksione venoze",
+      "Trombet rrisin përmasat e tyre",
+      "Trombet shkaktojnë inflamacion në vena",
+      "Afektohen strukturat artikulare"
+    ],
+    "correct": 2,
+    "explanation": "Tromboflebiti është inflamacion i murit venoz i shoqëruar me trombozë."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-028",
+    "question": "Angioplastika koronare perkutane transluminale (PTC) përdoret për:",
+    "answers": [
+      "Rivaskularizimin e miokardit e shkaktuar nga insufiçenca e arteries koronare",
+      "Rivaskularizimin e miokardit e shkaktuar nga stenoza e arteries koronare",
+      "Rivaskularizimin e endokardit e shkaktuar nga insufiçenca e arteries koronare",
+      "Rivaskularizimin e perikardit e shkaktuar nga stenoza e arteries koronare"
+    ],
+    "correct": 1,
+    "explanation": "PTCA rivaskularizon miokardin duke zgjeruar me balonë (dhe stent) arterien koronare të stenozuar."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-029",
+    "question": "Rehabilitimi kinetik pas angioplastikës fillon:",
+    "answers": [
+      "menjëherë pas angioplastikës",
+      "pas 2-5 ditësh",
+      "pas një jave",
+      "pas nje muaji"
+    ],
+    "correct": 1,
+    "explanation": "Pas angioplastikës pa komplikacione rehabilitimi kinetik fillon brenda pak ditësh (2–5 ditë)."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-030",
+    "question": "Objektivat e fazës post operatore pas ndërhyrjeve kardiake kanë të bëjnë me:",
+    "answers": [
+      "Parandalim të ngurtësimeve të artikulacioneve përmes lëvizjeve pasive me një ritëm prej 2 herë në ditë",
+      "Informim të përgjithshëm mbi ndërhyrjen",
+      "Vlerësim të tipit të frymëmarrjes",
+      "Reduktim të ankthit"
+    ],
+    "correct": 0,
+    "explanation": "Pas operacionit kardiak synohet parandalimi i ngurtësimit të artikulacioneve me lëvizje pasive dhe mobilizim të hershëm; informimi i takon fazës para operacionit."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-031",
+    "question": "Faza e 3-të e rehabilitimit të IAM ka të bëjë me:",
+    "answers": [
+      "Periudhën e hospitalizimit",
+      "Periudhën pas daljes nga spitali",
+      "Terapia mbajtëse për gjithë jetën",
+      "Përgatitja për ndërhyrje kardiake"
+    ],
+    "correct": 2,
+    "explanation": "Faza e tretë/mbajtëse e rehabilitimit pas infarktit është programi afatgjatë, gjatë gjithë jetës."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-032",
+    "question": "Në infarktin akut të miokardit fizioterapia:",
+    "answers": [
+      "ka kundërindikacion absolut",
+      "ka shumë rëndesi për riaftësimin e pacientit",
+      "bëhet me aparatura",
+      "bëhet me masazh."
+    ],
+    "correct": 1,
+    "explanation": "Fizioterapia pas infarktit ka rëndësi të madhe për rikthimin e kapacitetit funksional dhe parandalimin sekondar."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-033",
+    "question": "Rehabilitimi i pacientit me infarkt miokardi zgjat:",
+    "answers": [
+      "1 muaj",
+      "6 muaj",
+      "12 muaj",
+      "gjithë jetën"
+    ],
+    "correct": 3,
+    "explanation": "Rehabilitimi pas infarktit përfundon me fazën mbajtëse, që vazhdon gjithë jetën."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-034",
+    "question": "Tek pacienti me djegie deri 50% të trupit rehabilitimi fillon:",
+    "answers": [
+      "pasi pacienti ka dal nga qëndra e djegje plastikës",
+      "pasi është formuar cikatricia e plotë",
+      "që në ditët e para pas djegjes",
+      "varet nga gjëndja e pacientit"
+    ],
+    "correct": 2,
+    "explanation": "Te djegiet e gjera rehabilitimi (pozicionim, frymëmarrje, mobilizim) fillon që në ditët e para për të parandaluar kontrakturat."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-035",
+    "question": "Grate shtatezana duhet te bejne gjimnastike ne:",
+    "answers": [
+      "tremujorin e pare",
+      "tremujorin e dyte",
+      "tremujorin e trete",
+      "gjimnastika eshte e kunderindikuar"
+    ],
+    "correct": 1,
+    "explanation": "Gjimnastika rekomandohet sidomos në tremujorin e dytë, kur rreziku i abortit ulet dhe gruaja e toleron më mirë ushtrimin."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-036",
+    "question": "Nje seance fizioterapie te nje grua shtatzane fillon:",
+    "answers": [
+      "me ushtrime respiratore",
+      "me zgjatje muskulare",
+      "me perforcim muskular",
+      "me manjeto terapi"
+    ],
+    "correct": 0,
+    "explanation": "Seanca te gruaja shtatzënë fillon me ushtrime respiratore për relaksim dhe përgatitje."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-037",
+    "question": "Gjate nje shtatezanie normale nuk kemi:",
+    "answers": [
+      "dhimbje mesi",
+      "edeme te gjymtyreve te poshtme",
+      "hiperlordoze lumbare",
+      "hiperlordoze cervicale"
+    ],
+    "correct": 3,
+    "explanation": "Shtatzënia normale jep dhimbje mesi, edema të këmbëve dhe hiperlordozë lumbare; hiperlordoza cervikale nuk është tipike."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-038",
+    "question": "Pregatitjen per lindje, te nje gruaje shtatzane fizioterapisti e fillon:",
+    "answers": [
+      "ne muajin e gjashte",
+      "pas shtate muaj e gjysem",
+      "pas muajit te tete",
+      "kur nena eshte futur ne muajin e nente"
+    ],
+    "correct": 0,
+    "explanation": "Përgatitja për lindje nis rreth muajit të gjashtë, që gruaja të ketë kohë të mësojë teknikat e frymëmarrjes dhe relaksimit."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-039",
+    "question": "Nje nga qellimet e fizioterapise ne grate shtatezana eshte perforcimi i muskujve:",
+    "answers": [
+      "abdominal",
+      "te gjymtyreve te poshteme",
+      "qe mbajne shpinen drejt",
+      "perineal"
+    ],
+    "correct": 3,
+    "explanation": "Forcimi i muskujve perineal parandalon inkontinencën dhe ndihmon gjatë e pas lindjes."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-040",
+    "question": "Ne seancen e pare te trajtimit te nje gruaje shtatezane per here te pare eshte shume e rendesishme:",
+    "answers": [
+      "shpjegimi i strukturave anatomike, funksionnin fiziologjik dhe ndryshimet ne shtatezani",
+      "puna ne 3 kohe e muskujve perineal",
+      "Pune me muskujt rektus abdominal",
+      "Zgjatja e ishiatikeve"
+    ],
+    "correct": 0,
+    "explanation": "Në seancën e parë rëndësi ka edukimi: anatomia, fiziologjia dhe ndryshimet e shtatzënisë, që gruaja të kuptojë ushtrimet."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-041",
+    "question": "Puna me respiracionin te nje grua shtatezane eshte nje teknike:",
+    "answers": [
+      "relaksimi",
+      "perforcimi",
+      "zgjatjeje",
+      "eshte e kunderindikuar"
+    ],
+    "correct": 0,
+    "explanation": "Ushtrimet e frymëmarrjes te shtatzëna janë teknikë relaksimi dhe përgatitje për lindjen."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-042",
+    "question": "Te nje grua ne post-partum imediat (4-8 jave pas lindjes) objektivi kryesor i fizioterapise konsiston ne:",
+    "answers": [
+      "perforcimin e muskujve abdominal",
+      "perforcimin e muskujve gluteal",
+      "edukimin dhe parandalimin e ikontinences urinare dhe fekale",
+      "edukimi se si duhet ta ushqeje foshnjen me gji"
+    ],
+    "correct": 2,
+    "explanation": "Pas lindjes objektivi kryesor është edukimi dhe rikuperimi i dyshemesë pelvike për të parandaluar inkontinencën urinare dhe fekale."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-043",
+    "question": "Nje grua shtatezane kur teshtin duhet:",
+    "answers": [
+      "te bllokoj hundet",
+      "te mbyll gloten",
+      "te fryje barkun",
+      "te kontraktoje muskujt perineal"
+    ],
+    "correct": 3,
+    "explanation": "Kur teshtin, gruaja duhet të kontraktojë muskujt perineal për të mbrojtur dyshemenë pelvike nga rritja e presionit."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-044",
+    "question": "Pas nje lindjeje normale, sakrumi eshte ne pozicion:",
+    "answers": [
+      "anterior",
+      "posterior",
+      "i inklinuar nje nje ane",
+      "ne pozicion neutral"
+    ],
+    "correct": 1,
+    "explanation": "Pas lindjes normale sakrumi mbetet shpesh në pozicion posterior (kundër-nutacion)."
+  },
+  {
+    "id": "fizioterapi-teknika-rehabilitimit-special-045",
+    "question": "Rehabilitimi fizioterapeutik i insufiçencës kardiake në fazën akute konsiston në:",
+    "answers": [
+      "Qëndrim në dekubitues dorsal në shtrat shoqëruar me ushtrime të lehta të anësive duke ruajtur ritmet respiratore",
+      "Lëvizje lëkundese të anësive",
+      "Sporte të ndryshme",
+      "Ushtrime aktive me amplitudë të ulët"
+    ],
+    "correct": 0,
+    "explanation": "Në fazën akute të insuficiencës kardiake pacienti qëndron shtrirë dhe bën ushtrime të lehta të gjymtyrëve duke respektuar ritmin respirator."
+  }
+]

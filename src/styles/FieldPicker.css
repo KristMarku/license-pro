@@ -145,6 +145,8 @@
 .fieldCard--blue .fieldIcon { color: #4d81bd; background: #edf5ff; }
 .fieldCard--amber .fieldIcon { color: #b58234; background: #fff6e5; }
 .fieldCard--violet .fieldIcon { color: #7163cf; background: #f0edff; }
+.fieldCard--green .fieldIcon { color: #438c69; background: #eaf7ef; }
+.fieldCard--teal .fieldIcon { color: #347f89; background: #e8f6f7; }
 
 .fieldContent--guest { max-width:760px; }
 .guestTrialButton {
@@ -229,6 +231,8 @@
 .appShell[data-theme="dark"] .fieldCard--blue .fieldIcon { color: #8fc1ff; background: #243a55; }
 .appShell[data-theme="dark"] .fieldCard--amber .fieldIcon { color: #ffd38a; background: #493b26; }
 .appShell[data-theme="dark"] .fieldCard--violet .fieldIcon { color: #c4bdff; background: #302b50; }
+.appShell[data-theme="dark"] .fieldCard--green .fieldIcon { color: #8ed4ac; background: #243d32; }
+.appShell[data-theme="dark"] .fieldCard--teal .fieldIcon { color: #83d0d8; background: #213c40; }
 .appShell[data-theme="dark"] .fieldPicker {
   background: radial-gradient(ellipse at 50% 38%, rgba(126, 111, 238, .11), transparent 43%), var(--page-bg);
 }

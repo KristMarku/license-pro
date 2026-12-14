@@ -1,0 +1,939 @@
+[
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-001",
+    "question": "Baza teorike e rehabilitimit fizik në sëmundjet neurologjike konsiston në:",
+    "answers": [
+      "Neuroplasticitetin e qelizës nervore.",
+      "Aftësine kontraktuese te muskujve te gjymtyreve.",
+      "Regjenerimin e qelizave nervore të dëmtuara.",
+      "Të gjitha"
+    ],
+    "correct": 0,
+    "explanation": "Rehabilitimi neurologjik mbështetet te neuroplasticiteti: aftësia e trurit për të riorganizuar lidhjet dhe për të marrë funksione të reja."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-002",
+    "question": "Në personat që janë diagnostikuar me aksident cerebrovascular procedurat e rehabilitimit fizik duhet të fillojnë:",
+    "answers": [
+      "Tre javë pas instalimit të deficitit neurologjik.",
+      "Menjëhere pas diagnostikimit.",
+      "Menjëherë pas instalimit të deficitit neurologjik.",
+      "Asnjë."
+    ],
+    "correct": 1,
+    "explanation": "Rehabilitimi pas aksidentit cerebrovaskular fillon sa më herët, sapo diagnoza vendoset dhe pacienti është i qëndrueshëm."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-003",
+    "question": "Cili nga formacionet e mëposhtme merret me lëvizjet e vullnetshme?",
+    "answers": [
+      "Cerebelliumi.",
+      "Sistemi extrapyramidal.",
+      "Trakti cortico-spinal.",
+      "Trakti radiculo-spono-talamo-cortical."
+    ],
+    "correct": 2,
+    "explanation": "Lëvizjet e vullnetshme kryhen përmes traktit kortiko-spinal (rruga piramidale)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-004",
+    "question": "Në cilën nga sëmundjet e mëposhtme janë të kundërindikuara procedurat e rehabilitimit fizik?",
+    "answers": [
+      "Sëmundjen e Parkinsonit.",
+      "Hemorragjine cerebrale.",
+      "Gjendjet pas interventeve për tumor cerebral.",
+      "Myasthenia grave."
+    ],
+    "correct": 1,
+    "explanation": "Në hemorragjinë cerebrale në fazë akute procedurat e rehabilitimit aktiv shtyhen derisa pacienti të stabilizohet, për rrezikun e rigjakosjes."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-005",
+    "question": "Cilën nga procedurat e mëposhtme do te zgjidhnit si me efikase në personat që vuajnë nga Sëmundja e Parkinsonit dhe që janë në stadin II ose III të sëmundjes sipas Klasifikimit Hoehn dhe Yahr?",
+    "answers": [
+      "\"Pole Striding Exercises Program\"",
+      "\"Range of Motion\"",
+      "\"Neuro-development Trainning\"",
+      "Asnjë."
+    ],
+    "correct": 0,
+    "explanation": "Në Parkinson stadi II–III, programet me shkopinj (Nordic walking/pole striding) përmirësojnë ecjen, ritmin dhe ekuilibrin."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-006",
+    "question": "Sa % e pacienteve kanë përmiresim statistikisht të rëndësishëm nga procedurat e rehabilitimit fizik në sëmundjen cerebrovaskulare?",
+    "answers": [
+      "40%",
+      "8",
+      "100%",
+      "asnjë"
+    ],
+    "correct": 1,
+    "explanation": "Shumica e pacientëve me sëmundje cerebrovaskulare (rreth 80%) kanë përmirësim të rëndësishëm funksional me rehabilitim."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-007",
+    "question": "Rehabilitimi konjitiv është statistikisht më i efektshem në:",
+    "answers": [
+      "Polyradikuloneuritin inflamator akut te tipit Guillain-Barre.",
+      "Sëmundjen e Alzheimer.",
+      "Sklerozën multiple.",
+      "Demencën vaskulare."
+    ],
+    "correct": 2,
+    "explanation": "Rehabilitimi konjitiv ka dhënë rezultatet më të mira te skleroza multiple, ku dëmtimi konjitiv nuk është progresiv i shpejtë si te demencat."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-008",
+    "question": "Terapia okupacionale mund të përdoret si terapi iniciale krahas trajtimit farmakologjik në personat që vuajne nga:",
+    "answers": [
+      "migrena",
+      "hernia discale.",
+      "ischemia cerebrale.",
+      "sindromet demenciale."
+    ],
+    "correct": 3,
+    "explanation": "Te sindromat demenciale terapia okupacionale ndihmon që herët për ruajtjen e autonomisë në aktivitetet e përditshme."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-009",
+    "question": "Teknikat Bobath nuk perdoren ne të sëmurët me:",
+    "answers": [
+      "hernie diskale.",
+      "hemorragji cerebrale.",
+      "ishemi cerebrale.",
+      "sëmundjen e parkinsonit."
+    ],
+    "correct": 0,
+    "explanation": "Bobath është metodë neuro-zhvillimore për lezione të SNQ (insulti, PC); hernia diskale është problem periferik/mekanik."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-010",
+    "question": "Në të sëmurët që vuajnë nga skleroza multiple rehabilitimi fizik aplikohet:",
+    "answers": [
+      "Vetëm në fazën fillestare të sëmundjes.",
+      "Në momentin kur shfaqen deficitet motore.",
+      "Gjatë gjithë evolucionit të sëmundjes.",
+      "Asnjë."
+    ],
+    "correct": 2,
+    "explanation": "Në sklerozën multiple rehabilitimi zbatohet gjatë gjithë evolucionit, i përshtatur sipas fazës."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-011",
+    "question": "Në të sëmuret që vuajnë me sëmundjen e parkinsonit proceduarat e rehabilitimit fizik aplikohen:",
+    "answers": [
+      "Para fillimit të farmakoterapisë.",
+      "Pas ndërprerjes së farmakoterapisë.",
+      "Njëkohësisht me farmakoterapinë.",
+      "Asnjë"
+    ],
+    "correct": 2,
+    "explanation": "Te Parkinsoni rehabilitimi zbatohet njëkohësisht me farmakoterapinë, që lëvizja të jetë më e mirë në fazën \"on\"."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-012",
+    "question": "Në cilën nga patologjitë e mëposhtme janë të indikuara terapitë fizike në grup?",
+    "answers": [
+      "Sindromet radikulare.",
+      "Epilepsitë.",
+      "Migrenat hemiplegjike.",
+      "Sklerozën multiple."
+    ],
+    "correct": 3,
+    "explanation": "Terapitë në grup janë të dobishme në sklerozën multiple: rrisin motivimin, socializimin dhe tolerancën ndaj ushtrimeve."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-013",
+    "question": "Rehabilitimi i gëlltitjes aplikohet në:",
+    "answers": [
+      "Sindromet bulbare.",
+      "Sindromet e këndit ponto-cerebellar.",
+      "Polyneuropathine diabetike.",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Rehabilitimi i gëlltitjes nevojitet në të gjitha gjendjet që dëmtojnë nervat ose qendrat bulbare: sindroma bulbare, tumoret e këndit ponto-cerebelar, polineuropatia."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-014",
+    "question": "Në të sëmurët që kanë pësuar traumë craniale dhe që paraqesin deficite motore dhe konjitive, rehabilitimi konjitiv duhet të fillohet:",
+    "answers": [
+      "Pas rifitimit të aftësive fizike.",
+      "Paralelisht me rehabilitimin fizik.",
+      "Para rehabilitimit fizik.",
+      "Nuk aplikohet fare."
+    ],
+    "correct": 1,
+    "explanation": "Pas traumës kraniale rehabilitimi konjitiv bëhet paralelisht me atë fizik, sepse funksionet ndërvarren."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-015",
+    "question": "Në cilën nga sëmundjet e mëposhtme rehabilitimi fizik nuk paraqet sinjifikancë statistikore?",
+    "answers": [
+      "Infarktin cerebral.",
+      "Hemorragjine cerebrale.",
+      "Semundjen e Alzheimer.",
+      "Sëmundjen e motoneuronit."
+    ],
+    "correct": 3,
+    "explanation": "Te sëmundja e neuronit motor (SLA) rehabilitimi nuk ndryshon ecurinë; synon vetëm ruajtjen e funksionit dhe komoditetin."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-016",
+    "question": "Cilën nga terapitë e mëposhtme do të preferonit për një të sëmurë që vuan prej shumë kohësh me epilepsi farmakorezistente?",
+    "answers": [
+      "Kineziterapi.",
+      "Psikoterapi.",
+      "Hidroterapi.",
+      "Terapi konjitive."
+    ],
+    "correct": 1,
+    "explanation": "Te epilepsia farmakorezistente afatgjatë problemet psikologjike (ankth, depresion) janë të shpeshta, ndaj psikoterapia ka përparësi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-017",
+    "question": "Në cilën nga patologjitë e mëposhtme ka vlerë trajnimi i familjareve mbi procedurat e rehabilitimit fizik?",
+    "answers": [
+      "Hemiplegjite pas sëmundjes cerebrovaskulare.",
+      "Herniet discale lumbare.",
+      "Fibromyalgjinë.",
+      "Të gjitha"
+    ],
+    "correct": 3,
+    "explanation": "Trajnimi i familjarëve është i dobishëm në hemiplegji, herni diskale dhe fibromialgji, sepse vazhdojnë ushtrimet në shtëpi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-018",
+    "question": "Cila nga procedurat e mëposhtme nuk ka sinjifikance statistikore në të sëmurët me fibromyalgi?",
+    "answers": [
+      "Kineziterapia.",
+      "Masoterapia.",
+      "Hydroterapia.",
+      "Asnjë."
+    ],
+    "correct": 3,
+    "explanation": "Te fibromialgjia kinezioterapia, masazhi dhe hidroterapia kanë treguar efekt të rëndësishëm statistikor."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-019",
+    "question": "Hydroterapia është statistikisht sinjifikante në:",
+    "answers": [
+      "Sklerozën amyotrofike laterale.",
+      "Myasthenia grave.",
+      "Sklerozën multiple.",
+      "Sëmundjen e Alzheimer."
+    ],
+    "correct": 2,
+    "explanation": "Hidroterapia (në ujë jo të nxehtë) është efikase te skleroza multiple: lehtëson lëvizjen dhe ul spasticitetin."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-020",
+    "question": "Masoterapia kundërindikohet në:",
+    "answers": [
+      "Fazën acute të sindromeve radikulare.",
+      "Sëmundjen e parkinsonit.",
+      "Polyneuropathitë.",
+      "Te gjitha."
+    ],
+    "correct": 0,
+    "explanation": "Në fazën akute të sindromave radikulare masazhi mund të rrisë dhimbjen dhe inflamacionin, ndaj kundërindikohet."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-021",
+    "question": "Ne polyradikuloneuritin inflamator akut te tipit gullaun Barre Landry kineziterapia duhet të fillohet:",
+    "answers": [
+      "2-3 jave pas fillimit të sëmundjes.",
+      "Menjëhere pas instalimit të deficitit motor.",
+      "2-3 dite pas fillimit të sëmundjes.",
+      "Asnjë."
+    ],
+    "correct": 1,
+    "explanation": "Te Guillain-Barré mobilizimi pasiv dhe pozicionimi fillojnë menjëherë pas instalimit të deficitit, për të parandaluar kontrakturat dhe komplikacionet."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-022",
+    "question": "Kur nuk duhet aplikuar kineziterapia në polyneuropathinë diabetike:",
+    "answers": [
+      "Kur dëmtimi aksonal është shumë i rëndë.",
+      "Në fazën e dhimbshme.",
+      "Pas trajtimit farmakologjik.",
+      "Në fazën fillestare."
+    ],
+    "correct": 1,
+    "explanation": "Në fazën e dhimbshme të polineuropatisë diabetike kinezioterapia shtyhet derisa dhimbja të kontrollohet."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-023",
+    "question": "Në fazën terminale të sëmundjes së Duchenne do të sugjeronit:",
+    "answers": [
+      "Kineziterapi.",
+      "Masoterapi.",
+      "Teknika të rehabilitimit pulmonar.",
+      "Terapi okupacionale."
+    ],
+    "correct": 2,
+    "explanation": "Në fazën terminale të Duchenne problemi kryesor është insuficienca respiratore, ndaj sugjerohen teknika të rehabilitimit pulmonar."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-024",
+    "question": "Metodat Alpini kanë sinjifikancë statistikore në:",
+    "answers": [
+      "Hemorragjitë cerebrale.",
+      "Sëmundjen e Parkinsonit.",
+      "Chorea Huntington.",
+      "Sindromet vertiginoze."
+    ],
+    "correct": 3,
+    "explanation": "Metodat Alpini (ushtrime vestibulare) janë efikase në sindromat vertiginoze."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-025",
+    "question": "Cila nga procedurat e mëposhtme ka sinjifikancë statistikore te të semuret pas interventit për hernie discale lumbare?",
+    "answers": [
+      "Ushtrimet në pishinë.",
+      "Masoterapia.",
+      "Ozonoterapia.",
+      "Akupunktura."
+    ],
+    "correct": 0,
+    "explanation": "Pas operacionit të hernies diskale ushtrimet në pishinë lejojnë lëvizje me ngarkesë të ulët mbi shtyllë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-026",
+    "question": "Në cilin nga rastet e mëposhtme kundërindikohet kineziterapia?",
+    "answers": [
+      "Në ishemite cerebellare.",
+      "Në stadin akut te hernies discale.",
+      "Në hemiparezat pas extirpimit te tumoreve cerebrale.",
+      "Në fibromyalgi."
+    ],
+    "correct": 1,
+    "explanation": "Në fazën akute të hernies diskale kinezioterapia aktive kundërindikohet; parapëlqehet pushim relativ dhe analgjezi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-027",
+    "question": "Në paralizen cerebrale spastike infantile nuk duhet të aplikohet:",
+    "answers": [
+      "Kinezitrapi.",
+      "Hidroterapi.",
+      "Masoterapia.",
+      "Të gjitha."
+    ],
+    "correct": 2,
+    "explanation": "Masazhi stimulues mund të rrisë tonusin te fëmija spastik, ndaj shmanget; kinezioterapia dhe hidroterapia janë të dobishme."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-028",
+    "question": "Në Myotonine e tipit Steinert kineziterapia përdoret për:",
+    "answers": [
+      "Të rivendosur motorikën e humbur.",
+      "Për të plotësuar famakoterapinë.",
+      "Për të ruajtur funksionin motor të mbetur.",
+      "Për të ngadalësuar progresionin e deficitit motor të kompromentuar."
+    ],
+    "correct": 2,
+    "explanation": "Miotonia Steinert është progresive; kinezioterapia synon ruajtjen e funksionit motor të mbetur."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-029",
+    "question": "Riedukimi i ecjes ka sinjifikance statistikore në:",
+    "answers": [
+      "Hemiparezat post sëmundjes cerebrovasculare.",
+      "Polyneuropathitë axonale motore.",
+      "Myopathitë.",
+      "Distrofite mskulare."
+    ],
+    "correct": 0,
+    "explanation": "Riedukimi i ecjes ka efektin më të madh te hemiparezat pas insultit, falë neuroplasticitetit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-030",
+    "question": "Në sklerozën multiple procedura e rehabilitimit fizik ndikojnë në:",
+    "answers": [
+      "Zhdukjen e deficiteve motore.",
+      "Pjesëmarrje më aktive në aktivitetet e jetës së përditshme.",
+      "Uljen e mundësise së shfaqjes së pllakave demielinizante.",
+      "Asnjë."
+    ],
+    "correct": 1,
+    "explanation": "Rehabilitimi në sklerozën multiple nuk ndalon pllakat, por rrit pjesëmarrjen në aktivitetet e jetës së përditshme."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-031",
+    "question": "Elementët e ekzaminimit logopedik:",
+    "answers": [
+      "Marrja e të dhënave të anamnezës.",
+      "Ekzaminimi i të folurit oral.",
+      "Ekzaminimi i strukturës së fjalisë.",
+      "Të gjitha alternativat.",
+      "Asnjëra nga alterntivat."
+    ],
+    "correct": 3,
+    "explanation": "Ekzaminimi logopedik përfshin anamnezën, vlerësimin e të folurit oral dhe të strukturës së fjalisë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-032",
+    "question": "Seanca e rehabilitimit tek i sëmuri me Parkinson duhet të fillojë:",
+    "answers": [
+      "Gjysëm ore pas terapisë medikamentose",
+      "Një orë pas terapisë medikanentose",
+      "Dy orë pas terapisë medikamentose",
+      "Tre orë pas terapisë medikamentose"
+    ],
+    "correct": 1,
+    "explanation": "Seanca bëhet rreth një orë pas levodopës, kur bari arrin efektin maksimal (faza \"on\") dhe pacienti lëviz më mirë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-033",
+    "question": "Sipas Meckenzie pacientit me hernie diskale posteriore L5-S1 i duhet përdorur:",
+    "answers": [
+      "parimi i ektensionit të shtyllës kurrizore",
+      "parimi i fleksionit të shtyllës kurrizore",
+      "parimi i inklinimit lateral të shtyllës kurrizore",
+      "parimi i rrotullimit të shtyllës kurrizore"
+    ],
+    "correct": 0,
+    "explanation": "Metoda McKenzie te hernia diskale posteriore përdor ekstensionin, që e shtyn materialin diskal përpara dhe centralizon dhimbjen."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-034",
+    "question": "Në hemiplegjinë e djathtë tek i rrituri është e rëndesishme:",
+    "answers": [
+      "forcimi i muskujve të gjymtyrëve të poshtme",
+      "korrigjimi i skemës patologjike",
+      "linfodrenazhi i gjymtyrës së sipërme",
+      "ecja drejt e pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Te hemiplegjia prioritet është frenimi dhe korrigjimi i skemës patologjike të spasticitetit (fleksion i krahut, ekstension i këmbës)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-035",
+    "question": "Për përmiresimin e levizshmërise tek i sëmuri me Parkinson duhen perdorur:",
+    "answers": [
+      "ushtrime me rezistencë",
+      "ushtrime te lira pa rezistencë po me ritëm",
+      "skema ushtimesh mbyllëse pa ritem",
+      "stimuj proprioçeptiv"
+    ],
+    "correct": 1,
+    "explanation": "Te Parkinsoni lëvizja përmirësohet me ushtrime të lira, të gjera dhe me ritëm (muzikë, numërim), që kapërcejnë bradikinezinë dhe ngrirjen."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-036",
+    "question": "Në fazën e avancuar të miastenese grave ka shumë rëndesi:",
+    "answers": [
+      "gjimnastika respiratore",
+      "ruajtja e performances su muskujve skeletikë",
+      "bashkëpunimi me psikologun",
+      "vlerësimi postural i pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Në miastenin e avancuar rrezikun më të madh e paraqet dobësimi i muskujve respiratorë, prandaj gjimnastika respiratore ka përparësi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-037",
+    "question": "Levizja si rrotë e dhëmbëzuar e parakrahut është pasojë:",
+    "answers": [
+      "e hipertonisë piramidale",
+      "e hipertonisë ekstrapiramidale",
+      "e çrregullimeve te ekujlibrit",
+      "e pozicionimit të keq"
+    ],
+    "correct": 1,
+    "explanation": "Shenja e rrotës së dhëmbëzuar është rigiditet ekstrapiramidal i ndërprerë nga tremori, tipik në Parkinson."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-038",
+    "question": "Tek pacienti paraplegjik ka rëndësi te madhe për ti dhënë automi:",
+    "answers": [
+      "ushtrimet e ekujlibrit",
+      "forcimi i gjymtyrëve te sipërme",
+      "forcimi i gjymtyrëve te poshtëme",
+      "ushtrimet e kombinuara"
+    ],
+    "correct": 1,
+    "explanation": "Paraplegjiku lëviz, transferohet dhe përdor karrocën me krahë, ndaj forcimi i gjymtyrëve të sipërme i jep autonomi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-039",
+    "question": "Ne fazën akute të paralizës periferike te nervit facial nuk duhet përdorur:",
+    "answers": [
+      "termoterapia nga faqja e paralizuar",
+      "termoterapia nga faqja e shëndoshë",
+      "linfodrenazhi sipas Leduk",
+      "trajtimi i përditshëm"
+    ],
+    "correct": 0,
+    "explanation": "Në fazën akute nuk aplikohet nxehtësi në anën e paralizuar: ndjeshmëria është ulur dhe rritet edema e nervit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-040",
+    "question": "Parimi kryesor në rehabilitimin e neuropatite periferike është:",
+    "answers": [
+      "rifitimi i forcës muskulare",
+      "ulja e tonusit muskular",
+      "parandalimi i iperrefleksisë",
+      "modifikimi i ROM-it artikular"
+    ],
+    "correct": 0,
+    "explanation": "Neuropatia periferike shkakton dobësi dhe atrofi, prandaj synimi kryesor është rifitimi i forcës muskulare."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-041",
+    "question": "Fizioterapia në distrofinë muskulare Duchenne ka si qëllim:",
+    "answers": [
+      "të sforcoj pacientin per t`i ruajtur masën muskulare",
+      "të shtoj performancën e pacientit",
+      "të ruaj sa me gjatë autonominë e pacienti",
+      "të përmirësojme lëvizshmërinë artikulare"
+    ],
+    "correct": 2,
+    "explanation": "Duchenne është progresive; mbingarkesa dëmton muskujt, ndaj fizioterapia synon ruajtjen sa më gjatë të autonomisë dhe parandalimin e kontrakturave."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-042",
+    "question": "Hipertonusi i tipit piramidal ulet me:",
+    "answers": [
+      "termoterapi direkte dhe indirekte",
+      "krioterapi",
+      "rinforcim muscular te gjymtyrëve",
+      "terapi posturale"
+    ],
+    "correct": 1,
+    "explanation": "Krioterapia ul përkohësisht ngacmueshmërinë e fusit muskular dhe reflekset, duke ulur spasticitetin piramidal."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-043",
+    "question": "Ndrëhyrja kirurgjikale për lirimin e nervit median në sindromin e tunelit karpal indikohet vetëm kur:",
+    "answers": [
+      "pacienti ka alergji nga medikamentet",
+      "pacienti refuzon terapitë e tjera",
+      "kur trajtimi konservativ ka falimentuar",
+      "kur pacienti vazhdon të ketë temperature të dorës"
+    ],
+    "correct": 2,
+    "explanation": "Lirimi kirurgjikal i nervit median indikohet kur trajtimi konservativ (atelë, infiltrim, fizioterapi) nuk jep rezultat ose ka atrofi të tenarit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-044",
+    "question": "Tek pacientët me paraliza të nervave periferikë kemi:",
+    "answers": [
+      "hiperefleksi",
+      "hipertonus",
+      "hypotunus",
+      "hypotension"
+    ],
+    "correct": 2,
+    "explanation": "Dëmtimi i nervit periferik (neuronit motor të poshtëm) jep hipotoni, hiporefleksi dhe atrofi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-045",
+    "question": "Tek pacientët me patologji cerebelare kanë rëndësi të veçantë:",
+    "answers": [
+      "ushtrimet e ekujlibrit",
+      "ushtrimet e forcës",
+      "ushtrimet e rezistencës",
+      "ushtrimet e zgjatjes"
+    ],
+    "correct": 0,
+    "explanation": "Cerebelumi rregullon koordinimin dhe ekuilibrin, prandaj te ataksia cerebelare kanë përparësi ushtrimet e ekuilibrit dhe të koordinimit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-046",
+    "question": "Në sëmundjen e Parkinsonit kemi:",
+    "answers": [
+      "ulje të serotoninës",
+      "rritje të serotoninës",
+      "rritje të dopaminës",
+      "ulje të dopaminës"
+    ],
+    "correct": 3,
+    "explanation": "Parkinsoni shkaktohet nga degjenerimi i neuroneve dopaminergjike të substancës nigra, pra nga ulja e dopaminës."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-047",
+    "question": "Distonia është çrregullim:",
+    "answers": [
+      "piramidal",
+      "extrapiramidal",
+      "cerebelar",
+      "midolar"
+    ],
+    "correct": 1,
+    "explanation": "Distonia (kontraksione të gjata që japin qëndrime anormale) është çrregullim i sistemit ekstrapiramidal (ganglionet bazale)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-048",
+    "question": "Diplegjia intereson:",
+    "answers": [
+      "gjymtyrët e sipërme",
+      "gjymtyrët e poshtëme",
+      "te katër gjymtyrët po ne mënyrë asimetrike",
+      "të katër gjymtyrët në mënyrë simetrike"
+    ],
+    "correct": 1,
+    "explanation": "Diplegjia (forma spastike e PC) prek kryesisht gjymtyrët e poshtme, ndërsa ato të sipërme janë pak të prekura."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-049",
+    "question": "Në ditët e para pas insultit cerebral fizioterapist duhet:",
+    "answers": [
+      "të ruaj forcën e anës plegjike",
+      "të pozicionaj mirë anën plegjike që të parandaloj ekuinizmin e",
+      "të stimuloj reflekset e anës plegjike",
+      "të stimuloj ritjen e tonusit muskular"
+    ],
+    "correct": 1,
+    "explanation": "Në ditët e para pas insultit kujdesi kryesor është pozicionimi i saktë i anës plegjike për të parandaluar ekuinizmin dhe kontrakturat."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-050",
+    "question": "Ndërhyrja kirurgjikale për lirimin e nervit median në sindromin e tunelit karpal indikohet vetëm kur:",
+    "answers": [
+      "pacienti ka alergji nga medikamentet",
+      "pacienti refuzon terapitë e tjera",
+      "kur trajtimi konservativ ka falimentuar",
+      "kur pacienti vazhdon të ketë temperaturë të dorës"
+    ],
+    "correct": 2,
+    "explanation": "Kirurgjia për tunelin karpal indikohet kur trajtimi konservativ ka dështuar ose ka deficit motor progresiv."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-051",
+    "question": "Pacienti me hipertonus piramidal quhet ndryshe:",
+    "answers": [
+      "tonik",
+      "spastik",
+      "hemiplegjik",
+      "paraplegjik"
+    ],
+    "correct": 1,
+    "explanation": "Hipertonusi piramidal quhet spasticitet dhe pacienti spastik; rritet me shpejtësinë e lëvizjes pasive."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-052",
+    "question": "Pacientët që kanë rigiditet:",
+    "answers": [
+      "kanë dhe hypotoni",
+      "kanë reaksione ekujlibri shumë skadente",
+      "nuk kanë problem me ekujlibrin por jane pak të ngurtesuar",
+      "kane gjthmone nje tendence për të korrigjuar pozicionin e trupit"
+    ],
+    "correct": 1,
+    "explanation": "Rigiditeti (p.sh. Parkinsoni) shoqërohet me reaksione ekuilibri shumë të dobëta, ndaj pacienti rrëzohet lehtë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-053",
+    "question": "Plani jostabël përdoret tek pacientët me:",
+    "answers": [
+      "spina bifida",
+      "tetraplegji",
+      "distoni",
+      "çrregullime ekujlibri"
+    ],
+    "correct": 3,
+    "explanation": "Plani i paqëndrueshëm (dërrasë lëkundëse, top) përdoret për stimulimin e reaksioneve të ekuilibrit dhe proprioceptivitetit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-054",
+    "question": "Fizioterapia tek pacienti neurologjik ka si qellim:",
+    "answers": [
+      "ngritjen në këmbë të pacientit",
+      "përmirësimin e cilësisë së jetës së pacientit",
+      "rritjen e motivimit të pacientit",
+      "mos keqësimin e gjendjes së pacientit"
+    ],
+    "correct": 1,
+    "explanation": "Synimi i fizioterapisë neurologjike është përmirësimi i cilësisë së jetës: sa më shumë autonomi në jetën e përditshme."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-055",
+    "question": "Triada që karakterizon sëmundjen e parkinsonit është:",
+    "answers": [
+      "hiperkinezi, parestezi, tremor",
+      "hiperkinezi, asteni, tremor",
+      "hypokinezi, rigiditet, tremor",
+      "hypokinezi, asteni, tremor"
+    ],
+    "correct": 2,
+    "explanation": "Triada e Parkinsonit: hipokinezi/bradikinezi, rigiditet dhe tremor qetësie."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-056",
+    "question": "Shkalla e Glasgow përdoret:",
+    "answers": [
+      "për të vlerësuar gjendjen e neonatit pas lindjes",
+      "gjendjen e ndërgjegjes",
+      "për të vlerësuar risqet e hipertensionit",
+      "për të vleresuar reflekset e thella"
+    ],
+    "correct": 1,
+    "explanation": "Shkalla Glasgow vlerëson nivelin e ndërgjegjes përmes hapjes së syve, përgjigjes verbale dhe motore (3–15 pikë)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-057",
+    "question": "Pacienti me afazi të tipit Wernicke:",
+    "answers": [
+      "është në gjëndje të dëgjojë të kuptojë por nuk flet dot",
+      "nuk është në gjëndje as të dëgjojë as të kuptojë",
+      "flet rrjedhshëm por biseda e tij është pa sens llogjik",
+      "flet rrjedhshëm por nuk dëgjon"
+    ],
+    "correct": 2,
+    "explanation": "Afazia Wernicke është afazi e rrjedhshme: pacienti flet shumë, por pa kuptim, dhe nuk e kupton gjuhën."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-058",
+    "question": "Në faktorët e riskut për insult cerebral futen",
+    "answers": [
+      "hipertensioni, duhani, alkooli",
+      "alkooli duhani, avitaminozat",
+      "duhani, aspirina, hipertensioni",
+      "alkooli, heparina, duhani"
+    ],
+    "correct": 0,
+    "explanation": "Faktorë rreziku kryesorë për insult janë hipertensioni, duhani dhe alkooli; aspirina dhe heparina përdoren në parandalim/trajtim."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-059",
+    "question": "Neuropatia periferike nuk mund te shkaktohet nga:",
+    "answers": [
+      "diabeti",
+      "avitaminozat",
+      "alkooli",
+      "hypotensioni"
+    ],
+    "correct": 3,
+    "explanation": "Neuropatia periferike shkaktohet nga diabeti, avitaminozat (B1, B12) dhe alkooli; hipotensioni nuk është shkak."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-060",
+    "question": "C'rregullimet e ekuilibrit nuk varen nga:",
+    "answers": [
+      "patologji te veshit te brendshëm",
+      "artroza cervikale",
+      "patologjitë e cerebelumit",
+      "distrofia muskulare"
+    ],
+    "correct": 3,
+    "explanation": "Ekuilibri varet nga veshi i brendshëm, cerebelumi dhe proprioceptorët cervikalë; distrofia muskulare jep dobësi, jo çrregullim të sistemit të ekuilibrit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-061",
+    "question": "Nistagmusi është një shenjë klinike që i referohet aparatit:",
+    "answers": [
+      "lokomotor",
+      "digerent",
+      "viziv",
+      "ekskretor"
+    ],
+    "correct": 2,
+    "explanation": "Nistagmusi është lëvizje ritmike e pavullnetshme e syve, shenjë që i referohet aparatit viziv-vestibular."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-062",
+    "question": "Paraplegjia intereson:",
+    "answers": [
+      "gjysmën e majtë të trupi",
+      "gjysmën e djathët të trupit",
+      "një nga gjymtyrët e poshtëme",
+      "gjysmën inferiore të trupit"
+    ],
+    "correct": 3,
+    "explanation": "Paraplegjia është paralizë e gjysmës së poshtme të trupit (të dy gjymtyrët e poshtme)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-063",
+    "question": "Ataksia është:",
+    "answers": [
+      "çrregullim ekuilibri",
+      "sinonim i afazise",
+      "çrregullim i të folurit",
+      "çrregullim i tonusit muskular"
+    ],
+    "correct": 0,
+    "explanation": "Ataksia është çrregullim i koordinimit dhe ekuilibrit."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-064",
+    "question": "Skemat diagonale Kabat nuk përdoren:",
+    "answers": [
+      "në tortikolin spastik",
+      "në hemiplegjinë e majtë",
+      "në hemiplegjinë e djathtë",
+      "komën cerebrale"
+    ],
+    "correct": 3,
+    "explanation": "Skemat Kabat (PNF) kërkojnë bashkëpunim aktiv të pacientit, ndaj nuk zbatohen te pacienti në komë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-065",
+    "question": "Në patologjitë e sistemit nervor qëndror nuk bën pjesë:",
+    "answers": [
+      "skleroza me plaka",
+      "aksidenti vaskulo cerebral",
+      "tumori I crebelumit",
+      "nevralgjia e nervit trigeminal"
+    ],
+    "correct": 3,
+    "explanation": "Nevralgjia e trigeminit prek nervin kranial (sistem periferik); skleroza multiple, insulti dhe tumori cerebelar janë patologji të SNQ."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-066",
+    "question": "Përmirësimi i R.O.M-it artikular tek pacienti hemiplegjik duhet të filloj nga pjesa:",
+    "answers": [
+      "proksimale e gjymtyrës",
+      "distale e gjymtyrës",
+      "mediale e gjymtyrës",
+      "laterale e gjymtyrës"
+    ],
+    "correct": 0,
+    "explanation": "Te hemiplegjiku ROM-i punohet nga proksimalja në distale: stabiliteti i shpatullës/legenit i paraprin kontrollit të dorës e këmbës."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-067",
+    "question": "Distonia është çrregullim i sistemit:",
+    "answers": [
+      "piramidal",
+      "ektrapiramidal",
+      "cerebellar",
+      "bulbar"
+    ],
+    "correct": 1,
+    "explanation": "Distonia i përket sistemit ekstrapiramidal (ganglionet bazale), si edhe korea, atetoza dhe parkinsonizmi."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-068",
+    "question": "Atetoza karakterizohet nga lëvizje:",
+    "answers": [
+      "të ngadalta dhe jo ritmike të pjesëve proksimale të gjymtyrëve",
+      "të ngadalta dhe jo ritmike të pjesëve distal të gjymtyrëve",
+      "të shpejta dhe jo ritmike të pjesëve proksimale të gjymtyrëve",
+      "të shpejta dhe jo ritmike të pjesëve distal të gjymtyrëve"
+    ],
+    "correct": 1,
+    "explanation": "Atetoza është lëvizje e ngadaltë, gjarpëruese, joritmike, kryesisht në pjesët distale (gishta, dorë)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-069",
+    "question": "Nuk bën pjesë në shkaqet e sindromit cerebelar:",
+    "answers": [
+      "neoplazitë",
+      "traumat kranio-encefalike",
+      "alkoolizmi kronik",
+      "hiperkolesterolemia"
+    ],
+    "correct": 3,
+    "explanation": "Sindromi cerebelar shkaktohet nga tumore, trauma kraniocerebrale, alkoolizëm kronik etj.; hiperkolesterolemia nuk e prek drejtpërdrejt cerebelumin."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-070",
+    "question": "Objektivat rehabilituese në javët e parë pas një traume midolare janë:",
+    "answers": [
+      "parandalimi i dukubituseve, kontrakturave, pneumonisë",
+      "rikuperimi funksional i palcës së kurrizit",
+      "rifitimi i ndërgjegjes së pacientit",
+      "riedukimi i ecjes së pacientit"
+    ],
+    "correct": 0,
+    "explanation": "Në javët e para pas traumës medulare synohet parandalimi i komplikacioneve: dekubitus, kontraktura dhe pneumoni."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-071",
+    "question": "Pacienti me hernie diskale duhet t`i nenshtrohet ndërhyrjes kirurgjikale vetëm kur:",
+    "answers": [
+      "hernia është L5-S1",
+      "hernia është në më shumë se një disk intervertebral",
+      "klinika e pacientit vazhdon të rëndohet dhe pas 4 javesh trajtim konservativ",
+      "klinika e pacientit vazhdon të rëndohet dhe pas 8 javësh trajtim konservativ"
+    ],
+    "correct": 2,
+    "explanation": "Kirurgjia indikohet kur, pas rreth 4 javësh trajtim konservativ, klinika vazhdon të rëndohet (dhimbje e pashërueshme, deficit neurologjik në rritje)."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-072",
+    "question": "Afazia është:",
+    "answers": [
+      "çrregullim i të folurit me origjinë periferike",
+      "çrregullim i të folurit me origjinë qëndrore",
+      "dëmtim i muskujve fonatore",
+      "i kordave te zërit"
+    ],
+    "correct": 1,
+    "explanation": "Afazia është çrregullim i gjuhës nga dëmtim qendror (kortikal) i zonave të gjuhës; dëmtimet periferike/muskulore japin dizartri ose disfoni."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-073",
+    "question": "Rikuperimi funksional maksimal i pacientëve me iskemi cerebrale ndodh brenda:",
+    "answers": [
+      "2 muajve të parë",
+      "4 muajve të parë",
+      "6 muajve të parë",
+      "8 muajve të parë"
+    ],
+    "correct": 2,
+    "explanation": "Pas iskemisë cerebrale rikuperimi më i madh funksional ndodh në 6 muajt e parë (sidomos 3 të parët), më pas ritmi ngadalësohet shumë."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-074",
+    "question": "Encefaliti është patologji:",
+    "answers": [
+      "degjenerative e SNQ",
+      "infiamotore e SNQ",
+      "traumatike e SNQ",
+      "hereditare e SNQ"
+    ],
+    "correct": 1,
+    "explanation": "Encefaliti është inflamacion i parenkimës së trurit, shpesh viral."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-075",
+    "question": "Atrofia muskulare spinale është patologji:",
+    "answers": [
+      "degjenerative e SNQ me bazë karencen e vitamins B1",
+      "degjenerative e SNQ me bazë gjenetike",
+      "infiamatore e muskujve",
+      "degjenerative e muskujve"
+    ],
+    "correct": 1,
+    "explanation": "Atrofia muskulare spinale është sëmundje gjenetike (gjeni SMN1) me degjenerim të neuroneve motore të brirëve të përparmë të palcës."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-076",
+    "question": "Nuk është teknike e rehabilitimit neuromuskular teknika:",
+    "answers": [
+      "Bobath",
+      "Vojta",
+      "Kabat",
+      "Mezieres"
+    ],
+    "correct": 3,
+    "explanation": "Mézières është metodë posturale; Bobath, Vojta dhe Kabat janë teknika neuromotore."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-077",
+    "question": "Delirium tremens është patologji:",
+    "answers": [
+      "pasoje e alkolizmit kronik së bashku polineuropatine alkolike",
+      "pasoje e alkolizmit kronik së bashku me hipertonine muskulare",
+      "çrregullim humori bipolar",
+      "çrregullim i ideve tek pacienti skizofrenik"
+    ],
+    "correct": 0,
+    "explanation": "Delirium tremens është sindrom i tërheqjes nga alkooli te alkoolisti kronik, shpesh me polineuropati alkoolike shoqëruese."
+  },
+  {
+    "id": "fizioterapi-neurologji-rehabilitim-neurologjik-078",
+    "question": "Fiziorerapisti përpara fillimit të një seance rehabilitimi tek pacienti komatoz duhet:",
+    "answers": [
+      "t`i bëjë terapinë medikamentoze pacientit",
+      "të ketë bërë kateterizimin e pacientit",
+      "të informohet mbi gjendjen e pacientit",
+      "ta ftojë pacientin për bashkëpunim"
+    ],
+    "correct": 2,
+    "explanation": "Para seancës me pacient komatoz fizioterapisti duhet të njihet me gjendjen klinike, stabilitetin dhe kufizimet; barnat e kateterizimi janë detyra të tjera."
+  }
+]

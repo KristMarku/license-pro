@@ -1,0 +1,602 @@
+[
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-001",
+    "question": "Sa është doza maksimale e një solucioni anestetik me adrenalinë:",
+    "answers": [
+      "1-2 mg /kg peshë",
+      "3-4 mg /kg peshë",
+      "5-7 mg /kg peshë",
+      "10 mg/kg peshë"
+    ],
+    "correct": 2,
+    "explanation": "Lidokaina me adrenalinë lejon rreth 7 mg/kg (pa adrenalinë ~4.5 mg/kg), sepse vazokonstriksioni ngadalëson thithjen sistemike."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-002",
+    "question": "Alveoliti mund të ndodhë:",
+    "answers": [
+      "Menjëherë pas ekstraksionit",
+      "Nje dite pas ekstraksionit",
+      "Dy deri tre ditë pas ekstraksionit",
+      "Një muaj pas ekstraksionit"
+    ],
+    "correct": 2,
+    "explanation": "Alveoliti (alveola e thatë) shfaqet zakonisht 2–3 ditë pas ekstraksionit, kur bie mpiksi dhe ekspozohet kocka, me dhimbje të fortë e erë të keqe."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-003",
+    "question": "Ekstraksioni kirurgjikal i dhëmballëve të pjekurisë në nofullën e poshtme mund të dëmtojë nervin:",
+    "answers": [
+      "Lingual",
+      "Mandibular",
+      "Temporal",
+      "Frontal"
+    ],
+    "correct": 0,
+    "explanation": "Nervi lingual kalon afër pllakës kortikale linguale të dhëmballës së tretë të poshtme dhe dëmtohet lehtë gjatë heqjes kirurgjikale."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-004",
+    "question": "Mjekimi me antibiotikoterapi një ditë para ndërhyrjes kirurgjikare kundërindikohet:",
+    "answers": [
+      "Tek pacientët diabetikë",
+      "Tek personat alergjikë nga antibiotikët",
+      "Tek pacientët ne neuropati",
+      "Tek pacientët me sinuzit"
+    ],
+    "correct": 1,
+    "explanation": "Antibiotiku profilaktik kundërindikohet te pacienti alergjik ndaj tij; diabetikët shpesh kanë nevojë më shumë për profilaksi."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-005",
+    "question": "Cilat janë shkaqet e recidivës pas një rezeksioni apikal:",
+    "answers": [
+      "Trajtim endodontik jo i saktë dhe ndërhyrje kirurgjikale jo e saktë",
+      "Trajtim endodontik i saktë dhe ndërhyrje kirurgjikale jo e saktë",
+      "Trajtim endodontik jo i saktë dhe ndërhyrje kirurgjikale e saktë",
+      "Vetëm ndërhyrja kirurgjikale mund të shkaktojë recidivë"
+    ],
+    "correct": 0,
+    "explanation": "Rezeksioni apikal recidivon kryesisht kur mbushja endodontike nuk e mbyll mirë kanalin dhe/ose kur kirurgjia nuk heq plotësisht lezionin."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-006",
+    "question": "Pas sa muajsh nga rezeksioni apikal i kërkohet një rikontroll pacientit me radiologji:",
+    "answers": [
+      "Një muaj",
+      "Tre muaj",
+      "Gjashtë muaj",
+      "Tetë muaj"
+    ],
+    "correct": 2,
+    "explanation": "Rikontrolli radiologjik bëhet pas 6 muajsh, kur mund të vlerësohet rigjenerimi kockor periapikal."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-007",
+    "question": "Trizmusi është symptom i procesit inflamator në hapësirën:",
+    "answers": [
+      "Pterigomandibulare",
+      "Submandibulare",
+      "Bukale",
+      "Sublinguale"
+    ],
+    "correct": 0,
+    "explanation": "Hapësira pterigomandibulare përmban muskujt pterigoidë; inflamacioni i tyre pengon hapjen e gojës (trizmus)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-008",
+    "question": "Teknika e marsupializimit për trajtimin e kistave indikohet nga:",
+    "answers": [
+      "Kistat me përmasa të vogla",
+      "Kistat e mëdha",
+      "Kistat e indeve të buta",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Marsupializimi indikohet te kistat e mëdha, ku heqja e plotë do të rrezikonte fraktura, dëmtim nervash ose dhëmbësh."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-009",
+    "question": "Cili nga proceset inflamatore të mëposhtme mund të rrezikojë jetën e pacientit:",
+    "answers": [
+      "Angina Ludwig",
+      "Absesi submandibular",
+      "Absesi infraorbital",
+      "Abcesi tonsillar"
+    ],
+    "correct": 0,
+    "explanation": "Angina e Ludwig-ut është celulit bilateral i hapësirave submandibulare, sublinguale e submentale që ngre gjuhën dhe mund të bllokojë rrugët e frymëmarrjes."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-010",
+    "question": "Nëse pacienti ka kalkul në gjendrën submandibulare në ekzaminimin radiologjik:",
+    "answers": [
+      "Vihet re gjithmonë prezenca e gurit",
+      "Jo guri mund të jetë rentgenotransparent",
+      "Nuk kapet me radiografi",
+      "Nuk ekziston kjo patologji"
+    ],
+    "correct": 1,
+    "explanation": "Gurët e gjëndrës submandibulare janë shpesh radioopakë, por jo gjithmonë: një gur mund të jetë rentgenotransparent dhe të mos duket në grafi."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-011",
+    "question": "Në rastet e parotiteve kronike preferohet mjekimi:",
+    "answers": [
+      "Kirurgjikal",
+      "Medikamentoz",
+      "Shuarja-eleminimi i funksionit të gjendrës",
+      "Asnjëra"
+    ],
+    "correct": 1,
+    "explanation": "Parotiti kronik trajtohet fillimisht me mjekim (sialogogë, masazh, hidratim, antibiotik në akutizime); kirurgjia rezervohet për rastet rezistente."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-012",
+    "question": "Cilat është metoda më efikase e trajtimit të lezioneve vaskulare:",
+    "answers": [
+      "Embolizim",
+      "Kirurgji",
+      "Sklerotizim",
+      "Lazer"
+    ],
+    "correct": 1,
+    "explanation": "Heqja kirurgjikale e lezionit vaskular jep zgjidhje definitive; embolizimi, sklerozimi dhe lazeri përdoren si plotësues ose në lezione të përzgjedhura."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-013",
+    "question": "Hemangioma është patologji e:",
+    "answers": [
+      "Lindur",
+      "Fituar",
+      "Sistemit kockor",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Hemangioma është anomali vaskulare e lindur (shfaqet në lindje ose javët e para)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-014",
+    "question": "Osteomieliti kronik mund të shkaktojë:",
+    "answers": [
+      "Fraktura patologjike të nofullave",
+      "Asimetri të fytyrës",
+      "Gingivit",
+      "Frakturën e \"shkopit të gjelbër\""
+    ],
+    "correct": 0,
+    "explanation": "Osteomieliti kronik shkatërron kockën dhe formon sekuestra, duke e dobësuar nofullën deri në frakturë patologjike."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-015",
+    "question": "Tek osteomieliti akut parestezia është:",
+    "answers": [
+      "Simptomë e sëmundjes",
+      "Komplikacion",
+      "Nuk është evident tek osteomieliti",
+      "Asnjëra"
+    ],
+    "correct": 0,
+    "explanation": "Parestezia e buzës së poshtme (shenja e Vincent-it) është simptomë e osteomielitit akut të mandibulës nga prekja e nervit alveolar inferior."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-016",
+    "question": "Sialoadenitet janë:",
+    "answers": [
+      "Patologji inflamatore të gjendrave të pështymës",
+      "Patologji të rralla",
+      "Patologji tumorale të gjendrave të pështymës",
+      "Patologji tumorale të gjendrave të lëkurës"
+    ],
+    "correct": 0,
+    "explanation": "Sialoadeniti është inflamacion i gjëndrave të pështymës (bakterial, viral ose nga obstruksioni)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-017",
+    "question": "Sinuziti odontogjen është:",
+    "answers": [
+      "Unilateral",
+      "Bilateral",
+      "Medial",
+      "Lateral"
+    ],
+    "correct": 0,
+    "explanation": "Sinuziti odontogjen vjen nga infeksioni i një dhëmbi të sipërm, ndaj prek zakonisht vetëm sinusin maksilar të asaj ane."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-018",
+    "question": "Dhimbja e nevralgjisë trigeminale zgjat:",
+    "answers": [
+      "Disa orë",
+      "Disa sekonda",
+      "Është vetëm natën",
+      "Disa ditë"
+    ],
+    "correct": 1,
+    "explanation": "Nevralgjia e trigeminit jep dhimbje paroksizmale, si goditje elektrike, që zgjat disa sekonda."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-019",
+    "question": "Trajtimi i nevralgjisë trigeminale është:",
+    "answers": [
+      "Vetëm medikamentoz",
+      "Vetëm kirurgjikal",
+      "Medikamentoz dhe kirurgjikal",
+      "Nuk trajtohet"
+    ],
+    "correct": 2,
+    "explanation": "Trajtimi fillon me mjekim (karbamazepinë); kur dështon, kalohet në trajtim kirurgjikal (dekompresion mikrovaskular, procedura perkutane)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-020",
+    "question": "Trajtimi i defekteve të lindura të buzës dhe qiellzës realizohet vetëm me një ndërhyrje kirurgjikale:",
+    "answers": [
+      "Po",
+      "Jo",
+      "Nuk bëhen ndërhyrje kirurgjikale",
+      "Trajtohet me medikamente"
+    ],
+    "correct": 1,
+    "explanation": "Buza dhe qiellza e çarë kërkojnë disa ndërhyrje të shkallëzuara sipas moshës (buza, qiellza, grefë alveolare, korrigjime), së bashku me logopedi e ortodonci."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-021",
+    "question": "Zonat ishemike post anestezisë locale trajtohen:",
+    "answers": [
+      "Nuk kanë mjekim",
+      "Trajtohen me kirurgji",
+      "Trajtohen me analgjezik",
+      "Me ngrohje"
+    ],
+    "correct": 0,
+    "explanation": "Zbardhja iskemike pas anestezisë lokale vjen nga vazospazma/adrenalina dhe zhduket vetë; nuk kërkon trajtim."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-022",
+    "question": "Paraliza faciale post anestezisë mandibulare trajtohet:",
+    "answers": [
+      "Me medikamente",
+      "Me kirurgji",
+      "Me fizioterapi",
+      "Nuk trajtohet"
+    ],
+    "correct": 3,
+    "explanation": "Paraliza faciale pas anestezisë mandibulare ndodh kur anestetiku difuzon te parotida; zgjat disa orë dhe kalon vetë."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-023",
+    "question": "Alveola post ekstraksionit shërohet:",
+    "answers": [
+      "Per primum",
+      "Per secundum",
+      "Me bikarbonat",
+      "Me tinture Jodi"
+    ],
+    "correct": 1,
+    "explanation": "Alveola shërohet \"per secundam\": mbushet me mpiks, ind granulacioni dhe pastaj kockë, pa mbyllje primare të skajeve."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-024",
+    "question": "Mjekimi i trizmusit post ekstraksionit është:",
+    "answers": [
+      "Medikamentoz",
+      "Kirurgjikal",
+      "Medikamentoz+Fizioterapi",
+      "Asnjëra"
+    ],
+    "correct": 2,
+    "explanation": "Trizmusi pas ekstraksionit trajtohet me anti-inflamatorë/analgjezikë dhe ushtrime për hapjen graduale të gojës."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-025",
+    "question": "Proceset inflamatore të gjendrave të pështymës trajtohen me:",
+    "answers": [
+      "Antibiotikoterapi",
+      "Ekscizion të gjendrës",
+      "Sialogoge",
+      "Vitamino terapi"
+    ],
+    "correct": 0,
+    "explanation": "Inflamacionet bakteriale të gjëndrave të pështymës trajtohen me antibiotikë (me hidratim e sialogogë si ndihmës)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-026",
+    "question": "Sindromi disfunksional shoqërohet me:",
+    "answers": [
+      "Dhimbje të artikulacionit Temporo Mandibular",
+      "Dëmtime të strukturave të artikulacionit",
+      "Dëmtime të muskujve të përtypjes",
+      "Dëmtime të nervave"
+    ],
+    "correct": 0,
+    "explanation": "Sindromi disfunksional i ATM jep dhimbje të artikulacionit temporomandibular, kërcitje dhe kufizim të hapjes së gojës."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-027",
+    "question": "Cilat nga frakturat e mëposhtme mund të shkaktojë ankilozë:",
+    "answers": [
+      "Fraktura e këndit te nofullave",
+      "Fraktura e kondilit",
+      "Fraktura mentale",
+      "Fraktura e diafizes"
+    ],
+    "correct": 1,
+    "explanation": "Fraktura e kondilit, sidomos te fëmijët, dëmton artikulacionin dhe mund të çojë në ankilozë temporomandibulare."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-028",
+    "question": "Cilat trauma mund të shkaktojnë fraktura të kondilit tek fëmijët:",
+    "answers": [
+      "Traumat në mentum",
+      "Traumat në këndin e nofullës",
+      "Traumat në zigomatik",
+      "Traumat në maxillare"
+    ],
+    "correct": 0,
+    "explanation": "Goditja në mentum (mjekër) e transmeton forcën te kondilët dhe shkakton frakturë kondilare, sidomos te fëmijët."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-029",
+    "question": "Perforacioni oro sinuzal mund të ndodhë:",
+    "answers": [
+      "Gjatë ekstraksionit të 14",
+      "Gjatë rezeksionit apical të lateralit në nofullën e sipërme",
+      "Gjatë incizionit për drenim të absesit infraorbital",
+      "Gjatë ekstraksionit të 10"
+    ],
+    "correct": 0,
+    "explanation": "Rrënjët e premolarëve dhe molarëve të sipërm janë afër dyshemesë së sinusit; ekstraksioni i 14 mund të hapë komunikim oro-sinusal."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-030",
+    "question": "Hiperplazia gingivare mund të vijë si pasojë e:",
+    "answers": [
+      "Një proteze totale jo korrekte",
+      "Pa shkak",
+      "Një dhëmbi të mbetur në nofull",
+      "Infexioni të nje dhëmbi"
+    ],
+    "correct": 0,
+    "explanation": "Protezat e papërshtatshme irritojnë vazhdimisht mukozën dhe shkaktojnë hiperplazi fibroze (epulis fissuratum)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-031",
+    "question": "Trajtimi i hiperplazive gingivare është:",
+    "answers": [
+      "Kirurgjikal",
+      "Antibiotikoterapi",
+      "Nuk ka mjekim",
+      "Citostatik"
+    ],
+    "correct": 0,
+    "explanation": "Hiperplazia gingivale trajtohet kirurgjikalisht (gingivektomi/eksizion) dhe duke hequr irritimin shkaktar."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-032",
+    "question": "Diagnoza e një tumori beninj në inde të buta vendoset:",
+    "answers": [
+      "Ekzaminim klinik",
+      "Ekzaminim radiologji",
+      "Biopsi",
+      "EMG"
+    ],
+    "correct": 2,
+    "explanation": "Diagnoza definitive e çdo tumori vendoset me biopsi dhe ekzaminim histopatologjik."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-033",
+    "question": "Adamantinoma trajtohet me rrugë kirurgjikale:",
+    "answers": [
+      "Ekcizion në total i masës",
+      "Ekscizion në kufinj onkologjik i masës",
+      "Ekscizioni i masës dhe rezeksion i nofullës",
+      "Nuk trajtohet me rrugë kirurgjikale"
+    ],
+    "correct": 2,
+    "explanation": "Ameloblastoma (adamantinoma) është beninje, por agresive lokalisht dhe recidivuese, ndaj kërkon heqje të masës me rezeksion të nofullës."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-034",
+    "question": "Osteoma diferencohet nga:",
+    "answers": [
+      "Hiperkalcifikimet e nofullave",
+      "Tumoret kistike të nofullave",
+      "Osteomielitin kronik",
+      "Osteoporozen"
+    ],
+    "correct": 0,
+    "explanation": "Osteoma është masë kockore e dendur, ndaj diferencohet nga hiperkalcifikimet e tjera të nofullave (eksostoza, osteiti kondensues)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-035",
+    "question": "Artroza është sëmundje:",
+    "answers": [
+      "Degjenerative e artikulacionit temporomandibular",
+      "Inflamatore e artikulacionit temporomandibular",
+      "Tumorale e artikulacionit temporo mandibular",
+      "Sëmundje e çrregullimeve Imunitare"
+    ],
+    "correct": 0,
+    "explanation": "Artroza e ATM është sëmundje degjenerative e kërcit artikular."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-036",
+    "question": "Trizmusi pas anestezisë mandibulare është:",
+    "answers": [
+      "Inflamator",
+      "Traumatik",
+      "Toksik",
+      "Alergjik"
+    ],
+    "correct": 1,
+    "explanation": "Trizmusi pas anestezisë mandibulare vjen nga trauma e gjilpërës në muskulin pterigoid medial (hematoma, irritim)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-037",
+    "question": "Mjekimi medikamentoz i një procesi inflamator nuk është i suksesshëm në rastet kur:",
+    "answers": [
+      "Nuk është diagnostikuar saktë natyra e inflamacionit",
+      "Pacienti nuk vjen rregullisht në klinikë",
+      "Pacienti është me alergji nga polenet",
+      "Pacienti është kardiopat"
+    ],
+    "correct": 0,
+    "explanation": "Pa e diagnostikuar saktë natyrën e inflamacionit (bakterial, viral, specifik, me koleksion që duhet drenuar) mjekimi nuk mund të jetë efikas."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-038",
+    "question": "Sindromi Sjögren është:",
+    "answers": [
+      "Sëmundje autoimmune",
+      "Sëmundje antiinflamatore",
+      "Sëmundje tumorale",
+      "Sëmundje kardiake"
+    ],
+    "correct": 0,
+    "explanation": "Sindromi Sjögren është sëmundje autoimune që prek gjëndrat lotore dhe të pështymës (sy dhe gojë e thatë)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-039",
+    "question": "Parotiti viral mjekohet me:",
+    "answers": [
+      "Antipyretic",
+      "Antibiotic",
+      "Kirurgjikal",
+      "Nuk mjekohet"
+    ],
+    "correct": 0,
+    "explanation": "Parotiti viral (shytat) mjekohet simptomatikisht me antipiretikë/analgjezikë; antibiotikët nuk veprojnë mbi virusin."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-040",
+    "question": "Ne nuk mund të ekstraktojmë një dhëmb tek një pacient i cili referon të ketë kaluar infarct miokardi:",
+    "answers": [
+      "Tre muaj më parë",
+      "Gjashtë muaj më parë",
+      "Tetë muaj më parë",
+      "Dhjetë muaj më pare"
+    ],
+    "correct": 0,
+    "explanation": "Ndërhyrjet zgjedhore shtyhen të paktën 6 muaj pas infarktit, kur rreziku i aritmive dhe riinfarktit është më i lartë."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-041",
+    "question": "Ne nuk mund mund të realizojmë një ndërhyrje ambulatore tek një pacient me numër trombocitesh:",
+    "answers": [
+      "20000",
+      "100000",
+      "150000",
+      "280000"
+    ],
+    "correct": 0,
+    "explanation": "Me trombocite 20 000/mm³ rreziku i hemorragjisë është shumë i lartë; ndërhyrjet ambulatore kërkojnë zakonisht >50 000–100 000."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-042",
+    "question": "Dhëmballa e pjekurisë indikohet të ekstraktohet:",
+    "answers": [
+      "Në rastet kur nuk ka hapësirën e mjaftueshme për tu ruptuar",
+      "Në rastet kur është pulpit",
+      "Sapo e rupton",
+      "Asnjëherë"
+    ],
+    "correct": 0,
+    "explanation": "Dhëmballa e pjekurisë hiqet kur nuk ka hapësirë për të dalë (impaktim), sepse shkakton perikoronit, kariesa e dëmtim të dhëmbëve fqinjë."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-043",
+    "question": "Një i sëmurë me proces inflamator hospitalizohet në rastet:",
+    "answers": [
+      "Gjendja e përgjithshme është e rënduar",
+      "Kur ka nevojë për trajtim kirurgjikal",
+      "Kur nevojitet ekstraksioni dentar",
+      "Nuk ka nevojë për hospitalizim"
+    ],
+    "correct": 0,
+    "explanation": "Shtrimi në spital indikohet kur gjendja e përgjithshme rëndohet (ethe e lartë, dehidratim, trizmus i rëndë, rrezik për rrugët ajrore)."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-044",
+    "question": "Luksacioni temporomandibular mund të ndodhë:",
+    "answers": [
+      "Gjatë një ekstraksioni të dhëmballës së pjekurisë",
+      "Gjatë një rezeksioni aplikal 11 /12",
+      "Gjatë nëj incizioni për drenim të një absesi submandibular",
+      "Asnjeherë"
+    ],
+    "correct": 0,
+    "explanation": "Hapja e gjerë dhe e zgjatur e gojës gjatë ekstraksionit të dhëmballës së pjekurisë mund të shkaktojë luksacion të ATM."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-045",
+    "question": "Aktinomykoza është:",
+    "answers": [
+      "Infeksion specifik",
+      "Infeksion banal",
+      "Sëmundje kronike",
+      "Dermatit kutan"
+    ],
+    "correct": 0,
+    "explanation": "Aktinomikoza është infeksion specifik nga Actinomyces israelii, me infiltrat të fortë dhe fistula me granula \"squfuri\"."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-046",
+    "question": "Infeksioni në regionin oromaxillofacial zhvillohet në:",
+    "answers": [
+      "Disa ditë",
+      "3 javë",
+      "1 muaj",
+      "2 muaj"
+    ],
+    "correct": 0,
+    "explanation": "Infeksionet odontogjene oro-maksilofaciale zhvillohen shpejt, brenda pak ditësh, nga inflamacioni seroz në abscess."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-047",
+    "question": "Trajtimi i kistave është:",
+    "answers": [
+      "Medikamentoz",
+      "Kirurgjikal",
+      "Me orteza",
+      "Me proteza"
+    ],
+    "correct": 1,
+    "explanation": "Kistat e nofullave trajtohen kirurgjikalisht (enukleim ose marsupializim); barnat nuk e eliminojnë kistin."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-048",
+    "question": "Lidokaina është përfaqësuese e grupit të:",
+    "answers": [
+      "Estereve",
+      "Amideve",
+      "Opiateve",
+      "Steroideve"
+    ],
+    "correct": 1,
+    "explanation": "Lidokaina është anestetik lokal i grupit të amideve (metabolizohet në mëlçi); prokaina dhe benzokaina janë estere."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-049",
+    "question": "Cila nga ekzaminimet e mëposhtëm është karakteristik për diagnostifikimin e sëmundjeve të gjëndrave të përshtymës:",
+    "answers": [
+      "Sialografia",
+      "Panoramex",
+      "Grafi laterale e nofullave",
+      "Egzaminimi ekografik"
+    ],
+    "correct": 0,
+    "explanation": "Sialografia (kontrast në kanalin e gjëndrës) është ekzaminim specifik për sëmundjet e gjëndrave të pështymës: gurë, stenoza, sialektazi."
+  },
+  {
+    "id": "logopedi-kirurgji-maxilo-faciale-050",
+    "question": "Cili nga proceset inflamatore të mëposhtme mund të komplikohet me mediastinit:",
+    "answers": [
+      "Angina Ludwig",
+      "Absesi Infratemporal",
+      "Absesi pterigomandibular",
+      "Absesi tonsillar"
+    ],
+    "correct": 0,
+    "explanation": "Angina e Ludwig-ut përhapet nëpër hapësirat e qafës drejt mediastinit dhe mund të japë mediastinit."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-001",
+    "question": "Trajtimi konservativ në coxa valga konsiston në:",
+    "answers": [
+      "Përforcimin muskulor të muskujve të legenit dhe korrigjimin e posturës,",
+      "Përmirësimin e sensibilitetit;",
+      "Zvogëlimin e tonusit muskular;",
+      "Zvogëlimin e këndit cerviko- diafizar të femorit."
+    ],
+    "correct": 0,
+    "explanation": "Te coxa valga trajtimi konservativ synon forcimin e muskujve të legenit (sidomos abduktorëve) dhe korrigjimin e posturës."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-002",
+    "question": "Objektivi kryesor i trajtimit fizioterapeutik të një skolioze torakale në formë C është:",
+    "answers": [
+      "Përmirësimi i koordinimit sy -dorë;",
+      "Përforcimi i muskujve të gjymtyrëve të sipërme;",
+      "Zgjatja e muskujve të trungut të anës konkave;",
+      "Parandalimi i sindromit të piriformit."
+    ],
+    "correct": 2,
+    "explanation": "Te skolioza në formë C zgjaten muskujt e shkurtuar të anës konkave dhe forcohen ata të anës konvekse."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-003",
+    "question": "Në një skoliozë në formë S, kur këndi i \"Kobit\" është më i vogël se 20 C; trajtimi konsiston në:",
+    "answers": [
+      "Gjimnastik",
+      "Vendosja e një allcie",
+      "Mbajtja e një orteze \"Milwakee\"",
+      "Trajtim kirurgjikal"
+    ],
+    "correct": 0,
+    "explanation": "Skolioza me kënd Cobb <20° trajtohet me gjimnastikë korrigjuese dhe ndjekje; korseti përdoret 20–40°, kirurgjia mbi 40–50°."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-004",
+    "question": "Në rastin e frakturës Pouto-Colle komplikacioni më i shpeshtë është:",
+    "answers": [
+      "Periartriti skapularë;",
+      "Artriti Reumatoid;",
+      "Algoneurodistrofi e tipit 1 (CRPS 1) në gjymtyrën e sipërme;",
+      "Algoneurodistrofi e tipit 1 (CRPS 1) në gjymtyrën e poshtme."
+    ],
+    "correct": 2,
+    "explanation": "Pas frakturës Pouteau-Colles komplikacion i shpeshtë është CRPS tipi 1 (algoneurodistrofi) i gjymtyrës së sipërme."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-005",
+    "question": "Trajtimi afat shkurter (në fazën e allcisë) në frakturën Pouto-Colle konsiston:",
+    "answers": [
+      "Masazh dhe mobilizim pasiv në distancë, të gishtave dhe skapulës;",
+      "Masazh dhe mobilizim pasiv i brrylit dhe kyçit të dorës;",
+      "Përforcim i muskujve të parakrahut;",
+      "Mobilizim aktiv i kyçit të dorës;"
+    ],
+    "correct": 0,
+    "explanation": "Në fazën e allçisë mobilizohen segmentet e lira (gishtat, bërryli, supi) për të parandaluar ngurtësimin dhe CRPS; kyçi është i imobilizuar."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-006",
+    "question": "Në një distorcion të kaviljes, në fazën e parë të rehabilitimit janë të lejueshme lëvizjet e:",
+    "answers": [
+      "flexionit plantar dhe fleksionit dorsal;",
+      "Eversionit;",
+      "Inversionit;",
+      "Cirkonduksionit"
+    ],
+    "correct": 0,
+    "explanation": "Në fazën e parë pas distorsionit lejohen fleksioni plantar e dorsal; inversioni dhe eversioni shmangen sepse tendosin ligamentet e dëmtuara."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-007",
+    "question": "Në një endoprotezë kokso-femorale, strukturat që mungojnë janë:",
+    "answers": [
+      "Capsula artikulare;",
+      "Ligamenti Capitis femori;",
+      "Ligamenti pubo-femoral",
+      "Muskuli ilio-psoas"
+    ],
+    "correct": 1,
+    "explanation": "Në endoprotezën e kofshës hiqet koka femorale, ndaj mungon ligamenti i kokës së femurit."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-008",
+    "question": "Në një luksacion anterior të supit, gjatë ekzaminimit pacienti ka dhimbje gjatë lëvizjes së:",
+    "answers": [
+      "Fleksionit anterior të krahut deri në 90",
+      "Inklinimit të qafes",
+      "Fleksionit anterior të qafes",
+      "Adbuksionit dhe rrotacionit ekstern të krahut"
+    ],
+    "correct": 3,
+    "explanation": "Te luksacioni anterior dhimbja dhe pasiguria shfaqen në abduksion me rrotacion ekstern, pozicioni që e nxjerr kokën përpara."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-009",
+    "question": "Në një endoprotezë kokso-femorale nuk duhet të realizohen lëvizjet e:",
+    "answers": [
+      "fleksion >90; rrotacion intern; adduksion në kokso femoral",
+      "fleksion i plotë i gjurit",
+      "fleksion dorsal; fleksion plantar i kaviljes",
+      "Ekstension; rrotacion ekstern; abduksion në koksofemoral"
+    ],
+    "correct": 0,
+    "explanation": "Pas protezës së kofshës (qasje posteriore) shmangen fleksioni >90°, rrotacioni intern dhe adduksioni, që favorizojnë luksacionin."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-010",
+    "question": "Në një tendinit kemi:",
+    "answers": [
+      "Inflamacion intraartikular",
+      "Inflamacion të tendinit",
+      "Këputje të tendinit",
+      "Hemoragji intraartikulare"
+    ],
+    "correct": 1,
+    "explanation": "Tendiniti është inflamacion i tendinit."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-011",
+    "question": "Fraktura e stresit shkaktohet nga:",
+    "answers": [
+      "Mikrotrauma të përsëritura",
+      "Një lëvizje violente",
+      "Një aksident rrugor",
+      "Një këputje e ligamenteve"
+    ],
+    "correct": 0,
+    "explanation": "Fraktura e stresit shkaktohet nga mikrotrauma të përsëritura mbi kockë (vrapues, ushtarë)."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-012",
+    "question": "Në borsitin subakromial:",
+    "answers": [
+      "Koka humerale ka dalë nga fosa glenoidale",
+      "Kemi rupturë totale të tendinit të kokës së gjatë të bicepsit",
+      "Artrodezë të artikulacionit glenohumeral",
+      "Depozitim dhe grumbullim të joneve të kaçiumit në nivel të bursës"
+    ],
+    "correct": 3,
+    "explanation": "Në bursitin subakromial kalcifikues ka depozitim kripërash kalciumi në bursë."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-013",
+    "question": "Në frakturat e pakonsoliduara kundërindikohet absolutisht:",
+    "answers": [
+      "ortezat fiksuese",
+      "imobilizimi me allçi",
+      "imobilizimi i segmentit të frakturuar",
+      "imobilizimi i segmentit në distance"
+    ],
+    "correct": 3,
+    "explanation": "Në frakturat e pakonsoliduara imobilizohet segmenti i frakturuar; segmentet në distancë duhen lënë të lira dhe të mobilizohen për të shmangur ngurtësimin."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-014",
+    "question": "Periatriti scapula-homeral nuk shkaktohet nga:",
+    "answers": [
+      "ngushtimi i lindur i hapsirës sub-akromiale",
+      "osteoporoza",
+      "mbingarkesa funksionale",
+      "prishja e raporteve artikulare"
+    ],
+    "correct": 1,
+    "explanation": "Periartriti skapulo-humeral lidhet me ngushtimin subakromial, mbingarkesën dhe prishjen e raporteve artikulare; osteoporoza nuk e shkakton."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-015",
+    "question": "Dy ditet e para pas një distorcioni të kavilies duhet përdorur:",
+    "answers": [
+      "termoterapi, ngritje e këmbës, pushim, funksional",
+      "krioterapi, fashim, ngritje e këmbës, pushim funksional",
+      "krioterapi, termoterapi, fashim",
+      "fashim, ushtrime, akull, biciklete."
+    ],
+    "correct": 1,
+    "explanation": "Në 48 orët e para pas distorsionit zbatohet parimi RICE: akull, fashim kompresiv, ngritje e këmbës dhe pushim funksional."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-016",
+    "question": "Distorcioni i gjurit çon në dëmtim të:",
+    "answers": [
+      "palcës së kockës",
+      "ligamenteve dhe menisqeve",
+      "osteoblasteve",
+      "gjurit tjetër"
+    ],
+    "correct": 1,
+    "explanation": "Distorsioni i gjurit dëmton ligamentet dhe meniskët."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-017",
+    "question": "Frakturat në moshat pediatrike:",
+    "answers": [
+      "janë gjithnje të komplikuara",
+      "janë shumë të shpeshta",
+      "janë si dru i njome",
+      "konsolidohen brenda javës"
+    ],
+    "correct": 2,
+    "explanation": "Te fëmijët periosti i trashë jep fraktura \"dru i njomë\", jo të plota."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-018",
+    "question": "Një ndër shkaqet e algoneurodistrofi është:",
+    "answers": [
+      "terapia medikamentoze jo e saktë",
+      "traumat kockore",
+      "ushtrimet me ngarkesë të madhe",
+      "masoterapia"
+    ],
+    "correct": 1,
+    "explanation": "Algoneurodistrofia (CRPS) zhvillohet shpesh pas traumave kockore (p.sh. Colles) dhe imobilizimit."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-019",
+    "question": "Protezat janë:",
+    "answers": [
+      "zëvëndësues të artikulacioneve të gjurit",
+      "ndihmues të jashtëm që përmirësojnë funksionin e një pjese të trupit",
+      "korrigjues të amputimeve të gjymtyrëve",
+      "aparate për stimulimin e muskujve"
+    ],
+    "correct": 2,
+    "explanation": "Proteza përdoret pas amputimit të gjymtyrës për të zëvendësuar pjesën që mungon."
+  },
+  {
+    "id": "fizioterapi-patologjite-aparatit-lokomotor-020",
+    "question": "Protezat janë:",
+    "answers": [
+      "pjesë e një artikulacioni",
+      "ndihmues të një artikulacioni",
+      "zvëndësues të një strukture anatomike",
+      "korrigjues të një strukture antomike"
+    ],
+    "correct": 2,
+    "explanation": "Proteza zëvendëson një strukturë anatomike që mungon; ortoza ndihmon ose korrigjon një strukturë ekzistuese."
+  }
+]

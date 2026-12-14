@@ -2,8 +2,10 @@ import AuthDialog from "../components/AuthDialog";
 import "../styles/FieldPicker.css";
 
 const fields = [
-  { id: "mami", title: "Mami", subtitle: "Infermieri e kujdesit për nënën dhe foshnjën", icon: "✳", tone: "rose" },
   { id: "infermieri", title: "Infermieri", subtitle: "Njohuritë dhe praktika e infermierisë", icon: "+", tone: "blue" },
+  { id: "fizioterapi", title: "Fizioterapi", subtitle: "Rehabilitim dhe terapi fizike", icon: "✣", tone: "green" },
+  { id: "mami", title: "Mami", subtitle: "Infermieri e kujdesit për nënën dhe foshnjën", icon: "✳", tone: "rose" },
+  { id: "logopedi", title: "Logopedi", subtitle: "Logopedi dhe rehabilitimi i të folurit", icon: "◖", tone: "teal" },
   { id: "teknik-laboratori", title: "Teknik Laboratori", subtitle: "Analiza, laborator dhe diagnostikim", icon: "⌕", tone: "amber" },
   { id: "imazheri", title: "Imazheri", subtitle: "Radiologji dhe teknika të imazherisë", icon: "◉", tone: "violet" },
 ];

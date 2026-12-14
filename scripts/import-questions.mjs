@@ -23,6 +23,8 @@ const fieldDefinitions = [
   { id: "mami", title: "Mami", directory: "mami" },
   { id: "infermieri", title: "Infermieri", directory: "infermieri" },
   { id: "teknik-laboratori", title: "Teknik Laboratori", directory: "tek-lab" },
+  { id: "fizioterapi", title: "Fizioterapi", directory: "fizioterapi" },
+  { id: "logopedi", title: "Logopedi", directory: "logopedi" },
 ];
 
 const imazheriStructure = JSON.parse(
@@ -46,6 +48,7 @@ function makeTopicTitle(field, fileName) {
   return fileName
     .replace(/\.json$/i, "")
     .replace(/^(img|lab)-\d+-/i, "")
+    .replace(/^\d+-/, "")
     .replace(/^(mami|inf)-/i, "")
     .replaceAll("-", " ")
     .replace(/\b\p{L}/gu, (letter) => letter.toLocaleUpperCase("sq-AL"));
@@ -76,6 +79,22 @@ for (const field of fieldDefinitions) {
 
   if (fileNames.length === 0) {
     throw new Error(`No question files found for ${field.title}.`);
+  }
+
+  let trialTopicIndex = -1;
+  for (const [topicIndex, fileName] of fileNames.entries()) {
+    const questions = JSON.parse(await readFile(path.join(directory, fileName), "utf8"));
+    if (!Array.isArray(questions)) {
+      throw new Error(`${field.directory}/${fileName} must contain a JSON array.`);
+    }
+    if (questions.length >= 50) {
+      trialTopicIndex = topicIndex;
+      break;
+    }
+  }
+
+  if (trialTopicIndex === -1) {
+    throw new Error(`${field.title} needs at least one topic with 50 questions for its fixed trial.`);
   }
 
   for (const [topicIndex, fileName] of fileNames.entries()) {
@@ -118,7 +137,7 @@ for (const field of fieldDefinitions) {
         image: question.image ?? null,
         image_alt: question.imageAlt ?? null,
         sort_order: questionIndex,
-        is_trial: topicIndex === 0 && questionIndex < 50,
+        is_trial: topicIndex === trialTopicIndex && questionIndex < 50,
       });
 
       keyRows.push({
@@ -137,5 +156,5 @@ await upsertInBatches("question_keys", keyRows, "question_id");
 
 console.log(
   `Imported ${fields.length} fields, ${topics.length} topics, and ${questionRows.length} questions. ` +
-    "The first 50 questions in each field's first topic form its public trial; that first topic is also free for signed-in users.",
+    "The first 50 questions in the first topic with at least 50 questions form each public trial; the first topic is also free for signed-in users.",
 );
